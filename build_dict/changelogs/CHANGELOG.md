@@ -1,6 +1,6 @@
 # POE2 官方交易字典最新编译报告 (CHANGELOG)
 
-> 🕒 报告时间（北京时间）：2026/11/29 14:20:53
+> 🕒 报告时间（北京时间）：2026/12/1 23:02:09
 
 ---
 
@@ -11,7 +11,7 @@
 | **🪙 通货材料** (static.json) | **786** | 786 | 🟢 0 项 | 🟢 无需补全 | **100.00%** |
 | **🔎 市集筛选** (filters.json) | **203** | 203 | 🟢 0 项 | 🟢 无需补全 | **100.00%** |
 | **📦 装备与暗金** (items.json) | **3899** | 0 | 🟡 3 项 | 完整 3896 / 部分 2 | **99.92%** |
-| **⚡ 核心词缀** (stats.json) | **8317** | 8231 | 🟡 33 项 | 完整 53 / 部分 0 | **99.60%** |
+| **⚡ 核心词缀** (stats.json) | **8317** | 8231 | 🟡 32 项 | 完整 54 / 部分 0 | **99.62%** |
 
 > 已排除占位项及无可见文本项；物品按名称和基底共同统计。完整率反映字段齐备程度，不代表全部译文已验证。
 
@@ -23,7 +23,7 @@
   - `dict/tw/static.json`（通货材料：100.00% 字段完整率）
   - `dict/tw/filters.json`（市集筛选：100.00% 字段完整率）
   - `dict/tw/items.json`（装备与暗金：99.92% 字段完整率）
-  - `dict/tw/stats.json`（核心词缀：99.60% 字段完整率）
+  - `dict/tw/stats.json`（核心词缀：99.62% 字段完整率）
 
 ---
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 🔍 待核对的核心词缀明细清单 (33 条)
+## 🔍 待核对的核心词缀明细清单 (32 条)
 
 | 序号 | 词缀分类 | 机器 ID | 英文词缀原文 | 状态 |
 | :---: | :--- | :--- | :--- | :--- |
@@ -70,10 +70,9 @@
 | 27 | <code>rune</code> | <code>rune.stat_1839315243</code> | <code># to Level of all Slam Skill Gems</code> | 缺失或保留原文 |
 | 28 | <code>rune</code> | <code>rune.stat_1914815166</code> | <code>Recover #% of maximum Life over 2 Seconds when you use a Command Skill</code> | 缺失或保留原文 |
 | 29 | <code>rune</code> | <code>rune.stat_2621116283</code> | <code>Gain #% of damage as Fire damage per 2% Chance to Block</code> | 缺失或保留原文 |
-| 30 | <code>rune</code> | <code>rune.stat_2849118560</code> | <code>Bonded: #% reduced Damage taken from Projectile Hits</code> | 缺失或保留原文 |
-| 31 | <code>rune</code> | <code>rune.stat_3257561708</code> | <code>When you generate an Endurance Charge, Allies in your Presence generate that Charge instead</code> | 缺失或保留原文 |
-| 32 | <code>rune</code> | <code>rune.stat_3353733343</code> | <code>When you generate a Frenzy Charge, Allies in your Presence generate that Charge instead</code> | 缺失或保留原文 |
-| 33 | <code>desecrated</code> | <code>desecrated.stat_3762412853</code> | <code>Attacks with this Weapon Penetrate #% Chaos Resistance</code> | 缺失或保留原文 |
+| 30 | <code>rune</code> | <code>rune.stat_3257561708</code> | <code>When you generate an Endurance Charge, Allies in your Presence generate that Charge instead</code> | 缺失或保留原文 |
+| 31 | <code>rune</code> | <code>rune.stat_3353733343</code> | <code>When you generate a Frenzy Charge, Allies in your Presence generate that Charge instead</code> | 缺失或保留原文 |
+| 32 | <code>desecrated</code> | <code>desecrated.stat_3762412853</code> | <code>Attacks with this Weapon Penetrate #% Chaos Resistance</code> | 缺失或保留原文 |
 
 ---
 
@@ -85,7 +84,9 @@
 
 ### ⚡ 核心词缀变动 (stats.json)
 
-> 🟢 无内容变动
+**🟡 翻译与原文变更 (1 项)**
+
+- <code>[rune] Bonded: #% reduced Damage taken from Projectile Hits</code>：<code>（空）</code> ➜ **<code>減少#%承受來自投射物擊中的傷害</code>**
 
 ### 🪙 通货材料变动 (static.json)
 

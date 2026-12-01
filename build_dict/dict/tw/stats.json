@@ -503,7 +503,7 @@
           "zh_tw": {
             "text": "你身上每有一個詛咒，增加#%傷害",
             "template": "你身上每有一個詛咒，增加{0}%傷害",
-            "source": "poe2db_verified_html",
+            "source": "poe2db_verified_cache",
             "evidence": {
               "url": "https://poe2db.tw/us/Vaal_Cultivation_Orb",
               "key": "[\"Shackles_of_the_Wretched\",\"mutatedMod\",\"\",[\"Curse\"]]"
@@ -3835,7 +3835,7 @@
           "zh_tw": {
             "text": "荊棘傷害的#%轉化為生命偷取",
             "template": "荊棘傷害的{0}%轉化為生命偷取",
-            "source": "poe2db_verified_html",
+            "source": "poe2db_verified_cache",
             "evidence": {
               "url": "https://poe2db.tw/us/Vaal_Cultivation_Orb",
               "key": "[\"Belly_of_the_Beast\",\"mutatedMod\",\"\",[\"LifeLeech\",\"Thorns\"]]"
@@ -5744,7 +5744,7 @@
           "zh_tw": {
             "text": "冰凍處於滿血狀態的敵人",
             "template": "冰凍處於滿血狀態的敵人",
-            "source": "poe2db_verified_html",
+            "source": "poe2db_verified_cache",
             "evidence": {
               "url": "https://poe2db.tw/us/Cold_Damage",
               "key": "[\"Winters_Bite\",\"explicitMod\",\"\",[\"Freeze\"]]"
@@ -6010,7 +6010,7 @@
           "zh_tw": {
             "text": "所承受傷害的#%補償為生命、魔力和能量護盾",
             "template": "所承受傷害的{0}%補償為生命、魔力和能量護盾",
-            "source": "poe2db_verified_html",
+            "source": "poe2db_verified_cache",
             "evidence": {
               "url": "https://poe2db.tw/us/Vaal_Cultivation_Orb",
               "key": "[\"Serpents_Lesson\",\"mutatedMod\",\"\",[\"EnergyShield\",\"Recoup\"]]"
@@ -28336,12 +28336,7 @@
           "type": "implicit",
           "zh_tw": {
             "text": "遠程無命中懲罰",
-            "template": "遠程無命中懲罰",
-            "source": "poe2db_verified_html",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Physical_Damage",
-              "key": "[\"Extended_Cleaver\",\"implicitMod\",\"\",[\"Accuracy\"]]"
-            }
+            "source": "poe2db_dynamic"
           }
         },
         {
@@ -29706,7 +29701,7 @@
           "zh_tw": {
             "text": "暴擊時破壞#點護甲值",
             "template": "暴擊時破壞{0}點護甲值",
-            "source": "poe2db_verified_html",
+            "source": "poe2db_verified_cache",
             "evidence": {
               "url": "https://poe2db.tw/us/Daggers",
               "key": "[\"Mail_Breaker\",\"implicitMod\",\"\",[\"Armour\",\"Critical\"]]"
@@ -60163,7 +60158,7 @@
             "source": "poe2db_verified_html",
             "evidence": {
               "url": "https://poe2db.tw/us/Soul_Core",
-              "key": "[\"Tzamotos_Soul_Core_of_Ferocity\",\"implicitMod\",\"Helmets\",[\"Rage\"]]"
+              "key": "[\"Tzamotos_Soul_Core_of_Ferocity\",\"implicitMod\",\"Helmets\",[]]"
             }
           }
         },
@@ -60228,12 +60223,7 @@
           "type": "augment",
           "zh_tw": {
             "text": "#最大符文保護",
-            "template": "{0}最大符文保護",
-            "source": "poe2db_verified_html",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Runic_Ward",
-              "key": "[\"Svalinn\",\"explicitMod\",\"\",[\"Ward\"]]"
-            }
+            "source": "poe2db_dynamic"
           }
         },
         {
@@ -60359,7 +60349,12 @@
           "type": "augment",
           "zh_tw": {
             "text": "#點敏捷",
-            "source": "poe2db_dynamic"
+            "template": "{0}點敏捷",
+            "source": "poe2db_verified_html",
+            "evidence": {
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Bushwhack\",\"bondedMod\",\"Boots\",[]]"
+            }
           }
         },
         {
@@ -60434,8 +60429,8 @@
             "template": "對癱瘓的敵人增加{0}%攻擊傷害",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Legacy_of_Hoghunt\",\"bondedMod\",\"Two_Hand_Maces\",[\"Attack\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Hoghunt\",\"bondedMod\",\"Two_Hand_Maces\",[]]"
             }
           }
         },
@@ -60457,8 +60452,8 @@
             "template": "增加{0}%命中值",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Cat_Idol\",\"implicitMod\",\"Gloves\",[\"Accuracy\"]]"
+              "url": "https://poe2db.tw/us/Accuracy",
+              "key": "[\"Cat_Idol\",\"implicitMod\",\"Gloves\",[]]"
             }
           }
         },
@@ -60516,8 +60511,8 @@
             "template": "使用技能時每消耗一個連擊可獲得終極{0}秒",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Runic_Ward",
-              "key": "[\"Duality\",\"explicitMod\",\"\",[\"Combo\",\"Finality\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Duality\",\"bondedMod\",\"Quarterstaves\",[]]"
             }
           }
         },
@@ -60665,8 +60660,8 @@
             "template": "你自身使用的重擊技能有{0}%機率造成額外一次餘震",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Ancient_Rune_of_the_Titan\",\"implicitMod\",\"Two_Hand_Maces\",[\"Aftershock\",\"Slam\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Ancient_Rune_of_the_Titan\",\"implicitMod\",\"Two_Hand_Maces\",[]]"
             }
           }
         },
@@ -60733,8 +60728,8 @@
             "template": "擊中時會擊退敵人",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Legacy_of_Tyrannys_Grip\",\"bondedMod\",\"Spears\",[\"Hit\",\"Knockback\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Tyrannys_Grip\",\"bondedMod\",\"Spears\",[]]"
             }
           }
         },
@@ -60765,8 +60760,8 @@
             "template": "每15點力量增加{0}%傷害",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Legacy_of_Facebreaker\",\"bondedMod\",\"Gloves\",[\"Strength\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Facebreaker\",\"bondedMod\",\"Gloves\",[]]"
             }
           }
         },
@@ -60968,8 +60963,8 @@
             "template": "觸發法術增加{0}%造成的法術傷害",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Legacy_of_Dusk_Vigil\",\"bondedMod\",\"Staves\",[\"Spell\",\"Trigger\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Dusk_Vigil\",\"bondedMod\",\"Staves\",[]]"
             }
           }
         },
@@ -61063,8 +61058,8 @@
             "template": "你存在中的敵人被阻礙",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Legacy_of_Amor_Mandragora\",\"bondedMod\",\"Talismans\",[\"Hinder\",\"Presence\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Amor_Mandragora\",\"bondedMod\",\"Talismans\",[]]"
             }
           }
         },
@@ -61158,8 +61153,8 @@
             "template": "增加{0}%藥劑魔力恢復率",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Legacy_of_Briskwrap\",\"bondedMod\",\"Body_Armours\",[\"Flask\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Briskwrap\",\"bondedMod\",\"Body_Armours\",[]]"
             }
           }
         },
@@ -61294,8 +61289,8 @@
             "template": "如果你會獲得一顆耐力球，改為由你存在中的友方獲得該能量球",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Idol_of_Oak\",\"implicitMod\",\"Sceptres\",[\"Allies\",\"Charges\",\"Presence\"]]"
+              "url": "https://poe2db.tw/us/Armour",
+              "key": "[\"Idol_of_Oak\",\"implicitMod\",\"Sceptres\",[]]"
             }
           }
         },
@@ -61308,7 +61303,7 @@
             "template": "附加{0}至{1}物理傷害",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
+              "url": "https://poe2db.tw/us/Rune",
               "key": "[\"Legacy_of_Brynhands_Mark\",\"bondedMod\",\"One_Hand_Maces\",[]]"
             }
           }
@@ -61363,8 +61358,8 @@
             "template": "變形時增加{0}%護甲",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Legacy_of_The_Unleashed\",\"bondedMod\",\"Body_Armours\",[\"Armour\",\"Shapeshift\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_The_Unleashed\",\"bondedMod\",\"Body_Armours\",[]]"
             }
           }
         },
@@ -61395,8 +61390,8 @@
             "template": "獲得等同於{0}%物理傷害的額外火焰傷害",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Legacy_of_Dusk_Vigil\",\"implicitMod\",\"Staves\",[\"Fire\",\"Gain\",\"Physical\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Dusk_Vigil\",\"implicitMod\",\"Staves\",[]]"
             }
           }
         },
@@ -61410,7 +61405,7 @@
             "source": "poe2db_verified_html",
             "evidence": {
               "url": "https://poe2db.tw/us/Soul_Core",
-              "key": "[\"Citaqualotls_Thesis\",\"implicitMod\",\"Body_Armours\",[\"Offering\",\"Recoup\"]]"
+              "key": "[\"Citaqualotls_Thesis\",\"implicitMod\",\"Body_Armours\",[]]"
             }
           }
         },
@@ -61726,12 +61721,7 @@
           "type": "augment",
           "zh_tw": {
             "text": "減少#%你身上的冰緩持續時間",
-            "template": "減少{0}%你身上的冰緩持續時間",
-            "source": "poe2db_verified_html",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Unique_item",
-              "key": "[\"Oberns_Bastion\",\"explicitMod\",\"\",[\"Chill\"]]"
-            }
+            "source": "poe2db_dynamic"
           }
         },
         {
@@ -61753,7 +61743,7 @@
             "source": "poe2db_verified_html",
             "evidence": {
               "url": "https://poe2db.tw/us/Soul_Core",
-              "key": "[\"Quipolatls_Thesis\",\"implicitMod\",\"Body_Armours\",[\"Armour\",\"Chaos\",\"EnergyShield\"]]"
+              "key": "[\"Quipolatls_Thesis\",\"implicitMod\",\"Body_Armours\",[]]"
             }
           }
         },
@@ -61910,8 +61900,8 @@
             "template": "每5盛怒同時使你增加{0}%移動速度",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Legacy_of_Wings_of_Caelyn\",\"bondedMod\",\"Helmets\",[\"Rage\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Wings_of_Caelyn\",\"bondedMod\",\"Helmets\",[]]"
             }
           }
         },
@@ -62140,8 +62130,8 @@
             "template": "衝刺時增加{0}%符文保護回復率",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Runic_Ward",
-              "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[\"Ward\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
             }
           }
         },
@@ -62298,8 +62288,8 @@
             "template": "被包圍時，每秒回復{0}%生命",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Legacy_of_Bramblejack\",\"bondedMod\",\"Body_Armours\",[\"Surrounded\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Bramblejack\",\"bondedMod\",\"Body_Armours\",[]]"
             }
           }
         },
@@ -62587,8 +62577,8 @@
             "template": "強化攻擊的技能有{0}%機率不計該次攻擊",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Legacy_of_Serles_Grit\",\"bondedMod\",\"One_Hand_Maces\",[\"Attack\",\"Empowered\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Serles_Grit\",\"bondedMod\",\"One_Hand_Maces\",[]]"
             }
           }
         },
@@ -62694,7 +62684,16 @@
         {
           "id": "rune.stat_2849118560",
           "text": "Bonded: #% reduced Damage taken from Projectile Hits",
-          "type": "augment"
+          "type": "augment",
+          "zh_tw": {
+            "text": "減少#%承受來自投射物擊中的傷害",
+            "template": "減少{0}%承受來自投射物擊中的傷害",
+            "source": "poe2db_verified_html",
+            "evidence": {
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Legionstride\",\"bondedMod\",\"Boots\",[]]"
+            }
+          }
         },
         {
           "id": "rune.stat_2854751904",
@@ -62720,12 +62719,7 @@
           "type": "augment",
           "zh_tw": {
             "text": "減少#%你身上的冰凍持續時間",
-            "template": "減少{0}%你身上的冰凍持續時間",
-            "source": "poe2db_verified_html",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Unique_item",
-              "key": "[\"Oberns_Bastion\",\"explicitMod\",\"\",[\"Freeze\"]]"
-            }
+            "source": "poe2db_dynamic"
           }
         },
         {
@@ -62791,8 +62785,8 @@
             "template": "增加{0}%存在範圍的範圍效果",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Fox_Idol\",\"implicitMod\",\"Sceptres\",[\"Presence\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_The_Vile_Knight\",\"bondedMod\",\"Helmets\",[]]"
             }
           }
         },
@@ -62904,8 +62898,8 @@
             "template": "當你停止衝刺時每已衝刺一秒，即獲得等同於{0}%最大生命的保護，最高20%，持續4秒",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Emergent_Protection\",\"implicitMod\",\"Boots\",[\"Guard\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Emergent_Protection\",\"implicitMod\",\"Boots\",[]]"
             }
           }
         },
@@ -63026,8 +63020,8 @@
             "template": "若你近期有消耗一顆耐力球，增加{0}%護甲值",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Idol_of_Oak\",\"bondedMod\",\"Sceptres\",[\"Armour\",\"Charges\",\"Recently\"]]"
+              "url": "https://poe2db.tw/us/Armour",
+              "key": "[\"Idol_of_Oak\",\"bondedMod\",\"Sceptres\",[]]"
             }
           }
         },
@@ -63103,8 +63097,8 @@
             "template": "增加{0}%招架距離",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Idol_of_Silk\",\"bondedMod\",\"Bucklers\",[\"Parry\"]]"
+              "url": "https://poe2db.tw/us/Block",
+              "key": "[\"Idol_of_Silk\",\"bondedMod\",\"Bucklers\",[]]"
             }
           }
         },
@@ -63487,7 +63481,7 @@
             "template": "增加{0}%敵人點燃持續時間",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
+              "url": "https://poe2db.tw/us/Rune",
               "key": "[\"Legacy_of_Candlemaker\",\"bondedMod\",\"Gloves\",[]]"
             }
           }
@@ -63633,12 +63627,7 @@
           "type": "augment",
           "zh_tw": {
             "text": "格擋的傷害補償為魔力",
-            "template": "格擋的傷害補償為魔力",
-            "source": "poe2db_verified_html",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Unique_item",
-              "key": "[\"Alkem_Eira\",\"explicitMod\",\"\",[\"Block\",\"Recoup\"]]"
-            }
+            "source": "poe2db_dynamic"
           }
         },
         {
@@ -63677,8 +63666,8 @@
             "template": "增加{0}%荊棘暴擊傷害加成",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Legacy_of_Briarpatch\",\"bondedMod\",\"Boots\",[\"CriticalDamageBonus\",\"Thorns\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Briarpatch\",\"bondedMod\",\"Boots\",[]]"
             }
           }
         },
@@ -63799,8 +63788,8 @@
             "template": "若你近期以一枚舉起的盾牌格擋，{0}%最大格擋機率",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Carved_Mischief\",\"implicitMod\",\"Gloves\",[\"Block\",\"Recently\",\"Shield\"]]"
+              "url": "https://poe2db.tw/us/Shields",
+              "key": "[\"Carved_Mischief\",\"implicitMod\",\"Gloves\",[]]"
             }
           }
         },
@@ -63822,8 +63811,8 @@
             "template": "增加{0}%最大符文保護",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Runic_Ward",
-              "key": "[\"Warding_Rune_of_Obsession\",\"bondedMod\",\"Wands\",[\"Ward\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Warding_Rune_of_Obsession\",\"bondedMod\",\"Wands\",[]]"
             }
           }
         },
@@ -64214,8 +64203,8 @@
             "template": "戰吼技能增加{0}%範圍效果",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Legacy_of_Deidbell\",\"bondedMod\",\"Helmets\",[\"Warcry\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Deidbell\",\"bondedMod\",\"Helmets\",[]]"
             }
           }
         },
@@ -64309,8 +64298,8 @@
             "template": "傷害穿透{0}%閃電抗性",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Legacy_of_Brain_Rattler\",\"bondedMod\",\"Two_Hand_Maces\",[\"Penetration\",\"Resistances\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Brain_Rattler\",\"bondedMod\",\"Two_Hand_Maces\",[]]"
             }
           }
         },
@@ -64458,8 +64447,8 @@
             "template": "滿血的敵人無法閃避你的擊中",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[\"Evasion\",\"Hit\"]]"
+              "url": "https://poe2db.tw/us/Accuracy",
+              "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
             }
           }
         },
@@ -64877,8 +64866,8 @@
             "template": "裝備護甲物品每擁有100總物品護甲值，即增加{0}%格擋機率",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Legacy_of_Ironbound\",\"bondedMod\",\"Bows\",[\"Block\",\"EquipArmour\",\"ItemArmour\"]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Ironbound\",\"bondedMod\",\"Bows\",[]]"
             }
           }
         },
@@ -65558,7 +65547,7 @@
             "source": "poe2db_verified_html",
             "evidence": {
               "url": "https://poe2db.tw/us/Soul_Core",
-              "key": "[\"Jiquanis_Thesis\",\"implicitMod\",\"Helmets\",[\"Equipped\",\"ItemArmour\"]]"
+              "key": "[\"Jiquanis_Thesis\",\"implicitMod\",\"Helmets\",[]]"
             }
           }
         }
