@@ -1,6 +1,6 @@
 # POE2 官方交易字典最新编译报告 (CHANGELOG)
 
-> 🕒 报告时间（北京时间）：2026/12/1 23:02:09
+> 🕒 报告时间（北京时间）：2026/12/4 08:20:13
 
 ---
 
@@ -84,9 +84,7 @@
 
 ### ⚡ 核心词缀变动 (stats.json)
 
-**🟡 翻译与原文变更 (1 项)**
-
-- <code>[rune] Bonded: #% reduced Damage taken from Projectile Hits</code>：<code>（空）</code> ➜ **<code>減少#%承受來自投射物擊中的傷害</code>**
+> 🟢 无内容变动
 
 ### 🪙 通货材料变动 (static.json)
 
