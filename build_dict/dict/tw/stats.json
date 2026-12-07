@@ -60157,8 +60157,8 @@
             "template": "{0}層最大盛怒",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Soul_Core",
-              "key": "[\"Tzamotos_Soul_Core_of_Ferocity\",\"implicitMod\",\"Helmets\",[]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Bristleboar\",\"bondedMod\",\"Body_Armours\",[]]"
             }
           }
         },
@@ -60452,8 +60452,8 @@
             "template": "增加{0}%命中值",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Accuracy",
-              "key": "[\"Cat_Idol\",\"implicitMod\",\"Gloves\",[]]"
+              "url": "https://poe2db.tw/us/Armour",
+              "key": "[\"Carved_Cunning\",\"bondedMod\",\"Helmets\",[]]"
             }
           }
         },
@@ -62130,7 +62130,7 @@
             "template": "衝刺時增加{0}%符文保護回復率",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Rune",
+              "url": "https://poe2db.tw/us/Runic_Ward",
               "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
             }
           }
@@ -63811,7 +63811,7 @@
             "template": "增加{0}%最大符文保護",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Rune",
+              "url": "https://poe2db.tw/us/Runic_Ward",
               "key": "[\"Warding_Rune_of_Obsession\",\"bondedMod\",\"Wands\",[]]"
             }
           }
@@ -64447,7 +64447,7 @@
             "template": "滿血的敵人無法閃避你的擊中",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Accuracy",
+              "url": "https://poe2db.tw/us/Armour",
               "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
             }
           }

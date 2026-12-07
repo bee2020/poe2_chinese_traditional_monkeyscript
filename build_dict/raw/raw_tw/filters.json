@@ -509,16 +509,6 @@
           "minMax": true
         },
         {
-          "id": "map_gold",
-          "text": "換界石金幣數量",
-          "minMax": true
-        },
-        {
-          "id": "map_experience",
-          "text": "換界石經驗值獲取",
-          "minMax": true
-        },
-        {
           "id": "ultimatum_hint",
           "text": "最後通牒試煉提示",
           "option": {

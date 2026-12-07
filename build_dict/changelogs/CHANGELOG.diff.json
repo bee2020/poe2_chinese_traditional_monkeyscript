@@ -11,6 +11,100 @@
       "removed": [],
       "modified": [
         {
+          "key": "[\"entry\",\"rune\",\"rune.stat_10502714\"]",
+          "desc": "[rune] Bonded: # to Maximum Rage",
+          "fields": [
+            "translation"
+          ],
+          "before": {
+            "desc": "[rune] Bonded: # to Maximum Rage",
+            "original": {
+              "id": "rune.stat_10502714",
+              "text": "Bonded: # to Maximum Rage",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "#層最大盛怒",
+              "template": "{0}層最大盛怒",
+              "evidence": {
+                "url": "https://poe2db.tw/us/Soul_Core",
+                "key": "[\"Tzamotos_Soul_Core_of_Ferocity\",\"implicitMod\",\"Helmets\",[]]"
+              }
+            },
+            "metadata": {
+              "source": "poe2db_verified_html"
+            },
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[rune] Bonded: # to Maximum Rage",
+            "original": {
+              "id": "rune.stat_10502714",
+              "text": "Bonded: # to Maximum Rage",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "#層最大盛怒",
+              "template": "{0}層最大盛怒",
+              "evidence": {
+                "url": "https://poe2db.tw/us/Rune",
+                "key": "[\"Legacy_of_Bristleboar\",\"bondedMod\",\"Body_Armours\",[]]"
+              }
+            },
+            "metadata": {
+              "source": "poe2db_verified_html"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"rune\",\"rune.stat_1340512754\"]",
+          "desc": "[rune] Bonded: #% increased Accuracy Rating",
+          "fields": [
+            "translation"
+          ],
+          "before": {
+            "desc": "[rune] Bonded: #% increased Accuracy Rating",
+            "original": {
+              "id": "rune.stat_1340512754",
+              "text": "Bonded: #% increased Accuracy Rating",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "增加#%命中值",
+              "template": "增加{0}%命中值",
+              "evidence": {
+                "url": "https://poe2db.tw/us/Accuracy",
+                "key": "[\"Cat_Idol\",\"implicitMod\",\"Gloves\",[]]"
+              }
+            },
+            "metadata": {
+              "source": "poe2db_verified_html"
+            },
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[rune] Bonded: #% increased Accuracy Rating",
+            "original": {
+              "id": "rune.stat_1340512754",
+              "text": "Bonded: #% increased Accuracy Rating",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "增加#%命中值",
+              "template": "增加{0}%命中值",
+              "evidence": {
+                "url": "https://poe2db.tw/us/Armour",
+                "key": "[\"Carved_Cunning\",\"bondedMod\",\"Helmets\",[]]"
+              }
+            },
+            "metadata": {
+              "source": "poe2db_verified_html"
+            },
+            "occurrences": 1
+          }
+        },
+        {
           "key": "[\"entry\",\"rune\",\"rune.stat_2441825294\"]",
           "desc": "[rune] #% increased Runic Ward Regeneration Rate while Sprinting",
           "fields": [
@@ -27,7 +121,7 @@
               "text": "衝刺時增加#%符文保護回復率",
               "template": "衝刺時增加{0}%符文保護回復率",
               "evidence": {
-                "url": "https://poe2db.tw/us/Runic_Ward",
+                "url": "https://poe2db.tw/us/Rune",
                 "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
               }
             },
@@ -47,7 +141,7 @@
               "text": "衝刺時增加#%符文保護回復率",
               "template": "衝刺時增加{0}%符文保護回復率",
               "evidence": {
-                "url": "https://poe2db.tw/us/Rune",
+                "url": "https://poe2db.tw/us/Runic_Ward",
                 "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
               }
             },
@@ -74,7 +168,7 @@
               "text": "增加#%最大符文保護",
               "template": "增加{0}%最大符文保護",
               "evidence": {
-                "url": "https://poe2db.tw/us/Runic_Ward",
+                "url": "https://poe2db.tw/us/Rune",
                 "key": "[\"Warding_Rune_of_Obsession\",\"bondedMod\",\"Wands\",[]]"
               }
             },
@@ -94,8 +188,55 @@
               "text": "增加#%最大符文保護",
               "template": "增加{0}%最大符文保護",
               "evidence": {
-                "url": "https://poe2db.tw/us/Rune",
+                "url": "https://poe2db.tw/us/Runic_Ward",
                 "key": "[\"Warding_Rune_of_Obsession\",\"bondedMod\",\"Wands\",[]]"
+              }
+            },
+            "metadata": {
+              "source": "poe2db_verified_html"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"rune\",\"rune.stat_4111745607\"]",
+          "desc": "[rune] Enemies which are on Full Life cannot Evade your Hits",
+          "fields": [
+            "translation"
+          ],
+          "before": {
+            "desc": "[rune] Enemies which are on Full Life cannot Evade your Hits",
+            "original": {
+              "id": "rune.stat_4111745607",
+              "text": "Enemies which are on Full Life cannot Evade your Hits",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "滿血的敵人無法閃避你的擊中",
+              "template": "滿血的敵人無法閃避你的擊中",
+              "evidence": {
+                "url": "https://poe2db.tw/us/Accuracy",
+                "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
+              }
+            },
+            "metadata": {
+              "source": "poe2db_verified_html"
+            },
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[rune] Enemies which are on Full Life cannot Evade your Hits",
+            "original": {
+              "id": "rune.stat_4111745607",
+              "text": "Enemies which are on Full Life cannot Evade your Hits",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "滿血的敵人無法閃避你的擊中",
+              "template": "滿血的敵人無法閃避你的擊中",
+              "evidence": {
+                "url": "https://poe2db.tw/us/Armour",
+                "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
               }
             },
             "metadata": {
@@ -113,7 +254,40 @@
     },
     "filters": {
       "added": [],
-      "removed": [],
+      "removed": [
+        {
+          "key": "[\"entry\",\"map_filters\",\"map_experience\"]",
+          "desc": "[map_filters] Waystone Experience",
+          "original": {
+            "id": "map_experience",
+            "text": "Waystone Experience",
+            "minMax": true
+          },
+          "translation": {
+            "text": "換界石經驗值獲取"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"map_filters\",\"map_gold\"]",
+          "desc": "[map_filters] Waystone Gold",
+          "original": {
+            "id": "map_gold",
+            "text": "Waystone Gold",
+            "minMax": true
+          },
+          "translation": {
+            "text": "換界石金幣數量"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        }
+      ],
       "modified": []
     }
   },
@@ -965,14 +1139,14 @@
       "finalRate": "100.00%"
     },
     "filters": {
-      "total": 205,
-      "eligible": 203,
-      "complete": 203,
+      "total": 203,
+      "eligible": 201,
+      "complete": 201,
       "partial": 0,
       "missing": 0,
       "excluded": 2,
       "untranslated": [],
-      "finalTranslated": 203,
+      "finalTranslated": 201,
       "finalRate": "100.00%",
       "breakdown": {
         "categories": {
@@ -987,14 +1161,14 @@
           "finalRate": "100.00%"
         },
         "filters": {
-          "total": 57,
-          "eligible": 56,
-          "complete": 56,
+          "total": 55,
+          "eligible": 54,
+          "complete": 54,
           "partial": 0,
           "missing": 0,
           "excluded": 1,
           "untranslated": [],
-          "finalTranslated": 56,
+          "finalTranslated": 54,
           "finalRate": "100.00%"
         },
         "options": {

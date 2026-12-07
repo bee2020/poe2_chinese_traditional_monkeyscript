@@ -509,16 +509,6 @@
           "minMax": true
         },
         {
-          "id": "map_gold",
-          "text": "Waystone Gold",
-          "minMax": true
-        },
-        {
-          "id": "map_experience",
-          "text": "Waystone Experience",
-          "minMax": true
-        },
-        {
           "id": "ultimatum_hint",
           "text": "Ultimatum Trial Hint",
           "option": {
