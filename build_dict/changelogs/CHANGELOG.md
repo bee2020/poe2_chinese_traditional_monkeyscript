@@ -1,6 +1,6 @@
 # POE2 官方交易字典最新编译报告 (CHANGELOG)
 
-> 🕒 报告时间（北京时间）：2026/12/7 15:00:12
+> 🕒 报告时间（北京时间）：2026/12/8 18:17:57
 
 ---
 
@@ -92,9 +92,6 @@
 
 ### 🔎 市集筛选变动 (filters.json)
 
-**🔴 删除： (2 项)**
-
-- <code>[map_filters] Waystone Experience</code> ➜ <code>換界石經驗值獲取</code>
-- <code>[map_filters] Waystone Gold</code> ➜ <code>換界石金幣數量</code>
+> 🟢 无内容变动
 
 [完整差异数据](CHANGELOG.diff.json)

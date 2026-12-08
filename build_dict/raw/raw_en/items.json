@@ -14124,16 +14124,16 @@
           }
         },
         {
-          "type": "Runeforged Studded Greatclub",
-          "text": "Brain Rattler Runeforged Studded Greatclub",
+          "type": "Runemastered Studded Greatclub",
+          "text": "Brain Rattler Runemastered Studded Greatclub",
           "name": "Brain Rattler",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Studded Greatclub",
-          "text": "Brain Rattler Runemastered Studded Greatclub",
+          "type": "Runeforged Studded Greatclub",
+          "text": "Brain Rattler Runeforged Studded Greatclub",
           "name": "Brain Rattler",
           "flags": {
             "unique": true
@@ -14164,16 +14164,16 @@
           }
         },
         {
-          "type": "Runeforged Wooden Club",
-          "text": "Brynhand's Mark Runeforged Wooden Club",
+          "type": "Runemastered Wooden Club",
+          "text": "Brynhand's Mark Runemastered Wooden Club",
           "name": "Brynhand's Mark",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Wooden Club",
-          "text": "Brynhand's Mark Runemastered Wooden Club",
+          "type": "Runeforged Wooden Club",
+          "text": "Brynhand's Mark Runeforged Wooden Club",
           "name": "Brynhand's Mark",
           "flags": {
             "unique": true
@@ -14284,16 +14284,16 @@
           }
         },
         {
-          "type": "Runemastered Dyad Crossbow",
-          "text": "Double Vision Runemastered Dyad Crossbow",
+          "type": "Runeforged Dyad Crossbow",
+          "text": "Double Vision Runeforged Dyad Crossbow",
           "name": "Double Vision",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runeforged Dyad Crossbow",
-          "text": "Double Vision Runeforged Dyad Crossbow",
+          "type": "Runemastered Dyad Crossbow",
+          "text": "Double Vision Runemastered Dyad Crossbow",
           "name": "Double Vision",
           "flags": {
             "unique": true
@@ -14485,112 +14485,8 @@
           }
         },
         {
-          "type": "Crone Knife",
-          "text": "INCOMPLETE Crone Knife",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Charred Shortsword",
-          "text": "INCOMPLETE Charred Shortsword",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Dull Hatchet",
-          "text": "INCOMPLETE Dull Hatchet",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Hook Axe",
-          "text": "INCOMPLETE Hook Axe",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Splitting Greataxe",
-          "text": "INCOMPLETE Splitting Greataxe",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Corroded Longsword",
-          "text": "INCOMPLETE Corroded Longsword",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Splintered Flail",
-          "text": "INCOMPLETE Splintered Flail",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Broadsword",
-          "text": "INCOMPLETE Broadsword",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Iron Greatsword",
-          "text": "INCOMPLETE Iron Greatsword",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
           "type": "Skinning Knife",
           "text": "INCOMPLETE Skinning Knife",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Executioner Greataxe",
-          "text": "INCOMPLETE Executioner Greataxe",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Arched Greataxe",
-          "text": "INCOMPLETE Arched Greataxe",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Holy Flail",
-          "text": "INCOMPLETE Holy Flail",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Bearded Axe",
-          "text": "INCOMPLETE Bearded Axe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -14613,16 +14509,24 @@
           }
         },
         {
-          "type": "Simple Dagger",
-          "text": "INCOMPLETE Simple Dagger",
+          "type": "Chain Flail",
+          "text": "INCOMPLETE Chain Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Chain Flail",
-          "text": "INCOMPLETE Chain Flail",
+          "type": "Dull Hatchet",
+          "text": "INCOMPLETE Dull Hatchet",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Hook Axe",
+          "text": "INCOMPLETE Hook Axe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -14637,8 +14541,104 @@
           }
         },
         {
+          "type": "Crone Knife",
+          "text": "INCOMPLETE Crone Knife",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Charred Shortsword",
+          "text": "INCOMPLETE Charred Shortsword",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Splintered Flail",
+          "text": "INCOMPLETE Splintered Flail",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Corroded Longsword",
+          "text": "INCOMPLETE Corroded Longsword",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Iron Greatsword",
+          "text": "INCOMPLETE Iron Greatsword",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Bearded Axe",
+          "text": "INCOMPLETE Bearded Axe",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Broadsword",
+          "text": "INCOMPLETE Broadsword",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Simple Dagger",
+          "text": "INCOMPLETE Simple Dagger",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Moon Dagger",
           "text": "INCOMPLETE Moon Dagger",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Holy Flail",
+          "text": "INCOMPLETE Holy Flail",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Splitting Greataxe",
+          "text": "INCOMPLETE Splitting Greataxe",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Executioner Greataxe",
+          "text": "INCOMPLETE Executioner Greataxe",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Arched Greataxe",
+          "text": "INCOMPLETE Arched Greataxe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -14934,16 +14934,16 @@
           }
         },
         {
-          "type": "Runeforged Tense Crossbow",
-          "text": "Rampart Raptor Runeforged Tense Crossbow",
+          "type": "Runemastered Tense Crossbow",
+          "text": "Rampart Raptor Runemastered Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Tense Crossbow",
-          "text": "Rampart Raptor Runemastered Tense Crossbow",
+          "type": "Runeforged Tense Crossbow",
+          "text": "Rampart Raptor Runeforged Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true

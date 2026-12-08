@@ -27,8 +27,8 @@
               "text": "#層最大盛怒",
               "template": "{0}層最大盛怒",
               "evidence": {
-                "url": "https://poe2db.tw/us/Soul_Core",
-                "key": "[\"Tzamotos_Soul_Core_of_Ferocity\",\"implicitMod\",\"Helmets\",[]]"
+                "url": "https://poe2db.tw/us/Rune",
+                "key": "[\"Legacy_of_Bristleboar\",\"bondedMod\",\"Body_Armours\",[]]"
               }
             },
             "metadata": {
@@ -47,8 +47,8 @@
               "text": "#層最大盛怒",
               "template": "{0}層最大盛怒",
               "evidence": {
-                "url": "https://poe2db.tw/us/Rune",
-                "key": "[\"Legacy_of_Bristleboar\",\"bondedMod\",\"Body_Armours\",[]]"
+                "url": "https://poe2db.tw/us/Soul_Core",
+                "key": "[\"Tzamotos_Soul_Core_of_Ferocity\",\"implicitMod\",\"Helmets\",[]]"
               }
             },
             "metadata": {
@@ -74,8 +74,8 @@
               "text": "增加#%命中值",
               "template": "增加{0}%命中值",
               "evidence": {
-                "url": "https://poe2db.tw/us/Accuracy",
-                "key": "[\"Cat_Idol\",\"implicitMod\",\"Gloves\",[]]"
+                "url": "https://poe2db.tw/us/Armour",
+                "key": "[\"Carved_Cunning\",\"bondedMod\",\"Helmets\",[]]"
               }
             },
             "metadata": {
@@ -94,8 +94,8 @@
               "text": "增加#%命中值",
               "template": "增加{0}%命中值",
               "evidence": {
-                "url": "https://poe2db.tw/us/Armour",
-                "key": "[\"Carved_Cunning\",\"bondedMod\",\"Helmets\",[]]"
+                "url": "https://poe2db.tw/us/Accuracy",
+                "key": "[\"Cat_Idol\",\"implicitMod\",\"Gloves\",[]]"
               }
             },
             "metadata": {
@@ -121,7 +121,7 @@
               "text": "衝刺時增加#%符文保護回復率",
               "template": "衝刺時增加{0}%符文保護回復率",
               "evidence": {
-                "url": "https://poe2db.tw/us/Rune",
+                "url": "https://poe2db.tw/us/Runic_Ward",
                 "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
               }
             },
@@ -141,7 +141,7 @@
               "text": "衝刺時增加#%符文保護回復率",
               "template": "衝刺時增加{0}%符文保護回復率",
               "evidence": {
-                "url": "https://poe2db.tw/us/Runic_Ward",
+                "url": "https://poe2db.tw/us/Rune",
                 "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
               }
             },
@@ -168,7 +168,7 @@
               "text": "增加#%最大符文保護",
               "template": "增加{0}%最大符文保護",
               "evidence": {
-                "url": "https://poe2db.tw/us/Rune",
+                "url": "https://poe2db.tw/us/Runic_Ward",
                 "key": "[\"Warding_Rune_of_Obsession\",\"bondedMod\",\"Wands\",[]]"
               }
             },
@@ -188,7 +188,7 @@
               "text": "增加#%最大符文保護",
               "template": "增加{0}%最大符文保護",
               "evidence": {
-                "url": "https://poe2db.tw/us/Runic_Ward",
+                "url": "https://poe2db.tw/us/Rune",
                 "key": "[\"Warding_Rune_of_Obsession\",\"bondedMod\",\"Wands\",[]]"
               }
             },
@@ -215,7 +215,7 @@
               "text": "滿血的敵人無法閃避你的擊中",
               "template": "滿血的敵人無法閃避你的擊中",
               "evidence": {
-                "url": "https://poe2db.tw/us/Accuracy",
+                "url": "https://poe2db.tw/us/Armour",
                 "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
               }
             },
@@ -235,7 +235,7 @@
               "text": "滿血的敵人無法閃避你的擊中",
               "template": "滿血的敵人無法閃避你的擊中",
               "evidence": {
-                "url": "https://poe2db.tw/us/Armour",
+                "url": "https://poe2db.tw/us/Accuracy",
                 "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
               }
             },
@@ -254,40 +254,7 @@
     },
     "filters": {
       "added": [],
-      "removed": [
-        {
-          "key": "[\"entry\",\"map_filters\",\"map_experience\"]",
-          "desc": "[map_filters] Waystone Experience",
-          "original": {
-            "id": "map_experience",
-            "text": "Waystone Experience",
-            "minMax": true
-          },
-          "translation": {
-            "text": "換界石經驗值獲取"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"map_filters\",\"map_gold\"]",
-          "desc": "[map_filters] Waystone Gold",
-          "original": {
-            "id": "map_gold",
-            "text": "Waystone Gold",
-            "minMax": true
-          },
-          "translation": {
-            "text": "換界石金幣數量"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        }
-      ],
+      "removed": [],
       "modified": []
     }
   },
