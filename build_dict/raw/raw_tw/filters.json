@@ -143,6 +143,10 @@
                 "text": "釣竿"
               },
               {
+                "id": "weapon.trap",
+                "text": "陷阱"
+              },
+              {
                 "id": "armour",
                 "text": "任意護甲"
               },

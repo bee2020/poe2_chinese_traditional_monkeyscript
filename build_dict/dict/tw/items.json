@@ -810,8 +810,9 @@
       },
       {
         "type": "Linen Belt",
-        "text": "Umbilicus Immortalis Linen Belt",
+        "text": "Umbilicus Immortalis Linen Belt (Legacy)",
         "name": "Umbilicus Immortalis",
+        "disc": "legacy",
         "flags": {
           "unique": true
         },
@@ -1013,16 +1014,16 @@
       },
       {
         "type": "Plate Belt",
-        "text": "Infernoclasp Plate Belt",
-        "name": "Infernoclasp",
+        "text": "Molten Tenet Plate Belt",
+        "name": "Molten Tenet",
         "flags": {
           "unique": true
         },
         "zh_tw": {
           "type": "板甲腰帶",
-          "name": "地獄之握 板甲腰帶",
-          "text": "地獄之握 板甲腰帶 板甲腰帶",
-          "source": "cache"
+          "name": "熔火信條 板甲腰帶",
+          "text": "熔火信條 板甲腰帶 板甲腰帶",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -1090,8 +1091,9 @@
       },
       {
         "type": "Rawhide Belt",
-        "text": "Midnight Braid Rawhide Belt",
+        "text": "Midnight Braid Rawhide Belt (Legacy)",
         "name": "Midnight Braid",
+        "disc": "legacy",
         "flags": {
           "unique": true
         },
@@ -1718,6 +1720,27 @@
         }
       },
       {
+        "type": "Adorned Coat",
+        "zh_tw": {
+          "type": "飾裝大衣",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Adorned Coat",
+        "text": "Hyrri's Ire Adorned Coat",
+        "name": "Hyrri's Ire",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "飾裝大衣",
+          "name": "西里的戰衣",
+          "text": "西里的戰衣 飾裝大衣",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Adorned Wraps",
         "zh_tw": {
           "type": "裝飾裹手",
@@ -1942,45 +1965,24 @@
         }
       },
       {
-        "type": "Armoured Cap",
+        "type": "Arcane Raiment",
         "zh_tw": {
-          "type": "裝甲便帽",
-          "source": "poe2db"
+          "type": "奧術之衣",
+          "source": "poe2db_crawler"
         }
       },
       {
-        "type": "Armoured Cap",
-        "text": "Alpha's Howl Armoured Cap",
-        "name": "Alpha's Howl",
+        "type": "Arcane Raiment",
+        "text": "Silks of Veneration Arcane Raiment",
+        "name": "Silks of Veneration",
         "flags": {
           "unique": true
         },
         "zh_tw": {
-          "type": "裝甲便帽",
-          "name": "極地之嗥",
-          "text": "極地之嗥 裝甲便帽",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Armoured Vest",
-        "zh_tw": {
-          "type": "裝甲背心",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Armoured Vest",
-        "text": "Hyrri's Ire Armoured Vest",
-        "name": "Hyrri's Ire",
-        "flags": {
-          "unique": true
-        },
-        "zh_tw": {
-          "type": "裝甲背心",
-          "name": "西里的戰衣",
-          "text": "西里的戰衣 裝甲背心",
-          "source": "poe2db"
+          "type": "奧術之衣",
+          "name": "敬重絲綢",
+          "text": "敬重絲綢 奧術之衣",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -2496,16 +2498,16 @@
       },
       {
         "type": "Burnished Gauntlets",
-        "text": "Aerisvane's Wings Burnished Gauntlets",
-        "name": "Aerisvane's Wings",
+        "text": "Pledge of Absolution Burnished Gauntlets",
+        "name": "Pledge of Absolution",
         "flags": {
           "unique": true
         },
         "zh_tw": {
           "type": "拋光護手",
-          "name": "艾瑞斯凡恩之翼",
-          "text": "艾瑞斯凡恩之翼 拋光護手",
-          "source": "poe2db"
+          "name": "Pledge of Absolution",
+          "text": "Pledge of Absolution 拋光護手",
+          "source": "poe2db_partial"
         }
       },
       {
@@ -3503,27 +3505,6 @@
         }
       },
       {
-        "type": "Enlightened Robe",
-        "zh_tw": {
-          "type": "啟蒙長袍",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Enlightened Robe",
-        "text": "Silks of Veneration Enlightened Robe",
-        "name": "Silks of Veneration",
-        "flags": {
-          "unique": true
-        },
-        "zh_tw": {
-          "type": "啟蒙長袍",
-          "name": "敬重絲綢",
-          "text": "敬重絲綢 啟蒙長袍",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Evangelist Garb",
         "zh_tw": {
           "type": "傳道者裝束",
@@ -3553,8 +3534,9 @@
       },
       {
         "type": "Explorer Armour",
-        "text": "Pragmatism Explorer Armour",
+        "text": "Pragmatism Explorer Armour (Legacy)",
         "name": "Pragmatism",
+        "disc": "legacy",
         "flags": {
           "unique": true
         },
@@ -3882,16 +3864,16 @@
       },
       {
         "type": "Full Plate",
-        "text": "Kingsguard Full Plate",
-        "name": "Kingsguard",
+        "text": "The Biting Gale Full Plate",
+        "name": "The Biting Gale",
         "flags": {
           "unique": true
         },
         "zh_tw": {
           "type": "連身鎧甲",
-          "name": "皇家衛甲",
-          "text": "皇家衛甲 連身鎧甲",
-          "source": "poe2db"
+          "name": "The Biting Gale",
+          "text": "The Biting Gale 連身鎧甲",
+          "source": "poe2db_partial"
         }
       },
       {
@@ -5235,8 +5217,9 @@
       },
       {
         "type": "Linen Wraps",
-        "text": "Killjoy Linen Wraps",
+        "text": "Killjoy Linen Wraps (Legacy)",
         "name": "Killjoy",
+        "disc": "legacy",
         "flags": {
           "unique": true
         },
@@ -5962,27 +5945,6 @@
         }
       },
       {
-        "type": "Plated Raiment",
-        "zh_tw": {
-          "type": "鎧甲之衣",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Plated Raiment",
-        "text": "Vis Mortis Plated Raiment",
-        "name": "Vis Mortis",
-        "flags": {
-          "unique": true
-        },
-        "zh_tw": {
-          "type": "鎧甲之衣",
-          "name": "兀鳴",
-          "text": "兀鳴 鎧甲之衣",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Plated Vestments",
         "zh_tw": {
           "type": "鎧甲法衣",
@@ -6001,6 +5963,27 @@
           "name": "福爾的戰鎧",
           "text": "福爾的戰鎧 鎧甲法衣",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Plumed Cap",
+        "zh_tw": {
+          "type": "羽毛便帽",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Plumed Cap",
+        "text": "Alpha's Howl Plumed Cap",
+        "name": "Alpha's Howl",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "羽毛便帽",
+          "name": "極地之嗥",
+          "text": "極地之嗥 羽毛便帽",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -7775,20 +7758,6 @@
         }
       },
       {
-        "type": "Runeforged Lace Hood",
-        "text": "Radiant Grief Runeforged Lace Hood",
-        "name": "Radiant Grief",
-        "flags": {
-          "unique": true
-        },
-        "zh_tw": {
-          "type": "符鍛綁帶兜帽",
-          "name": "聖光哀痛",
-          "text": "聖光哀痛 符鍛綁帶兜帽",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Runeforged Laced Boots",
         "zh_tw": {
           "type": "符鍛飾帶長靴",
@@ -8699,13 +8668,6 @@
         }
       },
       {
-        "type": "Runeforged Steeltoe Boots",
-        "zh_tw": {
-          "type": "符鍛鐵趾長靴",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Runeforged Stitched Gloves",
         "zh_tw": {
           "type": "符鍛縫合手套",
@@ -9196,6 +9158,27 @@
         }
       },
       {
+        "type": "Runemastered Adorned Coat",
+        "zh_tw": {
+          "type": "符煉飾裝大衣",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Adorned Coat",
+        "text": "Hyrri's Ire Runemastered Adorned Coat",
+        "name": "Hyrri's Ire",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉飾裝大衣",
+          "name": "西里的戰衣",
+          "text": "西里的戰衣 符煉飾裝大衣",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Runemastered Aged Cuffs",
         "zh_tw": {
           "type": "符煉陳舊腕帶",
@@ -9364,45 +9347,24 @@
         }
       },
       {
-        "type": "Runemastered Armoured Cap",
+        "type": "Runemastered Arcane Raiment",
         "zh_tw": {
-          "type": "符煉裝甲便帽",
-          "source": "poe2db"
+          "type": "符煉奧術之衣",
+          "source": "poe2db_crawler"
         }
       },
       {
-        "type": "Runemastered Armoured Cap",
-        "text": "Alpha's Howl Runemastered Armoured Cap",
-        "name": "Alpha's Howl",
+        "type": "Runemastered Arcane Raiment",
+        "text": "Silks of Veneration Runemastered Arcane Raiment",
+        "name": "Silks of Veneration",
         "flags": {
           "unique": true
         },
         "zh_tw": {
-          "type": "符煉裝甲便帽",
-          "name": "極地之嗥",
-          "text": "極地之嗥 符煉裝甲便帽",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Runemastered Armoured Vest",
-        "zh_tw": {
-          "type": "符煉裝甲背心",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Runemastered Armoured Vest",
-        "text": "Hyrri's Ire Runemastered Armoured Vest",
-        "name": "Hyrri's Ire",
-        "flags": {
-          "unique": true
-        },
-        "zh_tw": {
-          "type": "符煉裝甲背心",
-          "name": "西里的戰衣",
-          "text": "西里的戰衣 符煉裝甲背心",
-          "source": "poe2db"
+          "type": "符煉奧術之衣",
+          "name": "敬重絲綢",
+          "text": "敬重絲綢 符煉奧術之衣",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -9666,16 +9628,16 @@
       },
       {
         "type": "Runemastered Burnished Gauntlets",
-        "text": "Aerisvane's Wings Runemastered Burnished Gauntlets",
-        "name": "Aerisvane's Wings",
+        "text": "Pledge of Absolution Runemastered Burnished Gauntlets",
+        "name": "Pledge of Absolution",
         "flags": {
           "unique": true
         },
         "zh_tw": {
           "type": "符煉拋光護手",
-          "name": "艾瑞斯凡恩之翼",
-          "text": "艾瑞斯凡恩之翼 符煉拋光護手",
-          "source": "poe2db"
+          "name": "Pledge of Absolution",
+          "text": "Pledge of Absolution 符煉拋光護手",
+          "source": "poe2db_partial"
         }
       },
       {
@@ -10162,27 +10124,6 @@
         }
       },
       {
-        "type": "Runemastered Enlightened Robe",
-        "zh_tw": {
-          "type": "符煉啟蒙長袍",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Runemastered Enlightened Robe",
-        "text": "Silks of Veneration Runemastered Enlightened Robe",
-        "name": "Silks of Veneration",
-        "flags": {
-          "unique": true
-        },
-        "zh_tw": {
-          "type": "符煉啟蒙長袍",
-          "name": "敬重絲綢",
-          "text": "敬重絲綢 符煉啟蒙長袍",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Runemastered Explorer Armour",
         "zh_tw": {
           "type": "符煉探索者護甲",
@@ -10415,16 +10356,16 @@
       },
       {
         "type": "Runemastered Full Plate",
-        "text": "Kingsguard Runemastered Full Plate",
-        "name": "Kingsguard",
+        "text": "The Biting Gale Runemastered Full Plate",
+        "name": "The Biting Gale",
         "flags": {
           "unique": true
         },
         "zh_tw": {
           "type": "符煉連身鎧甲",
-          "name": "皇家衛甲",
-          "text": "皇家衛甲 符煉連身鎧甲",
-          "source": "poe2db"
+          "name": "The Biting Gale",
+          "text": "The Biting Gale 符煉連身鎧甲",
+          "source": "poe2db_partial"
         }
       },
       {
@@ -11198,6 +11139,27 @@
         }
       },
       {
+        "type": "Runemastered Lace Hood",
+        "zh_tw": {
+          "type": "符煉綁帶兜帽",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Lace Hood",
+        "text": "Radiant Grief Runemastered Lace Hood",
+        "name": "Radiant Grief",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉綁帶兜帽",
+          "name": "聖光哀痛",
+          "text": "聖光哀痛 符煉綁帶兜帽",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Runemastered Laced Boots",
         "zh_tw": {
           "type": "符煉飾帶長靴",
@@ -11332,8 +11294,9 @@
       },
       {
         "type": "Runemastered Linen Wraps",
-        "text": "Killjoy Runemastered Linen Wraps",
+        "text": "Killjoy Runemastered Linen Wraps (Legacy)",
         "name": "Killjoy",
+        "disc": "legacy",
         "flags": {
           "unique": true
         },
@@ -11716,24 +11679,24 @@
         }
       },
       {
-        "type": "Runemastered Plated Raiment",
+        "type": "Runemastered Plumed Cap",
         "zh_tw": {
-          "type": "符煉鎧甲之衣",
-          "source": "poe2db"
+          "type": "符煉羽毛便帽",
+          "source": "poe2db_crawler"
         }
       },
       {
-        "type": "Runemastered Plated Raiment",
-        "text": "Vis Mortis Runemastered Plated Raiment",
-        "name": "Vis Mortis",
+        "type": "Runemastered Plumed Cap",
+        "text": "Alpha's Howl Runemastered Plumed Cap",
+        "name": "Alpha's Howl",
         "flags": {
           "unique": true
         },
         "zh_tw": {
-          "type": "符煉鎧甲之衣",
-          "name": "兀鳴",
-          "text": "兀鳴 符煉鎧甲之衣",
-          "source": "poe2db"
+          "type": "符煉羽毛便帽",
+          "name": "極地之嗥",
+          "text": "極地之嗥 符煉羽毛便帽",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -12018,8 +11981,8 @@
       },
       {
         "type": "Runemastered Rusted Greathelm",
-        "text": "Horns of Bynden Runemastered Rusted Greathelm",
-        "name": "Horns of Bynden",
+        "text": "Horns of Brynden Runemastered Rusted Greathelm",
+        "name": "Horns of Brynden",
         "flags": {
           "unique": true
         },
@@ -12027,7 +11990,7 @@
           "type": "符煉鏽蝕巨盔",
           "name": "賓登之角",
           "text": "賓登之角 符煉鏽蝕巨盔",
-          "source": "poe2db"
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -12116,8 +12079,9 @@
       },
       {
         "type": "Runemastered Scalper's Jacket",
-        "text": "Zerphi's Serape Runemastered Scalper's Jacket",
+        "text": "Zerphi's Serape Runemastered Scalper's Jacket (Legacy)",
         "name": "Zerphi's Serape",
+        "disc": "legacy",
         "flags": {
           "unique": true
         },
@@ -12126,6 +12090,27 @@
           "name": "澤菲披肩",
           "text": "澤菲披肩 符煉投機者外衣",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Runemastered Scholar's Raiment",
+        "zh_tw": {
+          "type": "符煉學士法衣",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Scholar's Raiment",
+        "text": "Vis Mortis Runemastered Scholar's Raiment",
+        "name": "Vis Mortis",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉學士法衣",
+          "name": "兀鳴",
+          "text": "兀鳴 符煉學士法衣",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -13110,8 +13095,9 @@
       },
       {
         "type": "Runemastered Vagabond Armour",
-        "text": "Irongrasp Runemastered Vagabond Armour",
+        "text": "Irongrasp Runemastered Vagabond Armour (Legacy)",
         "name": "Irongrasp",
+        "disc": "legacy",
         "flags": {
           "unique": true
         },
@@ -13152,8 +13138,9 @@
       },
       {
         "type": "Runemastered Velour Shoes",
-        "text": "Beetlebite Runemastered Velour Shoes",
+        "text": "Beetlebite Runemastered Velour Shoes (Legacy)",
         "name": "Beetlebite",
+        "disc": "legacy",
         "flags": {
           "unique": true
         },
@@ -13383,16 +13370,16 @@
       },
       {
         "type": "Runemastered Wayfarer Jacket",
-        "text": "The Dancing Mirage Runemastered Wayfarer Jacket",
-        "name": "The Dancing Mirage",
+        "text": "Vow of Naoma Runemastered Wayfarer Jacket",
+        "name": "Vow of Naoma",
         "flags": {
           "unique": true
         },
         "zh_tw": {
           "type": "符煉旅人外衣",
-          "name": "舞動幻影",
-          "text": "舞動幻影 符煉旅人外衣",
-          "source": "poe2db"
+          "name": "Vow of Naoma",
+          "text": "Vow of Naoma 符煉旅人外衣",
+          "source": "poe2db_partial"
         }
       },
       {
@@ -13537,8 +13524,8 @@
       },
       {
         "type": "Rusted Greathelm",
-        "text": "Horns of Bynden Rusted Greathelm",
-        "name": "Horns of Bynden",
+        "text": "Horns of Brynden Rusted Greathelm",
+        "name": "Horns of Brynden",
         "flags": {
           "unique": true
         },
@@ -13546,7 +13533,7 @@
           "type": "鏽蝕巨盔",
           "name": "賓登之角",
           "text": "賓登之角 鏽蝕巨盔",
-          "source": "poe2db"
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -13712,8 +13699,9 @@
       },
       {
         "type": "Scalper's Jacket",
-        "text": "Zerphi's Serape Scalper's Jacket",
+        "text": "Zerphi's Serape Scalper's Jacket (Legacy)",
         "name": "Zerphi's Serape",
+        "disc": "legacy",
         "flags": {
           "unique": true
         },
@@ -13722,6 +13710,27 @@
           "name": "澤菲披肩",
           "text": "澤菲披肩 投機者外衣",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Scholar's Raiment",
+        "zh_tw": {
+          "type": "學士法衣",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Scholar's Raiment",
+        "text": "Vis Mortis Scholar's Raiment",
+        "name": "Vis Mortis",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "學士法衣",
+          "name": "兀鳴",
+          "text": "兀鳴 學士法衣",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -14453,27 +14462,6 @@
         }
       },
       {
-        "type": "Steeltoe Boots",
-        "zh_tw": {
-          "type": "鐵趾長靴",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Steeltoe Boots",
-        "text": "Thunderstep Steeltoe Boots",
-        "name": "Thunderstep",
-        "flags": {
-          "unique": true
-        },
-        "zh_tw": {
-          "type": "鐵趾長靴",
-          "name": "雷霆步伐 鐵趾長靴",
-          "text": "雷霆步伐 鐵趾長靴 鐵趾長靴",
-          "source": "cache"
-        }
-      },
-      {
         "type": "Stitched Gloves",
         "zh_tw": {
           "type": "縫合手套",
@@ -14626,6 +14614,20 @@
         "zh_tw": {
           "type": "鑲釘長靴",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Studded Boots",
+        "text": "Thunderstep Studded Boots",
+        "name": "Thunderstep",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "鑲釘長靴",
+          "name": "雷霆步伐 鉚釘長靴",
+          "text": "雷霆步伐 鉚釘長靴 鑲釘長靴",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -15183,8 +15185,9 @@
       },
       {
         "type": "Vagabond Armour",
-        "text": "Irongrasp Vagabond Armour",
+        "text": "Irongrasp Vagabond Armour (Legacy)",
         "name": "Irongrasp",
+        "disc": "legacy",
         "flags": {
           "unique": true
         },
@@ -15225,8 +15228,9 @@
       },
       {
         "type": "Velour Shoes",
-        "text": "Beetlebite Velour Shoes",
+        "text": "Beetlebite Velour Shoes (Legacy)",
         "name": "Beetlebite",
+        "disc": "legacy",
         "flags": {
           "unique": true
         },
@@ -15526,16 +15530,16 @@
       },
       {
         "type": "Wayfarer Jacket",
-        "text": "The Dancing Mirage Wayfarer Jacket",
-        "name": "The Dancing Mirage",
+        "text": "Vow of Naoma Wayfarer Jacket",
+        "name": "Vow of Naoma",
         "flags": {
           "unique": true
         },
         "zh_tw": {
           "type": "旅人外衣",
-          "name": "舞動幻影",
-          "text": "舞動幻影 旅人外衣",
-          "source": "poe2db"
+          "name": "Vow of Naoma",
+          "text": "Vow of Naoma 旅人外衣",
+          "source": "poe2db_partial"
         }
       },
       {
@@ -17367,13 +17371,6 @@
         }
       },
       {
-        "type": "Legacy of A Worthy Foe",
-        "zh_tw": {
-          "type": "傳承．崇敬之敵",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Legacy of Adonia's Ego",
         "zh_tw": {
           "type": "傳承．艾多尼亞的自負",
@@ -17549,6 +17546,13 @@
         }
       },
       {
+        "type": "Legacy of Eyes of the Runefather",
+        "zh_tw": {
+          "type": "傳承．符文之父的視界",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Legacy of Ezomyte Peak",
         "zh_tw": {
           "type": "傳承．艾茲麥的榮光",
@@ -17584,10 +17588,10 @@
         }
       },
       {
-        "type": "Legacy of Horns of Bynden",
+        "type": "Legacy of Horns of Brynden",
         "zh_tw": {
           "type": "傳承．賓登之角",
-          "source": "poe2db"
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -19124,13 +19128,6 @@
         }
       },
       {
-        "type": "Rune of Acrobatics",
-        "zh_tw": {
-          "type": "崇敬巧技符文",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Rune of Confrontation",
         "zh_tw": {
           "type": "崇敬對峙符文",
@@ -19156,6 +19153,13 @@
         "zh_tw": {
           "type": "崇敬基準符文",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Rune of Liberation",
+        "zh_tw": {
+          "type": "崇敬解放符文",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -20522,13 +20526,6 @@
         }
       },
       {
-        "type": "Accelerated Growth II",
-        "zh_tw": {
-          "type": "飛速生長II",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Accelerated Growth",
         "zh_tw": {
           "type": "飛速生長",
@@ -20540,6 +20537,13 @@
         "zh_tw": {
           "type": "毒辣",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Acute Affliction",
+        "zh_tw": {
+          "type": "迅疾苦痛",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -20634,23 +20638,16 @@
         }
       },
       {
+        "type": "Ambrosia I",
+        "zh_tw": {
+          "type": "仙饌蜜酒 I",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Ambrosia II",
         "zh_tw": {
           "type": "仙饌蜜酒 II",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Ambrosia",
-        "zh_tw": {
-          "type": "仙饌蜜酒",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Ambush",
-        "zh_tw": {
-          "type": "伏擊",
           "source": "poe2db"
         }
       },
@@ -20665,13 +20662,6 @@
         "type": "Ammo Conservation II",
         "zh_tw": {
           "type": "彈藥保存 II",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Ammo Conservation III",
-        "zh_tw": {
-          "type": "彈藥保存 III",
           "source": "poe2db"
         }
       },
@@ -20694,6 +20684,13 @@
         "zh_tw": {
           "type": "先祖怒嚎 II",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Ancestral Crescendo",
+        "zh_tw": {
+          "type": "先祖漸強",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -20788,13 +20785,6 @@
         }
       },
       {
-        "type": "Armour Break I",
-        "zh_tw": {
-          "type": "護甲破壞 I",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Armour Break II",
         "zh_tw": {
           "type": "護甲破壞 II",
@@ -20805,6 +20795,13 @@
         "type": "Armour Break III",
         "zh_tw": {
           "type": "護甲破壞 III",
+          "source": "poe2db"
+        }
+      },
+      {
+        "type": "Armour Break",
+        "zh_tw": {
+          "type": "護甲破壞",
           "source": "poe2db"
         }
       },
@@ -20907,10 +20904,24 @@
         }
       },
       {
+        "type": "Avowed Inexorable Critical",
+        "zh_tw": {
+          "type": "宣誓無情暴擊",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Ball Lightning",
         "zh_tw": {
           "type": "天雷之珠",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Ballistics",
+        "zh_tw": {
+          "type": "彈道學",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -21005,13 +21016,6 @@
         }
       },
       {
-        "type": "Bidding III",
-        "zh_tw": {
-          "type": "出價 III",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Bind Spectre",
         "zh_tw": {
           "type": "束縛幽魂",
@@ -21082,17 +21086,10 @@
         }
       },
       {
-        "type": "Blind I",
+        "type": "Blinding Potency",
         "zh_tw": {
-          "type": "致盲 I",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Blind II",
-        "zh_tw": {
-          "type": "致盲 II",
-          "source": "poe2db"
+          "type": "致盲強度",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -21180,17 +21177,17 @@
         }
       },
       {
-        "type": "Bounty I",
-        "zh_tw": {
-          "type": "寶物 I",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Bounty II",
         "zh_tw": {
           "type": "懸賞 II",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Bounty",
+        "zh_tw": {
+          "type": "懸賞",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -21285,13 +21282,6 @@
         }
       },
       {
-        "type": "Brutality III",
-        "zh_tw": {
-          "type": "野性殘暴 III",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Brutus' Brain",
         "zh_tw": {
           "type": "布魯特斯的腦",
@@ -21317,6 +21307,13 @@
         "zh_tw": {
           "type": "爆燃銘文",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Burst Nova",
+        "zh_tw": {
+          "type": "新星迸裂",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -21467,6 +21464,13 @@
         }
       },
       {
+        "type": "Charge Inhibitor",
+        "zh_tw": {
+          "type": "能量抑制",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Charge Profusion I",
         "zh_tw": {
           "type": "充能滿盈 I",
@@ -21506,6 +21510,13 @@
         "zh_tw": {
           "type": "充能射擊 II",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Charged Sparks",
+        "zh_tw": {
+          "type": "蓄能電球",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -21593,13 +21604,6 @@
         }
       },
       {
-        "type": "Cold Penetration",
-        "zh_tw": {
-          "type": "冰冷穿透",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Combat Frenzy",
         "zh_tw": {
           "type": "戰鬥狂怒",
@@ -21639,6 +21643,13 @@
         "zh_tw": {
           "type": "憐憫",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Compound Fracture",
+        "zh_tw": {
+          "type": "殘破",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -21834,13 +21845,6 @@
         "type": "Crescendo II",
         "zh_tw": {
           "type": "逐漸增強 II",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Crescendo III",
-        "zh_tw": {
-          "type": "逐漸增強 III",
           "source": "poe2db"
         }
       },
@@ -22188,10 +22192,10 @@
         }
       },
       {
-        "type": "Durability",
+        "type": "Durability I",
         "zh_tw": {
-          "type": "耐久",
-          "source": "poe2db"
+          "type": "耐久 I",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -22272,17 +22276,17 @@
         }
       },
       {
-        "type": "Elemental Armament III",
-        "zh_tw": {
-          "type": "元素武裝 III",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Elemental Army",
         "zh_tw": {
           "type": "元素軍隊",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Elemental Confluence",
+        "zh_tw": {
+          "type": "元素匯流",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -22311,6 +22315,13 @@
         "zh_tw": {
           "type": "元素祈願",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Elemental Penetration",
+        "zh_tw": {
+          "type": "元素穿透",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -22345,20 +22356,6 @@
         "type": "Emergency Reload",
         "zh_tw": {
           "type": "緊急裝填",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Empowered Sparks I",
-        "zh_tw": {
-          "type": "強化電球I",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Empowered Sparks II",
-        "zh_tw": {
-          "type": "強化電球II",
           "source": "poe2db"
         }
       },
@@ -22492,13 +22489,6 @@
         "type": "Eternal Flame II",
         "zh_tw": {
           "type": "永恆烈焰 II",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Eternal Flame III",
-        "zh_tw": {
-          "type": "永恆烈焰 III",
           "source": "poe2db"
         }
       },
@@ -22643,16 +22633,16 @@
         }
       },
       {
-        "type": "Fan The Flames II",
+        "type": "Fan The Flames I",
         "zh_tw": {
-          "type": "灼炎扇舞II",
-          "source": "poe2db"
+          "type": "灼炎扇舞 I",
+          "source": "poe2db_crawler"
         }
       },
       {
-        "type": "Fan The Flames",
+        "type": "Fan The Flames II",
         "zh_tw": {
-          "type": "灼炎扇舞I",
+          "type": "灼炎扇舞II",
           "source": "poe2db"
         }
       },
@@ -22706,6 +22696,13 @@
         }
       },
       {
+        "type": "Find Weakness",
+        "zh_tw": {
+          "type": "弱點感知",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Fire Attunement",
         "zh_tw": {
           "type": "火焰同調",
@@ -22723,13 +22720,6 @@
         "type": "Fire Mastery",
         "zh_tw": {
           "type": "火焰專精",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Fire Penetration I",
-        "zh_tw": {
-          "type": "火焰穿透 I",
           "source": "poe2db"
         }
       },
@@ -22807,13 +22797,6 @@
         "type": "Flameblast",
         "zh_tw": {
           "type": "烈焰爆破",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Flamepierce",
-        "zh_tw": {
-          "type": "烈焰穿透",
           "source": "poe2db"
         }
       },
@@ -22930,17 +22913,17 @@
         }
       },
       {
+        "type": "Frantic Rapid Attacks",
+        "zh_tw": {
+          "type": "驟雨狂襲",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Freeze",
         "zh_tw": {
           "type": "冰凍",
           "source": "cache"
-        }
-      },
-      {
-        "type": "Freezefork",
-        "zh_tw": {
-          "type": "冰凍之叉",
-          "source": "poe2db"
         }
       },
       {
@@ -22965,17 +22948,10 @@
         }
       },
       {
-        "type": "Fresh Clip I",
+        "type": "Fresh Clip",
         "zh_tw": {
-          "type": "全新彈夾 I",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Fresh Clip II",
-        "zh_tw": {
-          "type": "全新彈夾 II",
-          "source": "poe2db"
+          "type": "全新彈匣",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -23056,10 +23032,10 @@
         }
       },
       {
-        "type": "Galvanic Shards",
+        "type": "Galvanic Rounds",
         "zh_tw": {
-          "type": "電能碎片",
-          "source": "poe2db"
+          "type": "電能彈藥",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -23235,6 +23211,20 @@
         "zh_tw": {
           "type": "治癒符文",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Heavy Projectiles I",
+        "zh_tw": {
+          "type": "沉重投射物 I",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Heavy Projectiles II",
+        "zh_tw": {
+          "type": "沉重投射物 II",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -23546,17 +23536,10 @@
         }
       },
       {
-        "type": "Inexorable Critical I",
+        "type": "Inexorable Critical",
         "zh_tw": {
-          "type": "無情暴擊 I",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Inexorable Critical II",
-        "zh_tw": {
-          "type": "無情暴擊 II",
-          "source": "poe2db"
+          "type": "無情暴擊",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -23588,9 +23571,9 @@
         }
       },
       {
-        "type": "Inhibitor",
+        "type": "Inferno",
         "zh_tw": {
-          "type": "抑制劑",
+          "type": "煉獄",
           "source": "poe2db"
         }
       },
@@ -23599,6 +23582,13 @@
         "zh_tw": {
           "type": "亢奮",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Innocence's Ambition",
+        "zh_tw": {
+          "type": "善的雄心",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -23623,16 +23613,9 @@
         }
       },
       {
-        "type": "Jagged Ground I",
+        "type": "Jagged Ground",
         "zh_tw": {
-          "type": "碎裂地面 I",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Jagged Ground II",
-        "zh_tw": {
-          "type": "碎裂地面 II",
+          "type": "碎裂地面",
           "source": "poe2db"
         }
       },
@@ -23805,13 +23788,6 @@
         }
       },
       {
-        "type": "Lightning Penetration",
-        "zh_tw": {
-          "type": "閃電穿透",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Lightning Rod",
         "zh_tw": {
           "type": "雷霆之杖",
@@ -23847,16 +23823,16 @@
         }
       },
       {
-        "type": "Living Lightning II",
+        "type": "Living Lightning I",
         "zh_tw": {
-          "type": "活躍閃電 II",
-          "source": "poe2db"
+          "type": "活體閃電 I",
+          "source": "poe2db_crawler"
         }
       },
       {
-        "type": "Living Lightning",
+        "type": "Living Lightning II",
         "zh_tw": {
-          "type": "活躍閃電",
+          "type": "活躍閃電 II",
           "source": "poe2db"
         }
       },
@@ -23966,6 +23942,13 @@
         }
       },
       {
+        "type": "Malignant Growth",
+        "zh_tw": {
+          "type": "惡性生長",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Mana Bounty",
         "zh_tw": {
           "type": "魔力恩惠",
@@ -24008,6 +23991,13 @@
         }
       },
       {
+        "type": "Mark for Death I",
+        "zh_tw": {
+          "type": "死亡標記 I",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Mark for Death II",
         "zh_tw": {
           "type": "死亡標記 II",
@@ -24015,10 +24005,10 @@
         }
       },
       {
-        "type": "Mark for Death",
+        "type": "Mark of Siphoning I",
         "zh_tw": {
-          "type": "死亡標記",
-          "source": "poe2db"
+          "type": "汲取印記 I",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -24029,10 +24019,17 @@
         }
       },
       {
-        "type": "Mark of Siphoning",
+        "type": "Master's Will",
         "zh_tw": {
-          "type": "汲取印記",
-          "source": "poe2db"
+          "type": "主人之令",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Measured Ammo Conservation",
+        "zh_tw": {
+          "type": "記量彈藥保存",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -24095,13 +24092,6 @@
         "type": "Minion Splash II",
         "zh_tw": {
           "type": "召喚物擴散II",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Mirage Archer",
-        "zh_tw": {
-          "type": "幻影射手輔助",
           "source": "poe2db"
         }
       },
@@ -24204,17 +24194,10 @@
         }
       },
       {
-        "type": "Nova Projectiles I",
+        "type": "Nova Projectiles",
         "zh_tw": {
-          "type": "新星投射物I",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Nova Projectiles II",
-        "zh_tw": {
-          "type": "新星投射物II",
-          "source": "poe2db"
+          "type": "新星投射物",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -24288,10 +24271,10 @@
         }
       },
       {
-        "type": "Overcharge",
+        "type": "Overamplification",
         "zh_tw": {
-          "type": "強化聚能",
-          "source": "poe2db"
+          "type": "超載增幅",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -24393,6 +24376,20 @@
         }
       },
       {
+        "type": "Pervasive Profanity",
+        "zh_tw": {
+          "type": "全境瀆神",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Phasing",
+        "zh_tw": {
+          "type": "迷蹤",
+          "source": "poe2db"
+        }
+      },
+      {
         "type": "Physical Mastery",
         "zh_tw": {
           "type": "物理專精",
@@ -24421,13 +24418,6 @@
         }
       },
       {
-        "type": "Pin I",
-        "zh_tw": {
-          "type": "釘身 I",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Pin II",
         "zh_tw": {
           "type": "釘身 II",
@@ -24438,6 +24428,13 @@
         "type": "Pin III",
         "zh_tw": {
           "type": "釘身 III",
+          "source": "poe2db"
+        }
+      },
+      {
+        "type": "Pin",
+        "zh_tw": {
+          "type": "釘身",
           "source": "poe2db"
         }
       },
@@ -24498,6 +24495,13 @@
         }
       },
       {
+        "type": "Polar Sparks",
+        "zh_tw": {
+          "type": "極性電球",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Potent Exposure",
         "zh_tw": {
           "type": "強力曝曬",
@@ -24526,17 +24530,17 @@
         }
       },
       {
-        "type": "Practical Magic I",
-        "zh_tw": {
-          "type": "實用魔法 I",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Practical Magic II",
         "zh_tw": {
           "type": "實用魔法 II",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Practical Magic",
+        "zh_tw": {
+          "type": "實用魔法",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -24582,52 +24586,24 @@
         }
       },
       {
-        "type": "Profanity I",
+        "type": "Profanity",
         "zh_tw": {
-          "type": "褻瀆 I",
-          "source": "poe2db"
+          "type": "瀆神",
+          "source": "poe2db_crawler"
         }
       },
       {
-        "type": "Profanity II",
+        "type": "Projected Mirage",
         "zh_tw": {
-          "type": "褻瀆 II",
-          "source": "poe2db"
+          "type": "幻影投射",
+          "source": "poe2db_crawler"
         }
       },
       {
-        "type": "Projectile Acceleration I",
+        "type": "Projectile Acceleration",
         "zh_tw": {
-          "type": "投射物加速 I",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Projectile Acceleration II",
-        "zh_tw": {
-          "type": "投射物加速 II",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Projectile Acceleration III",
-        "zh_tw": {
-          "type": "投射物加速 III",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Projectile Deceleration I",
-        "zh_tw": {
-          "type": "投射物減速 I",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Projectile Deceleration II",
-        "zh_tw": {
-          "type": "投射物減速 II",
-          "source": "poe2db"
+          "type": "投射物加速",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -24656,6 +24632,13 @@
         "zh_tw": {
           "type": "透勁拳",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Pure Brutality",
+        "zh_tw": {
+          "type": "純粹殘暴",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -24806,13 +24789,6 @@
         }
       },
       {
-        "type": "Rapid Attacks III",
-        "zh_tw": {
-          "type": "疾速攻擊 III",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Rapid Casting I",
         "zh_tw": {
           "type": "疾速施法 I",
@@ -24827,10 +24803,10 @@
         }
       },
       {
-        "type": "Rapid Casting III",
+        "type": "Rapid Clip",
         "zh_tw": {
-          "type": "疾速施法 III",
-          "source": "poe2db"
+          "type": "迅敏彈匣",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -24890,13 +24866,6 @@
         }
       },
       {
-        "type": "Refraction III",
-        "zh_tw": {
-          "type": "折射 III",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Refutation",
         "zh_tw": {
           "type": "駁斥",
@@ -24918,17 +24887,10 @@
         }
       },
       {
-        "type": "Remnant Potency I",
+        "type": "Relentless Stun",
         "zh_tw": {
-          "type": "痕跡強度 I",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Remnant Potency II",
-        "zh_tw": {
-          "type": "痕跡強度 II",
-          "source": "cache"
+          "type": "無情暈眩",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -24936,6 +24898,20 @@
         "zh_tw": {
           "type": "痕跡強度 II",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Remnant Potency",
+        "zh_tw": {
+          "type": "痕跡強度",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Remnant Resonance",
+        "zh_tw": {
+          "type": "痕跡迴響",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -25121,13 +25097,6 @@
         }
       },
       {
-        "type": "Rupture",
-        "zh_tw": {
-          "type": "殘破",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Rusted Spikes",
         "zh_tw": {
           "type": "銹蝕尖刺",
@@ -25247,6 +25216,13 @@
         }
       },
       {
+        "type": "Seismic Upheaval",
+        "zh_tw": {
+          "type": "地層動盪",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Selfless Remnants",
         "zh_tw": {
           "type": "無私痕跡",
@@ -25289,16 +25265,23 @@
         }
       },
       {
-        "type": "Shock Conduction II",
+        "type": "Shifting Rapid Casting",
         "zh_tw": {
-          "type": "感電傳導II",
-          "source": "poe2db"
+          "type": "變形疾速施法",
+          "source": "poe2db_crawler"
         }
       },
       {
-        "type": "Shock Conduction",
+        "type": "Shock Conduction I",
         "zh_tw": {
-          "type": "感電傳導",
+          "type": "感電傳導 I",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Shock Conduction II",
+        "zh_tw": {
+          "type": "感電傳導II",
           "source": "poe2db"
         }
       },
@@ -25317,10 +25300,10 @@
         }
       },
       {
-        "type": "Shockburst Rounds",
+        "type": "Shockburst Shards",
         "zh_tw": {
-          "type": "震爆彈藥",
-          "source": "poe2db"
+          "type": "震爆碎片",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -25370,6 +25353,13 @@
         "zh_tw": {
           "type": "圍城爆發",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Sin's Lament",
+        "zh_tw": {
+          "type": "罪的哀嘆",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -25716,13 +25706,6 @@
         }
       },
       {
-        "type": "Stun III",
-        "zh_tw": {
-          "type": "暈眩 III",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Styrn's Ferocity",
         "zh_tw": {
           "type": "斯塔恩的暴行",
@@ -25734,6 +25717,13 @@
         "zh_tw": {
           "type": "斯塔恩的山巔",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Subjugation",
+        "zh_tw": {
+          "type": "征服",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -25758,6 +25748,13 @@
         }
       },
       {
+        "type": "Surprise Attack",
+        "zh_tw": {
+          "type": "奇襲",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Swift Affliction I",
         "zh_tw": {
           "type": "極速苦痛 I",
@@ -25768,13 +25765,6 @@
         "type": "Swift Affliction II",
         "zh_tw": {
           "type": "極速苦痛 II",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Swift Affliction III",
-        "zh_tw": {
-          "type": "極速苦痛 III",
           "source": "poe2db"
         }
       },
@@ -25835,6 +25825,13 @@
         }
       },
       {
+        "type": "Tectonic Ground",
+        "zh_tw": {
+          "type": "震構地面",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Tectonic Slams",
         "zh_tw": {
           "type": "震波猛擊",
@@ -25884,16 +25881,16 @@
         }
       },
       {
-        "type": "Thrill of the Kill II",
+        "type": "Thrill of the Kill I",
         "zh_tw": {
-          "type": "殺戮渴望II",
-          "source": "poe2db"
+          "type": "殺戮渴望 I",
+          "source": "poe2db_crawler"
         }
       },
       {
-        "type": "Thrill of the Kill",
+        "type": "Thrill of the Kill II",
         "zh_tw": {
-          "type": "殺戮渴望",
+          "type": "殺戮渴望II",
           "source": "poe2db"
         }
       },
@@ -26430,17 +26427,10 @@
         }
       },
       {
-        "type": "Upheaval I",
+        "type": "Upheaval",
         "zh_tw": {
-          "type": "動亂 I",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Upheaval II",
-        "zh_tw": {
-          "type": "動亂 II",
-          "source": "poe2db"
+          "type": "動盪",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -27715,6 +27705,27 @@
         }
       },
       {
+        "type": "Aeonic Quarterstaff",
+        "zh_tw": {
+          "type": "亙古細杖",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Aeonic Quarterstaff",
+        "text": "Collapsing Horizon Aeonic Quarterstaff",
+        "name": "Collapsing Horizon",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "亙古細杖",
+          "name": "崩塌的地平線",
+          "text": "崩塌的地平線 亙古細杖",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Akoyan Club",
         "zh_tw": {
           "type": "艾古亞棍棒",
@@ -27743,13 +27754,6 @@
         }
       },
       {
-        "type": "Ancient Greatblade",
-        "zh_tw": {
-          "type": "遠古巨刃",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Anvil Maul",
         "zh_tw": {
           "type": "鐵砧重錘",
@@ -27757,17 +27761,10 @@
         }
       },
       {
-        "type": "Arcane Dirk",
+        "type": "Arced Blade",
         "zh_tw": {
-          "type": "奧術短刀",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Arced Longsword",
-        "zh_tw": {
-          "type": "弧形長劍",
-          "source": "poe2db"
+          "type": "弧形彎刀",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -27796,6 +27793,13 @@
         "zh_tw": {
           "type": "電弧細杖",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Arming Longsword",
+        "zh_tw": {
+          "type": "武裝長劍",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -27946,6 +27950,27 @@
         }
       },
       {
+        "type": "Bastard Sword",
+        "zh_tw": {
+          "type": "半手劍",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Bastard Sword",
+        "text": "INCOMPLETE Bastard Sword",
+        "name": "INCOMPLETE",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "半手劍",
+          "source": "poe2db_crawler",
+          "name": "未完成 黑曜石匕首",
+          "text": "未完成 黑曜石匕首 半手劍"
+        }
+      },
+      {
         "type": "Battle Axe",
         "zh_tw": {
           "type": "戰斧",
@@ -28002,31 +28027,17 @@
         }
       },
       {
+        "type": "Bladed Spear",
+        "zh_tw": {
+          "type": "劍刃長矛",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Bleak Crossbow",
         "zh_tw": {
           "type": "無情十字弓",
           "source": "poe2db"
-        }
-      },
-      {
-        "type": "Blessed Claymore",
-        "zh_tw": {
-          "type": "祝福大劍",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Blessed Claymore",
-        "text": "INCOMPLETE Blessed Claymore",
-        "name": "INCOMPLETE",
-        "flags": {
-          "unique": true
-        },
-        "zh_tw": {
-          "type": "祝福大劍",
-          "name": "未完成 黑曜石匕首",
-          "text": "未完成 黑曜石匕首 祝福大劍",
-          "source": "cache"
         }
       },
       {
@@ -28090,27 +28101,6 @@
         "zh_tw": {
           "type": "強盜之錘",
           "source": "poe2db"
-        }
-      },
-      {
-        "type": "Broad Greatsword",
-        "zh_tw": {
-          "type": "闊刃巨劍",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Broad Greatsword",
-        "text": "INCOMPLETE Broad Greatsword",
-        "name": "INCOMPLETE",
-        "flags": {
-          "unique": true
-        },
-        "zh_tw": {
-          "type": "闊刃巨劍",
-          "name": "未完成 黑曜石匕首",
-          "text": "未完成 黑曜石匕首 闊刃巨劍",
-          "source": "cache"
         }
       },
       {
@@ -28219,6 +28209,13 @@
         }
       },
       {
+        "type": "Charged Dirk",
+        "zh_tw": {
+          "type": "充能短劍",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Charred Shortsword",
         "zh_tw": {
           "type": "焦黑短劍",
@@ -28237,6 +28234,13 @@
           "name": "未完成 黑曜石匕首",
           "text": "未完成 黑曜石匕首 焦黑短劍",
           "source": "cache"
+        }
+      },
+      {
+        "type": "Chieftain Sword",
+        "zh_tw": {
+          "type": "酋長長劍",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -28286,6 +28290,13 @@
         "zh_tw": {
           "type": "五指短劍",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Claymore",
+        "zh_tw": {
+          "type": "雙手大劍",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -28402,8 +28413,9 @@
       },
       {
         "type": "Crone Knife",
-        "text": "INCOMPLETE Crone Knife",
+        "text": "INCOMPLETE Crone Knife (Legacy)",
         "name": "INCOMPLETE",
+        "disc": "legacy",
         "flags": {
           "unique": true
         },
@@ -28509,13 +28521,6 @@
         "type": "Cutlass",
         "zh_tw": {
           "type": "軍用長刃",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Dark Blade",
-        "zh_tw": {
-          "type": "黑暗之刃",
           "source": "poe2db"
         }
       },
@@ -28828,13 +28833,6 @@
         }
       },
       {
-        "type": "Flanged Greatblade",
-        "zh_tw": {
-          "type": "凸緣巨刃",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Flanged Mace",
         "zh_tw": {
           "type": "輪緣之錘",
@@ -28867,6 +28865,13 @@
         "zh_tw": {
           "type": "屈曲十字弓",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Flourished Longsword",
+        "zh_tw": {
+          "type": "華飾長劍",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -29311,27 +29316,6 @@
         }
       },
       {
-        "type": "Iron Greatsword",
-        "zh_tw": {
-          "type": "鍛鐵巨劍",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Iron Greatsword",
-        "text": "INCOMPLETE Iron Greatsword",
-        "name": "INCOMPLETE",
-        "flags": {
-          "unique": true
-        },
-        "zh_tw": {
-          "type": "鍛鐵巨劍",
-          "name": "未完成 黑曜石匕首",
-          "text": "未完成 黑曜石匕首 鍛鐵巨劍",
-          "source": "cache"
-        }
-      },
-      {
         "type": "Ironhead Spear",
         "zh_tw": {
           "type": "鐵木長矛",
@@ -29431,17 +29415,10 @@
         }
       },
       {
-        "type": "Keen Greatsword",
+        "type": "Kopis",
         "zh_tw": {
-          "type": "鋒利巨劍",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Kris Knife",
-        "zh_tw": {
-          "type": "波刃刀",
-          "source": "poe2db"
+          "type": "柯庇斯彎刀",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -29613,13 +29590,6 @@
         }
       },
       {
-        "type": "Messer",
-        "zh_tw": {
-          "type": "單手刀",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Militant Bow",
         "zh_tw": {
           "type": "好戰者之弓",
@@ -29631,6 +29601,13 @@
         "zh_tw": {
           "type": "熔火之錘",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Montante",
+        "zh_tw": {
+          "type": "蒙坦特大劍",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -29739,13 +29716,6 @@
         }
       },
       {
-        "type": "Obsidian Greatsword",
-        "zh_tw": {
-          "type": "黑曜石巨劍",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Omen Sceptre",
         "zh_tw": {
           "type": "徵兆權杖",
@@ -29834,6 +29804,13 @@
           "name": "冰點低語",
           "text": "冰點低語 永凍長杖",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Phantom Kris",
+        "zh_tw": {
+          "type": "幻影曲刃",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -30069,13 +30046,6 @@
         }
       },
       {
-        "type": "Regalia Longsword",
-        "zh_tw": {
-          "type": "王權長劍",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Rending Halberd",
         "zh_tw": {
           "type": "撕扯斧槍",
@@ -30097,24 +30067,45 @@
         }
       },
       {
-        "type": "Rippled Greatsword",
+        "type": "Rippled Longsword",
         "zh_tw": {
-          "type": "波紋巨劍",
-          "source": "poe2db"
+          "type": "波紋長劍",
+          "source": "poe2db_crawler"
         }
       },
       {
-        "type": "Rippled Greatsword",
-        "text": "INCOMPLETE Rippled Greatsword",
+        "type": "Rippled Longsword",
+        "text": "INCOMPLETE Rippled Longsword",
         "name": "INCOMPLETE",
         "flags": {
           "unique": true
         },
         "zh_tw": {
-          "type": "波紋巨劍",
+          "type": "波紋長劍",
+          "source": "poe2db_crawler",
           "name": "未完成 黑曜石匕首",
-          "text": "未完成 黑曜石匕首 波紋巨劍",
-          "source": "cache"
+          "text": "未完成 黑曜石匕首 波紋長劍"
+        }
+      },
+      {
+        "type": "Ritual Sword",
+        "zh_tw": {
+          "type": "祭儀長劍",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Ritual Sword",
+        "text": "INCOMPLETE Ritual Sword",
+        "name": "INCOMPLETE",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "祭儀長劍",
+          "source": "poe2db_crawler",
+          "name": "未完成 黑曜石匕首",
+          "text": "未完成 黑曜石匕首 祭儀長劍"
         }
       },
       {
@@ -31399,10 +31390,38 @@
         }
       },
       {
+        "type": "Sanctuary Sword",
+        "zh_tw": {
+          "type": "聖域之劍",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Sanctuary Sword",
+        "text": "INCOMPLETE Sanctuary Sword",
+        "name": "INCOMPLETE",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "聖域之劍",
+          "source": "poe2db_crawler",
+          "name": "未完成 黑曜石匕首",
+          "text": "未完成 黑曜石匕首 聖域之劍"
+        }
+      },
+      {
         "type": "Savage Greataxe",
         "zh_tw": {
           "type": "野蠻巨斧",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Saw Blade",
+        "zh_tw": {
+          "type": "鋸齒大劍",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -31673,6 +31692,13 @@
         }
       },
       {
+        "type": "Slaughter Blade",
+        "zh_tw": {
+          "type": "殘暴之刃",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Slender Flail",
         "zh_tw": {
           "type": "纖細鏈錘",
@@ -31904,13 +31930,6 @@
         }
       },
       {
-        "type": "Stone Greatsword",
-        "zh_tw": {
-          "type": "岩石巨劍",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Stout Crossbow",
         "zh_tw": {
           "type": "牢固十字弓",
@@ -31977,13 +31996,6 @@
         "type": "Swift Spear",
         "zh_tw": {
           "type": "迅疾長矛",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Sword Spear",
-        "zh_tw": {
-          "type": "劍刃長矛",
           "source": "poe2db"
         }
       },
@@ -32149,6 +32161,13 @@
         }
       },
       {
+        "type": "Twilight Longsword",
+        "zh_tw": {
+          "type": "暮光長劍",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Twin Bow",
         "zh_tw": {
           "type": "雙生之弓",
@@ -32205,31 +32224,24 @@
         }
       },
       {
-        "type": "Ultra Greatsword",
+        "type": "Vampiric Longsword",
         "zh_tw": {
-          "type": "終極巨劍",
-          "source": "poe2db"
+          "type": "吸血長劍",
+          "source": "poe2db_crawler"
         }
       },
       {
-        "type": "Vampiric Blade",
-        "zh_tw": {
-          "type": "嗜血之刃",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Vampiric Blade",
-        "text": "INCOMPLETE Vampiric Blade",
+        "type": "Vampiric Longsword",
+        "text": "INCOMPLETE Vampiric Longsword",
         "name": "INCOMPLETE",
         "flags": {
           "unique": true
         },
         "zh_tw": {
-          "type": "嗜血之刃",
+          "type": "吸血長劍",
+          "source": "poe2db_crawler",
           "name": "未完成 黑曜石匕首",
-          "text": "未完成 黑曜石匕首 嗜血之刃",
-          "source": "cache"
+          "text": "未完成 黑曜石匕首 吸血長劍"
         }
       },
       {
@@ -32523,27 +32535,6 @@
         "type": "Wrath Sceptre",
         "zh_tw": {
           "type": "暴怒權杖",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Wyrm Quarterstaff",
-        "zh_tw": {
-          "type": "蠕蟲細杖",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Wyrm Quarterstaff",
-        "text": "Collapsing Horizon Wyrm Quarterstaff",
-        "name": "Collapsing Horizon",
-        "flags": {
-          "unique": true
-        },
-        "zh_tw": {
-          "type": "蠕蟲細杖",
-          "name": "崩塌的地平線",
-          "text": "崩塌的地平線 蠕蟲細杖",
           "source": "poe2db"
         }
       },

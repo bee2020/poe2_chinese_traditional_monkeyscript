@@ -263,6 +263,14 @@
                 }
               },
               {
+                "id": "weapon.trap",
+                "text": "Trap",
+                "zh_tw": {
+                  "text": "陷阱",
+                  "source": "official"
+                }
+              },
+              {
                 "id": "armour",
                 "text": "Any Armour",
                 "zh_tw": {

@@ -143,6 +143,10 @@
                 "text": "Fishing Rod"
               },
               {
+                "id": "weapon.trap",
+                "text": "Trap"
+              },
+              {
                 "id": "armour",
                 "text": "Any Armour"
               },

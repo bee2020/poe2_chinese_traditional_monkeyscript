@@ -529,6 +529,33 @@
           }
         },
         {
+          "id": "seviras-first-signet",
+          "text": "Sevira's First Signet",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1NldmlyYXNGaXJzdFNpZ25ldCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/abb6616271/SevirasFirstSignet.png",
+          "zh_tw": {
+            "text": "瑟薇拉的第一圖印",
+            "source": "official"
+          }
+        },
+        {
+          "id": "seviras-second-signet",
+          "text": "Sevira's Second Signet",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1NldmlyYXNTZWNvbmRTaWduZXQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/bf66a3a111/SevirasSecondSignet.png",
+          "zh_tw": {
+            "text": "瑟薇拉的第二圖印",
+            "source": "official"
+          }
+        },
+        {
+          "id": "seviras-third-signet",
+          "text": "Sevira's Third Signet",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1NldmlyYXNUaGlyZFNpZ25ldCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/158e2d6465/SevirasThirdSignet.png",
+          "zh_tw": {
+            "text": "瑟薇拉的第三圖印",
+            "source": "official"
+          }
+        },
+        {
           "id": "sep",
           "text": "Reliquary Keys",
           "zh_tw": {
@@ -656,6 +683,174 @@
       ]
     },
     {
+      "id": "Forgemarks",
+      "label": "Forgemarks & Bloodmarks",
+      "entries": [
+        {
+          "id": "crimson-iron",
+          "text": "Crimson Iron",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25Jcm9uIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/ca5aa71a65/CrimsonIron.png",
+          "zh_tw": {
+            "text": "腥紅鐵錠",
+            "source": "official"
+          }
+        },
+        {
+          "id": "sanguine-iron",
+          "text": "Sanguine Iron",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1JlZmluZWRDcmltc29uSXJvbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/a64655b8d9/RefinedCrimsonIron.png",
+          "zh_tw": {
+            "text": "緋紅鐵錠",
+            "source": "official"
+          }
+        },
+        {
+          "id": "sovereign-iron",
+          "text": "Sovereign Iron",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1BlcmZlY3RDcmltc29uSXJvbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/a552191766/PerfectCrimsonIron.png",
+          "zh_tw": {
+            "text": "君王鐵錠",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crimson-copper",
+          "text": "Crimson Copper",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25Db3BwZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/20c1c74385/CrimsonCopper.png",
+          "zh_tw": {
+            "text": "腥紅銅錠",
+            "source": "official"
+          }
+        },
+        {
+          "id": "scarlet-hide",
+          "text": "Scarlet Hide",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1NjYXJsZXRIaWRlIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f101a11bb8/ScarletHide.png",
+          "zh_tw": {
+            "text": "鮮紅皮革",
+            "source": "official"
+          }
+        },
+        {
+          "id": "incurable-hide",
+          "text": "Incurable Hide",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1JlZmluZWRTY2FybGV0SGlkZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/f1448df906/RefinedScarletHide.png",
+          "zh_tw": {
+            "text": "無救皮革",
+            "source": "official"
+          }
+        },
+        {
+          "id": "undying-hide",
+          "text": "Undying Hide",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1BlcmZlY3RTY2FybGV0SGlkZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e9881fff5b/PerfectScarletHide.png",
+          "zh_tw": {
+            "text": "不死皮革",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crimson-leather",
+          "text": "Crimson Leather",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25MZWF0aGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f8caa0955a/CrimsonLeather.png",
+          "zh_tw": {
+            "text": "腥紅皮革",
+            "source": "official"
+          }
+        },
+        {
+          "id": "vermilion-gold",
+          "text": "Vermilion Gold",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Zlcm1pbGlvbkdvbGQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8cf864d795/VermilionGold.png",
+          "zh_tw": {
+            "text": "朱紅金錠",
+            "source": "official"
+          }
+        },
+        {
+          "id": "auric-gold",
+          "text": "Auric Gold",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1JlZmluZWRWZXJtaWxpb25Hb2xkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/09fd662c70/RefinedVermilionGold.png",
+          "zh_tw": {
+            "text": "燦燿金錠",
+            "source": "official"
+          }
+        },
+        {
+          "id": "eternal-gold",
+          "text": "Eternal Gold",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1BlcmZlY3RWZXJtaWxpb25Hb2xkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/7d6fd59d76/PerfectVermilionGold.png",
+          "zh_tw": {
+            "text": "永恆金錠",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crimson-silver",
+          "text": "Crimson Silver",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25TaWx2ZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1ebcd536bf/CrimsonSilver.png",
+          "zh_tw": {
+            "text": "腥紅銀錠",
+            "source": "official"
+          }
+        },
+        {
+          "id": "raw-bloodstone",
+          "text": "Raw Bloodstone",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Jhd0Jsb29kc3RvbmUiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/95008eae0a/RawBloodstone.png",
+          "zh_tw": {
+            "text": "粗劣血石",
+            "source": "official"
+          }
+        },
+        {
+          "id": "bloodvial-of-komaki",
+          "text": "Bloodvial of Komaki",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0thcnVpQm9zc0Jsb29kVmlhbCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/c806420aa9/KaruiBossBloodVial.png",
+          "zh_tw": {
+            "text": "科馬凱的血瓶",
+            "source": "official"
+          }
+        },
+        {
+          "id": "bloodvial-of-eldra",
+          "text": "Bloodvial of Eldra",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0V6b215dGVCb3NzQmxvb2RWaWFsIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/3e60aa1a98/EzomyteBossBloodVial.png",
+          "zh_tw": {
+            "text": "艾爾德拉的血瓶",
+            "source": "official"
+          }
+        },
+        {
+          "id": "bloodvial-of-rithva",
+          "text": "Bloodvial of Rithva",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L01hcmFrZXRoQm9zc0Jsb29kVmlhbCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/876a79416d/MarakethBossBloodVial.png",
+          "zh_tw": {
+            "text": "瑞瑟瓦的血瓶",
+            "source": "official"
+          }
+        },
+        {
+          "id": "bloodvial-of-sevira",
+          "text": "Bloodvial of Sevira",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1ZhbXBpcmVCb3NzQmxvb2RWaWFsMSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3402112887/VampireBossBloodVial1.png",
+          "zh_tw": {
+            "text": "瑟薇拉的血瓶",
+            "source": "official"
+          }
+        },
+        {
+          "id": "bloodstone-of-sevira",
+          "text": "Bloodstone of Sevira",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1ZhbXBpcmVCb3NzQmxvb2RWaWFsMiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/74190aad3b/VampireBossBloodVial2.png",
+          "zh_tw": {
+            "text": "瑟薇拉的血石",
+            "source": "official"
+          }
+        }
+      ]
+    },
+    {
       "id": "Verisium",
       "label": "Verisium",
       "entries": [
@@ -674,33 +869,6 @@
           "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvUGVyZmVjdFZlcmlzaXVtIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/fce9475fdb/PerfectVerisium.png",
           "zh_tw": {
             "text": "卓越維里西姆",
-            "source": "official"
-          }
-        },
-        {
-          "id": "mutated-verisium",
-          "text": "Mutated Verisium",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvUGVyZmVjdFZlcmlzaXVtIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/fce9475fdb/PerfectVerisium.png",
-          "zh_tw": {
-            "text": "突變維里西姆",
-            "source": "official"
-          }
-        },
-        {
-          "id": "corrupted-verisium",
-          "text": "Corrupted Verisium",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvUGVyZmVjdFZlcmlzaXVtIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/fce9475fdb/PerfectVerisium.png",
-          "zh_tw": {
-            "text": "汙染維里西姆",
-            "source": "official"
-          }
-        },
-        {
-          "id": "founders-verisium",
-          "text": "Founders Verisium",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvUGVyZmVjdFZlcmlzaXVtIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/fce9475fdb/PerfectVerisium.png",
-          "zh_tw": {
-            "text": "始創維里西姆",
             "source": "official"
           }
         },
@@ -1734,10 +1902,10 @@
         },
         {
           "id": "rune-of-acrobatics",
-          "text": "Rune of Acrobatics",
+          "text": "Rune of Liberation",
           "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRWFybHlNeXRoaWNSdW5lMyIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/88b5625697/EarlyMythicRune3.png",
           "zh_tw": {
-            "text": "崇敬巧技符文",
+            "text": "崇敬解放符文",
             "source": "official"
           }
         },
@@ -1828,6 +1996,33 @@
           "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRWFybHlNeXRoaWNSdW5lMTMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/159530efbe/EarlyMythicRune13.png",
           "zh_tw": {
             "text": "崇敬對峙符文",
+            "source": "official"
+          }
+        },
+        {
+          "id": "ancient-rune-of-extraction",
+          "text": "Ancient Rune of Extraction",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRW5kZ2FtZVJ1bmUxIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/c42839c4a9/EndgameRune1.png",
+          "zh_tw": {
+            "text": "遠古榨取符文",
+            "source": "official"
+          }
+        },
+        {
+          "id": "ancient-rune-of-blades",
+          "text": "Ancient Rune of Blades",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRW5kZ2FtZVJ1bmUyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2ffedf320b/EndgameRune2.png",
+          "zh_tw": {
+            "text": "遠古刀刃符文",
+            "source": "official"
+          }
+        },
+        {
+          "id": "ancient-rune-of-mechanism",
+          "text": "Ancient Rune of Mechanism",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRW5kZ2FtZVJ1bmUzIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2f9ef606d4/EndgameRune3.png",
+          "zh_tw": {
+            "text": "遠古機關符文",
             "source": "official"
           }
         },
@@ -2251,581 +2446,6 @@
             "text": "遠古復仇符文",
             "source": "official"
           }
-        },
-        {
-          "id": "sep",
-          "text": "",
-          "zh_tw": {
-            "text": "未切割的技能寶石",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-bramblejack",
-          "text": "Legacy of Bramblejack",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．刺棘寶甲",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-blackbraid",
-          "text": "Legacy of Blackbraid",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．黑辮",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-edyrns-tusks",
-          "text": "Legacy of Edyrn's Tusks",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．埃狄恩的曲牙",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-kingsguard",
-          "text": "Legacy of Kingsguard",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．皇家衛甲",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-bristleboar",
-          "text": "Legacy of Bristleboar",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．鬃豬",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-foxshade",
-          "text": "Legacy of Foxshade",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．狐毛鎧",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-ashrend",
-          "text": "Legacy of Ashrend",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．拂燼",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-briskwrap",
-          "text": "Legacy of Briskwrap",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．荒途",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-the-unleashed",
-          "text": "Legacy of The Unleashed",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．束縛",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-horns-of-bynden",
-          "text": "Legacy of Horns of Bynden",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．賓登之角",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-wings-of-caelyn",
-          "text": "Legacy of Wings of Caelyn",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．凱林之翼",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-ezomyte-peak",
-          "text": "Legacy of Ezomyte Peak",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．艾茲麥的榮光",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-deidbell",
-          "text": "Legacy of Deidbell",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．喪鐘",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-elevore",
-          "text": "Legacy of Elevore",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．愛勒弗",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-starkonjas-head",
-          "text": "Legacy of Starkonja's Head",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．斯塔空加之首",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-crown-of-thorns",
-          "text": "Legacy of Crown of Thorns",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．刺棘之冠",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-greymake",
-          "text": "Legacy of Greymake",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．灰製",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-erians-cobble",
-          "text": "Legacy of Erian's Cobble",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．埃里安的鵝卵石",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-the-smiling-knight",
-          "text": "Legacy of The Smiling Knight",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．微笑騎士",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-the-vile-knight",
-          "text": "Legacy of The Vile Knight",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．惡劣騎士",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-northpaw",
-          "text": "Legacy of Northpaw",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．北方之爪",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-candlemaker",
-          "text": "Legacy of Candlemaker",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．製燭者",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-deathblow",
-          "text": "Legacy of Deathblow",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．致命一擊",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-legionstride",
-          "text": "Legacy of Legionstride",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．帝國之靴",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-trampletoe",
-          "text": "Legacy of Trampletoe",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．踐踏之鞋",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-briarpatch",
-          "text": "Legacy of Briarpatch",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．薔薇眼罩",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-bushwhack",
-          "text": "Legacy of Bushwhack",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．突襲",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-wanderlust",
-          "text": "Legacy of Wanderlust",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．苦行之履",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-the-knight-errant",
-          "text": "Legacy of The Knight-errant",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．漂泊騎士",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-oberns-bastion",
-          "text": "Legacy of Obern's Bastion",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．歐伯恩的壁壘",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-dionadair",
-          "text": "Legacy of Dionadair",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．捍衛者",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-wulfsbane",
-          "text": "Legacy of Wulfsbane",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．狼之禍",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-chernobogs-pillar",
-          "text": "Legacy of Chernobog's Pillar",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．五芒屏障",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-alkem-eira",
-          "text": "Legacy of Alkem Eira",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．神諭",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-oaksworn",
-          "text": "Legacy of Oaksworn",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．橡誓者",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-dunkelhalt",
-          "text": "Legacy of Dunkelhalt",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．唐克哈特",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-rondel-de-ezo",
-          "text": "Legacy of Rondel de Ezo",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．隆德爾．德．艾佐",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-brynhands-mark",
-          "text": "Legacy of Brynhand's Mark",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．布林漢的印記",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-trenchtimbre",
-          "text": "Legacy of Trenchtimbre",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．壕溝之音",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-mjölner",
-          "text": "Legacy of Mjölner",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．沉默之雷",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-twisted-empyrean",
-          "text": "Legacy of Twisted Empyrean",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．畸變星穹",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-hoghunt",
-          "text": "Legacy of Hoghunt",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．獵豬",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-hrimnors-hymn",
-          "text": "Legacy of Hrimnor's Hymn",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．雷姆諾的奪命樂具",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-brain-rattler",
-          "text": "Legacy of Brain Rattler",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．腦亂者",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-lifesprig",
-          "text": "Legacy of Lifesprig",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．生機之記",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-duality",
-          "text": "Legacy of Duality",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．二元性",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-tyrannys-grip",
-          "text": "Legacy of Tyranny's Grip",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．暴政之握",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-the-sentry",
-          "text": "Legacy of The Sentry",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．哨兵",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-adonias-ego",
-          "text": "Legacy of Adonia's Ego",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．艾多尼亞的自負",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-cursecarver",
-          "text": "Legacy of Cursecarver",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．咒刻者",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-dusk-vigil",
-          "text": "Legacy of Dusk Vigil",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．暗暮守夜",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-the-blood-thorn",
-          "text": "Legacy of The Blood Thorn",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．血棘",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-quill-rain",
-          "text": "Legacy of Quill Rain",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．驟雨之弦",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-ironbound",
-          "text": "Legacy of Ironbound",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．鐵縛者",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-amor-mandragora",
-          "text": "Legacy of Amor Mandragora",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．阿莫爾．曼德拉戈拉",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-spiteful-floret",
-          "text": "Legacy of Spiteful Floret",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．怨毒花蕊",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-svalinn",
-          "text": "Legacy of Svalinn",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．史瓦林",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-keeper-of-the-arc",
-          "text": "Legacy of Keeper of the Arc",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．弧之守護者",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-olrovasara",
-          "text": "Legacy of Olrovasara",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．歐洛瓦沙拉",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-a-worthy-foe",
-          "text": "Legacy of A Worthy Foe",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．崇敬之敵",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-serles-grit",
-          "text": "Legacy of Serle's Grit",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．瑟雷之握",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-runeseekers-call",
-          "text": "Legacy of Runeseeker's Call",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．符文探求者之喚",
-            "source": "official"
-          }
-        },
-        {
-          "id": "legacy-of-facebreaker",
-          "text": "Legacy of Facebreaker",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-          "zh_tw": {
-            "text": "傳承．毀面者",
-            "source": "official"
-          }
         }
       ]
     },
@@ -2928,60 +2548,6 @@
           "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvQXJjYW5lRmx1eCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/05c5ace7f7/ArcaneFlux.png",
           "zh_tw": {
             "text": "虛空熔劑",
-            "source": "official"
-          }
-        },
-        {
-          "id": "thaumaturgic-flux-2",
-          "text": "Thaumaturgic Flux (Level 2)",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRXhwZWRpdGlvbkdlbUN1cnJlbmN5Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/51fec6d0d5/ExpeditionGemCurrency.png",
-          "zh_tw": {
-            "text": "奇術熔劑（等級2）",
-            "source": "official"
-          }
-        },
-        {
-          "id": "thaumaturgic-flux-3",
-          "text": "Thaumaturgic Flux (Level 3)",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRXhwZWRpdGlvbkdlbUN1cnJlbmN5Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/51fec6d0d5/ExpeditionGemCurrency.png",
-          "zh_tw": {
-            "text": "奇術熔劑（等級3）",
-            "source": "official"
-          }
-        },
-        {
-          "id": "thaumaturgic-flux-4",
-          "text": "Thaumaturgic Flux (Level 4)",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRXhwZWRpdGlvbkdlbUN1cnJlbmN5Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/51fec6d0d5/ExpeditionGemCurrency.png",
-          "zh_tw": {
-            "text": "奇術熔劑（等級4）",
-            "source": "official"
-          }
-        },
-        {
-          "id": "thaumaturgic-flux-5",
-          "text": "Thaumaturgic Flux (Level 5)",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRXhwZWRpdGlvbkdlbUN1cnJlbmN5Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/51fec6d0d5/ExpeditionGemCurrency.png",
-          "zh_tw": {
-            "text": "奇術熔劑（等級5）",
-            "source": "official"
-          }
-        },
-        {
-          "id": "thaumaturgic-flux-6",
-          "text": "Thaumaturgic Flux (Level 6)",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRXhwZWRpdGlvbkdlbUN1cnJlbmN5Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/51fec6d0d5/ExpeditionGemCurrency.png",
-          "zh_tw": {
-            "text": "奇術熔劑（等級6）",
-            "source": "official"
-          }
-        },
-        {
-          "id": "thaumaturgic-flux-7",
-          "text": "Thaumaturgic Flux (Level 7)",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRXhwZWRpdGlvbkdlbUN1cnJlbmN5Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/51fec6d0d5/ExpeditionGemCurrency.png",
-          "zh_tw": {
-            "text": "奇術熔劑（等級7）",
             "source": "official"
           }
         },
@@ -6402,692 +5968,7 @@
     {
       "id": "LineageSupportGems",
       "label": "Lineage Support Gems",
-      "entries": [
-        {
-          "id": "ataluis-bloodletting",
-          "text": "Atalui's Bloodletting",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VMaWZldGFwIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/4d9a20ab28/LineageLifetap.png",
-          "zh_tw": {
-            "text": "阿特路伊的出血",
-            "source": "official"
-          }
-        },
-        {
-          "id": "einhars-beastrite",
-          "text": "Einhar's Beastrite",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VFaW5oYXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/aec9088873/LineageEinhar.png",
-          "zh_tw": {
-            "text": "埃哈的野獸儀式",
-            "source": "official"
-          }
-        },
-        {
-          "id": "brutus-brain",
-          "text": "Brutus' Brain",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VNZWF0c2hpZWxkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/115edf7e2f/LineageMeatshield.png",
-          "zh_tw": {
-            "text": "布魯特斯的腦",
-            "source": "official"
-          }
-        },
-        {
-          "id": "uruks-smelting",
-          "text": "Uruk's Smelting",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBcm1vdXJCcmVhayIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/821e3c1334/LineageArmourBreak.png",
-          "zh_tw": {
-            "text": "厄羅克的鍛鍊",
-            "source": "official"
-          }
-        },
-        {
-          "id": "paquates-pact",
-          "text": "Paquate's Pact",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1BhcXVhdGUiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/48c3b0fca2/Paquate.png",
-          "zh_tw": {
-            "text": "帕科特的協議",
-            "source": "official"
-          }
-        },
-        {
-          "id": "vilentas-propulsion",
-          "text": "Vilenta's Propulsion",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VWaWxlbnRhIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/abda900f3c/LineageVilenta.png",
-          "zh_tw": {
-            "text": "范尼達的奮進",
-            "source": "official"
-          }
-        },
-        {
-          "id": "ailiths-chimes",
-          "text": "Ailith's Chimes",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vbmFzdGljIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/795375ce2d/Monastic.png",
-          "zh_tw": {
-            "text": "艾里絲的管鐘",
-            "source": "official"
-          }
-        },
-        {
-          "id": "tecrods-revenge",
-          "text": "Tecrod's Revenge",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VUZWNyb2QiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/783b026592/LineageTecrod.png",
-          "zh_tw": {
-            "text": "特克羅德的復仇",
-            "source": "official"
-          }
-        },
-        {
-          "id": "doedres-undoing",
-          "text": "Doedre's Undoing",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VEb2VkcmUiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/83dad35313/LineageDoedre.png",
-          "zh_tw": {
-            "text": "德瑞的毀滅",
-            "source": "official"
-          }
-        },
-        {
-          "id": "rathas-assault",
-          "text": "Ratha's Assault",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0F6YWRpYW4iLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a77457eef2/Azadian.png",
-          "zh_tw": {
-            "text": "菈妲的強襲",
-            "source": "official"
-          }
-        },
-        {
-          "id": "arjuns-medal",
-          "text": "Arjun's Medal",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0FtbW9Db25zZXJ2YXRpb24iLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8220863d61/AmmoConservation.png",
-          "zh_tw": {
-            "text": "亞瓊的獎章",
-            "source": "official"
-          }
-        },
-        {
-          "id": "kaoms-madness",
-          "text": "Kaom's Madness",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VLYW9tIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/82eacd9fdc/LineageKaom.png",
-          "zh_tw": {
-            "text": "岡姆的癲狂",
-            "source": "official"
-          }
-        },
-        {
-          "id": "siones-temper",
-          "text": "Sione's Temper",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1dpbGRzaGFyZHMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/6d700adf17/Wildshards.png",
-          "zh_tw": {
-            "text": "西奧妮的鍛鍊",
-            "source": "official"
-          }
-        },
-        {
-          "id": "ixchels-torment",
-          "text": "Ixchel's Torment",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1RyaWFsbWFzdGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/231195f1b3/Trialmaster.png",
-          "zh_tw": {
-            "text": "薩雷許的折磨",
-            "source": "official"
-          }
-        },
-        {
-          "id": "romiras-requital",
-          "text": "Romira's Requital",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VSb21pcmEiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/62c07d95f0/LineageRomira.png",
-          "zh_tw": {
-            "text": "羅米拉的報復",
-            "source": "official"
-          }
-        },
-        {
-          "id": "tawhoas-tending",
-          "text": "Tawhoa's Tending",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1R1a29oYW1hIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/8b469f3f5e/Tukohama.png",
-          "zh_tw": {
-            "text": "塔赫亞的照顧",
-            "source": "official"
-          }
-        },
-        {
-          "id": "dominus-grasp",
-          "text": "Dominus' Grasp",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VNZXJjeSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/38123ca95d/LineageMercy.png",
-          "zh_tw": {
-            "text": "神主的掌握",
-            "source": "official"
-          }
-        },
-        {
-          "id": "diallas-desire",
-          "text": "Dialla's Desire",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0RpYWxsYSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/1b959c86b4/Dialla.png",
-          "zh_tw": {
-            "text": "達拉的渴望",
-            "source": "official"
-          }
-        },
-        {
-          "id": "kalisas-crescendo",
-          "text": "Kalisa's Crescendo",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VLYWxpc2FDaG9ydXMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1d60b0db2f/LineageKalisaChorus.png",
-          "zh_tw": {
-            "text": "卡莉莎的漸強",
-            "source": "official"
-          }
-        },
-        {
-          "id": "kulemaks-dominion",
-          "text": "Kulemak's Dominion",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VLdWxlbWFrU3BpcmUiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/7f63599d16/LineageKulemakSpire.png",
-          "zh_tw": {
-            "text": "骷髏馬克的支配",
-            "source": "official"
-          }
-        },
-        {
-          "id": "amanamus-tithe",
-          "text": "Amanamu's Tithe",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBbWFuYW11Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/715766340e/LineageAmanamu.png",
-          "zh_tw": {
-            "text": "阿姆那姆的稅賦",
-            "source": "official"
-          }
-        },
-        {
-          "id": "xophs-pyre",
-          "text": "Xoph's Pyre",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VYb3BoIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/09f4b817dc/LineageXoph.png",
-          "zh_tw": {
-            "text": "索伏的燃焰",
-            "source": "official"
-          }
-        },
-        {
-          "id": "eshs-radiance",
-          "text": "Esh's Radiance",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VFc2giLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/2bdbf8be07/LineageEsh.png",
-          "zh_tw": {
-            "text": "艾許的光芒",
-            "source": "official"
-          }
-        },
-        {
-          "id": "tuls-stillness",
-          "text": "Tul's Stillness",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VUdWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/cff647542b/LineageTul.png",
-          "zh_tw": {
-            "text": "托沃的寧靜",
-            "source": "official"
-          }
-        },
-        {
-          "id": "uul-netols-embrace",
-          "text": "Uul-Netol's Embrace",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VVdWxOZXRvbCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/751151f142/LineageUulNetol.png",
-          "zh_tw": {
-            "text": "烏爾尼多的擁抱",
-            "source": "official"
-          }
-        },
-        {
-          "id": "rakiatas-flow",
-          "text": "Rakiata's Flow",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1Jha2lhdGEiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/20a70b7bd3/Rakiata.png",
-          "zh_tw": {
-            "text": "萊基亞塔的流動",
-            "source": "official"
-          }
-        },
-        {
-          "id": "garukhans-resolve",
-          "text": "Garukhan's Resolve",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0dhcnVraGFuIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/392773e9fd/Garukhan.png",
-          "zh_tw": {
-            "text": "卡洛翰的決心",
-            "source": "official"
-          }
-        },
-        {
-          "id": "tasalios-rhythm",
-          "text": "Tasalio's Rhythm",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VUYXNhbGlvIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/19f9a64786/LineageTasalio.png",
-          "zh_tw": {
-            "text": "塔薩里奧的律動",
-            "source": "official"
-          }
-        },
-        {
-          "id": "tacatis-ire",
-          "text": "Tacati's Ire",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VUYWNhdGkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/d5ded1baa6/LineageTacati.png",
-          "zh_tw": {
-            "text": "特卡蒂的憤怒",
-            "source": "official"
-          }
-        },
-        {
-          "id": "rigwalds-ferocity",
-          "text": "Rigwald's Ferocity",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1JpZ3dhbGQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a053a2b077/Rigwald.png",
-          "zh_tw": {
-            "text": "瑞佛的狂暴",
-            "source": "official"
-          }
-        },
-        {
-          "id": "khatals-rejuvenation",
-          "text": "Khatal's Rejuvenation",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VLaGF0YWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/e67d6a908e/LineageKhatal.png",
-          "zh_tw": {
-            "text": "卡塔爾的恢復",
-            "source": "official"
-          }
-        },
-        {
-          "id": "bhatairs-vengeance",
-          "text": "Bhatair's Vengeance",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1NoYXR0ZXJlZEZhbmciLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/ed794a9e4b/ShatteredFang.png",
-          "zh_tw": {
-            "text": "瓦特爾的復仇",
-            "source": "official"
-          }
-        },
-        {
-          "id": "uhtreds-exodus",
-          "text": "Uhtred's Exodus",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VVaHRyZWRMZXNzZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/b286006915/LineageUhtredLesser.png",
-          "zh_tw": {
-            "text": "烏特雷的出走",
-            "source": "official"
-          }
-        },
-        {
-          "id": "uhtreds-omen",
-          "text": "Uhtred's Omen",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VVaHRyZWRTdGFuZGFyZCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/2e603483a5/LineageUhtredStandard.png",
-          "zh_tw": {
-            "text": "烏特雷的徵兆",
-            "source": "official"
-          }
-        },
-        {
-          "id": "uhtreds-augury",
-          "text": "Uhtred's Augury",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VVaHRyZWRHcmVhdGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/207f49bf94/LineageUhtredGreater.png",
-          "zh_tw": {
-            "text": "烏特雷的占卜術",
-            "source": "official"
-          }
-        },
-        {
-          "id": "daressos-passion",
-          "text": "Daresso's Passion",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VEYXJlc3NvIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/31805870df/LineageDaresso.png",
-          "zh_tw": {
-            "text": "德瑞索的熱情",
-            "source": "official"
-          }
-        },
-        {
-          "id": "ahns-citadel",
-          "text": "Ahn's Citadel",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBaG5DaGlzZWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/5e34f72a34/LineageAhnChisel.png",
-          "zh_tw": {
-            "text": "漢恩的城塞",
-            "source": "official"
-          }
-        },
-        {
-          "id": "atziris-allure",
-          "text": "Atziri's Allure",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBdHppcmkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/422053dc32/LineageAtziri.png",
-          "zh_tw": {
-            "text": "阿茲里的魅惑",
-            "source": "official"
-          }
-        },
-        {
-          "id": "hayoxis-fulmination",
-          "text": "Hayoxi's Fulmination",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0hheW94aSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e0817c923c/Hayoxi.png",
-          "zh_tw": {
-            "text": "荷霖蔡的轟鳴",
-            "source": "official"
-          }
-        },
-        {
-          "id": "zarokhs-refrain",
-          "text": "Zarokh's Refrain",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1phcm9raCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/78c9566961/Zarokh.png",
-          "zh_tw": {
-            "text": "澤洛克的克制",
-            "source": "official"
-          }
-        },
-        {
-          "id": "kurgals-leash",
-          "text": "Kurgal's Leash",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0FieXNzS3VyZ2FsIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/3fbc251a84/AbyssKurgal.png",
-          "zh_tw": {
-            "text": "柯戈的繩索",
-            "source": "official"
-          }
-        },
-        {
-          "id": "varashtas-blessing",
-          "text": "Varashta's Blessing",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VEamlubiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/62882cee00/LineageDjinn.png",
-          "zh_tw": {
-            "text": "瓦拉什塔的祝福",
-            "source": "official"
-          }
-        },
-        {
-          "id": "arbiters-ignition",
-          "text": "Arbiter's Ignition",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBcmJpdGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/52bc86c140/LineageArbiter.png",
-          "zh_tw": {
-            "text": "仲裁者的燃灼",
-            "source": "official"
-          }
-        },
-        {
-          "id": "arakaalis-lust",
-          "text": "Arakaali's Lust",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBcmFrYWFsaSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/be37cb2c77/LineageArakaali.png",
-          "zh_tw": {
-            "text": "艾爾卡莉之慾",
-            "source": "official"
-          }
-        },
-        {
-          "id": "xibaquas-rending",
-          "text": "Xibaqua's Rending",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VYaWJhcXVhIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/e4e4642563/LineageXibaqua.png",
-          "zh_tw": {
-            "text": "賽巴昆的撕裂",
-            "source": "official"
-          }
-        },
-        {
-          "id": "guatelitzis-ablation",
-          "text": "Guatelitzi's Ablation",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0d1YXRlbGl0emkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8ea2f0077d/Guatelitzi.png",
-          "zh_tw": {
-            "text": "瓜特利斯的消融",
-            "source": "official"
-          }
-        },
-        {
-          "id": "atziris-communion",
-          "text": "Atziri's Communion",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0F0emlyaUNvbW11bmlvbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/10509800d7/AtziriCommunion.png",
-          "zh_tw": {
-            "text": "阿茲里的共融",
-            "source": "official"
-          }
-        },
-        {
-          "id": "atziris-impatience",
-          "text": "Atziri's Impatience",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0F0emlyaUltcGF0aWVuY2UiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9598c10260/AtziriImpatience.png",
-          "zh_tw": {
-            "text": "阿茲里的不耐",
-            "source": "official"
-          }
-        },
-        {
-          "id": "zerphis-infamy",
-          "text": "Zerphi's Infamy",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1plcnBoaXNMZWdhY3kiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/3b039ea679/ZerphisLegacy.png",
-          "zh_tw": {
-            "text": "澤佛伊的惡名",
-            "source": "official"
-          }
-        },
-        {
-          "id": "zarokhs-revolt",
-          "text": "Zarokh's Revolt",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1phcm9raHNSZXZvbHQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a611b32c57/ZarokhsRevolt.png",
-          "zh_tw": {
-            "text": "澤洛克的反叛",
-            "source": "official"
-          }
-        },
-        {
-          "id": "oisins-oath",
-          "text": "Oisín's Oath",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1dhbGtlcm9mdGhlV2lsZHMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/50c27082f9/WalkeroftheWilds.png",
-          "zh_tw": {
-            "text": "歐辛的誓言",
-            "source": "official"
-          }
-        },
-        {
-          "id": "cirels-cultivation",
-          "text": "Cirel's Cultivation",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0dyZWF0d29vZCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/9d2739c22d/Greatwood.png",
-          "zh_tw": {
-            "text": "西瑞爾的耕植",
-            "source": "official"
-          }
-        },
-        {
-          "id": "morganas-tempest",
-          "text": "Morgana's Tempest",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vcmdhbmFzVGVtcGVzdCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/55ddb1bfc8/MorganasTempest.png",
-          "zh_tw": {
-            "text": "魔甘娜的風暴",
-            "source": "official"
-          }
-        },
-        {
-          "id": "her-declaration",
-          "text": "Her Declaration",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vdGhlcnNEZWNsYXJhdGlvbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b3b8f71aec/MothersDeclaration.png",
-          "zh_tw": {
-            "text": "她的宣告",
-            "source": "official"
-          }
-        },
-        {
-          "id": "prototype-seventeen",
-          "text": "Prototype Seventeen",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1Byb3RvdHlwZVNldmVudGVlbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/85059c19da/PrototypeSeventeen.png",
-          "zh_tw": {
-            "text": "十七號原型機",
-            "source": "official"
-          }
-        },
-        {
-          "id": "seraphs-heart",
-          "text": "Seraph's Heart",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1NlcmFwaHNIZWFydCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b24b182f0b/SeraphsHeart.png",
-          "zh_tw": {
-            "text": "神使之心",
-            "source": "official"
-          }
-        },
-        {
-          "id": "uhtreds-rite",
-          "text": "Uhtred's Rite",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1V0aHJlZHNDaGFsaWNlIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/484fb5bdbb/UthredsChalice.png",
-          "zh_tw": {
-            "text": "烏特雷的儀式",
-            "source": "official"
-          }
-        },
-        {
-          "id": "tricksters-shard",
-          "text": "Trickster's Shard",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1RyaWNrc3RlcnNTaGFyZCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/ad689de215/TrickstersShard.png",
-          "zh_tw": {
-            "text": "欺詐者的碎片",
-            "source": "official"
-          }
-        },
-        {
-          "id": "arbiters-reach",
-          "text": "Arbiter's Reach",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vdGhlcnNXYXJkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/3da74f1c62/MothersWard.png",
-          "zh_tw": {
-            "text": "仲裁者的延伸",
-            "source": "official"
-          }
-        },
-        {
-          "id": "tangmazus-thurible",
-          "text": "Tangmazu's Thurible",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1RhbmdtYXp1c1RodXJpYmxlIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/ae244c7e9f/TangmazusThurible.png",
-          "zh_tw": {
-            "text": "湯馬祖的提爐",
-            "source": "official"
-          }
-        },
-        {
-          "id": "eshs-prowess",
-          "text": "Esh's Prowess",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0VzaHNQcm93ZXNzIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/5deb667226/EshsProwess.png",
-          "zh_tw": {
-            "text": "艾許的威能",
-            "source": "official"
-          }
-        },
-        {
-          "id": "breachlords-rift",
-          "text": "Breachlord's Rift",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0JyZWFjaGxvcmRzUmVtb3JzZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/6a18a03016/BreachlordsRemorse.png",
-          "zh_tw": {
-            "text": "裂痕領主的裂隙",
-            "source": "official"
-          }
-        },
-        {
-          "id": "breachlords-amalgam",
-          "text": "Breachlord's Amalgam",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0JyZWFjaGxvcmRzQW1hbGdhbSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/bdbefcb65b/BreachlordsAmalgam.png",
-          "zh_tw": {
-            "text": "裂痕領主的融合",
-            "source": "official"
-          }
-        },
-        {
-          "id": "vruuns-aftermath",
-          "text": "Vruun's Aftermath",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1ZydXVuc0FmdGVybWF0aCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/209e0d5270/VruunsAftermath.png",
-          "zh_tw": {
-            "text": "弗倫的餘波",
-            "source": "official"
-          }
-        },
-        {
-          "id": "vruuns-inevitability",
-          "text": "Vruun's Inevitability",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1ZydXVuc1NwaWtlIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/13d2115682/VruunsSpike.png",
-          "zh_tw": {
-            "text": "弗倫的必然",
-            "source": "official"
-          }
-        },
-        {
-          "id": "uhtreds-constellation",
-          "text": "Uhtred's Constellation",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1VodHJlZHNDb25zdGVsbGF0aW9uIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/feb7bc09b0/UhtredsConstellation.png",
-          "zh_tw": {
-            "text": "烏特雷的星座",
-            "source": "official"
-          }
-        },
-        {
-          "id": "medveds-felling",
-          "text": "Medved's Felling",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01lZHZlZHNGZWxsaW5nIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/e4c502b452/MedvedsFelling.png",
-          "zh_tw": {
-            "text": "梅德偉的殞落",
-            "source": "official"
-          }
-        },
-        {
-          "id": "voranas-siege",
-          "text": "Vorana's Siege",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1ZvcmFuYXNTaWVnZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/c3df9f3c9a/VoranasSiege.png",
-          "zh_tw": {
-            "text": "沃拉娜的圍攻",
-            "source": "official"
-          }
-        },
-        {
-          "id": "styrns-mountain",
-          "text": "Styrn's Mountain",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0tuaWdodHNMZWdhY3kiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/2564cea11c/KnightsLegacy.png",
-          "zh_tw": {
-            "text": "斯塔恩的山巔",
-            "source": "official"
-          }
-        },
-        {
-          "id": "styrns-ferocity",
-          "text": "Styrn's Ferocity",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0tuaWdodHNGZXJvY2l0eSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e015819246/KnightsFerocity.png",
-          "zh_tw": {
-            "text": "斯塔恩的暴行",
-            "source": "official"
-          }
-        },
-        {
-          "id": "styrns-anthem",
-          "text": "Styrn's Anthem",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0tuaWdodHNBbnRoZW0iLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/51e062e6c3/KnightsAnthem.png",
-          "zh_tw": {
-            "text": "斯塔恩的贊歌",
-            "source": "official"
-          }
-        },
-        {
-          "id": "cathas-brilliance",
-          "text": "Catha's Brilliance",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0NhdGhhc0JyaWxsaWFuY2UiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/101f7491fe/CathasBrilliance.png",
-          "zh_tw": {
-            "text": "凱莎的輝煌",
-            "source": "official"
-          }
-        },
-        {
-          "id": "mórrigans-insight",
-          "text": "Mórrigan's Insight",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vcnJpZ2Fuc1JlZnVnZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/38291028f0/MorrigansRefuge.png",
-          "zh_tw": {
-            "text": "莫里根的洞察",
-            "source": "official"
-          }
-        },
-        {
-          "id": "tuls-avalanche",
-          "text": "Tul's Avalanche",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1R1bHNQcm9nZW55Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/c0458a3aa3/TulsProgeny.png",
-          "zh_tw": {
-            "text": "托沃的雪崩",
-            "source": "official"
-          }
-        },
-        {
-          "id": "olroths-hubris",
-          "text": "Olroth's Hubris",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL09scm90aHNIdWJyaXMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/60d750261f/OlrothsHubris.png",
-          "zh_tw": {
-            "text": "奧爾羅斯的傲慢",
-            "source": "official"
-          }
-        },
-        {
-          "id": "olroths-conviction",
-          "text": "Olroth's Conviction",
-          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL09scm90aHNDb252aWN0aW9uIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/1c1940061e/OlrothsConviction.png",
-          "zh_tw": {
-            "text": "奧爾羅斯的信念",
-            "source": "official"
-          }
-        }
-      ]
+      "entries": []
     },
     {
       "id": "Waystones",
