@@ -190,7 +190,8 @@ for (const category of stats.result) {
                 assert.equal(translated, renderStatTemplate(template, input), `真实词典模板输出: ${entry.id}`);
                 realTranslationsChecked++;
             }
-            assert.equal(actual, translated === null ? input : `${translated} (${input})`, `真实词典双语输出: ${entry.id}`);
+            const expected = translated && translated !== input ? `${translated} (${input})` : input;
+            assert.equal(actual, expected, `真实词典双语输出: ${entry.id}`);
         }
     }
 }

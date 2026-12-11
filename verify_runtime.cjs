@@ -47,33 +47,43 @@ console.log(`  - 动态从 items.json 提取装备基底映射: ${totalEquipType
 assert(totalEquipTypes > 100, 'items.json 动态基底提取数量过低！');
 assert(totalEquipNames > 100, 'items.json 动态暗金名称提取数量过低！');
 
-// (b) 验证动态涂油天赋提取 (875 条)
+// (b) 按本轮官方数据验证动态涂油天赋提取
+const getAllocates = data => data.result.flatMap(group => group.entries || [])
+    .filter(entry => entry.id?.startsWith('enchant.stat_2954116742|'));
+const officialEn = getAllocates(require('./build_dict/raw/raw_en/stats.json'));
+const officialTw = new Map(getAllocates(require('./build_dict/raw/raw_tw/stats.json'))
+    .map(entry => [entry.id, entry.text]));
+const builtAllocates = getAllocates(statsJson);
+assert(officialEn.length > 0 && officialTw.size > 0, '官方涂油数据为空');
+assert.deepStrictEqual(
+    builtAllocates.map(entry => entry.id).sort(),
+    officialEn.map(entry => entry.id).sort(),
+    '产物涂油词条 ID 与官方英文数据不一致'
+);
+
 const dynamicAllocates = new Map();
-let rawAllocatesCount = 0;
-for (const group of statsJson.result) {
-    if (group.entries) {
-        for (const entry of group.entries) {
-            if (entry.id && entry.id.startsWith('enchant.stat_2954116742|')) {
-                rawAllocatesCount++;
-                const enRaw = entry.text || '';
-                const twRaw = entry.zh_tw?.text || '';
-                const enName = enRaw.replace(/^Allocates\s+/i, '').replace(/\[[^|\]]*\||[\][]/g, '').trim();
-                const twName = twRaw.replace(/^配置\s*/i, '').replace(/\[[^|\]]*\||[\][]/g, '').trim();
-                if (enName && twName) {
-                    dynamicAllocates.set(enName, twName);
-                }
-            }
-        }
+let officialPairs = 0;
+for (const entry of builtAllocates) {
+    const enRaw = entry.text || '';
+    const twRaw = entry.zh_tw?.text || '';
+    const officialText = officialTw.get(entry.id);
+    if (officialText && officialText !== enRaw) {
+        assert.strictEqual(twRaw, officialText, `官方涂油翻译不一致: ${entry.id}`);
+        officialPairs++;
+    }
+    const enName = enRaw.replace(/^Allocates\s+/i, '').replace(/\[[^|\]]*\||[\][]/g, '').trim();
+    const twName = twRaw.replace(/^配置\s*/i, '').replace(/\[[^|\]]*\||[\][]/g, '').trim();
+    if (enName && twName) {
+        dynamicAllocates.set(enName, twName);
     }
 }
-console.log(`  - 动态从 stats.json 提取官方附魔词条: ${rawAllocatesCount} 条, 唯一天赋映射: ${dynamicAllocates.size} 条`);
-assert.strictEqual(rawAllocatesCount, 875, `官方附魔涂油条目总数应为 875 条，实际: ${rawAllocatesCount}`);
-assert.strictEqual(dynamicAllocates.size, 874, `去重后唯一英文天赋名映射应为 874 条，实际: ${dynamicAllocates.size}`);
+assert(officialPairs > 0, '缺少官方双语涂油词条');
+console.log(`  - 动态从 stats.json 提取官方附魔词条: ${builtAllocates.length} 条, 唯一天赋映射: ${dynamicAllocates.size} 条`);
 assert.strictEqual(dynamicAllocates.get('Beef'), '壯漢', 'Beef 涂油翻译验证失败！');
 assert.strictEqual(dynamicAllocates.get('Breath of Ice'), '寒冰之息', 'Breath of Ice 涂油翻译验证失败！');
 assert.strictEqual(dynamicAllocates.get('Icebreaker'), '破冰者', 'Icebreaker 涂油翻译验证失败！');
 
-console.log('✅ [4/5] 纯动态涂油天赋 (875/875 条) 验证 100% 通过');
+console.log('✅ [4/5] 动态涂油天赋验证通过');
 
 // 5. 基础属性字典检查
 // 验证 props 繁体翻译
