@@ -21,7 +21,7 @@
 
 import { ajaxHooker } from './core/ajaxHooker';
 import { dispatchResponseHook } from './parser';
-import { createEl } from './ui/domHelper';
+import { mountFloatingControls } from './ui/floatingControls';
 import { openSaveModal } from './ui/presetManager';
 import { domTranslations, UI_TEXT } from './ui/uiMapping';
 import { initWeightSelector } from './ui/weightSelector';
@@ -106,31 +106,23 @@ function runWhenMarketReady(startApp: () => void) {
         });
 
         function initMarketApp() {
-            const checkInterval = 5000;
-
-            function checkLocalStorage() {
-                try {
-                    const hasAllCaches = localStorage.getItem('lscache-trade2data') &&
-                                         localStorage.getItem('lscache-trade2items') &&
-                                         localStorage.getItem('lscache-trade2stats') &&
-                                         localStorage.getItem('lscache-trade2filters');
-                    const span = document.querySelector('.applyTw a span');
-                    if (hasAllCaches && span) {
-                        const currentApplyState = (GM_getValue('applyState') !== undefined ? GM_getValue('applyState') : 1) as number;
-                        span.textContent = currentApplyState === 1 ? UI_TEXT.btnCancelTw : UI_TEXT.btnEnableTw;
-                    }
-                } catch (e) {
-                    console.error('[POE2繁中增强] checkLocalStorage Error:', e);
-                }
-            }
-
-            setInterval(checkLocalStorage, checkInterval);
-            checkLocalStorage();
-
             const initUI = () => {
                 try {
                     setupUIEventListeners();
-                    mountNavButtons();
+                    mountFloatingControls({
+                        translationEnabled: applyState === 1,
+                        toggleTranslation: () => {
+                            const currentApplyState = GM_getValue('applyState') || 1;
+                            GM_setValue('applyState', currentApplyState === 1 ? 2 : 1);
+                            localStorage.clear();
+                            location.reload();
+                        },
+                        applyStashLocation: () => {
+                            putPromise('/api/trade2/settings', { language: '' })
+                                .then(() => alert(UI_TEXT.autoLgSuccess))
+                                .catch(() => alert(UI_TEXT.autoLgFailed));
+                        }
+                    });
                     initWeightSelector();
                 } catch (uiErr) {
                     console.error('[POE2繁中增强] UI 初始化异常:', uiErr);
@@ -140,7 +132,7 @@ function runWhenMarketReady(startApp: () => void) {
             if (document.readyState === 'complete' || document.readyState === 'interactive') {
                 initUI();
             } else {
-                window.addEventListener('load', initUI);
+                document.addEventListener('DOMContentLoaded', initUI, { once: true });
             }
 
             const currentApplyState = (GM_getValue('applyState') !== undefined ? GM_getValue('applyState') : 1) as number;
@@ -152,21 +144,6 @@ function runWhenMarketReady(startApp: () => void) {
 
     function setupUIEventListeners() {
         document.addEventListener('click', function(event: any) {
-            if (event.target.closest('.applyTw')) {
-                event.preventDefault();
-                const currentApplyState = GM_getValue('applyState') || 1;
-                GM_setValue('applyState', currentApplyState === 1 ? 2 : 1);
-                localStorage.clear();
-                location.reload();
-            }
-            if (event.target.closest('.applyAutoLg')) {
-                event.preventDefault();
-                putPromise('/api/trade2/settings', { "language": "" }).then(() => {
-                    alert(UI_TEXT.autoLgSuccess);
-                }).catch(() => {
-                    alert(UI_TEXT.autoLgFailed);
-                });
-            }
             if (event.target.closest('.saveStat')) {
                 const saveStatElements = document.querySelectorAll('.saveStat');
                 const saveStatArray = Array.from(saveStatElements);
@@ -175,51 +152,6 @@ function runWhenMarketReady(startApp: () => void) {
                 openSaveModal(index);
             }
         });
-    }
-
-    function mountNavButtons() {
-        let retries = 0;
-        const tryMount = () => {
-            const tabList = document.querySelector('ul.nav.nav-tabs.account');
-            if (!tabList) {
-                if (retries++ < 20) {
-                    setTimeout(tryMount, 500);
-                }
-                return;
-            }
-
-            if (tabList.querySelector('.applyTw')) return;
-
-            // 1. 创建繁体化开关按钮
-            const applyLi = createEl('li', {
-                className: 'applyTw',
-                attrs: { role: 'presentation' },
-                style: { float: 'right', height: '32px' },
-                children: [
-                    createEl('a', {
-                        attrs: { href: '#' },
-                        html: `<span>${applyState === 1 ? UI_TEXT.btnCancelTw : UI_TEXT.btnEnableTw}</span>`
-                    })
-                ]
-            });
-            tabList.appendChild(applyLi);
-
-            // 2. 创建仓库定位快捷按钮
-            const autoLgLi = createEl('li', {
-                className: 'applyAutoLg',
-                attrs: { role: 'presentation' },
-                style: { float: 'right', height: '32px' },
-                children: [
-                    createEl('a', {
-                        attrs: { href: '#' },
-                        html: `<span>${UI_TEXT.btnAutoLg}</span>`
-                    })
-                ]
-            });
-            tabList.appendChild(autoLgLi);
-        };
-
-        tryMount();
     }
 
     function ajax(url: string, method: string, data: any, successCallback?: (res: any) => void, errorCallback?: (err: any) => void) {

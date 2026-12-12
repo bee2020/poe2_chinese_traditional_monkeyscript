@@ -20,7 +20,8 @@ export const domTranslations: Record<string, string> = {
  * 🌟 腳本自創注入 UI 組件的文案 Mapping (統一集中維護)
  */
 export const UI_TEXT = {
-    // 頂欄切換按鈕
+    // 懸浮工具
+    floatingControls: '繁體化工具',
     btnCancelTw: '取消繁體化',
     btnEnableTw: '開啟繁體化',
     btnAutoLg: '應用倉庫物品定位',
