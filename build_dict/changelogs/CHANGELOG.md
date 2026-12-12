@@ -1,6 +1,6 @@
 # POE2 官方交易字典最新编译报告 (CHANGELOG)
 
-> 🕒 报告时间（北京时间）：2026/12/12 03:03:06
+> 🕒 报告时间（北京时间）：2026/12/12 22:07:14
 
 ---
 
@@ -10,8 +10,8 @@
 | :--- | ---: | ---: | ---: | :--- | ---: |
 | **🪙 通货材料** (static.json) | **662** | 662 | 🟢 0 项 | 🟢 无需补全 | **100.00%** |
 | **🔎 市集筛选** (filters.json) | **202** | 202 | 🟢 0 项 | 🟢 无需补全 | **100.00%** |
-| **📦 装备与暗金** (items.json) | **3896** | 0 | 🟡 9 项 | 完整 3887 / 部分 8 | **99.77%** |
-| **⚡ 核心词缀** (stats.json) | **8265** | 8132 | 🟡 77 项 | 完整 56 / 部分 0 | **99.07%** |
+| **📦 装备与暗金** (items.json) | **4259** | 0 | 🟡 19 项 | 完整 4240 / 部分 18 | **99.55%** |
+| **⚡ 核心词缀** (stats.json) | **8927** | 8555 | 🟡 304 项 | 完整 68 / 部分 0 | **96.59%** |
 
 > 已排除占位项及无可见文本项；物品按名称和基底共同统计。完整率反映字段齐备程度，不代表全部译文已验证。
 
@@ -22,108 +22,345 @@
 - **基础字典输出路径**：`dict/tw/`
   - `dict/tw/static.json`（通货材料：100.00% 字段完整率）
   - `dict/tw/filters.json`（市集筛选：100.00% 字段完整率）
-  - `dict/tw/items.json`（装备与暗金：99.77% 字段完整率）
-  - `dict/tw/stats.json`（核心词缀：99.07% 字段完整率）
+  - `dict/tw/items.json`（装备与暗金：99.55% 字段完整率）
+  - `dict/tw/stats.json`（核心词缀：96.59% 字段完整率）
 
 ---
 
-## 🔍 待补全的装备明细清单 (9 项)
+## 🔍 待补全的装备明细清单 (19 项)
 
 | 序号 | 分类 | 英文物品 | 待补全字段 | 状态 |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | <code>armour</code> | <code>Pledge of Absolution Burnished Gauntlets</code> | 名称 | 部分翻译 |
 | 2 | <code>armour</code> | <code>Forbidden Gaze Chain Tiara</code> | 名称 | 部分翻译 |
-| 3 | <code>armour</code> | <code>The Biting Gale Full Plate</code> | 名称 | 部分翻译 |
-| 4 | <code>armour</code> | <code>Pledge of Absolution Runemastered Burnished Gauntlets</code> | 名称 | 部分翻译 |
-| 5 | <code>armour</code> | <code>The Biting Gale Runemastered Full Plate</code> | 名称 | 部分翻译 |
-| 6 | <code>armour</code> | <code>Vow of Naoma Runemastered Wayfarer Jacket</code> | 名称 | 部分翻译 |
-| 7 | <code>armour</code> | <code>Vow of Naoma Wayfarer Jacket</code> | 名称 | 部分翻译 |
-| 8 | <code>currency</code> | <code>Aldur's Legacy</code> | 基底 | 缺失或保留原文 |
-| 9 | <code>weapon</code> | <code>Guiding Palm Shrine Sceptre (Legacy)</code> | 名称 | 部分翻译 |
+| 3 | <code>armour</code> | <code>The Honoured Dead Closed Helm</code> | 名称 | 部分翻译 |
+| 4 | <code>armour</code> | <code>Seven-League Step Featherweight Boots</code> | 名称 | 部分翻译 |
+| 5 | <code>armour</code> | <code>The Biting Gale Full Plate</code> | 名称 | 部分翻译 |
+| 6 | <code>armour</code> | <code>Stalwart Ode Laminate Buckler</code> | 名称 | 部分翻译 |
+| 7 | <code>armour</code> | <code>Pledge of Absolution Runemastered Burnished Gauntlets</code> | 名称 | 部分翻译 |
+| 8 | <code>armour</code> | <code>The Biting Gale Runemastered Full Plate</code> | 名称 | 部分翻译 |
+| 9 | <code>armour</code> | <code>Vow of Naoma Runemastered Wayfarer Jacket</code> | 名称 | 部分翻译 |
+| 10 | <code>armour</code> | <code>Dreamer's Benediction Spiral Wraps</code> | 名称 | 部分翻译 |
+| 11 | <code>armour</code> | <code>Caged Mammoth Titan Mitts</code> | 名称 | 部分翻译 |
+| 12 | <code>armour</code> | <code>Vow of Naoma Wayfarer Jacket</code> | 名称 | 部分翻译 |
+| 13 | <code>currency</code> | <code>Aldur's Legacy</code> | 基底 | 缺失或保留原文 |
+| 14 | <code>weapon</code> | <code>Viper's Pledge Bloodletting Dagger</code> | 名称 | 部分翻译 |
+| 15 | <code>weapon</code> | <code>Seske's Spoon Crone Knife</code> | 名称 | 部分翻译 |
+| 16 | <code>weapon</code> | <code>Ervig's Cane Druidic Staff</code> | 名称 | 部分翻译 |
+| 17 | <code>weapon</code> | <code>Grasp of Undeath Galvanic Wand</code> | 名称 | 部分翻译 |
+| 18 | <code>weapon</code> | <code>Ancestral Arbalest Piercing Crossbow</code> | 名称 | 部分翻译 |
+| 19 | <code>weapon</code> | <code>Guiding Palm Shrine Sceptre (Legacy)</code> | 名称 | 部分翻译 |
 
 ---
 
-## 🔍 待核对的核心词缀明细清单 (77 条)
+## 🔍 待核对的核心词缀明细清单 (304 条)
 
 | 序号 | 词缀分类 | 机器 ID | 英文词缀原文 | 状态 |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | <code>explicit</code> | <code>explicit.stat_102379172</code> | <code># to maximum number of Summoned Totems which use Melee Attacks</code> | 缺失或保留原文 |
-| 2 | <code>explicit</code> | <code>explicit.stat_1138742368</code> | <code>Increases and Reductions to Light Radius also apply to Area of Effect at #% of their value</code> | 缺失或保留原文 |
-| 3 | <code>explicit</code> | <code>explicit.stat_1400313697</code> | <code>Increases and Reductions to  Cold and Lightning Damage in Radius are transformed to apply to Fire Damage</code> | 缺失或保留原文 |
-| 4 | <code>explicit</code> | <code>explicit.stat_1555892157</code> | <code>Wind Skills which can be boosted by Elemental Ground Surfaces have #% chance to count as being boosted by Ignited Ground</code> | 缺失或保留原文 |
-| 5 | <code>explicit</code> | <code>explicit.stat_1687542781</code> | <code>Notable Passive Skills in Radius also grant #% to Lightning Resistance</code> | 缺失或保留原文 |
-| 6 | <code>explicit</code> | <code>explicit.stat_175767143</code> | <code>Every 4 seconds, Recover 4 Life for every # Life Recovery per second from Regeneration</code> | 缺失或保留原文 |
-| 7 | <code>explicit</code> | <code>explicit.stat_1867725690</code> | <code>Hits with this Weapon have #% chance to Trigger Molten Shower per 25 Strength</code> | 缺失或保留原文 |
-| 8 | <code>explicit</code> | <code>explicit.stat_2103621252</code> | <code>Eat a Soul when you Hit a Unique Enemy, no more than once every second</code> | 缺失或保留原文 |
-| 9 | <code>explicit</code> | <code>explicit.stat_2239359438</code> | <code>Heavy Stuns targets with Opening Blows</code> | 缺失或保留原文 |
-| 10 | <code>explicit</code> | <code>explicit.stat_2321178454</code> | <code>#% Surpassing chance to Pierce a target</code> | 缺失或保留原文 |
-| 11 | <code>explicit</code> | <code>explicit.stat_2534271310</code> | <code># to maximum number of Summoned Totems which cast Spells</code> | 缺失或保留原文 |
-| 12 | <code>explicit</code> | <code>explicit.stat_2830644599</code> | <code>#% increased Culling Strike Threshold</code> | 缺失或保留原文 |
-| 13 | <code>explicit</code> | <code>explicit.stat_2880392358</code> | <code>Invocated Spells deal #% increased Damage</code> | 缺失或保留原文 |
-| 14 | <code>explicit</code> | <code>explicit.stat_2888350852</code> | <code>Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward</code> | 缺失或保留原文 |
-| 15 | <code>explicit</code> | <code>explicit.stat_2940260479</code> | <code>Slam Skills you use yourself cause an additional Aftershock</code> | 缺失或保留原文 |
-| 16 | <code>explicit</code> | <code>explicit.stat_3102607795</code> | <code>Add #% of maximum Energy Shield to your Stun Threshold</code> | 缺失或保留原文 |
-| 17 | <code>explicit</code> | <code>explicit.stat_316295639</code> | <code>Small Passive Skills in Radius also grant Add #% of maximum Energy Shield to your Ailment Threshold</code> | 缺失或保留原文 |
-| 18 | <code>explicit</code> | <code>explicit.stat_3194290915</code> | <code>Withered you inflict also increases Fire Hit Damage Taken</code> | 缺失或保留原文 |
-| 19 | <code>explicit</code> | <code>explicit.stat_3231324164</code> | <code>Small Passive Skills in Radius also grant Add #% of maximum Energy Shield to your Stun Threshold</code> | 缺失或保留原文 |
-| 20 | <code>explicit</code> | <code>explicit.stat_3248607513</code> | <code>Add #% of maximum Energy Shield to your Ailment Threshold</code> | 缺失或保留原文 |
-| 21 | <code>explicit</code> | <code>explicit.stat_3368921525</code> | <code>Increases and Reductions to  Fire and Lightning Damage in Radius are transformed to apply to Cold Damage</code> | 缺失或保留原文 |
-| 22 | <code>explicit</code> | <code>explicit.stat_3571024603</code> | <code>Critical Hits Impale</code> | 缺失或保留原文 |
-| 23 | <code>explicit</code> | <code>explicit.stat_3762412853</code> | <code>Attacks with this Weapon Penetrate #% Chaos Resistance</code> | 缺失或保留原文 |
-| 24 | <code>explicit</code> | <code>explicit.stat_3946450303</code> | <code>Notable Passive Skills in Radius also grant #% to Cold Resistance</code> | 缺失或保留原文 |
-| 25 | <code>explicit</code> | <code>explicit.stat_4011431182</code> | <code>Gain #% of Damage as Extra Chaos Damage while you are missing Runic Ward</code> | 缺失或保留原文 |
-| 26 | <code>explicit</code> | <code>explicit.stat_4029077262</code> | <code>Freezes targets with Opening Blows</code> | 缺失或保留原文 |
-| 27 | <code>explicit</code> | <code>explicit.stat_457920946</code> | <code>Gain #% of Damage as Extra Lightning Damage while you are missing Runic Ward</code> | 缺失或保留原文 |
-| 28 | <code>explicit</code> | <code>explicit.stat_679019978</code> | <code>#% of Damage is taken from Mana before Life while not on Low Mana</code> | 缺失或保留原文 |
-| 29 | <code>explicit</code> | <code>explicit.stat_895564377</code> | <code>Increases and Reductions to  Cold and Fire Damage in Radius are transformed to apply to Lightning Damage</code> | 缺失或保留原文 |
-| 30 | <code>explicit</code> | <code>explicit.stat_915546383</code> | <code>Gain #% of Physical Damage as Extra Damage of a random Element</code> | 缺失或保留原文 |
-| 31 | <code>explicit</code> | <code>explicit.stat_964605491</code> | <code>Inflict Corrupted Blood equal to #% of your maximum Life when you Block</code> | 缺失或保留原文 |
-| 32 | <code>explicit</code> | <code>explicit.stat_967627487</code> | <code>#% increased Damage over Time</code> | 缺失或保留原文 |
-| 33 | <code>implicit</code> | <code>implicit.stat_1964837119</code> | <code>Ambushing Hits with this weapon Break # Armour</code> | 缺失或保留原文 |
-| 34 | <code>implicit</code> | <code>implicit.stat_2321178454</code> | <code>#% Surpassing chance to Pierce a target</code> | 缺失或保留原文 |
-| 35 | <code>implicit</code> | <code>implicit.stat_3691641145</code> | <code>#% increased Damage taken</code> | 缺失或保留原文 |
-| 36 | <code>fractured</code> | <code>fractured.stat_2321178454</code> | <code>#% Surpassing chance to Pierce a target</code> | 缺失或保留原文 |
-| 37 | <code>fractured</code> | <code>fractured.stat_3102607795</code> | <code>Add #% of maximum Energy Shield to your Stun Threshold</code> | 缺失或保留原文 |
-| 38 | <code>fractured</code> | <code>fractured.stat_316295639</code> | <code>Small Passive Skills in Radius also grant Add #% of maximum Energy Shield to your Ailment Threshold</code> | 缺失或保留原文 |
-| 39 | <code>fractured</code> | <code>fractured.stat_3231324164</code> | <code>Small Passive Skills in Radius also grant Add #% of maximum Energy Shield to your Stun Threshold</code> | 缺失或保留原文 |
-| 40 | <code>fractured</code> | <code>fractured.stat_3248607513</code> | <code>Add #% of maximum Energy Shield to your Ailment Threshold</code> | 缺失或保留原文 |
-| 41 | <code>fractured</code> | <code>fractured.stat_3368921525</code> | <code>Increases and Reductions to  Fire and Lightning Damage in Radius are transformed to apply to Cold Damage</code> | 缺失或保留原文 |
-| 42 | <code>fractured</code> | <code>fractured.stat_3946450303</code> | <code>Notable Passive Skills in Radius also grant #% to Cold Resistance</code> | 缺失或保留原文 |
-| 43 | <code>crafted</code> | <code>crafted.stat_1400313697</code> | <code>Increases and Reductions to  Cold and Lightning Damage in Radius are transformed to apply to Fire Damage</code> | 缺失或保留原文 |
-| 44 | <code>crafted</code> | <code>crafted.stat_1687542781</code> | <code>Notable Passive Skills in Radius also grant #% to Lightning Resistance</code> | 缺失或保留原文 |
-| 45 | <code>crafted</code> | <code>crafted.stat_2888350852</code> | <code>Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward</code> | 缺失或保留原文 |
-| 46 | <code>crafted</code> | <code>crafted.stat_3368921525</code> | <code>Increases and Reductions to  Fire and Lightning Damage in Radius are transformed to apply to Cold Damage</code> | 缺失或保留原文 |
-| 47 | <code>crafted</code> | <code>crafted.stat_3946450303</code> | <code>Notable Passive Skills in Radius also grant #% to Cold Resistance</code> | 缺失或保留原文 |
-| 48 | <code>crafted</code> | <code>crafted.stat_4011431182</code> | <code>Gain #% of Damage as Extra Chaos Damage while you are missing Runic Ward</code> | 缺失或保留原文 |
-| 49 | <code>crafted</code> | <code>crafted.stat_457920946</code> | <code>Gain #% of Damage as Extra Lightning Damage while you are missing Runic Ward</code> | 缺失或保留原文 |
-| 50 | <code>crafted</code> | <code>crafted.stat_895564377</code> | <code>Increases and Reductions to  Cold and Fire Damage in Radius are transformed to apply to Lightning Damage</code> | 缺失或保留原文 |
-| 51 | <code>enchant</code> | <code>enchant.stat_2321178454</code> | <code>#% Surpassing chance to Pierce a target</code> | 缺失或保留原文 |
-| 52 | <code>rune</code> | <code>rune.stat_1062190843</code> | <code># to Level of all Storm Skill Gems</code> | 缺失或保留原文 |
-| 53 | <code>rune</code> | <code>rune.stat_1078570138</code> | <code># to Level of all Hazard Skill Gems</code> | 缺失或保留原文 |
-| 54 | <code>rune</code> | <code>rune.stat_183811881</code> | <code># to Stun and Ailment Threshold</code> | 缺失或保留原文 |
-| 55 | <code>rune</code> | <code>rune.stat_1839315243</code> | <code># to Level of all Slam Skill Gems</code> | 缺失或保留原文 |
-| 56 | <code>rune</code> | <code>rune.stat_1914815166</code> | <code>Recover #% of maximum Life over 2 Seconds when you use a Command Skill</code> | 缺失或保留原文 |
-| 57 | <code>rune</code> | <code>rune.stat_2621116283</code> | <code>Gain #% of damage as Fire damage per 2% Chance to Block</code> | 缺失或保留原文 |
-| 58 | <code>rune</code> | <code>rune.stat_2887309</code> | <code>Bonded: Add #% of maximum Energy Shield to your Ailment Threshold</code> | 缺失或保留原文 |
-| 59 | <code>rune</code> | <code>rune.stat_2907156609</code> | <code>Poisons you inflict deal Damage #% faster</code> | 缺失或保留原文 |
-| 60 | <code>rune</code> | <code>rune.stat_3102607795</code> | <code>Add #% of maximum Energy Shield to your Stun Threshold</code> | 缺失或保留原文 |
-| 61 | <code>rune</code> | <code>rune.stat_3177172878</code> | <code>Other Idols socketed in this item gain the benefits of their Bonded modifiers</code> | 缺失或保留原文 |
-| 62 | <code>rune</code> | <code>rune.stat_3257561708</code> | <code>When you generate an Endurance Charge, Allies in your Presence generate that Charge instead</code> | 缺失或保留原文 |
-| 63 | <code>rune</code> | <code>rune.stat_3353733343</code> | <code>When you generate a Frenzy Charge, Allies in your Presence generate that Charge instead</code> | 缺失或保留原文 |
-| 64 | <code>rune</code> | <code>rune.stat_4267287107</code> | <code>Bonded: #% increased effects of Rage</code> | 缺失或保留原文 |
-| 65 | <code>rune</code> | <code>rune.stat_503289274</code> | <code>Bonded: Add #% of maximum Energy Shield to your Stun Threshold</code> | 缺失或保留原文 |
-| 66 | <code>desecrated</code> | <code>desecrated.stat_102379172</code> | <code># to maximum number of Summoned Totems which use Melee Attacks</code> | 缺失或保留原文 |
-| 67 | <code>desecrated</code> | <code>desecrated.stat_2321178454</code> | <code>#% Surpassing chance to Pierce a target</code> | 缺失或保留原文 |
-| 68 | <code>desecrated</code> | <code>desecrated.stat_2534271310</code> | <code># to maximum number of Summoned Totems which cast Spells</code> | 缺失或保留原文 |
-| 69 | <code>desecrated</code> | <code>desecrated.stat_2830644599</code> | <code>#% increased Culling Strike Threshold</code> | 缺失或保留原文 |
-| 70 | <code>desecrated</code> | <code>desecrated.stat_2880392358</code> | <code>Invocated Spells deal #% increased Damage</code> | 缺失或保留原文 |
-| 71 | <code>desecrated</code> | <code>desecrated.stat_3102607795</code> | <code>Add #% of maximum Energy Shield to your Stun Threshold</code> | 缺失或保留原文 |
-| 72 | <code>desecrated</code> | <code>desecrated.stat_316295639</code> | <code>Small Passive Skills in Radius also grant Add #% of maximum Energy Shield to your Ailment Threshold</code> | 缺失或保留原文 |
-| 73 | <code>desecrated</code> | <code>desecrated.stat_3231324164</code> | <code>Small Passive Skills in Radius also grant Add #% of maximum Energy Shield to your Stun Threshold</code> | 缺失或保留原文 |
-| 74 | <code>desecrated</code> | <code>desecrated.stat_3248607513</code> | <code>Add #% of maximum Energy Shield to your Ailment Threshold</code> | 缺失或保留原文 |
-| 75 | <code>desecrated</code> | <code>desecrated.stat_3762412853</code> | <code>Attacks with this Weapon Penetrate #% Chaos Resistance</code> | 缺失或保留原文 |
-| 76 | <code>desecrated</code> | <code>desecrated.stat_967627487</code> | <code>#% increased Damage over Time</code> | 缺失或保留原文 |
-| 77 | <code>skill</code> | <code>skill.sand_blink</code> | <code>Grants Skill: Level # Sand Blink</code> | 缺失或保留原文 |
+| 1 | <code>explicit</code> | <code>explicit.forgemarked&#124;1</code> | <code>Forgemark (Weapons)</code> | 缺失或保留原文 |
+| 2 | <code>explicit</code> | <code>explicit.forgemarked&#124;19</code> | <code>Upgrading Forgemark (Jewellery)</code> | 缺失或保留原文 |
+| 3 | <code>explicit</code> | <code>explicit.forgemarked&#124;2</code> | <code>Greater Forgemark (Weapons)</code> | 缺失或保留原文 |
+| 4 | <code>explicit</code> | <code>explicit.forgemarked&#124;4</code> | <code>Forgemark (Armour)</code> | 缺失或保留原文 |
+| 5 | <code>explicit</code> | <code>explicit.forgemarked&#124;5</code> | <code>Greater Forgemark (Armour)</code> | 缺失或保留原文 |
+| 6 | <code>explicit</code> | <code>explicit.forgemarked&#124;7</code> | <code>Forgemark (Jewellery)</code> | 缺失或保留原文 |
+| 7 | <code>explicit</code> | <code>explicit.forgemarked&#124;8</code> | <code>Greater Forgemark (Jewellery)</code> | 缺失或保留原文 |
+| 8 | <code>explicit</code> | <code>explicit.stat_1004313259</code> | <code>Allies in your Presence gain #% of the total Armour on your equipped Armour Items Allies in your Presence gain #% of the total Evasion on your equipped Armour Items</code> | 缺失或保留原文 |
+| 9 | <code>explicit</code> | <code>explicit.stat_1015911408</code> | <code>Damaging Attacks which do not already consume Endurance Charges consume an Endurance Charges if able to Gain #% of damage as Chaos damage</code> | 缺失或保留原文 |
+| 10 | <code>explicit</code> | <code>explicit.stat_102379172</code> | <code># to maximum number of Summoned Totems which use Melee Attacks</code> | 缺失或保留原文 |
+| 11 | <code>explicit</code> | <code>explicit.stat_1138742368</code> | <code>Increases and Reductions to Light Radius also apply to Area of Effect at #% of their value</code> | 缺失或保留原文 |
+| 12 | <code>explicit</code> | <code>explicit.stat_1189760108</code> | <code>#% of Cold Damage from Hits taken as Fire Damage</code> | 缺失或保留原文 |
+| 13 | <code>explicit</code> | <code>explicit.stat_1202697865</code> | <code>Small Passive Skills in Radius also grant #% increased Damage with Ambushing Skills</code> | 缺失或保留原文 |
+| 14 | <code>explicit</code> | <code>explicit.stat_1365966703</code> | <code>#% increased Immobilisation Buildup with Ambushing Skills</code> | 缺失或保留原文 |
+| 15 | <code>explicit</code> | <code>explicit.stat_1400313697</code> | <code>Increases and Reductions to  Cold and Lightning Damage in Radius are transformed to apply to Fire Damage</code> | 缺失或保留原文 |
+| 16 | <code>explicit</code> | <code>explicit.stat_1417549986</code> | <code>Small Passive Skills in Radius also grant #% increased Damage with Swords</code> | 缺失或保留原文 |
+| 17 | <code>explicit</code> | <code>explicit.stat_1441232665</code> | <code>Small Passive Skills in Radius also grant #% increased Damage with Daggers</code> | 缺失或保留原文 |
+| 18 | <code>explicit</code> | <code>explicit.stat_1465017524</code> | <code>#% increased Experience gained per 5 Player levels</code> | 缺失或保留原文 |
+| 19 | <code>explicit</code> | <code>explicit.stat_146924886</code> | <code># to Level of all Skills with a Dexterity requirement</code> | 缺失或保留原文 |
+| 20 | <code>explicit</code> | <code>explicit.stat_151300265</code> | <code>Bow Attacks Sacrifice a random Reviving Minion to fire # additional Arrows</code> | 缺失或保留原文 |
+| 21 | <code>explicit</code> | <code>explicit.stat_1572579203</code> | <code>Gain 1 Frenzy Charge every # second while at maximum Sacrificial Flame</code> | 缺失或保留原文 |
+| 22 | <code>explicit</code> | <code>explicit.stat_157422034</code> | <code>Hits with this Weapon always Ignite targets that are on Full Life</code> | 缺失或保留原文 |
+| 23 | <code>explicit</code> | <code>explicit.stat_1574714713</code> | <code>Recover Energy Shield equal to #% of Armour over 4 seconds when you Block</code> | 缺失或保留原文 |
+| 24 | <code>explicit</code> | <code>explicit.stat_1593330890</code> | <code>Hits with this weapon have # to # Added Physical Damage per 10 Spirit</code> | 缺失或保留原文 |
+| 25 | <code>explicit</code> | <code>explicit.stat_1614925008</code> | <code>#% increased Freeze Buildup inflicted on Parried targets</code> | 缺失或保留原文 |
+| 26 | <code>explicit</code> | <code>explicit.stat_1669696904</code> | <code>Sword Skills used from Ready Stance have #% chance to be Echoed</code> | 缺失或保留原文 |
+| 27 | <code>explicit</code> | <code>explicit.stat_1687542781</code> | <code>Notable Passive Skills in Radius also grant #% to Lightning Resistance</code> | 缺失或保留原文 |
+| 28 | <code>explicit</code> | <code>explicit.stat_179271999</code> | <code>#% increased Mana Cost Efficiency of Channelling Skills</code> | 缺失或保留原文 |
+| 29 | <code>explicit</code> | <code>explicit.stat_1853099731</code> | <code>Maximum base Critical Hit Chance for Spells is 15%</code> | 缺失或保留原文 |
+| 30 | <code>explicit</code> | <code>explicit.stat_1857497347</code> | <code>Consume all Power Charges every 8 seconds to cause Mana Flasks to gain # Flask Charges per Power Charge Consumed</code> | 缺失或保留原文 |
+| 31 | <code>explicit</code> | <code>explicit.stat_1861029758</code> | <code>Every Rage also Grants #% increased Freeze Buildup</code> | 缺失或保留原文 |
+| 32 | <code>explicit</code> | <code>explicit.stat_1867725690</code> | <code>Hits with this Weapon have #% chance to Trigger Molten Shower per 25 Strength</code> | 缺失或保留原文 |
+| 33 | <code>explicit</code> | <code>explicit.stat_187400278</code> | <code># to Spirit for each of your empty Charm slots</code> | 缺失或保留原文 |
+| 34 | <code>explicit</code> | <code>explicit.stat_189682386</code> | <code>Hits with this weapon Penetrate infinite Cold Resistance of Chilled monsters</code> | 缺失或保留原文 |
+| 35 | <code>explicit</code> | <code>explicit.stat_1903717236</code> | <code>Enemies you Hinder are Dazed</code> | 缺失或保留原文 |
+| 36 | <code>explicit</code> | <code>explicit.stat_1921812304</code> | <code>Lose #% of maximum Life per second while you have a Soul</code> | 缺失或保留原文 |
+| 37 | <code>explicit</code> | <code>explicit.stat_1943936136</code> | <code>Skills have #% increased Skill Speed per Connected Green Support Gem</code> | 缺失或保留原文 |
+| 38 | <code>explicit</code> | <code>explicit.stat_2069349537</code> | <code>Benefits granted by Mana Tempest also apply to Attacks</code> | 缺失或保留原文 |
+| 39 | <code>explicit</code> | <code>explicit.stat_2070767599</code> | <code>Bow Attacks that Sacrifice a Minion are Pinning</code> | 缺失或保留原文 |
+| 40 | <code>explicit</code> | <code>explicit.stat_2079437353</code> | <code>The next # Fire Spell you cast after gaining a Fire Infusion is Ancestrally Boosted</code> | 缺失或保留原文 |
+| 41 | <code>explicit</code> | <code>explicit.stat_2087242495</code> | <code>Notable Passive Skills in Radius also grant Sand Disks have #% increased Area of Effect</code> | 缺失或保留原文 |
+| 42 | <code>explicit</code> | <code>explicit.stat_2091914619</code> | <code>Surprise enemies in your Presence when you break Stealth</code> | 缺失或保留原文 |
+| 43 | <code>explicit</code> | <code>explicit.stat_2103621252</code> | <code>Eat a Soul when you Hit a Unique Enemy, no more than once every second</code> | 缺失或保留原文 |
+| 44 | <code>explicit</code> | <code>explicit.stat_2136270435</code> | <code>#% to all Elemental Resistances per Rune in your Equipment</code> | 缺失或保留原文 |
+| 45 | <code>explicit</code> | <code>explicit.stat_2166516938</code> | <code>You have Executioner</code> | 缺失或保留原文 |
+| 46 | <code>explicit</code> | <code>explicit.stat_219621047</code> | <code>Enemies in your Presence are Slowed by #%</code> | 缺失或保留原文 |
+| 47 | <code>explicit</code> | <code>explicit.stat_22175330</code> | <code>Critical Hits Break # Armour</code> | 缺失或保留原文 |
+| 48 | <code>explicit</code> | <code>explicit.stat_2227042420</code> | <code>Physical Damage from Hits also Contributes to Chill Magnitude</code> | 缺失或保留原文 |
+| 49 | <code>explicit</code> | <code>explicit.stat_227374493</code> | <code>#% increased Movement Speed Penalty while Readied</code> | 缺失或保留原文 |
+| 50 | <code>explicit</code> | <code>explicit.stat_2280697754</code> | <code>Apply # Critical Weakness to Enemies when Consuming a Mark on them</code> | 缺失或保留原文 |
+| 51 | <code>explicit</code> | <code>explicit.stat_228082522</code> | <code>#% of Fire Damage prevented Recouped as Life</code> | 缺失或保留原文 |
+| 52 | <code>explicit</code> | <code>explicit.stat_2293903600</code> | <code># to Buried Blade Limit</code> | 缺失或保留原文 |
+| 53 | <code>explicit</code> | <code>explicit.stat_2321178454</code> | <code>#% Surpassing chance to Pierce a target</code> | 缺失或保留原文 |
+| 54 | <code>explicit</code> | <code>explicit.stat_2337511657</code> | <code>Trigger Curtain Call when your Marks Activate</code> | 缺失或保留原文 |
+| 55 | <code>explicit</code> | <code>explicit.stat_2339012908</code> | <code># to Level of all Skills with a Strength requirement</code> | 缺失或保留原文 |
+| 56 | <code>explicit</code> | <code>explicit.stat_2340699696</code> | <code># metres to Melee Strike Range with Daggers</code> | 缺失或保留原文 |
+| 57 | <code>explicit</code> | <code>explicit.stat_2422708892&#124;59451</code> | <code>Passives in Radius of Withering Disintegration can be Allocated without being connected to your tree</code> | 缺失或保留原文 |
+| 58 | <code>explicit</code> | <code>explicit.stat_2446730294</code> | <code>Ancestral Boost has #% increased effect on your skills per summoned Spirit of Ngamahu</code> | 缺失或保留原文 |
+| 59 | <code>explicit</code> | <code>explicit.stat_2472650718</code> | <code>Companions deal #% increased damage per Idol in your Equipment</code> | 缺失或保留原文 |
+| 60 | <code>explicit</code> | <code>explicit.stat_2473123772</code> | <code>Modifiers which make Ignite deal damage faster also affect how quickly it Spreads</code> | 缺失或保留原文 |
+| 61 | <code>explicit</code> | <code>explicit.stat_2473828449</code> | <code>#% more Spell Damage with Spells that cost Life</code> | 缺失或保留原文 |
+| 62 | <code>explicit</code> | <code>explicit.stat_2504304878</code> | <code>#% increased Damage while at least 5 Buried Blades are in your Presence</code> | 缺失或保留原文 |
+| 63 | <code>explicit</code> | <code>explicit.stat_251272389</code> | <code>#% chance when collecting an Elemental Infusion to gain another different Elemental Infusion</code> | 缺失或保留原文 |
+| 64 | <code>explicit</code> | <code>explicit.stat_2528874562</code> | <code>Minions cause #% increased Stun Buildup</code> | 缺失或保留原文 |
+| 65 | <code>explicit</code> | <code>explicit.stat_2534271310</code> | <code># to maximum number of Summoned Totems which cast Spells</code> | 缺失或保留原文 |
+| 66 | <code>explicit</code> | <code>explicit.stat_2568794419</code> | <code>Gain a Power Charge every # seconds while Sprinting</code> | 缺失或保留原文 |
+| 67 | <code>explicit</code> | <code>explicit.stat_2587176568</code> | <code>#% increased Reservation Efficiency of Skills</code> | 缺失或保留原文 |
+| 68 | <code>explicit</code> | <code>explicit.stat_2604813697</code> | <code>Every Rage also grants # Life gained per enemy killed</code> | 缺失或保留原文 |
+| 69 | <code>explicit</code> | <code>explicit.stat_2606784727</code> | <code>On Freezing Enemies create Chilled Ground</code> | 缺失或保留原文 |
+| 70 | <code>explicit</code> | <code>explicit.stat_2619717864</code> | <code>Ignites inflicted with this Weapon Spread to other Enemies that stay within 2 metres for 0.5 seconds</code> | 缺失或保留原文 |
+| 71 | <code>explicit</code> | <code>explicit.stat_2658030522</code> | <code>Life Regeneration can Overflow Maximum Life</code> | 缺失或保留原文 |
+| 72 | <code>explicit</code> | <code>explicit.stat_266106022</code> | <code>Cannot cause Immobilisation buildup</code> | 缺失或保留原文 |
+| 73 | <code>explicit</code> | <code>explicit.stat_2679696726</code> | <code>Gain #% of Damage as Extra Cold Damage against Frozen targets</code> | 缺失或保留原文 |
+| 74 | <code>explicit</code> | <code>explicit.stat_2694936384</code> | <code>#% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead</code> | 缺失或保留原文 |
+| 75 | <code>explicit</code> | <code>explicit.stat_2733285506</code> | <code>Channelling Skills deal #% increased Damage</code> | 缺失或保留原文 |
+| 76 | <code>explicit</code> | <code>explicit.stat_2733471571</code> | <code>#% of Evasion Rating also grants Elemental Damage reduction</code> | 缺失或保留原文 |
+| 77 | <code>explicit</code> | <code>explicit.stat_2746605664</code> | <code>Place up to your Totem Limit when placing a Ballista Totem</code> | 缺失或保留原文 |
+| 78 | <code>explicit</code> | <code>explicit.stat_2760493352</code> | <code>Every Rage also grants # to # Added Physical Damage to Melee Attacks</code> | 缺失或保留原文 |
+| 79 | <code>explicit</code> | <code>explicit.stat_2762445213</code> | <code>#% of Damage from Hits is taken from your nearest Totem's Life before you</code> | 缺失或保留原文 |
+| 80 | <code>explicit</code> | <code>explicit.stat_276836516</code> | <code>Gain #% increased Critical Hit Chance each second, up to #%. This Critical Hit Chance is lost whenever you Critically Hit</code> | 缺失或保留原文 |
+| 81 | <code>explicit</code> | <code>explicit.stat_2796170852</code> | <code>Wayfarer</code> | 缺失或保留原文 |
+| 82 | <code>explicit</code> | <code>explicit.stat_2799651041</code> | <code>Ignites you inflict on Blinded targets deal Damage #% faster</code> | 缺失或保留原文 |
+| 83 | <code>explicit</code> | <code>explicit.stat_283649372</code> | <code>Cannot be Chilled</code> | 缺失或保留原文 |
+| 84 | <code>explicit</code> | <code>explicit.stat_2850904452</code> | <code>Inflict # Critical Weakness on Enemies within 3 metres of Shades you create</code> | 缺失或保留原文 |
+| 85 | <code>explicit</code> | <code>explicit.stat_2869634113</code> | <code>#% of Non-Fire Damage is taken as Fire damage</code> | 缺失或保留原文 |
+| 86 | <code>explicit</code> | <code>explicit.stat_2880337602</code> | <code>#% increased Hazard Area of Effect</code> | 缺失或保留原文 |
+| 87 | <code>explicit</code> | <code>explicit.stat_2880392358</code> | <code>Invocated Spells deal #% increased Damage</code> | 缺失或保留原文 |
+| 88 | <code>explicit</code> | <code>explicit.stat_2888350852</code> | <code>Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward</code> | 缺失或保留原文 |
+| 89 | <code>explicit</code> | <code>explicit.stat_2952321065</code> | <code>Small Passive Skills in Radius also grant Shades have #% increased maximum Life</code> | 缺失或保留原文 |
+| 90 | <code>explicit</code> | <code>explicit.stat_2957328852</code> | <code>Your Strikes are Vampirically Boosted once every 6 seconds</code> | 缺失或保留原文 |
+| 91 | <code>explicit</code> | <code>explicit.stat_2976823491</code> | <code>Inflict Haunted for # second on Blinding an enemy</code> | 缺失或保留原文 |
+| 92 | <code>explicit</code> | <code>explicit.stat_2996445420</code> | <code>Critical Strikes have Culling Strike</code> | 缺失或保留原文 |
+| 93 | <code>explicit</code> | <code>explicit.stat_3013347982</code> | <code>Hits with this weapon Penetrate infinite Lightning Resistance of Shocked monsters</code> | 缺失或保留原文 |
+| 94 | <code>explicit</code> | <code>explicit.stat_3121643068</code> | <code>Notable Passive Skills in Radius also grant #% Surpassing chance to extract an additional Impale</code> | 缺失或保留原文 |
+| 95 | <code>explicit</code> | <code>explicit.stat_3129377932</code> | <code>#% increased bonuses gained from Equipped Rings and Amulets</code> | 缺失或保留原文 |
+| 96 | <code>explicit</code> | <code>explicit.stat_3193713651</code> | <code>#% increased Life Recovery rate per 5% missing Unreserved Life</code> | 缺失或保留原文 |
+| 97 | <code>explicit</code> | <code>explicit.stat_3197803470</code> | <code>Gain #% of Damage as Extra Fire Damage per Sacrificial Flame</code> | 缺失或保留原文 |
+| 98 | <code>explicit</code> | <code>explicit.stat_3201613524</code> | <code>Grants Skill: Withering Presence</code> | 缺失或保留原文 |
+| 99 | <code>explicit</code> | <code>explicit.stat_3248534916</code> | <code>Ancestrally Boosted Attacks deal #% increased Damage</code> | 缺失或保留原文 |
+| 100 | <code>explicit</code> | <code>explicit.stat_3304468325</code> | <code>#% increased Reservation Efficiency of Totem Skills</code> | 缺失或保留原文 |
+| 101 | <code>explicit</code> | <code>explicit.stat_3305101652</code> | <code>Hits that Freeze targets always inflict Bleeding</code> | 缺失或保留原文 |
+| 102 | <code>explicit</code> | <code>explicit.stat_331546874</code> | <code>Gain Fortified when you Block a Hit while your Shield is Raised</code> | 缺失或保留原文 |
+| 103 | <code>explicit</code> | <code>explicit.stat_3322550838</code> | <code>Your current Energy Shield is added to your Armour for determining your Physical Damage Reduction from Armour</code> | 缺失或保留原文 |
+| 104 | <code>explicit</code> | <code>explicit.stat_3326644072</code> | <code>Notable Passive Skills in Radius also grant Hazards have #% Surpassing Chance to Rearm</code> | 缺失或保留原文 |
+| 105 | <code>explicit</code> | <code>explicit.stat_3332968253</code> | <code>Grants Wildwood Empowerment Bonuses based on your Charms</code> | 缺失或保留原文 |
+| 106 | <code>explicit</code> | <code>explicit.stat_3353271318</code> | <code>#% more Spell Physical Damage</code> | 缺失或保留原文 |
+| 107 | <code>explicit</code> | <code>explicit.stat_3368921525</code> | <code>Increases and Reductions to  Fire and Lightning Damage in Radius are transformed to apply to Cold Damage</code> | 缺失或保留原文 |
+| 108 | <code>explicit</code> | <code>explicit.stat_3403461239</code> | <code>Extra gore</code> | 缺失或保留原文 |
+| 109 | <code>explicit</code> | <code>explicit.stat_3491867636</code> | <code>#% increased Damage if you have used a skill from Ready Stance Recently</code> | 缺失或保留原文 |
+| 110 | <code>explicit</code> | <code>explicit.stat_3510243006</code> | <code>Immune to Chill</code> | 缺失或保留原文 |
+| 111 | <code>explicit</code> | <code>explicit.stat_3544019921</code> | <code>Chance to Deflect Hits is Lucky if Stealth has broken Recently</code> | 缺失或保留原文 |
+| 112 | <code>explicit</code> | <code>explicit.stat_3578019404</code> | <code>#% chance on Shocking Enemies to created Shocked Ground</code> | 缺失或保留原文 |
+| 113 | <code>explicit</code> | <code>explicit.stat_3597004637</code> | <code>Benefits granted by Archmage also apply to Attacks</code> | 缺失或保留原文 |
+| 114 | <code>explicit</code> | <code>explicit.stat_3614871769</code> | <code>DNT-UNUSED Life Recovery from Flasks applies to Runic Ward instead during Effect</code> | 缺失或保留原文 |
+| 115 | <code>explicit</code> | <code>explicit.stat_3626423489</code> | <code>#% more Life Regeneration Rate</code> | 缺失或保留原文 |
+| 116 | <code>explicit</code> | <code>explicit.stat_3634268666</code> | <code>Minions Revive #% faster if all your Minions are Companions</code> | 缺失或保留原文 |
+| 117 | <code>explicit</code> | <code>explicit.stat_3710790978</code> | <code>Invocated Spells deal #% more Damage</code> | 缺失或保留原文 |
+| 118 | <code>explicit</code> | <code>explicit.stat_3762412853</code> | <code>Attacks with this Weapon Penetrate #% Chaos Resistance</code> | 缺失或保留原文 |
+| 119 | <code>explicit</code> | <code>explicit.stat_3799657280</code> | <code>Skills which leap into the air Trigger Thunderous Impact when you land</code> | 缺失或保留原文 |
+| 120 | <code>explicit</code> | <code>explicit.stat_3809218322</code> | <code>Mana Leech recovers based on Lightning Damage as well as Physical Damage</code> | 缺失或保留原文 |
+| 121 | <code>explicit</code> | <code>explicit.stat_3810671395</code> | <code>+1% to Maximum Fire Resistance per Red Support Gem Socketed</code> | 缺失或保留原文 |
+| 122 | <code>explicit</code> | <code>explicit.stat_3868419741</code> | <code>Allies in your Presence gain added Attack Damage equal to #% of your main hand Weapon's damage</code> | 缺失或保留原文 |
+| 123 | <code>explicit</code> | <code>explicit.stat_3946450303</code> | <code>Notable Passive Skills in Radius also grant #% to Cold Resistance</code> | 缺失或保留原文 |
+| 124 | <code>explicit</code> | <code>explicit.stat_3947148752</code> | <code>Skills deal #% increased Damage per Connected Red Support Gem</code> | 缺失或保留原文 |
+| 125 | <code>explicit</code> | <code>explicit.stat_4011431182</code> | <code>Gain #% of Damage as Extra Chaos Damage while you are missing Runic Ward</code> | 缺失或保留原文 |
+| 126 | <code>explicit</code> | <code>explicit.stat_4025030804</code> | <code>#% increased Magnitude of Poison you inflict per Shade you have</code> | 缺失或保留原文 |
+| 127 | <code>explicit</code> | <code>explicit.stat_4025171873</code> | <code>Shades cannot be damaged by enemies while you have no Equipped Helmet</code> | 缺失或保留原文 |
+| 128 | <code>explicit</code> | <code>explicit.stat_4085211790</code> | <code># to Shade Limit</code> | 缺失或保留原文 |
+| 129 | <code>explicit</code> | <code>explicit.stat_4088220207</code> | <code>Gain 1 Crushing Pressure every # seconds while stationary, up to a maximum of 15</code> | 缺失或保留原文 |
+| 130 | <code>explicit</code> | <code>explicit.stat_4122481434</code> | <code>Small Passive Skills in Radius also grant #% increased Impale Magnitude</code> | 缺失或保留原文 |
+| 131 | <code>explicit</code> | <code>explicit.stat_4122972282</code> | <code>#% increased Hazard Immobilisation buildup</code> | 缺失或保留原文 |
+| 132 | <code>explicit</code> | <code>explicit.stat_4128314868</code> | <code>Gain 1 Leviathan Scale every # seconds</code> | 缺失或保留原文 |
+| 133 | <code>explicit</code> | <code>explicit.stat_4145229342</code> | <code>Notable Passive Skills in Radius also grant #% Surpassing Chance to create an additional Fissure</code> | 缺失或保留原文 |
+| 134 | <code>explicit</code> | <code>explicit.stat_4149302743</code> | <code>Banners gain # Glory per second</code> | 缺失或保留原文 |
+| 135 | <code>explicit</code> | <code>explicit.stat_4166288804</code> | <code>Minions explode on death, dealing #% of their maximum life as Physical Damage to enemies within 2 metres</code> | 缺失或保留原文 |
+| 136 | <code>explicit</code> | <code>explicit.stat_4191110791</code> | <code>Companions gain added Attack damage equal to #% of your main hand Weapon's damage</code> | 缺失或保留原文 |
+| 137 | <code>explicit</code> | <code>explicit.stat_420762674</code> | <code>Allies in your Presence Regenerate Mana equal to #% of your maximum Mana per second</code> | 缺失或保留原文 |
+| 138 | <code>explicit</code> | <code>explicit.stat_4212255859</code> | <code>Cannot be Knocked Back</code> | 缺失或保留原文 |
+| 139 | <code>explicit</code> | <code>explicit.stat_4223521575</code> | <code>Charms cannot be Used</code> | 缺失或保留原文 |
+| 140 | <code>explicit</code> | <code>explicit.stat_4228756144</code> | <code>#% of Physical Damage taken as Chaos Damage</code> | 缺失或保留原文 |
+| 141 | <code>explicit</code> | <code>explicit.stat_4231559485</code> | <code>-# second to base Energy Shield Recharge delay</code> | 缺失或保留原文 |
+| 142 | <code>explicit</code> | <code>explicit.stat_4260011184</code> | <code>Notable Passive Skills in Radius also grant #% increased Sand Disk Travel Distance</code> | 缺失或保留原文 |
+| 143 | <code>explicit</code> | <code>explicit.stat_445314012</code> | <code>Targets Blinded by you cannot inflict Damaging Ailments</code> | 缺失或保留原文 |
+| 144 | <code>explicit</code> | <code>explicit.stat_451088309</code> | <code>Pinned enemies cannot perform actions</code> | 缺失或保留原文 |
+| 145 | <code>explicit</code> | <code>explicit.stat_457920946</code> | <code>Gain #% of Damage as Extra Lightning Damage while you are missing Runic Ward</code> | 缺失或保留原文 |
+| 146 | <code>explicit</code> | <code>explicit.stat_468239242</code> | <code>Enemies in your Presence Gain #% of their Physical Damage as Extra Fire Damage</code> | 缺失或保留原文 |
+| 147 | <code>explicit</code> | <code>explicit.stat_469662523</code> | <code>Regenerate Mana equal to #% of maximum Life per second</code> | 缺失或保留原文 |
+| 148 | <code>explicit</code> | <code>explicit.stat_493812998</code> | <code># to Level of all Skills with an Intelligence requirement</code> | 缺失或保留原文 |
+| 149 | <code>explicit</code> | <code>explicit.stat_517280174</code> | <code>On Killing a Rare monster, a random Linked Minion gains its Modifiers for # seconds</code> | 缺失或保留原文 |
+| 150 | <code>explicit</code> | <code>explicit.stat_519646095</code> | <code>#% increased Mana Cost Efficiency of Skills used by Totems</code> | 缺失或保留原文 |
+| 151 | <code>explicit</code> | <code>explicit.stat_544018851</code> | <code>Consume 1 Crushing Pressure to Trigger Mountain's Wake every # seconds while moving</code> | 缺失或保留原文 |
+| 152 | <code>explicit</code> | <code>explicit.stat_555644318</code> | <code>Lose #% of current Runic Ward when Effect ends to gain #% of that amount as Guard for # seconds</code> | 缺失或保留原文 |
+| 153 | <code>explicit</code> | <code>explicit.stat_59125586</code> | <code>Gain # Leviathan Scales for each Endurance Charge you consume</code> | 缺失或保留原文 |
+| 154 | <code>explicit</code> | <code>explicit.stat_605045744</code> | <code># to Limit for Fire Skills</code> | 缺失或保留原文 |
+| 155 | <code>explicit</code> | <code>explicit.stat_610095670</code> | <code>Skills have #% increased Critical Hit Chance per Connected Blue Support Gem</code> | 缺失或保留原文 |
+| 156 | <code>explicit</code> | <code>explicit.stat_619764700</code> | <code>When you cast a Spell, set a Mana Flask with greater than 50% of maximum Charges remaining to 50% That Spell deals #% more Chaos Damage over Time per Flask Charge removed this way</code> | 缺失或保留原文 |
+| 157 | <code>explicit</code> | <code>explicit.stat_62819277</code> | <code>Targets you Fully Armour Break count as on Full Life</code> | 缺失或保留原文 |
+| 158 | <code>explicit</code> | <code>explicit.stat_630587372</code> | <code>Gain # Rage per second while Sprinting</code> | 缺失或保留原文 |
+| 159 | <code>explicit</code> | <code>explicit.stat_631174205</code> | <code>Shade duration is infinite</code> | 缺失或保留原文 |
+| 160 | <code>explicit</code> | <code>explicit.stat_650991853</code> | <code>Skills can build and retain Combo regardless of Weapon Set</code> | 缺失或保留原文 |
+| 161 | <code>explicit</code> | <code>explicit.stat_679019978</code> | <code>#% of Damage is taken from Mana before Life while not on Low Mana</code> | 缺失或保留原文 |
+| 162 | <code>explicit</code> | <code>explicit.stat_696675164</code> | <code>Bow Attacks that Sacrifice a Minion Gain #% of Damage as Extra Physical Damage</code> | 缺失或保留原文 |
+| 163 | <code>explicit</code> | <code>explicit.stat_70236565</code> | <code>Every Rage also grants #% increased physical Damage Taken</code> | 缺失或保留原文 |
+| 164 | <code>explicit</code> | <code>explicit.stat_774600046</code> | <code>#% increased Life Regeneration rate per Soul</code> | 缺失或保留原文 |
+| 165 | <code>explicit</code> | <code>explicit.stat_784771706</code> | <code>Trigger Toxic Pustule when you Poison an enemy</code> | 缺失或保留原文 |
+| 166 | <code>explicit</code> | <code>explicit.stat_787297801</code> | <code>Small Passive Skills in Radius also grant Fragment Skills deal #% increased Damage</code> | 缺失或保留原文 |
+| 167 | <code>explicit</code> | <code>explicit.stat_791835907</code> | <code>#% to Spell Critical Hit Chance</code> | 缺失或保留原文 |
+| 168 | <code>explicit</code> | <code>explicit.stat_817816863</code> | <code>Your Armour cannot be Broken</code> | 缺失或保留原文 |
+| 169 | <code>explicit</code> | <code>explicit.stat_821104260</code> | <code>You have no Lightning Resistance</code> | 缺失或保留原文 |
+| 170 | <code>explicit</code> | <code>explicit.stat_839061788</code> | <code>Allies in your Presence Regenerate Life equal to #% of your maximum Life per second</code> | 缺失或保留原文 |
+| 171 | <code>explicit</code> | <code>explicit.stat_888649875</code> | <code>Attacks using your Weapons have Added Physical Damage equal to #% of the Accuracy Rating on the Weapon</code> | 缺失或保留原文 |
+| 172 | <code>explicit</code> | <code>explicit.stat_895564377</code> | <code>Increases and Reductions to  Cold and Fire Damage in Radius are transformed to apply to Lightning Damage</code> | 缺失或保留原文 |
+| 173 | <code>explicit</code> | <code>explicit.stat_904670092</code> | <code>+# to maximum Fire Infusions</code> | 缺失或保留原文 |
+| 174 | <code>explicit</code> | <code>explicit.stat_919602716</code> | <code># to Limit for Cold Skills</code> | 缺失或保留原文 |
+| 175 | <code>explicit</code> | <code>explicit.stat_934192761</code> | <code>Gain Guard for 4 seconds equal to #% of Damage Blocked</code> | 缺失或保留原文 |
+| 176 | <code>explicit</code> | <code>explicit.stat_960127487</code> | <code>Lightning damage from Hits does not Contribute to Shock Chance</code> | 缺失或保留原文 |
+| 177 | <code>explicit</code> | <code>explicit.stat_964903593</code> | <code>#% more Armour from Equipped Body Armour</code> | 缺失或保留原文 |
+| 178 | <code>explicit</code> | <code>explicit.stat_967627487</code> | <code>#% increased Damage over Time</code> | 缺失或保留原文 |
+| 179 | <code>explicit</code> | <code>explicit.stat_993866933</code> | <code>You cannot increase the Rarity of Items found</code> | 缺失或保留原文 |
+| 180 | <code>implicit</code> | <code>implicit.stat_2321178454</code> | <code>#% Surpassing chance to Pierce a target</code> | 缺失或保留原文 |
+| 181 | <code>implicit</code> | <code>implicit.stat_2523260499</code> | <code>#% chance to double Projectiles of Merging Skills</code> | 缺失或保留原文 |
+| 182 | <code>implicit</code> | <code>implicit.stat_3691641145</code> | <code>#% increased Damage taken</code> | 缺失或保留原文 |
+| 183 | <code>fractured</code> | <code>fractured.stat_2321178454</code> | <code>#% Surpassing chance to Pierce a target</code> | 缺失或保留原文 |
+| 184 | <code>fractured</code> | <code>fractured.stat_2976823491</code> | <code>Inflict Haunted for # second on Blinding an enemy</code> | 缺失或保留原文 |
+| 185 | <code>fractured</code> | <code>fractured.stat_2996445420</code> | <code>Critical Strikes have Culling Strike</code> | 缺失或保留原文 |
+| 186 | <code>fractured</code> | <code>fractured.stat_3201613524</code> | <code>Grants Skill: Withering Presence</code> | 缺失或保留原文 |
+| 187 | <code>fractured</code> | <code>fractured.stat_3368921525</code> | <code>Increases and Reductions to  Fire and Lightning Damage in Radius are transformed to apply to Cold Damage</code> | 缺失或保留原文 |
+| 188 | <code>fractured</code> | <code>fractured.stat_3510243006</code> | <code>Immune to Chill</code> | 缺失或保留原文 |
+| 189 | <code>fractured</code> | <code>fractured.stat_3946450303</code> | <code>Notable Passive Skills in Radius also grant #% to Cold Resistance</code> | 缺失或保留原文 |
+| 190 | <code>fractured</code> | <code>fractured.stat_4085211790</code> | <code># to Shade Limit</code> | 缺失或保留原文 |
+| 191 | <code>fractured</code> | <code>fractured.stat_784771706</code> | <code>Trigger Toxic Pustule when you Poison an enemy</code> | 缺失或保留原文 |
+| 192 | <code>crafted</code> | <code>crafted.stat_1400313697</code> | <code>Increases and Reductions to  Cold and Lightning Damage in Radius are transformed to apply to Fire Damage</code> | 缺失或保留原文 |
+| 193 | <code>crafted</code> | <code>crafted.stat_1687542781</code> | <code>Notable Passive Skills in Radius also grant #% to Lightning Resistance</code> | 缺失或保留原文 |
+| 194 | <code>crafted</code> | <code>crafted.stat_2888350852</code> | <code>Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward</code> | 缺失或保留原文 |
+| 195 | <code>crafted</code> | <code>crafted.stat_3368921525</code> | <code>Increases and Reductions to  Fire and Lightning Damage in Radius are transformed to apply to Cold Damage</code> | 缺失或保留原文 |
+| 196 | <code>crafted</code> | <code>crafted.stat_3946450303</code> | <code>Notable Passive Skills in Radius also grant #% to Cold Resistance</code> | 缺失或保留原文 |
+| 197 | <code>crafted</code> | <code>crafted.stat_4011431182</code> | <code>Gain #% of Damage as Extra Chaos Damage while you are missing Runic Ward</code> | 缺失或保留原文 |
+| 198 | <code>crafted</code> | <code>crafted.stat_457920946</code> | <code>Gain #% of Damage as Extra Lightning Damage while you are missing Runic Ward</code> | 缺失或保留原文 |
+| 199 | <code>crafted</code> | <code>crafted.stat_895564377</code> | <code>Increases and Reductions to  Cold and Fire Damage in Radius are transformed to apply to Lightning Damage</code> | 缺失或保留原文 |
+| 200 | <code>enchant</code> | <code>enchant.stat_1030618737</code> | <code>When stealing #, instead gain a random Rare Monster Modifier for 20 seconds</code> | 缺失或保留原文 |
+| 201 | <code>enchant</code> | <code>enchant.stat_2321178454</code> | <code>#% Surpassing chance to Pierce a target</code> | 缺失或保留原文 |
+| 202 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;10201</code> | <code>Allocates Short Temper</code> | 缺失或保留原文 |
+| 203 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;11645</code> | <code>Allocates Glaciated</code> | 缺失或保留原文 |
+| 204 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;1466</code> | <code>Allocates Clawed Hammer</code> | 缺失或保留原文 |
+| 205 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;14799</code> | <code>Allocates Necrolyte</code> | 缺失或保留原文 |
+| 206 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;15287</code> | <code>Allocates Might of the Ossuary</code> | 缺失或保留原文 |
+| 207 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;1594</code> | <code>Allocates Spring Forest</code> | 缺失或保留原文 |
+| 208 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;16330</code> | <code>Allocates A Thirst for More</code> | 缺失或保留原文 |
+| 209 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;16820</code> | <code>Allocates Heart of the Brave</code> | 缺失或保留原文 |
+| 210 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;16981</code> | <code>Allocates For Justice</code> | 缺失或保留原文 |
+| 211 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;19195</code> | <code>Allocates Grounded Chalice</code> | 缺失或保留原文 |
+| 212 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;19206</code> | <code>Allocates Deceptive Coin</code> | 缺失或保留原文 |
+| 213 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;20827</code> | <code>Allocates Full Counter</code> | 缺失或保留原文 |
+| 214 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;21877</code> | <code>Allocates Whispers from the Dark</code> | 缺失或保留原文 |
+| 215 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;2226</code> | <code>Allocates Apostle of Decay</code> | 缺失或保留原文 |
+| 216 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;23537</code> | <code>Allocates Champion of Theopolis</code> | 缺失或保留原文 |
+| 217 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;23557</code> | <code>Allocates Tawhoa's Overgrowth</code> | 缺失或保留原文 |
+| 218 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;23935</code> | <code>Allocates Hinekora's Fury</code> | 缺失或保留原文 |
+| 219 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;24344</code> | <code>Allocates Viridi's Will</code> | 缺失或保留原文 |
+| 220 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;24387</code> | <code>Allocates Dekhara Swiftness</code> | 缺失或保留原文 |
+| 221 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;26363</code> | <code>Allocates Weary Traveller</code> | 缺失或保留原文 |
+| 222 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;27049</code> | <code>Allocates Ancestral Boon</code> | 缺失或保留原文 |
+| 223 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;28195</code> | <code>Allocates Potent Port</code> | 缺失或保留原文 |
+| 224 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;29274</code> | <code>Allocates Strong Brew</code> | 缺失或保留原文 |
+| 225 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;29530</code> | <code>Allocates Solaris' Wrath</code> | 缺失或保留原文 |
+| 226 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;2967</code> | <code>Allocates Eternal Agony</code> | 缺失或保留原文 |
+| 227 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;29875</code> | <code>Allocates Fortified Flask</code> | 缺失或保留原文 |
+| 228 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;31356</code> | <code>Allocates Avalanche</code> | 缺失或保留原文 |
+| 229 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;31755</code> | <code>Allocates Vivisection</code> | 缺失或保留原文 |
+| 230 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;32094</code> | <code>Allocates Congelation</code> | 缺失或保留原文 |
+| 231 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;33755</code> | <code>Allocates Instilled Venom</code> | 缺失或保留原文 |
+| 232 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;36776</code> | <code>Allocates Veil Beyond Death</code> | 缺失或保留原文 |
+| 233 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;40904</code> | <code>Allocates Vastiri Storm</code> | 缺失或保留原文 |
+| 234 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;43370</code> | <code>Allocates Champion of Sarn</code> | 缺失或保留原文 |
+| 235 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;44322</code> | <code>Allocates Substitution</code> | 缺失或保留原文 |
+| 236 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;44424</code> | <code>Allocates For Battle</code> | 缺失或保留原文 |
+| 237 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;44914</code> | <code>Allocates Eye for Trouble</code> | 缺失或保留原文 |
+| 238 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;47490</code> | <code>Allocates For Honour</code> | 缺失或保留原文 |
+| 239 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;49467</code> | <code>Allocates Vampiric Embrace</code> | 缺失或保留原文 |
+| 240 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;5207</code> | <code>Allocates Dissimulation</code> | 缺失或保留原文 |
+| 241 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;52308</code> | <code>Allocates Ready to Strike</code> | 缺失或保留原文 |
+| 242 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;52880</code> | <code>Allocates Vampiric Transfusion</code> | 缺失或保留原文 |
+| 243 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;53237</code> | <code>Allocates Bladekeeper</code> | 缺失或保留原文 |
+| 244 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;53835</code> | <code>Allocates Lunaris' Despair</code> | 缺失或保留原文 |
+| 245 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;54425</code> | <code>Allocates Celestial Concoction</code> | 缺失或保留原文 |
+| 246 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;54603</code> | <code>Allocates Cataclysm</code> | 缺失或保留原文 |
+| 247 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;55958</code> | <code>Allocates Sanguinic Corruption</code> | 缺失或保留原文 |
+| 248 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;55982</code> | <code>Allocates Necrosectomy</code> | 缺失或保留原文 |
+| 249 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;56156</code> | <code>Allocates Tempered Chalice</code> | 缺失或保留原文 |
+| 250 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;5660</code> | <code>Allocates Hinekora's Protection</code> | 缺失或保留原文 |
+| 251 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;57538</code> | <code>Allocates Blighted Barbs</code> | 缺失或保留原文 |
+| 252 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;5780</code> | <code>Allocates Forager</code> | 缺失或保留原文 |
+| 253 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;61197</code> | <code>Allocates Sanguine Rite</code> | 缺失或保留原文 |
+| 254 | <code>enchant</code> | <code>enchant.stat_2954116742&#124;6475</code> | <code>Allocates Vial of Blood</code> | 缺失或保留原文 |
+| 255 | <code>enchant</code> | <code>enchant.stat_4029996157</code> | <code>When stealing #, instead become possessed by a random Azmerian Spirit for 20 seconds</code> | 缺失或保留原文 |
+| 256 | <code>enchant</code> | <code>enchant.stat_507999380</code> | <code>When stealing #, instead gain a random Runic Modifier for 20 seconds</code> | 缺失或保留原文 |
+| 257 | <code>rune</code> | <code>rune.stat_1062190843</code> | <code># to Level of all Storm Skill Gems</code> | 缺失或保留原文 |
+| 258 | <code>rune</code> | <code>rune.stat_1078570138</code> | <code># to Level of all Hazard Skill Gems</code> | 缺失或保留原文 |
+| 259 | <code>rune</code> | <code>rune.stat_1839315243</code> | <code># to Level of all Slam Skill Gems</code> | 缺失或保留原文 |
+| 260 | <code>rune</code> | <code>rune.stat_1914815166</code> | <code>Recover #% of maximum Life over 2 Seconds when you use a Command Skill</code> | 缺失或保留原文 |
+| 261 | <code>rune</code> | <code>rune.stat_2621116283</code> | <code>Gain #% of damage as Fire damage per 2% Chance to Block</code> | 缺失或保留原文 |
+| 262 | <code>rune</code> | <code>rune.stat_2907156609</code> | <code>Poisons you inflict deal Damage #% faster</code> | 缺失或保留原文 |
+| 263 | <code>rune</code> | <code>rune.stat_3257561708</code> | <code>When you generate an Endurance Charge, Allies in your Presence generate that Charge instead</code> | 缺失或保留原文 |
+| 264 | <code>rune</code> | <code>rune.stat_3353733343</code> | <code>When you generate a Frenzy Charge, Allies in your Presence generate that Charge instead</code> | 缺失或保留原文 |
+| 265 | <code>rune</code> | <code>rune.stat_4267287107</code> | <code>Bonded: #% increased effects of Rage</code> | 缺失或保留原文 |
+| 266 | <code>desecrated</code> | <code>desecrated.stat_102379172</code> | <code># to maximum number of Summoned Totems which use Melee Attacks</code> | 缺失或保留原文 |
+| 267 | <code>desecrated</code> | <code>desecrated.stat_1365966703</code> | <code>#% increased Immobilisation Buildup with Ambushing Skills</code> | 缺失或保留原文 |
+| 268 | <code>desecrated</code> | <code>desecrated.stat_1669696904</code> | <code>Sword Skills used from Ready Stance have #% chance to be Echoed</code> | 缺失或保留原文 |
+| 269 | <code>desecrated</code> | <code>desecrated.stat_179271999</code> | <code>#% increased Mana Cost Efficiency of Channelling Skills</code> | 缺失或保留原文 |
+| 270 | <code>desecrated</code> | <code>desecrated.stat_227374493</code> | <code>#% increased Movement Speed Penalty while Readied</code> | 缺失或保留原文 |
+| 271 | <code>desecrated</code> | <code>desecrated.stat_2293903600</code> | <code># to Buried Blade Limit</code> | 缺失或保留原文 |
+| 272 | <code>desecrated</code> | <code>desecrated.stat_2321178454</code> | <code>#% Surpassing chance to Pierce a target</code> | 缺失或保留原文 |
+| 273 | <code>desecrated</code> | <code>desecrated.stat_2340699696</code> | <code># metres to Melee Strike Range with Daggers</code> | 缺失或保留原文 |
+| 274 | <code>desecrated</code> | <code>desecrated.stat_2473828449</code> | <code>#% more Spell Damage with Spells that cost Life</code> | 缺失或保留原文 |
+| 275 | <code>desecrated</code> | <code>desecrated.stat_2504304878</code> | <code>#% increased Damage while at least 5 Buried Blades are in your Presence</code> | 缺失或保留原文 |
+| 276 | <code>desecrated</code> | <code>desecrated.stat_2534271310</code> | <code># to maximum number of Summoned Totems which cast Spells</code> | 缺失或保留原文 |
+| 277 | <code>desecrated</code> | <code>desecrated.stat_2733285506</code> | <code>Channelling Skills deal #% increased Damage</code> | 缺失或保留原文 |
+| 278 | <code>desecrated</code> | <code>desecrated.stat_2880337602</code> | <code>#% increased Hazard Area of Effect</code> | 缺失或保留原文 |
+| 279 | <code>desecrated</code> | <code>desecrated.stat_2880392358</code> | <code>Invocated Spells deal #% increased Damage</code> | 缺失或保留原文 |
+| 280 | <code>desecrated</code> | <code>desecrated.stat_3491867636</code> | <code>#% increased Damage if you have used a skill from Ready Stance Recently</code> | 缺失或保留原文 |
+| 281 | <code>desecrated</code> | <code>desecrated.stat_3710790978</code> | <code>Invocated Spells deal #% more Damage</code> | 缺失或保留原文 |
+| 282 | <code>desecrated</code> | <code>desecrated.stat_3762412853</code> | <code>Attacks with this Weapon Penetrate #% Chaos Resistance</code> | 缺失或保留原文 |
+| 283 | <code>desecrated</code> | <code>desecrated.stat_4085211790</code> | <code># to Shade Limit</code> | 缺失或保留原文 |
+| 284 | <code>desecrated</code> | <code>desecrated.stat_4122972282</code> | <code>#% increased Hazard Immobilisation buildup</code> | 缺失或保留原文 |
+| 285 | <code>desecrated</code> | <code>desecrated.stat_967627487</code> | <code>#% increased Damage over Time</code> | 缺失或保留原文 |
+| 286 | <code>skill</code> | <code>skill.abyssal_pact</code> | <code>Grants Skill: Level # Abyssal Pact</code> | 缺失或保留原文 |
+| 287 | <code>skill</code> | <code>skill.blazing_glare</code> | <code>Grants Skill: Level # Blazing Glare</code> | 缺失或保留原文 |
+| 288 | <code>skill</code> | <code>skill.blazing_vortex</code> | <code>Grants Skill: Level # Blazing Vortex</code> | 缺失或保留原文 |
+| 289 | <code>skill</code> | <code>skill.curtain_call</code> | <code>Grants Skill: Level # Curtain Call</code> | 缺失或保留原文 |
+| 290 | <code>skill</code> | <code>skill.enduring_legacy_reservation</code> | <code>Grants Skill: Level # Enduring Legacy</code> | 缺失或保留原文 |
+| 291 | <code>skill</code> | <code>skill.fungal_terrain</code> | <code>Grants Skill: Level # Fungal Terrain</code> | 缺失或保留原文 |
+| 292 | <code>skill</code> | <code>skill.holyflame_link</code> | <code>Grants Skill: Level # Holyflame Link</code> | 缺失或保留原文 |
+| 293 | <code>skill</code> | <code>skill.infernal_step</code> | <code>Grants Skill: Level # Infernal Step</code> | 缺失或保留原文 |
+| 294 | <code>skill</code> | <code>skill.lightless_stalker</code> | <code>Grants Skill: Level # Lightless Stalker</code> | 缺失或保留原文 |
+| 295 | <code>skill</code> | <code>skill.mana_tempest</code> | <code>Grants Skill: Level # Mana Tempest</code> | 缺失或保留原文 |
+| 296 | <code>skill</code> | <code>skill.perfect_squall</code> | <code>Grants Skill: Level # Perfect Squall</code> | 缺失或保留原文 |
+| 297 | <code>skill</code> | <code>skill.rend</code> | <code>Grants Skill: Level # Rend</code> | 缺失或保留原文 |
+| 298 | <code>skill</code> | <code>skill.serpent_bearer</code> | <code>Grants Skill: Level # Serpent Bearer</code> | 缺失或保留原文 |
+| 299 | <code>skill</code> | <code>skill.shred</code> | <code>Grants Skill: Level # Shred</code> | 缺失或保留原文 |
+| 300 | <code>skill</code> | <code>skill.summon_spirit_of_ngamahu</code> | <code>Grants Skill: Level # Spirits of Ngamahu</code> | 缺失或保留原文 |
+| 301 | <code>skill</code> | <code>skill.tasalios_charge</code> | <code>Grants Skill: Level # Tasalio's Charge</code> | 缺失或保留原文 |
+| 302 | <code>skill</code> | <code>skill.triggered_mountains_wake</code> | <code>Grants Skill: Level # Mountain's Wake</code> | 缺失或保留原文 |
+| 303 | <code>skill</code> | <code>skill.triggered_thunderous_impact</code> | <code>Grants Skill: Level # Thunderous Impact</code> | 缺失或保留原文 |
+| 304 | <code>skill</code> | <code>skill.triggered_toxic_pustule_on_poison</code> | <code>Grants Skill: Level # Poison Pustule</code> | 缺失或保留原文 |
 
 ---
 
@@ -131,431 +368,153 @@
 
 ### 📦 装备与暗金变动 (items.json)
 
-**🟡 翻译与原文变更 (12 项)**
+**🟢 新增 (363 项)**
 
-- <code>[accessory] Umbilicus Immortalis Linen Belt (Legacy)</code> · 英文原文：<code>Umbilicus Immortalis Linen Belt</code> ➜ **<code>Umbilicus Immortalis Linen Belt (Legacy)</code>**
-- <code>[accessory] Midnight Braid Rawhide Belt (Legacy)</code> · 英文原文：<code>Midnight Braid Rawhide Belt</code> ➜ **<code>Midnight Braid Rawhide Belt (Legacy)</code>**
-- <code>[armour] Pragmatism Explorer Armour (Legacy)</code> · 英文原文：<code>Pragmatism Explorer Armour</code> ➜ **<code>Pragmatism Explorer Armour (Legacy)</code>**
-- <code>[armour] Killjoy Linen Wraps (Legacy)</code> · 英文原文：<code>Killjoy Linen Wraps</code> ➜ **<code>Killjoy Linen Wraps (Legacy)</code>**
-- <code>[armour] Killjoy Runemastered Linen Wraps (Legacy)</code> · 英文原文：<code>Killjoy Runemastered Linen Wraps</code> ➜ **<code>Killjoy Runemastered Linen Wraps (Legacy)</code>**
-- <code>[armour] Zerphi's Serape Runemastered Scalper's Jacket (Legacy)</code> · 英文原文：<code>Zerphi's Serape Runemastered Scalper's Jacket</code> ➜ **<code>Zerphi's Serape Runemastered Scalper's Jacket (Legacy)</code>**
-- <code>[armour] Irongrasp Runemastered Vagabond Armour (Legacy)</code> · 英文原文：<code>Irongrasp Runemastered Vagabond Armour</code> ➜ **<code>Irongrasp Runemastered Vagabond Armour (Legacy)</code>**
-- <code>[armour] Beetlebite Runemastered Velour Shoes (Legacy)</code> · 英文原文：<code>Beetlebite Runemastered Velour Shoes</code> ➜ **<code>Beetlebite Runemastered Velour Shoes (Legacy)</code>**
-- <code>[armour] Zerphi's Serape Scalper's Jacket (Legacy)</code> · 英文原文：<code>Zerphi's Serape Scalper's Jacket</code> ➜ **<code>Zerphi's Serape Scalper's Jacket (Legacy)</code>**
-- <code>[armour] Irongrasp Vagabond Armour (Legacy)</code> · 英文原文：<code>Irongrasp Vagabond Armour</code> ➜ **<code>Irongrasp Vagabond Armour (Legacy)</code>**
-- <code>[armour] Beetlebite Velour Shoes (Legacy)</code> · 英文原文：<code>Beetlebite Velour Shoes</code> ➜ **<code>Beetlebite Velour Shoes (Legacy)</code>**
-- <code>[weapon] INCOMPLETE Crone Knife (Legacy)</code> · 英文原文：<code>INCOMPLETE Crone Knife</code> ➜ **<code>INCOMPLETE Crone Knife (Legacy)</code>**
-
-**🟢 新增 (113 项)**
-
-- <code>[accessory] Molten Tenet Plate Belt</code> ➜ <code>熔火信條 板甲腰帶 板甲腰帶</code>
-- <code>[armour] Adorned Coat</code> ➜ <code>飾裝大衣</code>
-- <code>[armour] Hyrri's Ire Adorned Coat</code> ➜ <code>西里的戰衣 飾裝大衣</code>
-- <code>[armour] Arcane Raiment</code> ➜ <code>奧術之衣</code>
-- <code>[armour] Silks of Veneration Arcane Raiment</code> ➜ <code>敬重絲綢 奧術之衣</code>
-- <code>[armour] Pledge of Absolution Burnished Gauntlets</code> ➜ <code>Pledge of Absolution 拋光護手</code>
-- <code>[armour] The Biting Gale Full Plate</code> ➜ <code>The Biting Gale 連身鎧甲</code>
-- <code>[armour] Plumed Cap</code> ➜ <code>羽毛便帽</code>
-- <code>[armour] Alpha's Howl Plumed Cap</code> ➜ <code>極地之嗥 羽毛便帽</code>
-- <code>[armour] Runemastered Adorned Coat</code> ➜ <code>符煉飾裝大衣</code>
-- <code>[armour] Hyrri's Ire Runemastered Adorned Coat</code> ➜ <code>西里的戰衣 符煉飾裝大衣</code>
-- <code>[armour] Runemastered Arcane Raiment</code> ➜ <code>符煉奧術之衣</code>
-- <code>[armour] Silks of Veneration Runemastered Arcane Raiment</code> ➜ <code>敬重絲綢 符煉奧術之衣</code>
-- <code>[armour] Pledge of Absolution Runemastered Burnished Gauntlets</code> ➜ <code>Pledge of Absolution 符煉拋光護手</code>
-- <code>[armour] The Biting Gale Runemastered Full Plate</code> ➜ <code>The Biting Gale 符煉連身鎧甲</code>
-- <code>[armour] Runemastered Lace Hood</code> ➜ <code>符煉綁帶兜帽</code>
-- <code>[armour] Radiant Grief Runemastered Lace Hood</code> ➜ <code>聖光哀痛 符煉綁帶兜帽</code>
-- <code>[armour] Runemastered Plumed Cap</code> ➜ <code>符煉羽毛便帽</code>
-- <code>[armour] Alpha's Howl Runemastered Plumed Cap</code> ➜ <code>極地之嗥 符煉羽毛便帽</code>
-- <code>[armour] Horns of Brynden Runemastered Rusted Greathelm</code> ➜ <code>賓登之角 符煉鏽蝕巨盔</code>
-- <code>[armour] Runemastered Scholar's Raiment</code> ➜ <code>符煉學士法衣</code>
-- <code>[armour] Vis Mortis Runemastered Scholar's Raiment</code> ➜ <code>兀鳴 符煉學士法衣</code>
-- <code>[armour] Vow of Naoma Runemastered Wayfarer Jacket</code> ➜ <code>Vow of Naoma 符煉旅人外衣</code>
-- <code>[armour] Horns of Brynden Rusted Greathelm</code> ➜ <code>賓登之角 鏽蝕巨盔</code>
-- <code>[armour] Scholar's Raiment</code> ➜ <code>學士法衣</code>
-- <code>[armour] Vis Mortis Scholar's Raiment</code> ➜ <code>兀鳴 學士法衣</code>
-- <code>[armour] Thunderstep Studded Boots</code> ➜ <code>雷霆步伐 鉚釘長靴 鑲釘長靴</code>
-- <code>[armour] Vow of Naoma Wayfarer Jacket</code> ➜ <code>Vow of Naoma 旅人外衣</code>
-- <code>[currency] Legacy of Eyes of the Runefather</code> ➜ <code>傳承．符文之父的視界</code>
-- <code>[currency] Legacy of Horns of Brynden</code> ➜ <code>傳承．賓登之角</code>
-- <code>[currency] Rune of Liberation</code> ➜ <code>崇敬解放符文</code>
-- <code>[gem] Acute Affliction</code> ➜ <code>迅疾苦痛</code>
-- <code>[gem] Ambrosia I</code> ➜ <code>仙饌蜜酒 I</code>
-- <code>[gem] Ancestral Crescendo</code> ➜ <code>先祖漸強</code>
-- <code>[gem] Armour Break</code> ➜ <code>護甲破壞</code>
-- <code>[gem] Avowed Inexorable Critical</code> ➜ <code>宣誓無情暴擊</code>
-- <code>[gem] Ballistics</code> ➜ <code>彈道學</code>
-- <code>[gem] Blinding Potency</code> ➜ <code>致盲強度</code>
-- <code>[gem] Bounty</code> ➜ <code>懸賞</code>
-- <code>[gem] Burst Nova</code> ➜ <code>新星迸裂</code>
-- <code>[gem] Charge Inhibitor</code> ➜ <code>能量抑制</code>
-- <code>[gem] Charged Sparks</code> ➜ <code>蓄能電球</code>
-- <code>[gem] Compound Fracture</code> ➜ <code>殘破</code>
-- <code>[gem] Durability I</code> ➜ <code>耐久 I</code>
-- <code>[gem] Elemental Confluence</code> ➜ <code>元素匯流</code>
-- <code>[gem] Elemental Penetration</code> ➜ <code>元素穿透</code>
-- <code>[gem] Fan The Flames I</code> ➜ <code>灼炎扇舞 I</code>
-- <code>[gem] Find Weakness</code> ➜ <code>弱點感知</code>
-- <code>[gem] Frantic Rapid Attacks</code> ➜ <code>驟雨狂襲</code>
-- <code>[gem] Fresh Clip</code> ➜ <code>全新彈匣</code>
-
-**🔴 删除： (116 项)**
-
-- <code>[accessory] Infernoclasp Plate Belt</code> ➜ <code>地獄之握 板甲腰帶 板甲腰帶</code>
-- <code>[armour] Armoured Cap</code> ➜ <code>裝甲便帽</code>
-- <code>[armour] Alpha's Howl Armoured Cap</code> ➜ <code>極地之嗥 裝甲便帽</code>
-- <code>[armour] Armoured Vest</code> ➜ <code>裝甲背心</code>
-- <code>[armour] Hyrri's Ire Armoured Vest</code> ➜ <code>西里的戰衣 裝甲背心</code>
-- <code>[armour] Aerisvane's Wings Burnished Gauntlets</code> ➜ <code>艾瑞斯凡恩之翼 拋光護手</code>
+- <code>[accessory] Dreadroar Bloodstone Amulet</code> ➜ <code>懼吼 血石項鍊</code>
+- <code>[accessory] Bonemeld Gold Amulet</code> ➜ <code>骨融 帝金護身符</code>
+- <code>[accessory] Vile Communion Lapis Amulet</code> ➜ <code>穢惡聖餐 海玉護身符</code>
+- <code>[accessory] Midnight Braid Linen Belt</code> ➜ <code>午夜護鏈 麻布腰帶</code>
+- <code>[accessory] Nighthowl Lunar Amulet</code> ➜ <code>夜嚎 月神項鍊 月神項鍊</code>
+- <code>[accessory] Siegebreaker Ornate Belt</code> ➜ <code>突圍 華麗腰帶</code>
+- <code>[accessory] Solerai's Radiance Plate Belt</code> ➜ <code>索拉萊的輝耀 板甲腰帶</code>
+- <code>[accessory] Prospero's Coin</code> ➜ <code>普洛斯彼羅之幣</code>
+- <code>[accessory] Umbilicus Immortalis Rawhide Belt</code> ➜ <code>不朽繫命 生皮腰帶</code>
+- <code>[accessory] Fellflight Stellar Amulet</code> ➜ <code>邪掠 恆星項鍊</code>
+- <code>[armour] Abyssal Cuirass</code> ➜ <code>深淵胸甲</code>
+- <code>[armour] Adorned Gloves</code> ➜ <code>奢華手套</code>
+- <code>[armour] Aegis Buckler</code> ➜ <code>神禦輕盾</code>
+- <code>[armour] Archon Crown</code> ➜ <code>統治者之冠</code>
+- <code>[armour] Sorrowshroud Ascetic Garb</code> ➜ <code>哀傷幽影 苦行者裝束</code>
+- <code>[armour] Attuned Focus</code> ➜ <code>調和法器</code>
+- <code>[armour] Aureate Targe</code> ➜ <code>鍍金圓盾</code>
+- <code>[armour] Belted Coat</code> ➜ <code>束帶外套</code>
+- <code>[armour] Bladed Shoes</code> ➜ <code>片狀輕鞋</code>
+- <code>[armour] Bold Sabatons</code> ➜ <code>醒目鎧靴</code>
+- <code>[armour] Duskblight Bold Sabatons</code> ➜ <code>日落破滅 醒目鎧靴</code>
+- <code>[armour] Killjoy Buckled Wraps</code> ➜ <code>掃興之人 帶扣裹手</code>
+- <code>[armour] The Leviathan Chieftain Cuirass</code> ➜ <code>利維坦 酋長胸甲 酋長胸甲</code>
+- <code>[armour] Clandestine Jacket</code> ➜ <code>隱蔽外衣</code>
+- <code>[armour] The Honoured Dead Closed Helm</code> ➜ <code>The Honoured Dead 緊閉之盔</code>
+- <code>[armour] Colosseum Plate</code> ➜ <code>決鬥之鎧</code>
+- <code>[armour] Defiant Tower Shield</code> ➜ <code>忤逆塔盾</code>
+- <code>[armour] Deified Crest Shield</code> ➜ <code>神化紋章盾</code>
+- <code>[armour] Aegis Aurora Deified Crest Shield</code> ➜ <code>幻芒聖盾 神化紋章盾</code>
+- <code>[armour] Destroyer Mitts</code> ➜ <code>殘毀手套</code>
+- <code>[armour] The Celestial Brace Destroyer Mitts</code> ➜ <code>眾星援護 殘毀手套</code>
+- <code>[armour] Elaborate Sandals</code> ➜ <code>精美便鞋</code>
+- <code>[armour] Embroidered Boots</code> ➜ <code>刺繡長靴</code>
+- <code>[armour] Empyreal Crest Shield</code> ➜ <code>蒼天紋章盾</code>
 - <code>[armour] Enlightened Robe</code> ➜ <code>啟蒙長袍</code>
-- <code>[armour] Silks of Veneration Enlightened Robe</code> ➜ <code>敬重絲綢 啟蒙長袍</code>
-- <code>[armour] Kingsguard Full Plate</code> ➜ <code>皇家衛甲 連身鎧甲</code>
-- <code>[armour] Plated Raiment</code> ➜ <code>鎧甲之衣</code>
-- <code>[armour] Vis Mortis Plated Raiment</code> ➜ <code>兀鳴 鎧甲之衣</code>
-- <code>[armour] Radiant Grief Runeforged Lace Hood</code> ➜ <code>聖光哀痛 符鍛綁帶兜帽</code>
-- <code>[armour] Runeforged Steeltoe Boots</code> ➜ <code>符鍛鐵趾長靴</code>
-- <code>[armour] Runemastered Armoured Cap</code> ➜ <code>符煉裝甲便帽</code>
-- <code>[armour] Alpha's Howl Runemastered Armoured Cap</code> ➜ <code>極地之嗥 符煉裝甲便帽</code>
-- <code>[armour] Runemastered Armoured Vest</code> ➜ <code>符煉裝甲背心</code>
-- <code>[armour] Hyrri's Ire Runemastered Armoured Vest</code> ➜ <code>西里的戰衣 符煉裝甲背心</code>
-- <code>[armour] Aerisvane's Wings Runemastered Burnished Gauntlets</code> ➜ <code>艾瑞斯凡恩之翼 符煉拋光護手</code>
-- <code>[armour] Runemastered Enlightened Robe</code> ➜ <code>符煉啟蒙長袍</code>
-- <code>[armour] Silks of Veneration Runemastered Enlightened Robe</code> ➜ <code>敬重絲綢 符煉啟蒙長袍</code>
-- <code>[armour] Kingsguard Runemastered Full Plate</code> ➜ <code>皇家衛甲 符煉連身鎧甲</code>
-- <code>[armour] Runemastered Plated Raiment</code> ➜ <code>符煉鎧甲之衣</code>
-- <code>[armour] Vis Mortis Runemastered Plated Raiment</code> ➜ <code>兀鳴 符煉鎧甲之衣</code>
-- <code>[armour] Horns of Bynden Runemastered Rusted Greathelm</code> ➜ <code>賓登之角 符煉鏽蝕巨盔</code>
-- <code>[armour] The Dancing Mirage Runemastered Wayfarer Jacket</code> ➜ <code>舞動幻影 符煉旅人外衣</code>
-- <code>[armour] Horns of Bynden Rusted Greathelm</code> ➜ <code>賓登之角 鏽蝕巨盔</code>
-- <code>[armour] Steeltoe Boots</code> ➜ <code>鐵趾長靴</code>
-- <code>[armour] Thunderstep Steeltoe Boots</code> ➜ <code>雷霆步伐 鐵趾長靴 鐵趾長靴</code>
-- <code>[armour] The Dancing Mirage Wayfarer Jacket</code> ➜ <code>舞動幻影 旅人外衣</code>
-- <code>[currency] Legacy of A Worthy Foe</code> ➜ <code>傳承．崇敬之敵</code>
-- <code>[currency] Legacy of Horns of Bynden</code> ➜ <code>傳承．賓登之角</code>
-- <code>[currency] Rune of Acrobatics</code> ➜ <code>崇敬巧技符文</code>
-- <code>[gem] Accelerated Growth II</code> ➜ <code>飛速生長II</code>
-- <code>[gem] Ambrosia</code> ➜ <code>仙饌蜜酒</code>
-- <code>[gem] Ambush</code> ➜ <code>伏擊</code>
-- <code>[gem] Ammo Conservation III</code> ➜ <code>彈藥保存 III</code>
-- <code>[gem] Armour Break I</code> ➜ <code>護甲破壞 I</code>
-- <code>[gem] Bidding III</code> ➜ <code>出價 III</code>
-- <code>[gem] Blind I</code> ➜ <code>致盲 I</code>
-- <code>[gem] Blind II</code> ➜ <code>致盲 II</code>
-- <code>[gem] Bounty I</code> ➜ <code>寶物 I</code>
-- <code>[gem] Brutality III</code> ➜ <code>野性殘暴 III</code>
-- <code>[gem] Cold Penetration</code> ➜ <code>冰冷穿透</code>
-- <code>[gem] Crescendo III</code> ➜ <code>逐漸增強 III</code>
-- <code>[gem] Durability</code> ➜ <code>耐久</code>
-- <code>[gem] Elemental Armament III</code> ➜ <code>元素武裝 III</code>
-- <code>[gem] Empowered Sparks I</code> ➜ <code>強化電球I</code>
-- <code>[gem] Empowered Sparks II</code> ➜ <code>強化電球II</code>
-- <code>[gem] Eternal Flame III</code> ➜ <code>永恆烈焰 III</code>
-- <code>[gem] Fan The Flames</code> ➜ <code>灼炎扇舞I</code>
+- <code>[armour] Featherweight Boots</code> ➜ <code>羽翼輕鞋</code>
+- <code>[armour] Seven-League Step Featherweight Boots</code> ➜ <code>Seven-League Step 羽翼輕鞋</code>
+- <code>[armour] Flexile Sabatons</code> ➜ <code>易曲鎧靴</code>
+- <code>[armour] Nightwalker Frayed Shoes</code> ➜ <code>夜行者 磨損輕鞋 磨損輕鞋</code>
+- <code>[armour] Gallant Helm</code> ➜ <code>無畏之盔</code>
+- <code>[armour] Gilt Leggings</code> ➜ <code>鍍金護腿</code>
+- <code>[armour] Gladiator Armour</code> ➜ <code>衛士護甲</code>
+- <code>[armour] Daresso's Defiance Gladiator Armour</code> ➜ <code>德瑞索的衛衣 衛士護甲</code>
+- <code>[armour] Glorious Plate</code> ➜ <code>榮耀戰鎧</code>
+- <code>[armour] Goliath Greathelm</code> ➜ <code>巨靈巨盔</code>
+- <code>[armour] Abyssus Goliath Greathelm</code> ➜ <code>深淵之喚 巨靈巨盔</code>
+- <code>[armour] Grand Targe</code> ➜ <code>宏偉圓盾</code>
+- <code>[armour] Guardian Greathelm</code> ➜ <code>守護者巨盔</code>
+- <code>[armour] Hardened Bracers</code> ➜ <code>硬化護腕</code>
+- <code>[armour] Hardleather Coat</code> ➜ <code>硬皮外套</code>
 
 ### ⚡ 核心词缀变动 (stats.json)
 
-**🟡 翻译与原文变更 (337 项)**
+**🟡 翻译与原文变更 (30 项)**
 
-- <code>[crafted] #% increased Cold Damage if you've collected a Cold Infusion in the past 8 seconds</code> · 文本：<code>若你在過去8秒內拾起了冰冷灌注，增加#%冰冷傷害</code> ➜ **<code>若你在過去8秒內拾起過一個冰冷灌注，增加#%冰冷傷害</code>**
-- <code>[crafted] #% increased Cold Damage if you've collected a Cold Infusion in the past 8 seconds</code> · 英文原文：<code>#% increased Cold Damage if you've collected a Cold Infusion in the last 8 seconds</code> ➜ **<code>#% increased Cold Damage if you've collected a Cold Infusion in the past 8 seconds</code>**
-- <code>[crafted] Projectile Attacks have #% chance to Chain</code> · 文本：<code>有#%機率額外連鎖一次</code> ➜ **<code>投射物攻擊有#%機率會連鎖</code>**
-- <code>[crafted] Projectile Attacks have #% chance to Chain</code> · 英文原文：<code>#% chance to Chain an additional time</code> ➜ **<code>Projectile Attacks have #% chance to Chain</code>**
-- <code>[crafted] # to Ballista Totem Limit</code> · 文本：<code>召喚砲塔圖騰最大數量#</code> ➜ **<code>#個砲塔圖騰上限</code>**
-- <code>[crafted] # to Ballista Totem Limit</code> · 英文原文：<code># to maximum number of Summoned Ballista Totems</code> ➜ **<code># to Ballista Totem Limit</code>**
-- <code>[crafted] Allocates Mighty Tower</code> · 文本：<code>配置目眩格擋</code> ➜ **<code>配置巨力之塔</code>**
-- <code>[crafted] Allocates Mighty Tower</code> · 英文原文：<code>Allocates Dazing Blocks</code> ➜ **<code>Allocates Mighty Tower</code>**
-- <code>[crafted] Allocates Silent Steps</code> · 文本：<code>配置致命武力</code> ➜ **<code>配置無聲信步</code>**
-- <code>[crafted] Allocates Silent Steps</code> · 英文原文：<code>Allocates Deadly Force</code> ➜ **<code>Allocates Silent Steps</code>**
-- <code>[crafted] Allocates Hidden Hand</code> · 文本：<code>配置魁儡大師機率</code> ➜ **<code>配置隱蔽之手</code>**
-- <code>[crafted] Allocates Hidden Hand</code> · 英文原文：<code>Allocates Puppet Master chance</code> ➜ **<code>Allocates Hidden Hand</code>**
-- <code>[crafted] Allocates Fuel the Fight</code> · 文本：<code>配置瀰漫的</code> ➜ **<code>配置刺激戰鬥</code>**
-- <code>[crafted] Allocates Fuel the Fight</code> · 英文原文：<code>Allocates Suffusion</code> ➜ **<code>Allocates Fuel the Fight</code>**
-- <code>[crafted] Allocates Brother in Arms</code> · 文本：<code>配置飢渴的盟友</code> ➜ **<code>配置戰友</code>**
-- <code>[crafted] Allocates Brother in Arms</code> · 英文原文：<code>Allocates Thirsting Ally</code> ➜ **<code>Allocates Brother in Arms</code>**
-- <code>[crafted] Allocates Gelid Fangs</code> · 文本：<code>配置契合精準</code> ➜ **<code>配置極寒之牙</code>**
-- <code>[crafted] Allocates Gelid Fangs</code> · 英文原文：<code>Allocates Bonded Precision</code> ➜ **<code>Allocates Gelid Fangs</code>**
-- <code>[crafted] Allocates Tawhoa's Cultivation</code> · 文本：<code>配置先祖治癒</code> ➜ **<code>配置塔赫亞的培育</code>**
-- <code>[crafted] Allocates Tawhoa's Cultivation</code> · 英文原文：<code>Allocates Ancestral Mending</code> ➜ **<code>Allocates Tawhoa's Cultivation</code>**
-- <code>[crafted] Allocates Valako's Tempest</code> · 文本：<code>配置祖靈之援</code> ➜ **<code>配置瓦拉庫的暴風雨</code>**
-- <code>[crafted] Allocates Valako's Tempest</code> · 英文原文：<code>Allocates Supportive Ancestors</code> ➜ **<code>Allocates Valako's Tempest</code>**
-- <code>[crafted] Allocates Oath of the Brotherhood</code> · 文本：<code>配置直擊要害</code> ➜ **<code>配置兄弟會的誓言</code>**
-- <code>[crafted] Allocates Oath of the Brotherhood</code> · 英文原文：<code>Allocates For the Jugular</code> ➜ **<code>Allocates Oath of the Brotherhood</code>**
-- <code>[crafted] Allocates Barbed Head</code> · 文本：<code>配置無免殘破</code> ➜ **<code>配置刺頭</code>**
-- <code>[crafted] Allocates Barbed Head</code> · 英文原文：<code>Allocates Inevitable Rupture</code> ➜ **<code>Allocates Barbed Head</code>**
-- <code>[crafted] Allocates Ngamahu's Scorching</code> · 文本：<code>配置硬化樹木</code> ➜ **<code>配置拿馬乎的灼燒</code>**
-- <code>[crafted] Allocates Ngamahu's Scorching</code> · 英文原文：<code>Allocates Hardened Wood</code> ➜ **<code>Allocates Ngamahu's Scorching</code>**
-- <code>[crafted] Allocates Combat Prowess</code> · 英文原文：<code>Allocates Determined Precision</code> ➜ **<code>Allocates Combat Prowess</code>**
-- <code>[crafted] Allocates Bone Spike</code> · 文本：<code>配置骸骨連鎖</code> ➜ **<code>配置骨之尖刺</code>**
-- <code>[crafted] Allocates Bone Spike</code> · 英文原文：<code>Allocates Bone Chains</code> ➜ **<code>Allocates Bone Spike</code>**
-- <code>[crafted] Allocates Hoarfrost</code> · 文本：<code>配置壓力點</code> ➜ **<code>配置白霜</code>**
-- <code>[crafted] Allocates Hoarfrost</code> · 英文原文：<code>Allocates Pressure Points</code> ➜ **<code>Allocates Hoarfrost</code>**
-- <code>[crafted] Allocates Shattering Claws</code> · 文本：<code>配置野獸嚎叫</code> ➜ **<code>配置粉碎之爪</code>**
-- <code>[crafted] Allocates Shattering Claws</code> · 英文原文：<code>Allocates Howling Beast</code> ➜ **<code>Allocates Shattering Claws</code>**
-- <code>[crafted] Allocates Slicing Stance</code> · 文本：<code>配置深層創傷</code> ➜ **<code>配置切割姿態</code>**
-- <code>[crafted] Allocates Slicing Stance</code> · 英文原文：<code>Allocates Deep Wounds</code> ➜ **<code>Allocates Slicing Stance</code>**
-- <code>[crafted] Allocates Bone Armour</code> · 文本：<code>配置流血切口</code> ➜ **<code>配置骸骨護甲</code>**
-- <code>[crafted] Allocates Bone Armour</code> · 英文原文：<code>Allocates Haemorrhaging Cuts</code> ➜ **<code>Allocates Bone Armour</code>**
-- <code>[crafted] Allocates Infused Edge</code> · 文本：<code>配置鋸齒刀鋒</code> ➜ **<code>配置灌注之刃</code>**
-- <code>[crafted] Allocates Infused Edge</code> · 英文原文：<code>Allocates Serrated Edges</code> ➜ **<code>Allocates Infused Edge</code>**
-- <code>[crafted] Allocates Non Lethal</code> · 文本：<code>配置切割</code> ➜ **<code>配置非致命</code>**
-- <code>[crafted] Allocates Non Lethal</code> · 英文原文：<code>Allocates Incision</code> ➜ **<code>Allocates Non Lethal</code>**
-- <code>[crafted] Allocates Shuriken </code> · 文本：<code>配置千方百計</code> ➜ **<code>配置手裏劍</code>**
-- <code>[crafted] Allocates Shuriken </code> · 英文原文：<code>Allocates Manifold Method</code> ➜ **<code>Allocates Shuriken </code>**
-- <code>[crafted] Allocates Quick Sand</code> · 文本：<code>配置致盲閃光</code> ➜ **<code>配置流沙</code>**
-- <code>[crafted] Allocates Quick Sand</code> · 英文原文：<code>Allocates Blinding Flash</code> ➜ **<code>Allocates Quick Sand</code>**
-- <code>[crafted] Allocates Practised Hunter</code> · 文本：<code>配置千刀萬剮</code> ➜ **<code>配置百戰獵戶</code>**
-- <code>[crafted] Allocates Practised Hunter</code> · 英文原文：<code>Allocates Thousand Cuts</code> ➜ **<code>Allocates Practised Hunter</code>**
-- <code>[crafted] Allocates Tasalio's Torrent</code> · 文本：<code>配置先祖所向</code> ➜ **<code>配置塔薩里奧的洪流</code>**
-- <code>[crafted] Allocates Tasalio's Torrent</code> · 英文原文：<code>Allocates Ancestral Reach</code> ➜ **<code>Allocates Tasalio's Torrent</code>**
-- <code>[crafted] Allocates Momentum</code> · 文本：<code>配置擾亂光環</code> ➜ **<code>配置氣勢</code>**
-- <code>[crafted] Allocates Momentum</code> · 英文原文：<code>Allocates Distracting Presence</code> ➜ **<code>Allocates Momentum</code>**
-- <code>[crafted] Allocates Press the Advantage</code> · 文本：<code>配置終結之擊</code> ➜ **<code>配置乘勝追擊</code>**
-- <code>[crafted] Allocates Press the Advantage</code> · 英文原文：<code>Allocates Finishing Blows</code> ➜ **<code>Allocates Press the Advantage</code>**
-- <code>[crafted] Allocates Distilled Power</code> · 文本：<code>配置遠古蝮蛇</code> ➜ **<code>配置精煉的力量</code>**
-- <code>[crafted] Allocates Distilled Power</code> · 英文原文：<code>Allocates The Ancient Serpent</code> ➜ **<code>Allocates Distilled Power</code>**
-- <code>[crafted] Allocates Colossal Shield</code> · 文本：<code>配置可怖重盾</code> ➜ **<code>配置巨大護盾</code>**
-- <code>[crafted] Allocates Colossal Shield</code> · 英文原文：<code>Allocates Frightening Shield</code> ➜ **<code>Allocates Colossal Shield</code>**
-- <code>[crafted] Allocates Straight Shot</code> · 文本：<code>配置隱蔽尖刺</code> ➜ **<code>配置直線射擊</code>**
-- <code>[crafted] Allocates Straight Shot</code> · 英文原文：<code>Allocates Hidden Barb</code> ➜ **<code>Allocates Straight Shot</code>**
-- <code>[crafted] Allocates Crypt Keeper</code> · 文本：<code>配置腥紅堅毅</code> ➜ **<code>配置墓穴守護者</code>**
-- <code>[crafted] Allocates Crypt Keeper</code> · 英文原文：<code>Allocates Sanguine Tolerance</code> ➜ **<code>Allocates Crypt Keeper</code>**
-- <code>[crafted] Allocates Armed Force</code> · 文本：<code>配置分裂力量</code> ➜ **<code>配置武裝力量</code>**
-- <code>[crafted] Allocates Armed Force</code> · 英文原文：<code>Allocates Splintering Force</code> ➜ **<code>Allocates Armed Force</code>**
-- <code>[crafted] Allocates Ikiaho's Teachings</code> · 文本：<code>配置靈魂連結</code> ➜ **<code>配置伊基亞呼的教誨</code>**
-- <code>[crafted] Allocates Ikiaho's Teachings</code> · 英文原文：<code>Allocates Spirit Bond</code> ➜ **<code>Allocates Ikiaho's Teachings</code>**
-- <code>[crafted] Allocates Arohongui's Crescent</code> · 文本：<code>配置祖靈導體</code> ➜ **<code>配置艾蘿紅薇的新月</code>**
-- <code>[crafted] Allocates Arohongui's Crescent</code> · 英文原文：<code>Allocates Ancestral Conduits</code> ➜ **<code>Allocates Arohongui's Crescent</code>**
-- <code>[crafted] Allocates Tukohama's Fury</code> · 文本：<code>配置鑿刻大地</code> ➜ **<code>配置圖克哈瑪之怒</code>**
-- <code>[crafted] Allocates Tukohama's Fury</code> · 英文原文：<code>Allocates Carved Earth</code> ➜ **<code>Allocates Tukohama's Fury</code>**
-- <code>[crafted] Allocates Blistering Sandstorm</code> · 文本：<code>配置侵蝕鎖鏈</code> ➜ **<code>配置炙熱沙暴</code>**
-- <code>[crafted] Allocates Blistering Sandstorm</code> · 英文原文：<code>Allocates Eroding Chains</code> ➜ **<code>Allocates Blistering Sandstorm</code>**
-- <code>[crafted] Allocates Honed Blade</code> · 文本：<code>配置銳利目光</code> ➜ **<code>配置砥礪之刃</code>**
-- <code>[crafted] Allocates Honed Blade</code> · 英文原文：<code>Allocates Sharp Sight</code> ➜ **<code>Allocates Honed Blade</code>**
-- <code>[crafted] Allocates Kitava's Voracity</code> · 文本：<code>配置看守塔</code> ➜ **<code>配置奇塔弗的貪食</code>**
-- <code>[crafted] Allocates Kitava's Voracity</code> · 英文原文：<code>Allocates Watchtowers</code> ➜ **<code>Allocates Kitava's Voracity</code>**
-- <code>[crafted] Allocates Shapeshifted Damage</code> · 文本：<code>配置變形打擊</code> ➜ **<code>配置變形狀態傷害</code>**
-- <code>[crafted] Allocates Shapeshifted Damage</code> · 英文原文：<code>Allocates Shifted Strikes</code> ➜ **<code>Allocates Shapeshifted Damage</code>**
-- <code>[crafted] Allocates Wolf's Claw</code> · 文本：<code>配置狼嚎</code> ➜ **<code>配置狼之爪</code>**
-- <code>[crafted] Allocates Wolf's Claw</code> · 英文原文：<code>Allocates Wolf's Howl</code> ➜ **<code>Allocates Wolf's Claw</code>**
-- <code>[crafted] Allocates Ossification</code> · 文本：<code>配置撕裂血肉</code> ➜ **<code>配置骨化</code>**
-- <code>[crafted] Allocates Ossification</code> · 英文原文：<code>Allocates Blood Tearing</code> ➜ **<code>Allocates Ossification</code>**
-- <code>[crafted] Allocates Thrill of the Hunt</code> · 文本：<code>配置獵鷹下墜</code> ➜ **<code>配置狩獵快感</code>**
-- <code>[crafted] Allocates Thrill of the Hunt</code> · 英文原文：<code>Allocates Falcon Dive</code> ➜ **<code>Allocates Thrill of the Hunt</code>**
-- <code>[crafted] Allocates Finish the Job</code> · 文本：<code>配置真實之擊</code> ➜ **<code>配置完成任務</code>**
-- <code>[crafted] Allocates Finish the Job</code> · 英文原文：<code>Allocates True Strike</code> ➜ **<code>Allocates Finish the Job</code>**
-- <code>[crafted] Allocates Endless Dance</code> · 文本：<code>配置魁儡大師機率</code> ➜ **<code>配置無盡之舞</code>**
-- <code>[crafted] Allocates Endless Dance</code> · 英文原文：<code>Allocates Puppet Master chance</code> ➜ **<code>Allocates Endless Dance</code>**
-- <code>[crafted] Allocates Rapier</code> · 文本：<code>配置乘勝追擊</code> ➜ **<code>配置細劍</code>**
-- <code>[crafted] Allocates Rapier</code> · 英文原文：<code>Allocates Push the Advantage</code> ➜ **<code>Allocates Rapier</code>**
-- <code>[crafted] Allocates Ramako's Solstice</code> · 文本：<code>配置先祖同心</code> ➜ **<code>配置雷默科的至日</code>**
-- <code>[crafted] Allocates Ramako's Solstice</code> · 英文原文：<code>Allocates Ancestral Unity</code> ➜ **<code>Allocates Ramako's Solstice</code>**
-- <code>[crafted] Allocates Pefected Priming</code> · 文本：<code>配置廣域覆蓋</code> ➜ **<code>配置完美預備</code>**
-- <code>[crafted] Allocates Pefected Priming</code> · 英文原文：<code>Allocates Widespread Coverage</code> ➜ **<code>Allocates Pefected Priming</code>**
-- <code>[crafted] Allocates Crushing Fear</code> · 文本：<code>配置內出血</code> ➜ **<code>配置死懼碎擊</code>**
-- <code>[crafted] Allocates Crushing Fear</code> · 英文原文：<code>Allocates Internal Bleeding</code> ➜ **<code>Allocates Crushing Fear</code>**
-- <code>[crafted] Allocates Touch of the Grave</code> · 文本：<code>配置破裂之針</code> ➜ **<code>配置墓園之觸</code>**
-- <code>[crafted] Allocates Touch of the Grave</code> · 英文原文：<code>Allocates Rupturing Pins</code> ➜ **<code>Allocates Touch of the Grave</code>**
+- <code>[desecrated] #% increased Culling Strike Threshold</code>：<code>（空）</code> ➜ **<code>增加#%撲殺門檻</code>**
+- <code>[desecrated] Add #% of maximum Energy Shield to your Stun Threshold</code>：<code>（空）</code> ➜ **<code>增加等同於你#%最大能量護盾的暈眩門檻</code>**
+- <code>[desecrated] Small Passive Skills in Radius also grant Add #% of maximum Energy Shield to your Ailment Threshold</code>：<code>（空）</code> ➜ **<code>範圍內小型天賦也會賦予 增加等同於你#%最大能量護盾的異常狀態門檻</code>**
+- <code>[desecrated] Small Passive Skills in Radius also grant Add #% of maximum Energy Shield to your Stun Threshold</code>：<code>（空）</code> ➜ **<code>範圍內小型天賦也會賦予 增加等同於你#%最大能量護盾的暈眩門檻</code>**
+- <code>[desecrated] Add #% of maximum Energy Shield to your Ailment Threshold</code>：<code>（空）</code> ➜ **<code>增加等同於你#%最大能量護盾的異常狀態門檻</code>**
+- <code>[explicit] Wind Skills which can be boosted by Elemental Ground Surfaces have #% chance to count as being boosted by Ignited Ground</code>：<code>（空）</code> ➜ **<code>可以被元素地面強化的疾風技能有#%機率 視為受到點燃地面強化</code>**
+- <code>[explicit] Every 4 seconds, Recover 4 Life for every # Life Recovery per second from Regeneration</code>：<code>（空）</code> ➜ **<code>每4秒，根據每#每秒回復的生命恢復4生命</code>**
+- <code>[explicit] Heavy Stuns targets with Opening Blows</code>：<code>（空）</code> ➜ **<code>起手打擊會沉重暈眩目標</code>**
+- <code>[explicit] #% increased Culling Strike Threshold</code>：<code>（空）</code> ➜ **<code>增加#%撲殺門檻</code>**
+- <code>[explicit] Slam Skills you use yourself cause an additional Aftershock</code>：<code>（空）</code> ➜ **<code>你自身使用的重擊技能會造成額外一次餘震</code>**
+- <code>[explicit] Add #% of maximum Energy Shield to your Stun Threshold</code>：<code>（空）</code> ➜ **<code>增加等同於你#%最大能量護盾的暈眩門檻</code>**
+- <code>[explicit] Small Passive Skills in Radius also grant Add #% of maximum Energy Shield to your Ailment Threshold</code>：<code>（空）</code> ➜ **<code>範圍內小型天賦也會賦予 增加等同於你#%最大能量護盾的異常狀態門檻</code>**
+- <code>[explicit] Withered you inflict also increases Fire Hit Damage Taken</code>：<code>（空）</code> ➜ **<code>你所施加的凋零同時會增加承受的火焰擊中傷害</code>**
+- <code>[explicit] Small Passive Skills in Radius also grant Add #% of maximum Energy Shield to your Stun Threshold</code>：<code>（空）</code> ➜ **<code>範圍內小型天賦也會賦予 增加等同於你#%最大能量護盾的暈眩門檻</code>**
+- <code>[explicit] Add #% of maximum Energy Shield to your Ailment Threshold</code>：<code>（空）</code> ➜ **<code>增加等同於你#%最大能量護盾的異常狀態門檻</code>**
+- <code>[explicit] Critical Hits Impale</code>：<code>（空）</code> ➜ **<code>暴擊時穿刺</code>**
+- <code>[explicit] Freezes targets with Opening Blows</code>：<code>（空）</code> ➜ **<code>起手打擊目標時造成冰凍</code>**
+- <code>[explicit] Gain #% of Physical Damage as Extra Damage of a random Element</code>：<code>（空）</code> ➜ **<code>獲得等同於#%物理傷害的隨機元素額外傷害</code>**
+- <code>[explicit] Inflict Corrupted Blood equal to #% of your maximum Life when you Block</code>：<code>（空）</code> ➜ **<code>格擋時施加等同於你#%最大生命的腐化之血</code>**
+- <code>[fractured] Add #% of maximum Energy Shield to your Stun Threshold</code>：<code>（空）</code> ➜ **<code>增加等同於你#%最大能量護盾的暈眩門檻</code>**
+- <code>[fractured] Small Passive Skills in Radius also grant Add #% of maximum Energy Shield to your Ailment Threshold</code>：<code>（空）</code> ➜ **<code>範圍內小型天賦也會賦予 增加等同於你#%最大能量護盾的異常狀態門檻</code>**
+- <code>[fractured] Small Passive Skills in Radius also grant Add #% of maximum Energy Shield to your Stun Threshold</code>：<code>（空）</code> ➜ **<code>範圍內小型天賦也會賦予 增加等同於你#%最大能量護盾的暈眩門檻</code>**
+- <code>[fractured] Add #% of maximum Energy Shield to your Ailment Threshold</code>：<code>（空）</code> ➜ **<code>增加等同於你#%最大能量護盾的異常狀態門檻</code>**
+- <code>[implicit] Ambushing Hits with this weapon Break # Armour</code>：<code>（空）</code> ➜ **<code>以此武器造成的伏擊擊中會破壞#護甲</code>**
+- <code>[rune] # to Stun and Ailment Threshold</code>：<code>（空）</code> ➜ **<code>#暈眩和異常狀態門檻</code>**
+- <code>[rune] Bonded: Add #% of maximum Energy Shield to your Ailment Threshold</code>：<code>（空）</code> ➜ **<code>增加等同於你#%最大能量護盾的異常狀態門檻</code>**
+- <code>[rune] Add #% of maximum Energy Shield to your Stun Threshold</code>：<code>（空）</code> ➜ **<code>增加等同於你#%最大能量護盾的暈眩門檻</code>**
+- <code>[rune] Other Idols socketed in this item gain the benefits of their Bonded modifiers</code>：<code>（空）</code> ➜ **<code>鑲嵌在此物品中的其他魔偶會獲得其命定詞綴的加成</code>**
+- <code>[rune] Bonded: Add #% of maximum Energy Shield to your Stun Threshold</code>：<code>（空）</code> ➜ **<code>增加等同於你#%最大能量護盾的暈眩門檻</code>**
+- <code>[skill] Grants Skill: Level # Sand Blink</code>：<code>（空）</code> ➜ **<code>賦予技能: 等級 # 沙影之瞬</code>**
 
-> 仅展示前 50 项，其余 287 项见完整差异文件。
+**🟢 新增 (662 项)**
 
-**🟢 新增 (66 项)**
-
-- <code>[desecrated] # to maximum number of Summoned Totems which use Melee Attacks</code>
-- <code>[desecrated] # to maximum number of Summoned Totems which cast Spells</code>
-- <code>[desecrated] #% increased Culling Strike Threshold</code>
-- <code>[desecrated] Invocated Spells deal #% increased Damage</code>
-- <code>[desecrated] Add #% of maximum Energy Shield to your Stun Threshold</code>
-- <code>[desecrated] Small Passive Skills in Radius also grant Add #% of maximum Energy Shield to your Ailment Threshold</code>
-- <code>[desecrated] Small Passive Skills in Radius also grant Add #% of maximum Energy Shield to your Stun Threshold</code>
-- <code>[desecrated] Add #% of maximum Energy Shield to your Ailment Threshold</code>
-- <code>[desecrated] #% increased Damage over Time</code>
-- <code>[enchant] Allocates Heavy Blade</code> ➜ <code>配置沉重之刃</code>
-- <code>[enchant] Allocates Prospero's Pact</code> ➜ <code>配置普洛斯彼羅的協議</code>
-- <code>[enchant] Allocates Devastating Devices</code> ➜ <code>配置破壞裝置</code>
-- <code>[enchant] Allocates Blighted Blade</code> ➜ <code>配置凋落之刃</code>
-- <code>[enchant] Allocates Spirit of Daresso</code> ➜ <code>配置德瑞索之靈</code>
-- <code>[enchant] Allocates Perandus Heirloom</code> ➜ <code>配置普蘭德斯傳家寶</code>
-- <code>[enchant] Allocates Ripping Blade</code> ➜ <code>配置撕裂之刃</code>
-- <code>[enchant] Allocates Sharpened Storm</code> ➜ <code>配置鋒銳風暴</code>
-- <code>[enchant] Allocates Clever Construction</code> ➜ <code>配置巧妙構築</code>
-- <code>[explicit] # to maximum number of Summoned Totems which use Melee Attacks</code>
-- <code>[explicit] Wind Skills which can be boosted by Elemental Ground Surfaces have #% chance to count as being boosted by Ignited Ground</code>
-- <code>[explicit] Every 4 seconds, Recover 4 Life for every # Life Recovery per second from Regeneration</code>
-- <code>[explicit] Deal #% of Overkill damage to enemies within 2 metres of the enemy killed</code> ➜ <code>對被擊殺敵人2公尺內的敵人造成等同於溢出傷害#%的傷害</code>
-- <code>[explicit] Heavy Stuns targets with Opening Blows</code>
-- <code>[explicit] # to maximum number of Summoned Totems which cast Spells</code>
-- <code>[explicit] #% increased Culling Strike Threshold</code>
-- <code>[explicit] Invocated Spells deal #% increased Damage</code>
-- <code>[explicit] Slam Skills you use yourself cause an additional Aftershock</code>
-- <code>[explicit] Allocates Heavy Blade</code> ➜ <code>配置沉重之刃</code>
-- <code>[explicit] Allocates Prospero's Pact</code> ➜ <code>配置普洛斯彼羅的協議</code>
-- <code>[explicit] Allocates Devastating Devices</code> ➜ <code>配置破壞裝置</code>
-- <code>[explicit] Allocates Blighted Blade</code> ➜ <code>配置凋落之刃</code>
-- <code>[explicit] Allocates Spirit of Daresso</code> ➜ <code>配置德瑞索之靈</code>
-- <code>[explicit] Allocates Perandus Heirloom</code> ➜ <code>配置普蘭德斯傳家寶</code>
-- <code>[explicit] Allocates Ripping Blade</code> ➜ <code>配置撕裂之刃</code>
-- <code>[explicit] Allocates Sharpened Storm</code> ➜ <code>配置鋒銳風暴</code>
-- <code>[explicit] Allocates Clever Construction</code> ➜ <code>配置巧妙構築</code>
-- <code>[explicit] Add #% of maximum Energy Shield to your Stun Threshold</code>
-- <code>[explicit] Small Passive Skills in Radius also grant Add #% of maximum Energy Shield to your Ailment Threshold</code>
-- <code>[explicit] Withered you inflict also increases Fire Hit Damage Taken</code>
-- <code>[explicit] Small Passive Skills in Radius also grant Add #% of maximum Energy Shield to your Stun Threshold</code>
-- <code>[explicit] Add #% of maximum Energy Shield to your Ailment Threshold</code>
-- <code>[explicit] Critical Hits Impale</code>
-- <code>[explicit] Freezes targets with Opening Blows</code>
-- <code>[explicit] Inflict Corrupted Blood equal to #% of your maximum Life when you Block</code>
-- <code>[explicit] #% increased Damage over Time</code>
-- <code>[fractured] Allocates Heavy Blade</code> ➜ <code>配置沉重之刃</code>
-- <code>[fractured] Allocates Sharpened Storm</code> ➜ <code>配置鋒銳風暴</code>
-- <code>[fractured] Allocates Clever Construction</code> ➜ <code>配置巧妙構築</code>
-- <code>[fractured] Add #% of maximum Energy Shield to your Stun Threshold</code>
-- <code>[fractured] Small Passive Skills in Radius also grant Add #% of maximum Energy Shield to your Ailment Threshold</code>
-
-**🔴 删除： (118 项)**
-
-- <code>[crafted] Allocates Heartbreaking</code> ➜ <code>配置裂心</code>
-- <code>[crafted] Allocates Controlling Magic</code> ➜ <code>配置操控魔法</code>
-- <code>[crafted] Allocates Shredding Contraptions</code> ➜ <code>配置粉碎裝置</code>
-- <code>[crafted] Allocates Pinpoint Shot</code> ➜ <code>配置精確射擊</code>
-- <code>[crafted] Allocates Unstable Bond</code> ➜ <code>配置不穩定連結</code>
-- <code>[crafted] Allocates Stars Aligned</code> ➜ <code>配置行列眾星</code>
-- <code>[crafted] Allocates Controlled Chaos</code> ➜ <code>配置受控混沌</code>
-- <code>[crafted] Allocates Precise Volatility</code> ➜ <code>配置精確易爆</code>
-- <code>[crafted] Allocates Heartstopping</code> ➜ <code>配置心寒</code>
-- <code>[crafted] Allocates Struck Through</code> ➜ <code>配置擊穿防禦</code>
-- <code>[crafted] Allocates Instability</code> ➜ <code>配置聚能之界</code>
-- <code>[crafted] Allocates Careful Assassin</code> ➜ <code>配置謹慎的刺客</code>
-- <code>[crafted] Allocates Steady Footing</code> ➜ <code>配置穩固立足</code>
-- <code>[crafted] Allocates Precise Invocations</code> ➜ <code>配置精確祈願</code>
-- <code>[crafted] Allocates Invigorating Grandeur</code> ➜ <code>配置振奮宏偉</code>
-- <code>[crafted] Allocates Unbreaking</code> ➜ <code>配置堅不可摧</code>
-- <code>[crafted] Allocates Critical Exploit</code> ➜ <code>配置弱點善用</code>
-- <code>[crafted] Allocates Clear Space</code> ➜ <code>配置清空區域</code>
-- <code>[crafted] Allocates Momentum</code> ➜ <code>配置氣勢</code>
-- <code>[desecrated] Invocated Spells deal #% increased Damage</code> ➜ <code>祈願法術增加#%造成的傷害</code>
-- <code>[desecrated] Small Passive Skills in Radius also grant Gain additional Stun Threshold equal to #% of maximum Energy Shield</code> ➜ <code>範圍內小型天賦也會賦予 獲得等同於最大能量護盾#%的額外暈眩門檻</code>
-- <code>[desecrated] Melee Attack Skills have # to maximum number of Summoned Totems</code> ➜ <code>近戰攻擊技能#召喚圖騰的最大數量</code>
-- <code>[desecrated] Spell Skills have # to maximum number of Summoned Totems</code> ➜ <code>法術技能#召喚圖騰的最大數量</code>
-- <code>[desecrated] Gain additional Ailment Threshold equal to #% of maximum Energy Shield</code> ➜ <code>獲得等同於最大能量護盾#%的額外異常狀態門檻</code>
-- <code>[desecrated] #% increased Culling Strike Threshold</code> ➜ <code>增加#%撲殺門檻</code>
-- <code>[desecrated] Gain additional Stun Threshold equal to #% of maximum Energy Shield</code> ➜ <code>獲得等同於最大能量護盾#%的額外暈眩門檻</code>
-- <code>[desecrated] Small Passive Skills in Radius also grant Gain additional Ailment Threshold equal to #% of maximum Energy Shield</code> ➜ <code>範圍內小型天賦也會賦予 獲得等同於最大能量護盾#%的額外異常狀態門檻</code>
-- <code>[enchant] Allocates Heartbreaking</code> ➜ <code>配置裂心</code>
-- <code>[enchant] Allocates Controlling Magic</code> ➜ <code>配置操控魔法</code>
-- <code>[enchant] Allocates Shredding Contraptions</code> ➜ <code>配置粉碎裝置</code>
-- <code>[enchant] Allocates Pinpoint Shot</code> ➜ <code>配置精確射擊</code>
-- <code>[enchant] Allocates Unstable Bond</code> ➜ <code>配置不穩定連結</code>
-- <code>[enchant] Allocates Stars Aligned</code> ➜ <code>配置行列眾星</code>
-- <code>[enchant] Allocates Controlled Chaos</code> ➜ <code>配置受控混沌</code>
-- <code>[enchant] Allocates Precise Volatility</code> ➜ <code>配置精確易爆</code>
-- <code>[enchant] Allocates Heartstopping</code> ➜ <code>配置心寒</code>
-- <code>[enchant] Allocates Struck Through</code> ➜ <code>配置擊穿防禦</code>
-- <code>[enchant] Allocates Instability</code> ➜ <code>配置聚能之界</code>
-- <code>[enchant] Allocates Careful Assassin</code> ➜ <code>配置謹慎的刺客</code>
-- <code>[enchant] Allocates Steady Footing</code> ➜ <code>配置穩固立足</code>
-- <code>[enchant] Allocates Precise Invocations</code> ➜ <code>配置精確祈願</code>
-- <code>[enchant] Allocates Invigorating Grandeur</code> ➜ <code>配置振奮宏偉</code>
-- <code>[enchant] Allocates Unbreaking</code> ➜ <code>配置堅不可摧</code>
-- <code>[enchant] Allocates Critical Exploit</code> ➜ <code>配置弱點善用</code>
-- <code>[enchant] Allocates Clear Space</code> ➜ <code>配置清空區域</code>
-- <code>[enchant] Allocates Momentum</code> ➜ <code>配置氣勢</code>
-- <code>[explicit] Invocated Spells deal #% increased Damage</code> ➜ <code>祈願法術增加#%造成的傷害</code>
-- <code>[explicit] Lose all Fragile Regrowth when Hit</code> ➜ <code>遭擊中時，失去所有脆弱生長</code>
-- <code>[explicit] Every 4 seconds, Recover 1 Life for every # Life Recovery per second from Regeneration</code> ➜ <code>每4秒，根據每#每秒回復的生命恢復1生命</code>
-- <code>[explicit] Small Passive Skills in Radius also grant Gain additional Stun Threshold equal to #% of maximum Energy Shield</code> ➜ <code>範圍內小型天賦也會賦予 獲得等同於最大能量護盾#%的額外暈眩門檻</code>
+- <code>[crafted] #% increased Effect of Small Passive Skills in Radius</code> ➜ <code>增加#%範圍內小型天賦的效果</code>
+- <code>[crafted] Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus</code> ➜ <code>範圍內核心天賦也會賦予 增加#%暴擊傷害加成</code>
+- <code>[crafted] #% increased Critical Hit Chance</code> ➜ <code>增加#%暴擊率</code>
+- <code>[crafted] #% more Spell Damage</code> ➜ <code>#%更多法術傷害</code>
+- <code>[crafted] #% more Spell Damage</code> ➜ <code>#%更多法術傷害</code>
+- <code>[crafted] Upgrades Radius to Large</code> ➜ <code>升級範圍至大</code>
+- <code>[crafted] #% more Spell Damage</code> ➜ <code>#%更多法術傷害</code>
+- <code>[desecrated] # to Trap Limit</code> ➜ <code>#陷阱上限</code>
+- <code>[desecrated] #% increased Immobilisation Buildup with Ambushing Skills</code>
+- <code>[desecrated] Traps have #% Surpassing Chance to Rearm</code> ➜ <code>陷阱有#%滿溢機率會於觸發後再次武裝</code>
+- <code>[desecrated] Sword Skills used from Ready Stance have #% chance to be Echoed</code>
+- <code>[desecrated] Generate # Glory when you kill an enemy</code> ➜ <code>當你擊殺一名敵人時生成#榮耀</code>
+- <code>[desecrated] #% increased Mana Cost Efficiency of Channelling Skills</code>
+- <code>[desecrated] #% Surpassing chance for Slam Skills you use yourself to cause an Aftershock</code> ➜ <code>由你自身使用的重擊技能有#%滿溢機率造成餘震</code>
+- <code>[desecrated] #% increased Critical Hit chance with Ambushing Skills</code> ➜ <code>伏擊技能增加#%暴擊率</code>
+- <code>[desecrated] #% Surpassing chance to extract an additional Impale</code> ➜ <code>#%滿溢機率穿刺可以被額外抽取一次</code>
+- <code>[desecrated] #% increased damage with Shades</code> ➜ <code>增加#%幽影所造成的傷害</code>
+- <code>[desecrated] #% increased Movement Speed Penalty while Readied</code>
+- <code>[desecrated] # to Buried Blade Limit</code>
+- <code>[desecrated] #% chance to create an additional Remnant</code> ➜ <code>有#%機率額外創造一道痕跡</code>
+- <code>[desecrated] # metres to Melee Strike Range with Daggers</code>
+- <code>[desecrated] #% increased Critical Hit Chance</code> ➜ <code>增加#%暴擊率</code>
+- <code>[desecrated] # to Level of all Trap Skills</code> ➜ <code>全部陷阱技能寶石的等級#</code>
+- <code>[desecrated] #% increased Shade duration</code> ➜ <code>增加#%幽影持續時間</code>
+- <code>[desecrated] #% more Spell Damage with Spells that cost Life</code>
+- <code>[desecrated] #% increased Damage while at least 5 Buried Blades are in your Presence</code>
+- <code>[desecrated] Channelling Skills deal #% increased Damage</code>
+- <code>[desecrated] #% increased Attack Damage while Surrounded</code> ➜ <code>被包圍時，增加#%攻擊傷害</code>
+- <code>[desecrated] #% increased Hazard Area of Effect</code>
+- <code>[desecrated] #% more Spell Damage</code> ➜ <code>#%更多法術傷害</code>
+- <code>[desecrated] #% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge</code> ➜ <code>當你獲得一顆狂怒球時，有#%機率獲得一顆額外的狂怒球</code>
+- <code>[desecrated] #% more Spell Damage</code> ➜ <code>#%更多法術傷害</code>
+- <code>[desecrated] You can apply # Maximum Impales on targets</code> ➜ <code>#你可以在目標身上施加的最大穿刺數量</code>
+- <code>[desecrated] #% increased Cooldown Recovery Rate for throwing Traps</code> ➜ <code>增加#%投擲陷阱的 冷卻時間恢復率</code>
+- <code>[desecrated] #% increased Damage if you have used a skill from Ready Stance Recently</code>
+- <code>[desecrated] #% chance when you gain a Power Charge to gain an additional Power Charge</code> ➜ <code>當你獲得一顆暴擊球時，有#%機率獲得一顆額外的暴擊球</code>
+- <code>[desecrated] #% increased Decay inflicted</code> ➜ <code>增加#%施加的腐蝕</code>
+- <code>[desecrated] Invocated Spells deal #% more Damage</code>
+- <code>[desecrated] Shades have #% increased maximum Life</code> ➜ <code>增加#%幽影最大生命</code>
+- <code>[desecrated] Skills which Throw Traps have +# Cooldown Use</code> ➜ <code>投擲陷阱的技能+#冷卻使用次數</code>
+- <code>[desecrated] # to Shade Limit</code>
+- <code>[desecrated] #% increased Hazard Immobilisation buildup</code>
+- <code>[desecrated] #% increased Damage with Ambushing Skills</code> ➜ <code>增加#%伏擊技能的傷害</code>
+- <code>[desecrated] Skills used while Readied have #% increased Area of Effect</code> ➜ <code>增加#%你在準備時所使用技能的範圍效果</code>
+- <code>[desecrated] #% more Spell Damage</code> ➜ <code>#%更多法術傷害</code>
+- <code>[desecrated] Flasks gain # charges per Second</code> ➜ <code>藥劑每秒獲得#充能</code>
+- <code>[desecrated] #% increased Impale Magnitude</code> ➜ <code>增加#%穿刺幅度</code>
+- <code>[desecrated] #% increased Surrounded Area of Effect</code> ➜ <code>增加#%被包圍的範圍效果</code>
+- <code>[enchant] When stealing #, instead gain a random Rare Monster Modifier for 20 seconds</code>
+- <code>[enchant] Allocates Short Temper</code>
 
 ### 🪙 通货材料变动 (static.json)
 
-**🟡 翻译与原文变更 (1 项)**
-
-- <code>[Runes] Rune of Liberation</code> · 文本：<code>崇敬巧技符文</code> ➜ **<code>崇敬解放符文</code>**
-- <code>[Runes] Rune of Liberation</code> · 英文原文：<code>Rune of Acrobatics</code> ➜ **<code>Rune of Liberation</code>**
-
-**🟢 新增 (25 项)**
-
-- <code>[Forgemarks] 分类</code>
-- <code>[Forgemarks] Auric Gold</code> ➜ <code>燦燿金錠</code>
-- <code>[Forgemarks] Bloodstone of Sevira</code> ➜ <code>瑟薇拉的血石</code>
-- <code>[Forgemarks] Bloodvial of Eldra</code> ➜ <code>艾爾德拉的血瓶</code>
-- <code>[Forgemarks] Bloodvial of Komaki</code> ➜ <code>科馬凱的血瓶</code>
-- <code>[Forgemarks] Bloodvial of Rithva</code> ➜ <code>瑞瑟瓦的血瓶</code>
-- <code>[Forgemarks] Bloodvial of Sevira</code> ➜ <code>瑟薇拉的血瓶</code>
-- <code>[Forgemarks] Crimson Copper</code> ➜ <code>腥紅銅錠</code>
-- <code>[Forgemarks] Crimson Iron</code> ➜ <code>腥紅鐵錠</code>
-- <code>[Forgemarks] Crimson Leather</code> ➜ <code>腥紅皮革</code>
-- <code>[Forgemarks] Crimson Silver</code> ➜ <code>腥紅銀錠</code>
-- <code>[Forgemarks] Eternal Gold</code> ➜ <code>永恆金錠</code>
-- <code>[Forgemarks] Incurable Hide</code> ➜ <code>無救皮革</code>
-- <code>[Forgemarks] Raw Bloodstone</code> ➜ <code>粗劣血石</code>
-- <code>[Forgemarks] Sanguine Iron</code> ➜ <code>緋紅鐵錠</code>
-- <code>[Forgemarks] Scarlet Hide</code> ➜ <code>鮮紅皮革</code>
-- <code>[Forgemarks] Sovereign Iron</code> ➜ <code>君王鐵錠</code>
-- <code>[Forgemarks] Undying Hide</code> ➜ <code>不死皮革</code>
-- <code>[Forgemarks] Vermilion Gold</code> ➜ <code>朱紅金錠</code>
-- <code>[Fragments] Sevira's First Signet</code> ➜ <code>瑟薇拉的第一圖印</code>
-- <code>[Fragments] Sevira's Second Signet</code> ➜ <code>瑟薇拉的第二圖印</code>
-- <code>[Fragments] Sevira's Third Signet</code> ➜ <code>瑟薇拉的第三圖印</code>
-- <code>[Runes] Ancient Rune of Blades</code> ➜ <code>遠古刀刃符文</code>
-- <code>[Runes] Ancient Rune of Extraction</code> ➜ <code>遠古榨取符文</code>
-- <code>[Runes] Ancient Rune of Mechanism</code> ➜ <code>遠古機關符文</code>
-
-**🔴 删除： (148 项)**
-
-- <code>[Expedition] Thaumaturgic Flux (Level 2)</code> ➜ <code>奇術熔劑（等級2）</code>
-- <code>[Expedition] Thaumaturgic Flux (Level 3)</code> ➜ <code>奇術熔劑（等級3）</code>
-- <code>[Expedition] Thaumaturgic Flux (Level 4)</code> ➜ <code>奇術熔劑（等級4）</code>
-- <code>[Expedition] Thaumaturgic Flux (Level 5)</code> ➜ <code>奇術熔劑（等級5）</code>
-- <code>[Expedition] Thaumaturgic Flux (Level 6)</code> ➜ <code>奇術熔劑（等級6）</code>
-- <code>[Expedition] Thaumaturgic Flux (Level 7)</code> ➜ <code>奇術熔劑（等級7）</code>
-- <code>[LineageSupportGems] Ahn's Citadel</code> ➜ <code>漢恩的城塞</code>
-- <code>[LineageSupportGems] Ailith's Chimes</code> ➜ <code>艾里絲的管鐘</code>
-- <code>[LineageSupportGems] Amanamu's Tithe</code> ➜ <code>阿姆那姆的稅賦</code>
-- <code>[LineageSupportGems] Arakaali's Lust</code> ➜ <code>艾爾卡莉之慾</code>
-- <code>[LineageSupportGems] Arbiter's Ignition</code> ➜ <code>仲裁者的燃灼</code>
-- <code>[LineageSupportGems] Arbiter's Reach</code> ➜ <code>仲裁者的延伸</code>
-- <code>[LineageSupportGems] Arjun's Medal</code> ➜ <code>亞瓊的獎章</code>
-- <code>[LineageSupportGems] Atalui's Bloodletting</code> ➜ <code>阿特路伊的出血</code>
-- <code>[LineageSupportGems] Atziri's Allure</code> ➜ <code>阿茲里的魅惑</code>
-- <code>[LineageSupportGems] Atziri's Communion</code> ➜ <code>阿茲里的共融</code>
-- <code>[LineageSupportGems] Atziri's Impatience</code> ➜ <code>阿茲里的不耐</code>
-- <code>[LineageSupportGems] Bhatair's Vengeance</code> ➜ <code>瓦特爾的復仇</code>
-- <code>[LineageSupportGems] Breachlord's Amalgam</code> ➜ <code>裂痕領主的融合</code>
-- <code>[LineageSupportGems] Breachlord's Rift</code> ➜ <code>裂痕領主的裂隙</code>
-- <code>[LineageSupportGems] Brutus' Brain</code> ➜ <code>布魯特斯的腦</code>
-- <code>[LineageSupportGems] Catha's Brilliance</code> ➜ <code>凱莎的輝煌</code>
-- <code>[LineageSupportGems] Cirel's Cultivation</code> ➜ <code>西瑞爾的耕植</code>
-- <code>[LineageSupportGems] Daresso's Passion</code> ➜ <code>德瑞索的熱情</code>
-- <code>[LineageSupportGems] Dialla's Desire</code> ➜ <code>達拉的渴望</code>
-- <code>[LineageSupportGems] Doedre's Undoing</code> ➜ <code>德瑞的毀滅</code>
-- <code>[LineageSupportGems] Dominus' Grasp</code> ➜ <code>神主的掌握</code>
-- <code>[LineageSupportGems] Einhar's Beastrite</code> ➜ <code>埃哈的野獸儀式</code>
-- <code>[LineageSupportGems] Esh's Prowess</code> ➜ <code>艾許的威能</code>
-- <code>[LineageSupportGems] Esh's Radiance</code> ➜ <code>艾許的光芒</code>
-- <code>[LineageSupportGems] Garukhan's Resolve</code> ➜ <code>卡洛翰的決心</code>
-- <code>[LineageSupportGems] Guatelitzi's Ablation</code> ➜ <code>瓜特利斯的消融</code>
-- <code>[LineageSupportGems] Hayoxi's Fulmination</code> ➜ <code>荷霖蔡的轟鳴</code>
-- <code>[LineageSupportGems] Her Declaration</code> ➜ <code>她的宣告</code>
-- <code>[LineageSupportGems] Ixchel's Torment</code> ➜ <code>薩雷許的折磨</code>
-- <code>[LineageSupportGems] Kalisa's Crescendo</code> ➜ <code>卡莉莎的漸強</code>
-- <code>[LineageSupportGems] Kaom's Madness</code> ➜ <code>岡姆的癲狂</code>
-- <code>[LineageSupportGems] Khatal's Rejuvenation</code> ➜ <code>卡塔爾的恢復</code>
-- <code>[LineageSupportGems] Kulemak's Dominion</code> ➜ <code>骷髏馬克的支配</code>
-- <code>[LineageSupportGems] Kurgal's Leash</code> ➜ <code>柯戈的繩索</code>
-- <code>[LineageSupportGems] Medved's Felling</code> ➜ <code>梅德偉的殞落</code>
-- <code>[LineageSupportGems] Morgana's Tempest</code> ➜ <code>魔甘娜的風暴</code>
-- <code>[LineageSupportGems] Mórrigan's Insight</code> ➜ <code>莫里根的洞察</code>
-- <code>[LineageSupportGems] Oisín's Oath</code> ➜ <code>歐辛的誓言</code>
-- <code>[LineageSupportGems] Olroth's Conviction</code> ➜ <code>奧爾羅斯的信念</code>
-- <code>[LineageSupportGems] Olroth's Hubris</code> ➜ <code>奧爾羅斯的傲慢</code>
-- <code>[LineageSupportGems] Paquate's Pact</code> ➜ <code>帕科特的協議</code>
-- <code>[LineageSupportGems] Prototype Seventeen</code> ➜ <code>十七號原型機</code>
-- <code>[LineageSupportGems] Rakiata's Flow</code> ➜ <code>萊基亞塔的流動</code>
-- <code>[LineageSupportGems] Ratha's Assault</code> ➜ <code>菈妲的強襲</code>
+> 🟢 无内容变动
 
 ### 🔎 市集筛选变动 (filters.json)
 
-**🟢 新增 (1 项)**
-
-- <code>[type_filters] Item Category / weapon.trap</code> ➜ <code>陷阱</code>
+> 🟢 无内容变动
 
 [完整差异数据](CHANGELOG.diff.json)
