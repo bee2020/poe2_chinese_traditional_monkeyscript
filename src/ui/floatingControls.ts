@@ -1,45 +1,39 @@
 import { createEl } from './domHelper';
 import { UI_TEXT } from './uiMapping';
 
-interface FloatingControlActions {
-    translationEnabled: boolean;
-    toggleTranslation: () => void;
-    applyStashLocation: () => void;
-}
+const hostId = 'poe2-tw-floating-controls';
+const panelId = 'poe2-tw-floating-actions';
 
-export function mountFloatingControls(actions: FloatingControlActions) {
-    const hostId = 'poe2-tw-floating-controls';
+export function mountFloatingControls(translationEnabled: boolean) {
     if (document.getElementById(hostId)) return;
 
     const host = createEl('div', { id: hostId });
-    const shadow = host.attachShadow({ mode: 'open' });
     const trigger = createEl('button', {
         className: 'trigger',
         attrs: {
             type: 'button',
             'aria-label': UI_TEXT.floatingControls,
-            'aria-controls': 'actions',
+            'aria-controls': panelId,
             'aria-expanded': 'false'
         },
         text: '文ᴬ'
     });
     const translation = createEl('button', {
+        className: 'applyTw',
         attrs: { type: 'button' },
-        text: actions.translationEnabled ? UI_TEXT.btnCancelTw : UI_TEXT.btnEnableTw,
-        on: { click: actions.toggleTranslation }
+        children: [createEl('span', { text: translationEnabled ? UI_TEXT.btnCancelTw : UI_TEXT.btnEnableTw })]
     });
     const stash = createEl('button', {
+        className: 'applyAutoLg',
         attrs: { type: 'button' },
-        text: UI_TEXT.btnAutoLg,
-        on: { click: actions.applyStashLocation }
+        text: UI_TEXT.btnAutoLg
     });
     const panel = createEl('div', {
-        id: 'actions',
+        id: panelId,
         attrs: { hidden: '' },
         children: [createEl('div', { className: 'actions', children: [translation, stash] })]
     });
-    const controls = createEl('div', { className: 'controls', children: [trigger, panel] });
-    shadow.append(createEl('style', { text: styles }), controls);
+    host.append(createEl('style', { text: styles }), trigger, panel);
 
     let pinned = false;
     const show = () => {
@@ -52,11 +46,11 @@ export function mountFloatingControls(actions: FloatingControlActions) {
         trigger.setAttribute('aria-expanded', 'false');
     };
 
-    controls.addEventListener('pointerenter', event => {
+    host.addEventListener('pointerenter', event => {
         if (event.pointerType === 'mouse') show();
     });
-    controls.addEventListener('pointerleave', event => {
-        if (event.pointerType === 'mouse' && !pinned && !panel.contains(shadow.activeElement)) close();
+    host.addEventListener('pointerleave', event => {
+        if (event.pointerType === 'mouse' && !pinned && !panel.contains(document.activeElement)) close();
     });
     trigger.addEventListener('click', () => {
         if (pinned) {
@@ -66,14 +60,14 @@ export function mountFloatingControls(actions: FloatingControlActions) {
             show();
         }
     });
-    controls.addEventListener('keydown', event => {
+    host.addEventListener('keydown', event => {
         if (event.key !== 'Escape' || panel.hidden) return;
         event.stopPropagation();
         trigger.focus();
         close();
     });
-    controls.addEventListener('focusout', event => {
-        if (!controls.contains(event.relatedTarget as Node | null) && !controls.matches(':hover')) close();
+    host.addEventListener('focusout', event => {
+        if (!host.contains(event.relatedTarget as Node | null) && !host.matches(':hover')) close();
     });
     document.addEventListener('pointerdown', event => {
         if (!panel.hidden && !event.composedPath().includes(host)) close();
@@ -82,18 +76,17 @@ export function mountFloatingControls(actions: FloatingControlActions) {
 }
 
 const styles = `
-    :host {
+    #${hostId} {
         position: fixed;
         inset: 26% 12px auto auto;
         z-index: 1000;
     }
-    .controls { position: relative; }
-    button {
+    #${hostId} button {
         font-family: system-ui, sans-serif;
         color: #f5f1e7;
         cursor: pointer;
     }
-    .trigger {
+    #${hostId} .trigger {
         width: 44px;
         height: 44px;
         border: 1px solid #576c70;
@@ -103,13 +96,14 @@ const styles = `
         font-size: 21px;
         font-weight: 700;
     }
-    #actions {
+    #${panelId} {
         position: absolute;
         top: 0;
         right: 100%;
         padding-right: 8px;
     }
-    .actions {
+    #${panelId}[hidden] { display: none; }
+    #${panelId} .actions {
         display: grid;
         gap: 3px;
         width: min(11rem, calc(100vw - 80px));
@@ -119,7 +113,7 @@ const styles = `
         border-radius: 10px;
         box-shadow: 0 3px 12px #0009;
     }
-    .actions button {
+    #${panelId} button {
         min-height: 38px;
         padding: 6px 8px;
         border: 0;
@@ -128,6 +122,6 @@ const styles = `
         font-size: 14px;
         text-align: left;
     }
-    .trigger:hover, .actions button:hover { background: #41585d; }
-    button:focus-visible { outline: 2px solid #e9cd93; outline-offset: -2px; }
+    #${hostId} button:hover { background: #41585d; }
+    #${hostId} button:focus-visible { outline: 2px solid #e9cd93; outline-offset: -2px; }
 `;

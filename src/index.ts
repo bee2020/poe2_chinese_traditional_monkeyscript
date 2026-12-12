@@ -106,23 +106,31 @@ function runWhenMarketReady(startApp: () => void) {
         });
 
         function initMarketApp() {
+            const checkInterval = 5000;
+
+            function checkLocalStorage() {
+                try {
+                    const hasAllCaches = localStorage.getItem('lscache-trade2data') &&
+                                         localStorage.getItem('lscache-trade2items') &&
+                                         localStorage.getItem('lscache-trade2stats') &&
+                                         localStorage.getItem('lscache-trade2filters');
+                    const span = document.querySelector('#poe2-tw-floating-controls .applyTw span');
+                    if (hasAllCaches && span) {
+                        const currentApplyState = (GM_getValue('applyState') !== undefined ? GM_getValue('applyState') : 1) as number;
+                        span.textContent = currentApplyState === 1 ? UI_TEXT.btnCancelTw : UI_TEXT.btnEnableTw;
+                    }
+                } catch (e) {
+                    console.error('[POE2繁中增强] checkLocalStorage Error:', e);
+                }
+            }
+
+            setInterval(checkLocalStorage, checkInterval);
+            checkLocalStorage();
+
             const initUI = () => {
                 try {
                     setupUIEventListeners();
-                    mountFloatingControls({
-                        translationEnabled: applyState === 1,
-                        toggleTranslation: () => {
-                            const currentApplyState = GM_getValue('applyState') || 1;
-                            GM_setValue('applyState', currentApplyState === 1 ? 2 : 1);
-                            localStorage.clear();
-                            location.reload();
-                        },
-                        applyStashLocation: () => {
-                            putPromise('/api/trade2/settings', { language: '' })
-                                .then(() => alert(UI_TEXT.autoLgSuccess))
-                                .catch(() => alert(UI_TEXT.autoLgFailed));
-                        }
-                    });
+                    mountFloatingControls(applyState === 1);
                     initWeightSelector();
                 } catch (uiErr) {
                     console.error('[POE2繁中增强] UI 初始化异常:', uiErr);
@@ -132,7 +140,7 @@ function runWhenMarketReady(startApp: () => void) {
             if (document.readyState === 'complete' || document.readyState === 'interactive') {
                 initUI();
             } else {
-                document.addEventListener('DOMContentLoaded', initUI, { once: true });
+                window.addEventListener('load', initUI);
             }
 
             const currentApplyState = (GM_getValue('applyState') !== undefined ? GM_getValue('applyState') : 1) as number;
@@ -144,6 +152,21 @@ function runWhenMarketReady(startApp: () => void) {
 
     function setupUIEventListeners() {
         document.addEventListener('click', function(event: any) {
+            if (event.target.closest('.applyTw')) {
+                event.preventDefault();
+                const currentApplyState = GM_getValue('applyState') || 1;
+                GM_setValue('applyState', currentApplyState === 1 ? 2 : 1);
+                localStorage.clear();
+                location.reload();
+            }
+            if (event.target.closest('.applyAutoLg')) {
+                event.preventDefault();
+                putPromise('/api/trade2/settings', { "language": "" }).then(() => {
+                    alert(UI_TEXT.autoLgSuccess);
+                }).catch(() => {
+                    alert(UI_TEXT.autoLgFailed);
+                });
+            }
             if (event.target.closest('.saveStat')) {
                 const saveStatElements = document.querySelectorAll('.saveStat');
                 const saveStatArray = Array.from(saveStatElements);
