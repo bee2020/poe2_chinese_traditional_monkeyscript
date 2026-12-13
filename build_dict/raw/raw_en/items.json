@@ -74,6 +74,9 @@
           "type": "Runemastered Veridical Chain"
         },
         {
+          "type": "Scarlet Pendant"
+        },
+        {
           "type": "Prospero's Coin"
         },
         {
@@ -123,6 +126,9 @@
         },
         {
           "type": "Forking Belt"
+        },
+        {
+          "type": "Loaded Belt"
         },
         {
           "type": "Iron Ring"
@@ -222,6 +228,14 @@
           "type": "Solar Amulet",
           "text": "Beacon of Azis Solar Amulet",
           "name": "Beacon of Azis",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Loaded Belt",
+          "text": "Belmund's Bandolier Loaded Belt",
+          "name": "Belmund's Bandolier",
           "flags": {
             "unique": true
           }
@@ -523,6 +537,14 @@
           }
         },
         {
+          "type": "Stellar Amulet",
+          "text": "Hinekora's Will Stellar Amulet",
+          "name": "Hinekora's Will",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Iron Ring",
           "text": "Icefang Orbit Iron Ring",
           "name": "Icefang Orbit",
@@ -679,6 +701,14 @@
           "type": "Iron Ring",
           "text": "Prized Pain Iron Ring",
           "name": "Prized Pain",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Scarlet Pendant",
+          "text": "Reins of the Lord Scarlet Pendant",
+          "name": "Reins of the Lord",
           "flags": {
             "unique": true
           }
@@ -1023,6 +1053,9 @@
           "type": "Exquisite Vest"
         },
         {
+          "type": "Runeforged Exquisite Vest"
+        },
+        {
           "type": "Runemastered Exquisite Vest"
         },
         {
@@ -1164,10 +1197,19 @@
           "type": "Monastic Garb"
         },
         {
+          "type": "Runeforged Monastic Garb"
+        },
+        {
           "type": "Reckoner Jacket"
         },
         {
+          "type": "Runeforged Reckoner Jacket"
+        },
+        {
           "type": "Umbral Garb"
+        },
+        {
+          "type": "Runeforged Umbral Garb"
         },
         {
           "type": "Assassin Garb"
@@ -1332,16 +1374,25 @@
           "type": "Havoc Raiment"
         },
         {
+          "type": "Runeforged Havoc Raiment"
+        },
+        {
           "type": "Runemastered Havoc Raiment"
         },
         {
           "type": "Arcane Raiment"
         },
         {
+          "type": "Runeforged Arcane Raiment"
+        },
+        {
           "type": "Runemastered Arcane Raiment"
         },
         {
           "type": "Enlightened Robe"
+        },
+        {
+          "type": "Runeforged Enlightened Robe"
         },
         {
           "type": "Runeforged Tattered Robe"
@@ -1509,6 +1560,9 @@
           "type": "Abyssal Cuirass"
         },
         {
+          "type": "Runeforged Abyssal Cuirass"
+        },
+        {
           "type": "Runeforged Rusted Cuirass"
         },
         {
@@ -1629,7 +1683,13 @@
           "type": "Gladiator Armour"
         },
         {
+          "type": "Runeforged Gladiator Armour"
+        },
+        {
           "type": "Heroic Armour"
+        },
+        {
+          "type": "Runeforged Heroic Armour"
         },
         {
           "type": "Runemastered Heroic Armour"
@@ -1767,6 +1827,9 @@
           "type": "Lamellar Mail"
         },
         {
+          "type": "Runeforged Lamellar Mail"
+        },
+        {
           "type": "Grand Regalia"
         },
         {
@@ -1809,13 +1872,22 @@
           "type": "Venerated Mantle"
         },
         {
+          "type": "Runeforged Venerated Mantle"
+        },
+        {
           "type": "Revered Vestments"
+        },
+        {
+          "type": "Runeforged Revered Vestments"
         },
         {
           "type": "Runemastered Revered Vestments"
         },
         {
           "type": "Corvus Mantle"
+        },
+        {
+          "type": "Runeforged Corvus Mantle"
         },
         {
           "type": "Runemastered Corvus Mantle"
@@ -2058,6 +2130,9 @@
           "type": "Embroidered Boots"
         },
         {
+          "type": "Runeforged Embroidered Boots"
+        },
+        {
           "type": "Frayed Shoes"
         },
         {
@@ -2134,6 +2209,9 @@
         },
         {
           "type": "Bladed Shoes"
+        },
+        {
+          "type": "Runeforged Bladed Shoes"
         },
         {
           "type": "Featherweight Boots"
@@ -2241,6 +2319,9 @@
           "type": "Elaborate Sandals"
         },
         {
+          "type": "Runeforged Elaborate Sandals"
+        },
+        {
           "type": "Rough Greaves"
         },
         {
@@ -2341,6 +2422,9 @@
         },
         {
           "type": "Totemic Greaves"
+        },
+        {
+          "type": "Runeforged Totemic Greaves"
         },
         {
           "type": "Mail Sabatons"
@@ -2542,6 +2626,9 @@
         },
         {
           "type": "Oracular Focus"
+        },
+        {
+          "type": "Runeforged Magus Focus"
         },
         {
           "type": "Runeforged Twig Focus"
@@ -2766,6 +2853,9 @@
           "type": "Engraved Bracers"
         },
         {
+          "type": "Runeforged Engraved Bracers"
+        },
+        {
           "type": "Gauze Wraps"
         },
         {
@@ -2845,6 +2935,9 @@
         },
         {
           "type": "Utility Wraps"
+        },
+        {
+          "type": "Runeforged Utility Wraps"
         },
         {
           "type": "Runemastered Utility Wraps"
@@ -3066,6 +3159,9 @@
           "type": "Destroyer Mitts"
         },
         {
+          "type": "Runeforged Destroyer Mitts"
+        },
+        {
           "type": "Ringmail Gauntlets"
         },
         {
@@ -3240,6 +3336,9 @@
           "type": "Signet Cuffs"
         },
         {
+          "type": "Runeforged Signet Cuffs"
+        },
+        {
           "type": "Tethering Bands"
         },
         {
@@ -3250,6 +3349,9 @@
         },
         {
           "type": "Covert Hood"
+        },
+        {
+          "type": "Runeforged Covert Hood"
         },
         {
           "type": "Runemastered Covert Hood"
@@ -3378,6 +3480,9 @@
           "type": "Velvet Cap"
         },
         {
+          "type": "Runeforged Velvet Cap"
+        },
+        {
           "type": "Runemastered Velvet Cap"
         },
         {
@@ -3483,6 +3588,9 @@
           "type": "Shaded Mask"
         },
         {
+          "type": "Runeforged Shaded Mask"
+        },
+        {
           "type": "Death Mask"
         },
         {
@@ -3496,6 +3604,9 @@
         },
         {
           "type": "Twilight Tiara"
+        },
+        {
+          "type": "Runeforged Twilight Tiara"
         },
         {
           "type": "Magus Tiara"
@@ -3637,6 +3748,9 @@
         },
         {
           "type": "Guardian Greathelm"
+        },
+        {
+          "type": "Runeforged Guardian Greathelm"
         },
         {
           "type": "Corroded Greathelm"
@@ -3852,10 +3966,16 @@
           "type": "Decorated Helm"
         },
         {
+          "type": "Runeforged Decorated Helm"
+        },
+        {
           "type": "Runemastered Decorated Helm"
         },
         {
           "type": "Gallant Helm"
+        },
+        {
+          "type": "Runeforged Gallant Helm"
         },
         {
           "type": "Grand Visage"
@@ -3978,6 +4098,9 @@
           "type": "Archon Crown"
         },
         {
+          "type": "Runeforged Archon Crown"
+        },
+        {
           "type": "Tenebrous Crown"
         },
         {
@@ -3994,6 +4117,9 @@
         },
         {
           "type": "Ornate Buckler"
+        },
+        {
+          "type": "Runeforged Ornate Buckler"
         },
         {
           "type": "Runemastered Ornate Buckler"
@@ -4030,9 +4156,6 @@
         },
         {
           "type": "Painted Buckler"
-        },
-        {
-          "type": "Runeforged Ornate Buckler"
         },
         {
           "type": "Runeforged Plated Buckler"
@@ -4143,10 +4266,19 @@
           "type": "Phalanx Tower Shield"
         },
         {
+          "type": "Runeforged Phalanx Tower Shield"
+        },
+        {
           "type": "Defiant Tower Shield"
         },
         {
+          "type": "Runeforged Defiant Tower Shield"
+        },
+        {
           "type": "Blacksteel Tower Shield"
+        },
+        {
+          "type": "Runeforged Blacksteel Tower Shield"
         },
         {
           "type": "Runemastered Blacksteel Tower Shield"
@@ -4386,6 +4518,9 @@
           "type": "Mosaic Targe"
         },
         {
+          "type": "Runeforged Mosaic Targe"
+        },
+        {
           "type": "Venerable Defender"
         },
         {
@@ -4396,6 +4531,9 @@
         },
         {
           "type": "Empyreal Crest Shield"
+        },
+        {
+          "type": "Runeforged Empyreal Crest Shield"
         },
         {
           "type": "Deified Crest Shield"
@@ -4516,6 +4654,9 @@
         },
         {
           "type": "Stoic Crest Shield"
+        },
+        {
+          "type": "Runeforged Stoic Crest Shield"
         },
         {
           "type": "Glacial Fortress"
@@ -8446,6 +8587,9 @@
           "type": "Incurable Hide"
         },
         {
+          "type": "Undying Hide"
+        },
+        {
           "type": "Scarlet Hide"
         },
         {
@@ -8461,6 +8605,9 @@
           "type": "Auric Gold"
         },
         {
+          "type": "Eternal Gold"
+        },
+        {
           "type": "Vermilion Gold"
         },
         {
@@ -8471,6 +8618,9 @@
         },
         {
           "type": "Bloodvial of Rithva"
+        },
+        {
+          "type": "Bloodvial of Sevira"
         },
         {
           "type": "Sanguine Iron"
@@ -9676,6 +9826,9 @@
           "type": "Ancient Rune of Blades"
         },
         {
+          "type": "Ancient Rune of Mechanism"
+        },
+        {
           "type": "Ancient Rune of the Titan"
         },
         {
@@ -9784,6 +9937,9 @@
           "type": "Legacy of Foxshade"
         },
         {
+          "type": "Legacy of Gatecrasher"
+        },
+        {
           "type": "Legacy of Greymake"
         },
         {
@@ -9829,6 +9985,9 @@
           "type": "Legacy of Quill Rain"
         },
         {
+          "type": "Legacy of Redbeak"
+        },
+        {
           "type": "Legacy of Rondel de Ezo"
         },
         {
@@ -9851,6 +10010,9 @@
         },
         {
           "type": "Legacy of The Blood Thorn"
+        },
+        {
+          "type": "Legacy of The Fallen Formation"
         },
         {
           "type": "Legacy of The Knight-errant"
@@ -9884,6 +10046,9 @@
         },
         {
           "type": "Legacy of Wings of Caelyn"
+        },
+        {
+          "type": "Legacy of Winter's Bite"
         },
         {
           "type": "Legacy of Wulfsbane"
@@ -11107,6 +11272,9 @@
           "type": "Charged Staff"
         },
         {
+          "type": "Cloak of Darkness"
+        },
+        {
           "type": "Cluster Trap"
         },
         {
@@ -11398,6 +11566,9 @@
           "type": "Runic Reprieve"
         },
         {
+          "type": "Sandblast"
+        },
+        {
           "type": "Sand Scour"
         },
         {
@@ -11680,6 +11851,12 @@
           "type": "Atalui's Bloodletting"
         },
         {
+          "type": "Atmospheric Mana"
+        },
+        {
+          "type": "Beguiling Shades"
+        },
+        {
           "type": "Behead I"
         },
         {
@@ -11711,6 +11888,9 @@
         },
         {
           "type": "Bloodthirst"
+        },
+        {
+          "type": "Blood Reave"
         },
         {
           "type": "Knockback"
@@ -11878,6 +12058,9 @@
           "type": "Crescendo II"
         },
         {
+          "type": "Dark Torture"
+        },
+        {
           "type": "Coursing Current"
         },
         {
@@ -11927,6 +12110,9 @@
         },
         {
           "type": "Dismember I"
+        },
+        {
+          "type": "Dismember II"
         },
         {
           "type": "Drain Ailments"
@@ -11984,6 +12170,9 @@
         },
         {
           "type": "Eroding Sands"
+        },
+        {
+          "type": "Escalating Totems"
         },
         {
           "type": "Essence Harvest"
@@ -12050,6 +12239,9 @@
         },
         {
           "type": "Fiery Death"
+        },
+        {
+          "type": "Ancestral Inferno"
         },
         {
           "type": "Fire Exposure"
@@ -12121,6 +12313,9 @@
           "type": "Gouge"
         },
         {
+          "type": "Growing Storm"
+        },
+        {
           "type": "Healing Runes"
         },
         {
@@ -12166,10 +12361,16 @@
           "type": "Impaling Blade I"
         },
         {
+          "type": "Impaling Blade III"
+        },
+        {
           "type": "Impaling Blade II"
         },
         {
           "type": "Impending Doom"
+        },
+        {
+          "type": "Imminent Doom"
         },
         {
           "type": "Inexorable Critical"
@@ -12325,6 +12526,9 @@
           "type": "Neural Overload"
         },
         {
+          "type": "Ngamahu's Fire"
+        },
+        {
           "type": "Nova Projectiles"
         },
         {
@@ -12341,6 +12545,9 @@
         },
         {
           "type": "Open Wound"
+        },
+        {
+          "type": "Open Wound II"
         },
         {
           "type": "Overabundance I"
@@ -12436,6 +12643,9 @@
           "type": "Charge Profusion II"
         },
         {
+          "type": "Prolonged Electrocution"
+        },
+        {
           "type": "Puppet Master I"
         },
         {
@@ -12461,6 +12671,9 @@
         },
         {
           "type": "Resilient Shades I"
+        },
+        {
+          "type": "Resilient Shades II"
         },
         {
           "type": "Rising Tempest"
@@ -12532,6 +12745,12 @@
           "type": "Mana Leech"
         },
         {
+          "type": "Spectral Staggershot"
+        },
+        {
+          "type": "Spectral Twinshot"
+        },
+        {
           "type": "Spell Echo"
         },
         {
@@ -12583,6 +12802,9 @@
           "type": "Unleash"
         },
         {
+          "type": "Unstable Ground"
+        },
+        {
           "type": "Uruk's Smelting"
         },
         {
@@ -12602,6 +12824,9 @@
         },
         {
           "type": "Wildfire"
+        },
+        {
+          "type": "Wind Blades"
         },
         {
           "type": "Window of Opportunity I"
@@ -12814,6 +13039,9 @@
           "type": "Clash"
         },
         {
+          "type": "Cold Inhibitor"
+        },
+        {
           "type": "Ratha's Assault"
         },
         {
@@ -12850,6 +13078,9 @@
           "type": "Crazed Minions"
         },
         {
+          "type": "From the Icy Brink"
+        },
+        {
           "type": "Crystalline Shards"
         },
         {
@@ -12874,6 +13105,9 @@
           "type": "Daresso's Passion"
         },
         {
+          "type": "Darktongue's Reproach"
+        },
+        {
           "type": "Dauntless"
         },
         {
@@ -12884,6 +13118,9 @@
         },
         {
           "type": "Deadly Resolve"
+        },
+        {
+          "type": "Deatheater"
         },
         {
           "type": "Deathmarch"
@@ -13705,6 +13942,14 @@
         },
         {
           "type": "Diamond",
+          "text": "Pale Sovereign's Demand Diamond",
+          "name": "Pale Sovereign's Demand",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Diamond",
           "text": "Prism of Belief Diamond",
           "name": "Prism of Belief",
           "flags": {
@@ -13757,6 +14002,9 @@
         },
         {
           "type": "Breachlord Sac"
+        },
+        {
+          "type": "Sevira's Third Signet"
         },
         {
           "type": "Raven's Reflection"
@@ -14685,6 +14933,9 @@
           "type": "Infernal Crossbow"
         },
         {
+          "type": "Conscripted Instrument"
+        },
+        {
           "type": "Runeforged Makeshift Crossbow"
         },
         {
@@ -15252,6 +15503,9 @@
           "type": "Arming Longsword"
         },
         {
+          "type": "Cursed Blade"
+        },
+        {
           "type": "Runeforged Bastard Sword"
         },
         {
@@ -15758,16 +16012,16 @@
           }
         },
         {
-          "type": "Runeforged Oak Greathammer",
-          "text": "Hrimnor's Hymn Runeforged Oak Greathammer",
+          "type": "Runemastered Oak Greathammer",
+          "text": "Hrimnor's Hymn Runemastered Oak Greathammer",
           "name": "Hrimnor's Hymn",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Oak Greathammer",
-          "text": "Hrimnor's Hymn Runemastered Oak Greathammer",
+          "type": "Runeforged Oak Greathammer",
+          "text": "Hrimnor's Hymn Runeforged Oak Greathammer",
           "name": "Hrimnor's Hymn",
           "flags": {
             "unique": true
@@ -16072,6 +16326,14 @@
           }
         },
         {
+          "type": "Cursed Blade",
+          "text": "Makoto Cursed Blade",
+          "name": "Makoto",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Totemic Greatclub",
           "text": "Marohi Erqi Totemic Greatclub",
           "name": "Marohi Erqi",
@@ -16179,6 +16441,14 @@
           "type": "Shrine Sceptre",
           "text": "Palm of the Dreamer Shrine Sceptre",
           "name": "Palm of the Dreamer",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Conscripted Instrument",
+          "text": "Penance Conscripted Instrument",
+          "name": "Penance",
           "flags": {
             "unique": true
           }
@@ -16716,6 +16986,14 @@
           "type": "Perching Staff",
           "text": "The Raven's Flock Perching Staff",
           "name": "The Raven's Flock",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Chronal Sceptre",
+          "text": "The Sands of Time Chronal Sceptre",
+          "name": "The Sands of Time",
           "flags": {
             "unique": true
           }
