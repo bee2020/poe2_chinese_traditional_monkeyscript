@@ -213,7 +213,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/19f4c1ad029d52c26a4204fcf5b67dcf8052fef0cfe9968f75ef611c29dda089",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f4e600e739eb144015b37f84f0f9218fc6d35b9f39726859fb1488015a6e7c1b"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a137328014f1f59120459bcef288660d0a5babee1367cbff8840fcadfaf685fe"
       ]
     },
     {
@@ -432,7 +432,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/0c7abf3083c05ceca108ffb1be1bf2626905eb8c1c08ab4f6c87d5cfe9695107",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f54c0c0e3356d246b536308563dcebc6ae996f07ab24fc05a1d41e306d7178ff"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1fa2824bb36b53e220b1731dc548db8811edb58b5822f7355dacb23bffe688f0"
       ]
     },
     {
@@ -540,6 +540,25 @@
       ]
     },
     {
+      "id": "2226",
+      "enName": "Apostle of Decay",
+      "twName": "衰敗使徒",
+      "en": [
+        "10% reduced maximum Energy Shield",
+        "10% reduced maximum Life",
+        "41% increased Decay inflicted"
+      ],
+      "tw": [
+        "減少10%最大能量護盾",
+        "減少10%最大生命",
+        "增加41%施加的腐蝕"
+      ],
+      "urls": [
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/6ad5bc620a993deb2f8dcd7cff61ab569dee0cbb2c7aa21d73fd2c2615d013d8",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/732b51fc5e3110b41b87574724f09108a034d4ccc46a55bbc832ce184dee0fa3"
+      ]
+    },
+    {
       "id": "2335",
       "enName": "Turn the Clock Forward",
       "twName": "時光前推",
@@ -568,7 +587,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/e830aa69bc88fcd3229c60612553633faae8d64c0c5a9fecad1f08f0b630787e",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/226ba678cfd9f70312cda8a52ff69542fde12ba635f6d415017d4d8534ad9093"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/20613500ab20a233cf0f0bcf219b5562acdfd50c4f9c64aac83f1d2ce8fe19c2"
       ]
     },
     {
@@ -638,7 +657,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/16b17e4e8e29de29374c720c43e7e34116411a34185b4f81463107620e45fe08",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/514a0de1a12fc261b1acc65e1fd90d8f705416de94b8cea33135d9b3a2660280"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/5877ec4c5ff2bc5a51f478ec081fb65dc739ea10cbe21c4965503265e05de2d0"
       ]
     },
     {
@@ -687,7 +706,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/708081142860cba335fdf8ca2705bbab69c9b31324e30b00ddb43a1d22f705ce",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/def937d8ce1ff6009f22ad463f27915735b0aef5e820dea24dd9bebb0a2dd4d8"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/d78a89d28ac336defcd83ab5fedbbb10f45882c7233e71b1253d5cf67c39aaf9"
       ]
     },
     {
@@ -725,7 +744,24 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/267f37b9d954aa25c906c340424b4c861d59cca65e31d8ebbdcfef5c6496a6ff",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/2ff6cd50e3e4d8f376a8768adbf58de50b245b9b7f976edf5ae8a25fc6f7af34"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/70f401b205879e077cddc70e6f418ca84f4aa7aef35b86145a4102d14deb81c3"
+      ]
+    },
+    {
+      "id": "2967",
+      "enName": "Eternal Agony",
+      "twName": "永恆苦痛",
+      "en": [
+        "Enemies Pinned by you deal 25% reduced Damage",
+        "Curses on Enemies Pinned by you do not expire"
+      ],
+      "tw": [
+        "被你釘身的敵人會減少25%傷害",
+        "作用於被你釘身敵人的詛咒不會消逝"
+      ],
+      "urls": [
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/e6332d7f6632a49894c151a2c2d261d561b292232e52215218380b39e76c4a8e",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/2dbf30d1bde5aaf2f98e2e86527da663fac7f4af0c4c0073fc4e9974fcde82e7"
       ]
     },
     {
@@ -742,7 +778,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/b4aae7f21f0c195e6c8abf9042888d459bdaadd10cb900526cc8f693ebc4ad2e",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/98a69a211a7e4a7e8389af110188da11b1b705e1e280257cf0c83fe12270ed15"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/2f7d62cf05132d2455f1c0d4e456c5ab37efa89bc9d81edf11e4ab69443835cc"
       ]
     },
     {
@@ -756,8 +792,8 @@
         "獲得等同於已裝備身體護甲的物品護甲值10%的物理荊棘傷害"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/45b41a913236c086e6211ae5f974bf859af20cabc911d7c51044185d5922cee7",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/abda5202d654818352f81a9de37241ce8be6fa04056bb6f026e070f8d02855f0"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/e504c23c26e0f228c59c6fa519f2605e6c645361d2f381556a9742e5a45b2197",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/8f93a6e73234e763dd5568e78ba22cb6b41367327c6d7a98d917fc754429c216"
       ]
     },
     {
@@ -908,7 +944,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/227604cb8f74b53f12d3f3f118a722ab3cb08e4443d1950553aba7130f16389f",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/2dba69895a9d8042d6111000ebde1986c5dbc0fb6c0cc4f0ad487f9d8a0db5d9"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/5965f1019a6565acce8a463246d53706ec72d1ae2a0e06a21713158755ed895b"
       ]
     },
     {
@@ -923,7 +959,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4fafea7da16f4872e7ad38e83eabfd6c8954d9bf843ec0ce07c6c0bbb63a6dc9",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/06acb57ec2062ce868bc02014e1c133827ca77b50e82297ae4b3155632d1f175"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/62df2ec7eccd06a6882fd81c9e9502deaeadf0b1e2f0bbcbb77531e976412377"
       ]
     },
     {
@@ -968,7 +1004,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/3741ad6d98517e0111b358275df7b13edc4d055c0870a7be56ec8bcb770ed2f0",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/8ed571b414fdd03f5e50b75fa0c5ab9005523f7e7179508a04aed820ee10181b"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/4aafce6bdc25f42ea7b71593d48151530cfcb011db3bfca046f4b591db1defe2"
       ]
     },
     {
@@ -987,7 +1023,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4cd5f98778f71ad09179b5359045facf7a8004a429da8dc22951ab2c39bb5f82",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/8634334c909dc58b209eb018533a24ce1c77391c087aaf001f210cd7a8bcfeff"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/5b95675a3646c513820de264a22b1d59bf22a66d6e9c8880c8e205232e3b49fd"
       ]
     },
     {
@@ -1004,7 +1040,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/d9d6283816f596804c373a1d8a5bb768b20d07b5497fc1137ef19748ad7fa5e3",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b405ba25034159b5a324258a237e13fbb1cc6c2ca3b3ef75c857a4920af35e35"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/da86b861868d5665814df1b79b3bdf5d1c106abf0b46577b22677f70907a31d0"
       ]
     },
     {
@@ -1052,8 +1088,8 @@
         "釘身的敵人不能造成暴擊"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/8f81436aa6e73a356c6b20a195f5f911a103aa86e804c20f272cfa3093a93db4",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/353c5dff24813ef722332d392ffeaa7dc9ba5115a0f136f1bb699684ef09698f"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/85c20c9605cf07c63ceceb7d6e2a50e0bdc132cba677068f01f7b7345257ac09",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/5ca03e32ed726b2268a0c4943cb664e63e42433d7916351e76461dbf75ca1fdb"
       ]
     },
     {
@@ -1168,7 +1204,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/7c588671527a43fecad1c3b2ce714f091c88d9b43ca78ac20f0618ec69d57b2b",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/89de05958c9e10ea53716edb34cacba85182c1cdf04cb5c4c00ecf62cc548a83"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/9ff6d03268dbe2abff1c4d6ef53ecbb13da27936a034f0e75cc92b57257d0a02"
       ]
     },
     {
@@ -1185,7 +1221,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/5d8be2e7a2f3bc9661cf6c2377740e1737fb79036df0f8c792e66a326cedf015",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6e0a4dd261bd6f6869abd618ecb13bf6bf0a03370d092e4f938c69e6a77d0368"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b09f34f8297230f109141961a80133e294dea2c51d65cb942003ab430934926e"
       ]
     },
     {
@@ -1423,7 +1459,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/f14cd8c9f5bd626e95b3a06463e23af382063e2161be51d1394a79492abb094c",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/102938703e3a2dca3735565b65153da7f010e9993f24e10fc41c06caf62604f0"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1d242a1a7366927565a518f11474b9e84f6a94e9c38ad746abe365dffc54ccd9"
       ]
     },
     {
@@ -1454,8 +1490,8 @@
         "你的圖騰擊中時會施加饞癆，持續8秒"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/55eee61519f7097c0911eb176b8dddd37319e246b67532ea482a4002df8c394a",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/889eb76bceafa33fbf5f4cb02f6338579b7e34b79685c7c80376c3d9ac8be9ea"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/36a484f3125d71841e79f28c84b50b3f8c5d17f0b2445290f78dac1399ec1fd3",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a2aaad078b22748071c94d483138acf9e939d86ae1cc4364a4429fcecaa602a0"
       ]
     },
     {
@@ -1470,7 +1506,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/03aeedf6ddf0d4d727ed9b7c091e694177e2198b2e6bf0464432eea27b51277e",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/68c0b3e53abb078104507a6afa0a338eac275f3b1ca88a6d01e2c7ec242645f5"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/d2e6bb5b6a876509c34e6fdac0efe6b03ec449963272d9dbde700644b8bd0898"
       ]
     },
     {
@@ -1574,7 +1610,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/81f72fbfa79cb3ef00c73402ab457f4525a9b61c56e117295e4553e3f30d95ae",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/473bb48f8e4e5818727a4e3377d4e9f1d05d40e4983d9e3347285edb339abc88"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6d51ce7961685dbba5582fd24c2f0fd0aa000dac3b64a730d571c1afb03634a1"
       ]
     },
     {
@@ -1644,7 +1680,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/2aeae906a531fac40d4e36e80ffe96d9fbd3a6b9637cca0e25fb66667d596c47",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/e9d4ce0018d8fa8d80f3e62bb0113ad92c0ec18c6735877876b231070a5136ba"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/3d8d841b611a6cae9924e5696502af8d8c7d6659ddf54ae748a3c62fcf0f644b"
       ]
     },
     {
@@ -1817,7 +1853,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/1590a19c3d0d5d76cac40c191a25a75a0e42508c0b15351ba63606390ea1a21c",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/2df52bb129822cf4100e99bd061d2d45324686fcddffa0a7abe30c1eab5d86b5"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a43bd2dbb316d59d03d57087af5c82f28b35af4adbafe06c74b360121a377d58"
       ]
     },
     {
@@ -1848,8 +1884,8 @@
         "增加等同於你30%最大能量護盾的暈眩門檻"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/90555f0713c57d04182e37d4422a6b6a369d47b6e02d9e07f89b855db6bdc5bb",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/0476d31e396a1c5d77c8f91b0d9a95e2b48ca7a366889ea6698ed342ff1f9ee7"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/8a8dbca355a9d499e1ea2233181114206ae7f59822903e6ecaa52648634616a3",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/25600af97c8a92ee41fe56689954b3f4b478fc255cc104d765523067a02c0c2f"
       ]
     },
     {
@@ -1866,7 +1902,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/d7843b12342ef8e8fcad4900f281db8dc5bd4d3bf3bd7b66e0d07c4d19374e46",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/fbcca9406cd60c39fa49d26ec7b8d19d8b90e7a52e14b5f16f290fe3dfa18eed"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a509770fe7a78b77d4a7b35b3633fe72b137a1bff5a20117edf0ca0ac58c9d46"
       ]
     },
     {
@@ -1881,7 +1917,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/1adbf4033c7439044460107d21625005dde321a64bb18ae3ed61b1d4ec192a34",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/fcd1458457c6c2fa36d8e74b5c884ee21900b809bae2c6723ba51c5bb259baa0"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/cdce5deda48268a25b58225f377ca23c74daff10a7dd1203da16fb66aa82e45f"
       ]
     },
     {
@@ -1915,7 +1951,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/bee90854766a63a416d7f5f47204df3b390c390f57b75068f09a9466d29cee94",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b6ae7b988e8ad88c6911fa3c52c157c645b8fdeb9ef306f958db8ee43bd80f24"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/7d7739f8b8e254e714ae39900613fb9aed9810f7f4dfad4e96c229566300c6c2"
       ]
     },
     {
@@ -1932,7 +1968,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/593f70b951d0cee329b37b3b176a8132f835b9afef1fd03e0db8ce1b1a31e00f",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/af5ef196ede98a2b14e43c3204811aa9f83e9f011937874d577d80eb6b9d3fe3"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/639cd51a49e55d099162b4758d1633857ff6f15f1a723b7307043b6340561f92"
       ]
     },
     {
@@ -2066,7 +2102,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/624f0284e4898c2dc6bf6048ce56eb17294dc64f82019e1bbeb32e21210ec1c1",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/d9e1bd7cb6a3fb8cb7752a155fe7bbb20a5bfa130c26774c129d63df3efeaaab"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b1ebf352348dbdd4136192ee9a62ea9082cf3a0e26cb27d4e1b878b8b3405bdd"
       ]
     },
     {
@@ -2081,7 +2117,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/5b1962fd2a434b127afad121da46882df5694c998522b04332409d3324f44111",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/293d15642913df91e7071db78986e4b9cecc21095ec0cbbcb1b7d3176c90ebda"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/5fd1aac132544708dd6e8a31415b8aca0c7a1f4d9de632650c4502b4f6509a8b"
       ]
     },
     {
@@ -2130,7 +2166,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/5765cb326817f7ca0a5f8e33d4822871db7a9a4424c6e138c47e529082c52539",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/7035cd8257b2e7bfd0b5ba6cb5d0a4b07e8152614ef7bf183c5437616a61b818"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b6136726c2363d271a1875cd986b11ef8f1dc1e0316c53bbc4a42058767dcfe6"
       ]
     },
     {
@@ -2160,7 +2196,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/b3617f1f665c2b1207516d3660d2c533435a2822df9071993d35892329de2730",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/c850a493e771af7417fad568f7e552360a5c8095e3b8c759ca93d1d966dccee9"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/4b006886be276eef15877c9ce90b92b41d6f26717c4e8a93619de0f58efec363"
       ]
     },
     {
@@ -2294,7 +2330,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/7f69ffdf15283f963a8aa1a707f59945f36432526c7b6e42a88c56b1b6fe4bb6",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a642215a759e476a0472dc868add7b1bdcb611b24630b8bd21960f87f01f3d92"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/468fda239d81a473e62d2904b1b79d7f5fc19768cc11d4a2e66d458637be7ede"
       ]
     },
     {
@@ -2412,8 +2448,8 @@
         "3公尺範圍內無敵人時，增加40%長矛的投射物傷害"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/05338e099aaa08d60959bc173a5255c297c7b04130b81d13af5f9e8bcea704fe",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/e1e7f61afa958840f2f586abdf1a1e2b880b8fc66645cf3d52827b69da01a908"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/d99ccf48820bd1afa22f6d1854878ad553366fa3e31e47e6f178d8bec81f9ac0",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/8278e8e8a0f9d1622e59a0ea829e9e365bf41e631f65665464493f3b3595f2d6"
       ]
     },
     {
@@ -2462,7 +2498,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/84813c0b0950db04179fc0950bdcd2bada266e86927b88ffb8f8a31e7da226a7",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/927b9abff28951ef60b03afdd22b4f18248ec9a1a7495470842d47ab641b14f9"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/33796a4c9d017cb0496d81f4c7950faf7cb31babc7b9aa9cbe37254450b1a0e6"
       ]
     },
     {
@@ -2547,7 +2583,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/363c9cb5517458d70e19b60a5a130b3cfdc3c3c1159a01d411f71cda7d25266f",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/114a29e4afdf7950f9672748237d624c2a4affee4b629dc02fce4979e59b9793"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/36f025cb85e271f8893b10ba8cab862bd1340287ff4e2a8a959a4d9ff12c779d"
       ]
     },
     {
@@ -2600,7 +2636,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/ea83e25844bafe481b3c5b352e8f6d35fff3fcf991629cdaa410e6bf96d04ac4",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b6a2310efb30959291637ce7a10e0d766e9643e5ddf6cc7d34d5cf3d70dee238"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/fa32f8847528e8ad99a46d9bbead10136dbedc9ebbc3b087ec399d8a304811b9"
       ]
     },
     {
@@ -2634,7 +2670,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/41dbf67cc86966bf5aca74277d686f0182633fbb89f43949c1ca2e1fdc5bf4c3",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b87e7d9f718bd7d8558ff2d9ff14026fad6ed384885af419034d9051931dd038"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/411f58cae8d2bb5da91c6761e833401756ddc03635deea0bedc979aee576aac1"
       ]
     },
     {
@@ -2820,8 +2856,8 @@
         "can see monster categories [1]"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/aa3e7db92959561ef7a6072ccb3828fdb993236f543ad8ae09d6da896906a4db",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/e1bec2c4e010f19565a6375f43f49f51b780aec08c4056f40308d1ee55771ba1"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/44124f0e1137ff4b1bd47862778262757b21114330a0a898f2d995cc7fc168bb",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/2bcb94641b7ef995f02eb3f1118f6bb63516ec43bc20c10206fa170f560cca04"
       ]
     },
     {
@@ -2836,7 +2872,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/d33eb80ff7bb6afc2584860cd15325d12e459fbdb2e0e8ff846878af5eec1e02",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/748fc4168de8c65d663928d6829bd616db66f1dd2c499d6bbf138e6126c0bfea"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6622d19f1aee8053e1f2c368f45760981a8f2052004bd47ce61ef3ea8b84a7d1"
       ]
     },
     {
@@ -2853,7 +2889,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/67020c44dcdaf88515dc8d1a33bf7dee95adec448c9b819b07c9ba27ace412f9",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/8f09a899095276c6413d56940e20dd01279aeb3f7a740b8162b129f4277aa572"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/9ab946c669ede53fcfc27cb685e090bbdf9d48611381ee8dea16f1ffb9ba23c9"
       ]
     },
     {
@@ -2868,7 +2904,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/6863657f86f92d03081226f372770d2bd3c182b5f4d00de34766a5b39e6a983e",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1cf9610c94230721894ed67a9f9f1926e535fce851f8d8ea8df3ac04c9d5b258"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/7ddb57c5a61e2d7ab15601535a3177c266ab0b477178aba005c39dfe142a370c"
       ]
     },
     {
@@ -3032,7 +3068,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/bc0cdb8ff34900567740edf83d3437cb699ee996a0585f4d4c0bf3b36c8bfab4",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/03c4e125c4cdcabc69c66c964c53051f16af1336e3081ce63baf7f3037d443fa"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1f4ec3f2783055ac014943a598ccf4f7cca2a342c479bfd9f92e6db6d0f98e90"
       ]
     },
     {
@@ -3048,6 +3084,21 @@
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/955e8074f1f4470102d5fa6d3b7aaf48858a4ec770ac1e03fc93443910b5d549",
         "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/dd22eb9094715fa8d5a7dc3659bfdee78feb6464cac56f309d8c30b165bb0e1c"
+      ]
+    },
+    {
+      "id": "11645",
+      "enName": "Glaciated",
+      "twName": "冰封",
+      "en": [
+        "Fragment Skills have 10% increased Area of Effect per second of Detonation Time"
+      ],
+      "tw": [
+        "每一秒引爆時間都會使碎片技能增加10%範圍效果"
+      ],
+      "urls": [
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/7ad1c76ef3b0ea930e74abbebd419d551465f9513abfdc402f8e407ad30a187c",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/9f1fb602b317c5bb88032ce1dcae7dfd7f58ccadefbefe7c6ed53540034ea0ba"
       ]
     },
     {
@@ -3132,7 +3183,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/9ab52332794207da7d86d7343124d1ae9dce2e261424fc4a8df0ff2167e18a97",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/0a2abb5b33fb1ecbc1aceb19c9f6764d37e28e6e4b8855d407082496a1f18846"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/41b23427eb57adb7b95acfc9c5e504c032e8c0079abb5e9521e8c87820f137b7"
       ]
     },
     {
@@ -3149,7 +3200,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/cc5d23aabcf8a02283fa654a7cbe46b18697727a08fd842da61f55fc29957b6e",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/05f423c12372f8edba22daf43bc618d05419672166e722fad5e587a2ef31ea44"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/dee86e9fde8a971442220298601883050a9664f2a6f23dc18ac44d6c586e327e"
       ]
     },
     {
@@ -3194,7 +3245,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/2e736c3b8ca239d4febf7dc5543e59124a3f33b6321bff3d3e0fea3bb7f78dd4",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/56691be5465a30baa564cdefdae82a653a02cb106e6df43269ac0b11907b2ba3"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/65ab3a0a4679870cadd8fae343ff2fde969a3d3224aa30c67adbb326b13bc781"
       ]
     },
     {
@@ -3226,7 +3277,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/fb3fae7d463531d10a592649f0f3132dc02c3bdaab1e35defdcef6bfd7c86333",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/12be54f2b86a2d7fdfaf98e2d23ec2bb427ab774bb499f998de921aa01af72a1"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/99d640113cb5eb2fbc04fe2ac7552b11f0289c7e724fa763e8cc883b58fb6337"
       ]
     },
     {
@@ -3260,7 +3311,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/a4de0e69909892b1a470f7ad774bc01f943d74b15d70834106ccad52843316c6",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/2066db6b4c20ac07237a0731f57c25a23fed458f193df3c97410c16b018b8f93"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f9085cc7e278dcf62efe9e8ebce01907b771a0cc4edc1db6bdc022ff86e54629"
       ]
     },
     {
@@ -3294,7 +3345,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/e3d4198709101a506fbd024a993f466c442b05f29617278853ae28092e03e5f1",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/489c1e2257775b70556f4430e7a23c90dd6f494d064c660094efe0b4dcffd83b"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/43657ec30d3eb8e4c8af679299e1e54e7822950a0effa8863e7a72f9c5f8a281"
       ]
     },
     {
@@ -3311,7 +3362,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/0d93c789fd3a1cd1e437947a3911c69f57e36d5741cd739e2213cb6e86e65198",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1b1e81b3de1120392460ca5b273230828a578c5eaf511153d1142998ee6a3d3b"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/62ff701a6250253f78f5b9e755036f22ef29d99bb5d41a124a5b35027c3e14ed"
       ]
     },
     {
@@ -3526,7 +3577,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/a62fb000fef6c8765ac36331556ee153bef2864d0f07a0016f3dc1d5a270f439",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/be74b208b9c1b9505ecb8541a1c30730942c3e73d359eb91f05087db003ae2c1"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b7cc7733433c71c0e3f1d35cef9c4642bacaa14b30c39882ecb37d01c65394dc"
       ]
     },
     {
@@ -3679,6 +3730,23 @@
       ]
     },
     {
+      "id": "14865",
+      "enName": "Grandstanding",
+      "twName": "譁眾取寵",
+      "en": [
+        "20% increased effect of Intimidate",
+        "Warcry Skills have 20% increased Area of Effect"
+      ],
+      "tw": [
+        "增加20%威嚇效果",
+        "戰吼技能增加20%範圍效果"
+      ],
+      "urls": [
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/e361e916a6a3f6fc68271862ef2c4014b131af41be79891f4770ad4145cbe7d8",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/cd873e47d4d333286fc36d0a090e90b734f2bc72512f025c60258e023f26afe6"
+      ]
+    },
+    {
       "id": "14934",
       "enName": "Spiral into Mania",
       "twName": "狂熱漩渦",
@@ -3725,8 +3793,8 @@
         "格擋時無法被暴擊"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/9ef2b0e093b68bf368069bcf633210a046ecb1a2b3292d0ba6dda8085a54c355",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f6ca63802e48d695e3bb9d08561b127b5df3dd4a9c7f44ef37b1ed69e3ea22b3"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/2db70d3ba3172bcc3fb180e1b61449939f7e58121e59ac0466a0eb2a9906da06",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f744d624e831994cbebbf57dcc352268f9412b6409b55f58859c41f9b28e8a5d"
       ]
     },
     {
@@ -3822,7 +3890,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/b6e04c731ece726d6360cd504c782c72fcf16fc2ef0dad0c1a10c188b0a3b0d8",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b8242af6754f5956a0ca3d0fd0688ae10fde1d3a0569406e5d8ec412edf4b7bd"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/d10d49081c3ba24dce7944e2c115fb9412d6de927d1c4a928e1137a862b4bcaa"
       ]
     },
     {
@@ -3956,7 +4024,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/2177bbe4c147fd22b220fb803abaaefdb73638a2b393197642fbd11f6b80ed4c",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/4ec440a7332734133a3e017360b377bba416c2fe9778a4515b6f084fbbb3fa8c"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/d6e724b677fc91a761ccd5f15cf7aaa8888396d8588d25585ebf8d3cd848f699"
       ]
     },
     {
@@ -4007,7 +4075,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/1ce24caa72f7e6b78f2fde9aeb28bc5148a7ce8f76dd6e0945a36d6d53f51269",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/0eeb60cc25ad2d268cb0f1c4bbe6521d78a4aa8eb5fc6ab78c32208baf279ef8"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/5aa01a93bace4ede13eba1c8cda0eb327105391659ded3c0a67dcdec33afbe33"
       ]
     },
     {
@@ -4041,7 +4109,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/20c32995f5a2aff3441e836b5f21ed60c6d4dcdca6f4955388876b776d5f02c2",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/0b1254f75a451906b6a24a82a635dce2204a7a8fdb4b6fae7474256a72e2c399"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/75d2fc12c3df6df8dd6dff718601bd883246ab839d405b74cfc57ba465a9f4c6"
       ]
     },
     {
@@ -4141,7 +4209,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/f988622782070f5c6c237656625a2b1f6da0ef5d2ed910b3cb28e2d4903a615d",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/684b45a88815ad1d79d9e4045a4281593301687dddddf6e636b532a474c52d6b"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/304267ddd0dfe57ea7145215afeb970fffc624876d5b42d731f5d8052b5cdf7c"
       ]
     },
     {
@@ -4224,7 +4292,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/1241d5ef99c6c8458a9f1b9f4e02dca89ad7e4019b661f672c366894cd272f08",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/e71d9c2ce6b62bce5ff52d1c8676256a30488bfc4eb98a07708fd8a8a6ae4a92"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/2dc951797426e134070f4bfb75113d544afe6d032d46b9616a1d565f91807bb4"
       ]
     },
     {
@@ -4239,7 +4307,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/fa1c62dd1fa675bf5c1cad306d3d3d8902b00a71ad39ad4cefa1d79ffefbc0bb",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/49649bc3ffb36c5b89722a1776ec72a56d48d408394554b1f41dcd1c52fbf2b6"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/863e740514d72019b8499d081c4e3b306148bf882f64a76c6541ae4e5556edfc"
       ]
     },
     {
@@ -4256,7 +4324,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/b5ecba9fc32380be627af0c77c6d53919e038568ba2d84d684ef340ed3ae9088",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/2222bbb381f2ce5e6f9193f7e408c6d74c109f589237330e10765794f026818d"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/55a41816ac6f4eac9542e66fc4fca46ad9bd9b8f662863c125c9ebca92b0457c"
       ]
     },
     {
@@ -4272,8 +4340,8 @@
         "增加40%碎裂地面持續時間"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/5f1daef8b830cd6f76684bd25698a73e48727db1a2650042afdf9741f98c2f3d",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/5e90b62b193ff7473d95d0f34f2f56fc7da4310b97d4d5e0db3e558a4c76197a"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/3b86a9abc10bd86930e194d174e963c0bb4a26fa8302483205c2b9d0b2fe865b",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/ed5db3f0b40192627501f95fe3f1ffe5917075de7029b86358c3ad5035f5f709"
       ]
     },
     {
@@ -4307,7 +4375,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/c765442669d917953acae280acb1ce4b4615c720f8bc12eec56dfdf046319cb7",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/bd8af1836dbc1d58ee749a5bbfc801464694d4bcd8925de4f61fd4c82f747b8f"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/21484725895ab2ff644db809c2859fb0481ee721c4890619e870b8aad6cb08e3"
       ]
     },
     {
@@ -4336,8 +4404,8 @@
         "你的擊中所造成的生命偷取也會你的盟友也能偷取等量生命"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/edcb5871acb81d90ffe643041e818e90597ebc7f6fef79828fadd24285b73dc9",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1ee50911a796f03d2866c0243f9d91044921724b4e8ee59f1d0dc0a81a992c08"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/1e465c4bb79405ede8339f3a3757c5ce289a61a222120527220731cc7253f634",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a2f87d52c77e70ccc67f4aba65602818f5adddab26a8941bac88b726d57dc270"
       ]
     },
     {
@@ -4352,7 +4420,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/2ffa47f25bacfc93532ad18e7f9db89edc6d0820abf19bea6acc46a37d425257",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1b8fd36171a3db3409fee34b320ec7b54d11f91975a9d1bf40363a1c2497a3a0"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/69a4fefd74425dc9c1295ccee9195d64076bc53d76b1df684de6b6465a09adc3"
       ]
     },
     {
@@ -4384,7 +4452,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/2b3f7b38351043b01ac954778f7352b43ef6f9b6f55930fbe72b9a7857d41a60",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/4d277166f1f896300e102aee53f87cde05078fb0653a9311a411b13be6457f90"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/31796fb2f6b7d2e9a2c8b28b5516049d505f93ae00a0aaf9884deedeaacd6e64"
       ]
     },
     {
@@ -4448,7 +4516,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/a8b04795ef611d29d19f2c3a7c4d49f536312015d301c1bd2f0049eb585327eb",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/7cc74c85405bb063ffd9f8c3cc1f419df8c4b85545c9e589588ca334920d3b6f"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1b4197f5ac50a0c61be29f4abdfe04848b17c3c7095e1e69590899c3ee33958a"
       ]
     },
     {
@@ -4548,7 +4616,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/87a58406ddf17a338b96efeb6bca8636e72bcd1ae7c275a8ba2b16a093cbe5aa",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f3fccfc04135254f3ef46d1f003181c5df3f45d5f6c93f343880b3b269f795c5"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/c5f591266f167c69f9364079b3c7a5d697b76b2e2aebf72b110e82f9bb822f7f"
       ]
     },
     {
@@ -4571,7 +4639,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4f2640833ba3c765a511e1029902b1787b1d51db93c8293213a4ab13ce2e6ec7",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/223d06f495dad9077973430289bba5c7aefd105c9677cff6dde840325831cbd7"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1359d3b6a9703c35d77fc16c142d6cb5ea633483466fc7b2370ec07281ba9d63"
       ]
     },
     {
@@ -4589,8 +4657,8 @@
         "增加20%敵人身上的傷害型異常狀態持續時間"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/51623955843ac14332880dd6b8664204cc9f4349f08fc8eeb3311175cf8e7e6b",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b09b8c4ca3fb6889b03dd8d816f2538feb975efe39ebf6ca8bfd252640c7ce16"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/783147406d819ac6dd61d7af5b04dbca1e396ed35e96aaa74d0533649adc7194",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/eed205c4c7a314f002faa9d016a75f166363d94264bbcde06dddc77a90c529ac"
       ]
     },
     {
@@ -4623,8 +4691,8 @@
         "裝備的頭盔每8物品護甲+1最大能量護盾"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/59c27ebe615ff0f0c4a1bf4d5cb8d5ca5d2bf334fb45165da7a434954e102f2f",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/d251caf153df8402fc3a28e930ab60703bf08e384c37a573268fd30cdba16a3c"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/89bd5cff28eb31ccfabcbee9dce5bcb3b770cc03af276545c0e556917830ef1d",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/bd72f72c8ea205ce8242a9c147d2f64d0505fffdc3e82039714b382586684288"
       ]
     },
     {
@@ -4743,7 +4811,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/9bc5cce729aed4486ccb754c9cdc741cce83189ebb833293fbd4615bff345513",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b1f5bb5dabafe7f07bb3012027e322fe960678af370377bacac23835be1c4028"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a11b286ce365c3d405d8cb3b8208a47d4884aec1ebd2d4ed46688892a1a664c6"
       ]
     },
     {
@@ -4760,7 +4828,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/0bf4096d9209989f54dead0eb48e9ac4e6da2fa56d6264f3a4379705a5a1a19b",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/dfe56ef18022087655ada7eb8a648f88b0a8af6d383a8dc53ad976607b75e78e"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f66fa16bafd53aa7e27b76f94fb87624eb8c2bcf21d2d22c79afa7dd06a72ebc"
       ]
     },
     {
@@ -4933,8 +5001,8 @@
         "減少10%暴擊率"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/f39567c69ad2eea46ff8319a3256d1a104e121b467a649929e8df585ed51fea1",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b0db28acc9f0c502697287f64ecad927cffe0a0f835c07258edeaa8fb2cc3a75"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/590b6a4b68172e0b3a2f7fd4b7ed8a8d9759450e4b7aac6264959036bd594973",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/3232e4819289b9750e54b8ed0ee26a0e4837876c9b2abc9153d49e49f2e1ae58"
       ]
     },
     {
@@ -4983,7 +5051,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/f2ed0d081eb8f2036046c9a127b9d071c44f2ac7dcc7ee064c966f2d57182490",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/e7a8bec0e3c5a9ea302f73723dfadd08d648410fb91f05d85fbbde78ce78069d"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/2720541707d5adbcc513d3edfe96084334056646513f56c4c723221a12acd992"
       ]
     },
     {
@@ -5015,7 +5083,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/260ea2d4fde54c61aa68a6358f4af3f3a39fed4063c4a23f82af05f7f254806a",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b3266735e8b488c076154bf01416adf95b8991258984ecc67997930ee0079b85"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b4deebee086ced74b10037ae5edcba8d46eb1ca82fdedbcd6470601e69216cba"
       ]
     },
     {
@@ -5030,7 +5098,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/81b85a2e496ff0af615856b68a865f616028750ba513d3fa1e1ba0120d3c143d",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/3f199c6c162fb7a6da73a2bdaa43b8c3402036c5607f27a145215298191be910"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/332923f406e8619d9d5535f511d6362e4da6b7dee4aff2b0be89ad33323e54ff"
       ]
     },
     {
@@ -5060,7 +5128,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4536f8b05122e7cf8b33431c3f8195c6dc9b60a90cd7edb8ab78835b690dfb8b",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/ca3181acdc905b668c16a927320a01fdd013caa98b490a850a539e488aba9959"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/585760d6cd8c59981989c00212e24bc339f85d5890dc5d411d23d2209249d752"
       ]
     },
     {
@@ -5166,7 +5234,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/8b477234b3d28258c6db694c566bea1b433bf33d2f4843077388768b5a70bb57",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f21ac2ef85365802b274d0839479309793116affefe907edc6afb94ffb6f72ea"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/d90ce6784b023611b19a487589ac8121e4cd08a44aec0291ea30ffdce601b0bf"
       ]
     },
     {
@@ -5183,7 +5251,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/fad3f17733dd3557a0e313aff7169c0e397b2330a014ae21898c56ecd6339b0e",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1736c932095ca88cbb75ebe0f1252370f987e69369a09479415e8333d06d73c8"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b81557bd4ceb56a56e402d6f0a106e137600f3e21b399be345042093f6d51d0a"
       ]
     },
     {
@@ -5255,7 +5323,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/e467b94f57c2690c93f7f97489af05a52dbe1941bcae24650da706482bb689c4",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6930bb4738c64c4fb01cbec07b975cf73f58330e58b2cd13570c8b842eed4cf0"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a5270a30277ff15167a85bb6cd51a3928da7ca52afbe09cad22bc117cf7192a7"
       ]
     },
     {
@@ -5319,7 +5387,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/a753c5ffa428109a3a1792967e1a406af79e4cded2c47d67b7c219e4e33001a0",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/7913019e39d7448b66500c32cb8aae40ed87f7e3dab78a9848343c47aa5bf26f"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/2f61f4bc9b40dcdc45e894bdef44838f3a23f3ee7fb9329c5381f98d0164061f"
       ]
     },
     {
@@ -5379,7 +5447,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/160e59e46e6afa4d948cc80d83f157a7e49e8294c72ab02e89d2eb3cf44d0cf1",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/ebba9e4d7c8178c0527b2855b31617ff95442bdbc5c5de65e0292b4e185335c4"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/02908bdbb2574674a5aca57f127d91144ab1adb91aaecf24c18307df122adf06"
       ]
     },
     {
@@ -5531,8 +5599,8 @@
         "增加25%撲殺門檻"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/b07da0d39c7422f1b7a98e54342f97aeb895b18f2b712e973e9d6d60364be58d",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a335a4266e5c6f8a358fe689825f3470f1e3686f6c95039d4b4c9fc00e54386b"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/e60dc1743458b3e59d3103669a94649e4dd0b12e2370b63f5598431f2236ccc8",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/3e924cc017795de3282af57a33b2d3c9f4aff0524df9aaba56b7b58d8d6f5f32"
       ]
     },
     {
@@ -5566,7 +5634,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/300480338ef781f781c012d78e1224dd0e356847b3fc8e98d27f5f954786b37c",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/c3afe3651a7f77d805d81d5818fe74c0315b1605623597baeff7c83e05157504"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/3c706e15909dd92e63b795154e2c0ebd4de4f003ca6e69e777a5dd02de83fa2b"
       ]
     },
     {
@@ -5702,7 +5770,22 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4cf9171d0f7ed040cca719eddc05cc8ff1cd587ab06058279e8aa9ea65c74e61",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a9c9b67ef915117b6496596333bb58f605cc21109416f84d9b052fb03efa8e1f"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/648b53764d5d951fad5adead98405b3ee25bee315fb6a7a3b2ff7de85ed730d4"
+      ]
+    },
+    {
+      "id": "23935",
+      "enName": "Hinekora's Fury",
+      "twName": "悉妮蔻拉之怒",
+      "en": [
+        "Enemies killed by your Melee Totems have a 10% chance to Explode, dealing 25% of their maximum Life as Fire Damage"
+      ],
+      "tw": [
+        "被你的近戰圖騰所擊殺的敵人有10%機率爆炸，造成其四分之一最大生命的火焰傷害"
+      ],
+      "urls": [
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/a97011148230a46f216eb8c173864c5a250487281273ac10db77406311e70432",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/9bab7f5350708e0c0f427d3ac046f11e40e0362f5bce779b30b6aea6d26b4f44"
       ]
     },
     {
@@ -5717,7 +5800,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/30ad1c127fa545f47fcfcbed49eedc0a25bb4c4407ccd586ee19fefc61b746bd",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/0baed7362f59b2fd1f0a21ea7687a547629f2763fc1cc36ef9e60ca25cfd47f5"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/8b27806b54800175cffd97af06175c410ac20a2a132f45ca7d6ce39886539d8f"
       ]
     },
     {
@@ -5751,7 +5834,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/afff1abc0a91d1be355c1898450b808ced1343bd8ee4cbcc58531804e34b0581",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/90f90bb5bc1c963593ad4c7dcc9abd6ddc546e00bb27f3f9aeb4fb5c2f084ae3"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1029792300335731583baac1e3e2d8c9ff610b63f305b03bc9bd67e0c923e3c0"
       ]
     },
     {
@@ -5868,7 +5951,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/60f8144fd5587a85f3d8e57411bb693fdbe4ef86d0940ee60d0097fd4d012012",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/ffc777917487ad2fa4883800b011d45641ad6e43ae003e07310f7ee984ad3863"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/441ff3d933ca78112cebb72d93b9b321c1b40b05be31bbace2295c41f72558a8"
       ]
     },
     {
@@ -5882,8 +5965,8 @@
         "祈願法術有40%機率消耗一半的能量"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/9162282f9eae89fa7097e19480e3641dff7a3fed6b81c6b2f66eb8aa9232c734",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/30228627e72650a406a351c9250f51abb690cab6e643e56a88e45f336f062f20"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/01b166ec8a2789e31cc74bf88346fcecceaa21147a06540cc3a225a448d787d3",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a98360a60f135fe385c145b580c016ff3da133cec46f0cc67155493a7cb57ba3"
       ]
     },
     {
@@ -5917,7 +6000,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/61af8c5fdc01b1aa929ae11cc0973d1c76ff5186d33df171563af7c18616c7e0",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/4325dddad2b488ccc8e200a4cd6c8bd0592d3a3b6441a59dc58eda5d728d1eac"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/027f0d343a89d1e6007f85fe70f2145ed4647bd76d378a70ef9f409f5570d0df"
       ]
     },
     {
@@ -5934,7 +6017,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/a79a04042519e5cbbed56bfab43e2510b20d0168f803d844083d80446d0f3436",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/01f41a513797940c24ff6c24e8a82d2f5fdda039ab7e2cc8c5145e46494e2f5a"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1bbed77fd0fbb08d7907cb127abc494906dbbb58d7f09b26264aece1fe1026e5"
       ]
     },
     {
@@ -6013,7 +6096,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/bcc32d8722d4edd2732d42778818127a34ac839439dfc9b40b2a1fd1d34c3a5b",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/e3d6ea4659dd96dc28a5f2ae03ea0ce5da597ee16b4694edb7edaa27fbd0370f"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/92135c440369965119cfbfda3a02b9d876282c5e1344f2f7c29899a987d94a9d"
       ]
     },
     {
@@ -6030,7 +6113,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/45a907e9670ccd45c361dd179c97d2de658302cc4eb116679ea1f7570d0bdcd7",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/c2b6ed3a0fd0cb87dc55830d5cad3b6950c7178d35ebb83a0da985b8e1cfdd5b"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/3ba5490c75a73d9bf5888d760330796aaf4705e685b88f69a5b741c01d305156"
       ]
     },
     {
@@ -6200,7 +6283,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/2ffdd579821e2406b2f85cfdffa175a5d8d7d0189a91e63a8890c13a3fe63ffe",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6a51dbc473d4da376cbbe094c07cd9a7562fdc2b2d2c41e3cb04c6a2bc45ebf0"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/c01109b6b560c514caf878f12180b80aa124cff695297aa287bf6ce86f929115"
       ]
     },
     {
@@ -6304,7 +6387,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/063e105864d7904a0ffd433a8eeb0a495ed26489b8228955f8101e006ac059b2",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/917704fb1f01663eff44aa405ffe7389020a6f3fe313c2a95d7e4d2aa4399f55"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/13ff90421163195a647a21b3eaddc7ef3c9c4ec310c4a74c207fefe3839beabb"
       ]
     },
     {
@@ -6338,7 +6421,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/7543fee08b25b5349497971284d6893ec0ad235165010a3c329c4be11b28742e",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f92a27d3053c0d312f6e00be37fc977a10b5932ad498058acfab8f29ba815210"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/53aa14ad0fe497be43edc41df0fc7d0491bea8dd9768da96052b3c8a1be0b034"
       ]
     },
     {
@@ -6374,7 +6457,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/3a974fc3eba9a46d67801a6842d9df09a90135e580bc91b7fc4ee1a3a523705f",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/22714d9f0efc33df0847d6f13fd585701f89c108287afb6cfa43e46c255a52f9"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/ae1caa84e12af0b969036946da7d7874b70a0d23e9ff61ea67e32c9ba2a8b4c9"
       ]
     },
     {
@@ -6389,7 +6472,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/b44b00d49d38c2f35d15e7afb418c74ca33a8dd5de5742f5f69d4e3bb0bbaddd",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/04fbee7ffabc66015db06fbcfef70e0ac2d1115d57d2d8405f9b26c576eef7ee"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/045d15846b012c31d95b88aa4cde0d2f378b51d1cd6ae9d44fe0418df044f61b"
       ]
     },
     {
@@ -6568,7 +6651,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/6d3bfc1b409d1c358ec483047e20312ef78783ebcd4187b088cb242f8d3ad32d",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/be187a691a405c688bd3e4182e0d8a107d079783ebce3efcf9c07d0d6fc401d9"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/026ff6b7ace02417c098927e812617b74bcfce760db107c2e3461d09cc029c6d"
       ]
     },
     {
@@ -6631,8 +6714,8 @@
         "增加40%你身上的秘能波動效果"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/8a287ca6ccbbd119c3e530fb2124392506aaa632e39b3b65f5f9bfe5e8a87353",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/2ea41e0bd53c00f87f7c7bdad3e89abd700f809f9c64dc37277aabb93b09b52a"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/e13067e81124ed9fee16be4d27b9a311486bd332bda7b1f93583043d17ba00c4",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/86964c3b3692deb058f1f1d1dcceb722bc7ede1ae5d5482f55293009fb7c61a0"
       ]
     },
     {
@@ -6753,6 +6836,23 @@
       ]
     },
     {
+      "id": "28195",
+      "enName": "Potent Port",
+      "twName": "強勁烈酒",
+      "en": [
+        "40% increased Mana Recovery from Flasks",
+        "30% increased Spell Damage if you've used a Mana Flask in the past 8 seconds"
+      ],
+      "tw": [
+        "增加40%藥劑的魔力恢復",
+        "若你在過去8秒內使用過魔力藥劑，增加30%法術傷害"
+      ],
+      "urls": [
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/0cf45409d0980c6667517d3313703766bc540392e0f642bdf400375227a60d2d",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/2bcbb634d2788e70786791817780a72f8aadd12325bdf7dc5704f471da8927a4"
+      ]
+    },
+    {
       "id": "28267",
       "enName": "Desensitisation",
       "twName": "暴擊傷害核心",
@@ -6766,7 +6866,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/dc2818aac5ae7e89527ba51630fd692afd47d5ba60f18b84fcba5439404bdc52",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1c14991984d8f4712a45e4b8285d1c9dcc08502b03ec1947548bda331896a5f8"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/587b3b3cae80bbe169391f2b3b7232e57909db252a0ce9161974c88236d39e6a"
       ]
     },
     {
@@ -6817,7 +6917,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/758cecf3de42240c4758064db0ad9b908f297d2ca58404ebde3f7e71712cec80",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/d66f5ace501c4968dfb9309b94d58150fc9b532a716302cc7d42cffa54786e56"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a8341c28fb44683f454ca8fe78eba3b25432cccb973e86710e19e3e0707be6ac"
       ]
     },
     {
@@ -6833,8 +6933,8 @@
         "被你致盲的敵人減少30%暴擊率"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/ab8a1fda6661006e19c41748acb9df3ef07f50a226cbe10aec94eaae94ac280e",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b18656dcd135c9e518ef2bf10b31f5222cd652d4061fe65214544430384b990f"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/f6c3d61e013c59c443ae1b6e230291d0dbe471ba81a3548167fdd314ce97f031",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/053fccc4b40a1b0ff4e1f4cdccd96a009bd3ed9fd9bd712274178e2b4877cd9c"
       ]
     },
     {
@@ -6851,7 +6951,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/ff9176ba57365aa97a63a4daef72cf93d3bb5b0f47b41635da8fb4aa7cf29bca",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6fa5ee848aa4bd8b828a03f35836cdcb05f93d53169b48335dd59ae179fe3ea5"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f311d30e8080fbd235f8d1f076b90c59059fca5e2de406016d5f275fca1ec8b6"
       ]
     },
     {
@@ -6917,7 +7017,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/7e296e6bf59a615d4cc789c3825ba239abc289fe4d8f53c3f74731023753fdfb",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/0ad66ec76f01e47e0e4235b6d976631fdab7ed554ee643597779da83b90c3416"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/c9b05dcf19f47ed9d12687d06039f5386d607dac6f33b3352323decfba5e5502"
       ]
     },
     {
@@ -6996,7 +7096,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/c0f3dd2552f51d9781dec0e1353fedd57f03dbee468727ed9e40e48f6ea87b14",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/5b0beeed63fb537978c13ff6c4e13d52bf44d89a353737dca275513ec5d44166"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/96256d8f0e59d54dc02d4cdcab3d8e47f1ba1b5842282e48418bd48087045435"
       ]
     },
     {
@@ -7013,7 +7113,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/5e8d17e5845cc6cc645d54ae0085c86eb075df720582b0b3ae9228283cd3db87",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/760264417172ef46aad5c7d383fe503520343a42fecc0da1f517e7ecb22ae305"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/eb20f1afcb4b4153d578e1578ce39486a3ee92a8a0ecd3f6a27c5d6b30a9fb2e"
       ]
     },
     {
@@ -7078,8 +7178,8 @@
         "戰吼會虛弱敵人"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/1cd25668f1ddd4ef8eaeea47b459e9337e22a44ad51daa6837939b144b37c6ff",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/95cc412bc66eba2e197f8a6bd407293dc803d438d5189a62a99f8a7a0b671f1e"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/1cfbfa447dfd398b3762e5deeeff2b0ee966487e97f899c5b31e8e8fd8a839ab",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/19578e5f09f18675b870fac3433b52eb153c0a9b50af767d588f90549cd0ba43"
       ]
     },
     {
@@ -7124,7 +7224,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/1f0d457c00a19134e3e96c72caabb56cbc4e88ead38f47f88fb964daa9a2720d",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/40d724b33fac83ebb587c023f9ae459717aeff4643943a41659fdc32f1a3e899"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/81363e7b61b29a08e171415ffae3abff5e39167569fd2bf885a37173910cac64"
       ]
     },
     {
@@ -7184,7 +7284,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/9375b2cbbfa00718afa168f4ad4c99fa827ea2add0e1eae32a3c537480d4c157",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/c4b26328350c97d3d7d665950190b239b68de0a979c905bcf15d3eb0b375c9c2"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/95cf3e931caf9f710d93b8bb74ef1fa88ca2a7eb20580b4170f9608986228a08"
       ]
     },
     {
@@ -7199,7 +7299,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/cf096e69f486eca99077c4644ba88d0919c55c65b0fc0434c12238364d7b4c48",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/9919b37c5703eabb5806951761ff2462887706d6d20788410d35444dd7655521"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1e69fec59bf7268e24aa6f5d71c7809298d5e122d1542a559a40178700eac3a6"
       ]
     },
     {
@@ -7248,7 +7348,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/b3d460a64000d5122393e87adc59d78e6cc9bb441275027d9cc8c01ab7c88eaa",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/89b98664d7325359b4c7f81833c958bf52f5286b89563bf2d9529be083a071d6"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/25b6ebf48030bff8537f8307c0fd54f81afde7e935070bf25c75dcd509a2a6cf"
       ]
     },
     {
@@ -7263,7 +7363,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/23865e4af35a9bb722a7d326f5d939ed4bdfba62c19ffdfb1c3dc4612998b5a9",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/286c38b02e3b479900365ad96eaea67f65b56a21d5078f1d308b292298b35fff"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/0ffad22b0c0017437482a5ca8f8cc8a457b7e0abbd30bdfaa91f3207fc7c8da6"
       ]
     },
     {
@@ -7281,8 +7381,8 @@
         "減少25%你身上的詛咒效果"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/f1feed6ef0c02aad25f24a064c04eb0970579b97e6bfbd6fd27403ba93cf2006",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/5a8794d9900a62b1d7c71c8450c9c40eb00452ad50e42c286205d84d7c869cd8"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/1b91c5abce6209579fe8503e4b9b97e203b0c368125f4923d52f22701dda60c4",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/e90ae53e2c3986ad8ecfaa0490c5f27d4f4d66bcc69a6baef97c82474a846337"
       ]
     },
     {
@@ -7344,7 +7444,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/936b011986ed85d6196fc2c7ef096cc1f846867e3cc8207ff1869b29766bd8fb",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b408078ba716b39ba73d3294e5160ffae6aaf320a78673cbdbab93a95c38692f"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a14372a4f3d7b7122ab39f8c0ac0519f66122bee566ba4975f8c36e71b58cb8a"
       ]
     },
     {
@@ -7523,7 +7623,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/8affd4b197b03b9d3396b1cb6a826459fcd080f7c5bf991a852aaeaebe77a01e",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6ab9a928e76b187bed0fd86953d04712042f55edce6ee266b4f7d0584f893533"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/e525458e8ba2b80d5717c955ac044bb81e0f6e9547f82caa482290d7aa8dda95"
       ]
     },
     {
@@ -7541,8 +7641,8 @@
         "增加60%來自已裝備法器的能量護盾"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/0a9c09ffbdc3db0db2cf0bab995976450c1b494b5c8b01a7f64c6e1811eb9d87",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/96089f3d85e3fcf51936e70b5e0dbde3ca5e4b96d60563fff5afc8dc50b1fefc"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/7ca2b43147575e5e11fd1814f3216d86b4bdf4a1775fbfb5eac9a79adc33136e",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/418b1a1a2ab9bbedb507372c71c3b7acb4c4f03a5b10aa179e509161ad876277"
       ]
     },
     {
@@ -7565,7 +7665,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4d25654529ad7e2fb66ec1708540cea93a018b3fee638fe3427fccd17f9cc845",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/dba87accc3b32eb1bb0d1a020f469465f0d337b4c24b9fdffef11eb836034f81"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/c39b5c06aefdc181ea7a2747f83fd34994e13ac4fed68c004a5b01e1df452560"
       ]
     },
     {
@@ -7582,7 +7682,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/7e7b6d5c342d0e895d08ab0a5425dbdf4d1d0afc2acd89e63ade83287431b862",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1d4d3a14fbf96c10ffdd710f1028190a717ac0832387447092508333909088d1"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/cad116a3c3ec065dd4d53b4d4c10c85c9dd2b3fcefaa4ae648cbdab9a5f06061"
       ]
     },
     {
@@ -7616,7 +7716,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/db0923c59814dfeb17b9b0a74f026b75ee1ec90d1abbf05745988db6d2dd91a4",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/96f3da39799a58968442e371e9c296640fbb5af42b528f19f4ff6eb0acdd8d68"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/cadb0aaa87372d2ea7bb91c3e3c3152724a394b26fd269970945aa0fbd4f9767"
       ]
     },
     {
@@ -7631,7 +7731,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/66f52ff89027391e27c51abd0859ed45b9de352119825fe1bc76002829f46c2a",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/865d16d47fafa07cadbfb3c5a6f1b1b269ffbfd28f73af3d537b1658cff3f5f7"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b696c8e0471a795094dc120fbb3a2e8098e883f1a988e67d5a771b35503fa61d"
       ]
     },
     {
@@ -7663,7 +7763,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/1c0327cfb76bf01ae192ec24942aebfb6bc5743cf5185cc96f9e7fcba60ffe08",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/235b456ba3bb228384210699a227dec11bed4217d5b96fcb8400e0dfdcd2d22e"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a1abd13eef0600d6e854b2fe9420626c9585dbd75a8bf8e393211b12ef0b78a2"
       ]
     },
     {
@@ -7698,8 +7798,8 @@
         "減少30%你身上的感電效果"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/9bc689d4a08a73203082539fe7422d1f551b004dc91ab8ca2a339933f36eee1d",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6b9b7e7336d5bbd2b4ebbee74de7bc32d1d023af63494d5a9b1bca16f19eb996"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/fe0078a999cc3baa8f318ad33b5c35f2a729668c6f746f7ff60a9538ff680360",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/adc08d1243f1d09b2fe2d5d81aba6afe022c0dbe3581f50bf053e58be8bd6cbf"
       ]
     },
     {
@@ -7896,8 +7996,8 @@
         "增加80%暈眩恢復"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/a664c052136ca40d8e04bdaa88c6488577c8f7b1e33f4f4adf646066324546e1",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a08a84e23e71f6201bb06b9ebcd3c70c1dec73562e2103d8f58206b3dfef38f3"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/5c722f9a00a128d7de9d7304db9e89d30822e7ae7c494b81567f7a65dd4a0f81",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/ce6c345479de6a5ad01ba8d54d0cbe7987168550895bf172db6100b44a7366c1"
       ]
     },
     {
@@ -7959,7 +8059,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/37e14fea02d82df292a5edea77c2cab62f4abd028583d3f744aaa5f7d0de7f31",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/fed89a75b2ba5c14b894a74cdc6cb97280d574394d665aee4e90b15705aa9e64"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/54a9d24112e005be3d37a0cdb68eb71768cbdb9edd0b4da31d8adb263864066b"
       ]
     },
     {
@@ -8040,7 +8140,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/9d2b98652d0e76703ccdac236ed171c7e4aab718647e6fb3280ba3b6a23b695e",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/807d1b8658ad5377f253444cbea5b8bb545abcdeb6c5f86cdb998811cf71d108"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a40e872513cd30492fe5b9c0e4d3ee055eb7d7ff4bde5898b7c4caa0b1d17b2d"
       ]
     },
     {
@@ -8210,7 +8310,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/1abb368434e9adff7915e0220980db8444e55d90cce5bf6a0fcff1b7dc4ec8a1",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/3a5720ed315599b982896b44c793bb2abc7e21d5130108405804b4d7554449ee"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1c2bef2ea13fad177cd322763f30a57ef1368682cbd6a4a8778eb36445562a13"
       ]
     },
     {
@@ -8231,7 +8331,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/0582652ce6d74968b59307aa726c2979fa52a6f62fc06b2a218d84fa8efb7227",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/979b278ca67bad195c188f22acd79a1c6f6915496599a0ba9c22daba26e96164"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/daa3a93c27000265749fc780ba8738cdf1dcc86eb90b1f2fe935b9a53041a6ef"
       ]
     },
     {
@@ -8267,7 +8367,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/5601763d193d6a0791d99f0323b1c0a875e99c04b389702d622264fae6c1fd0a",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f3313c7cac8a6dfa51b61094a04febe503f15c5d64cf0923213766f9327f8b55"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/91a833348558b8ea1018a9fd33f5e88e5a0757ffc3b2ab10ca11531d94c0c28a"
       ]
     },
     {
@@ -8284,7 +8384,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/e0b25ed23641127fc3940af7f3dd7d6fa3abc52b3af147db962d997cb3fc109a",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/04085526b4837ea5e22579b4702779112b45a964b2ff3e8946fa5ebda85cd5b8"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/5c398d3e2e7285e2d8458e57f9d62a98846aa3d6749287868a73904f6e6b4b69"
       ]
     },
     {
@@ -8467,7 +8567,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/df746b805755b301d5c77b89baa34bacb0b7fc624879f2516aa5c1386154c3a4",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a866cb2c86b7f2e1f201d3e514a3a256c836a24f193ec960d9d41832c47e183f"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6aab6e0dbeb590daa97d2091b44cada00256192b03d58c475cf793ef1a2e2447"
       ]
     },
     {
@@ -8481,8 +8581,8 @@
         "如果你近期變形成動物型態，增加40%元素異常狀態施加"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/7c8c94823c241638df6f52cefd6297a3814bc561e355dc973f6bf9ad34de759c",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/90f66d1babf5919bec657e9d2af543c0d430d1f65c9e34e3d1ad9b97cb4ff82e"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/9069dbce5886801ae4df248d2f6a7946ce496a77420c6700af8b88d041aef254",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/737d370237ff92e8c20da4986cd0afdd96c848ba67e83a8a3cbfb52b61fa1841"
       ]
     },
     {
@@ -8497,7 +8597,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/ee663c6c4dfeb99ef7d9dba632f9c6c6359278d3459286bb891aafbdcce2e1d1",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/9f842ca3ae98f6736721bb285df4df75aca6eeb2efb16a0e2eb38d149ace57d6"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/75d9194d7a3b4fafbf43272473300df7c528376e1fd6fb26505a09d32a677553"
       ]
     },
     {
@@ -8529,7 +8629,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/761446e0e11a00107bb3e78dccfafa1555a2b3d7f31c6324c25fc3af757bd6dc",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/5ef1508548d3c108cb8760882a8f17545d24b2dc14d33f6e8d9a66e3ac4b884c"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/ff5f1b0ec556f0c7b6fa55c810dad6876b30585950c735f2512e07d2ce2b3ab7"
       ]
     },
     {
@@ -8564,8 +8664,8 @@
         "減少25%你身上的冰凍持續時間"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/577b78b52de3bae61f9801e1c59f2de219646edd4ebf1c5dbf6a1626aa97214b",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/0c1fa7c59b3f45697972bcaa4262882d931357ac010fce8ffb48f74c6da8de07"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/0e7af623c863218b0d56f488ba65f33637b089bca2d08ce4f5baadd9ccc2b8da",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/36c652eba65f6d8c38d292b4406951c60443e242a895aef6d3147c2670aacc74"
       ]
     },
     {
@@ -8599,7 +8699,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/e7bdc9d73b665247220cc4945bac8f341aaf8dff38cfacf896d12e5a800931d6",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/57f512d859eb0d3eb73c8a70b1f88ddceb130b384db0d7baab0d5cddeaf67d66"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b4c764a58338b8ce424d6bbb785933c5674f9598ff8d7e1f321a90257ddec606"
       ]
     },
     {
@@ -8633,7 +8733,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/d124978a0191ea35c847537a6ffdc86f0acc594a6114397363b6bb6576ee172b",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/9141ef45b60709c997ebfa1d8ef650d1c16ed5c4c6923705f25cc25d5dac022e"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/dc9383d199ec2a94bb55591e158dc85f0e55ae6d22ebbff628e08ff0be720301"
       ]
     },
     {
@@ -8650,7 +8750,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/b828f886c5235d55ce501dc3326795d87a6ff418964b02ff3d3fbb0cfcfdf137",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/045f403a02527a6a1d44f2c0d3e9a85928e4926f21f2d85fb230657338f542b3"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/fad731a509192b580f6f30efff5d7597d39261b411d0272c7f18c975dde4ddd3"
       ]
     },
     {
@@ -8718,7 +8818,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/9bbc573499a837e0cfb5555a897f7578185c14285600e717adb121cb972f2ec9",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/21131f54ae91e68e2b34b96180a8d9539bed98812302110002259b5d9b6c293a"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/dacd485801621d89e7e3904a57174ea17daabb1be8c966aa7cf1ae240201c3a8"
       ]
     },
     {
@@ -8781,8 +8881,8 @@
         "增加40%對稀有或傳奇敵人的撲殺門檻"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/ab63be3d74d568dbd368b959254d5051e304068aa01767bb4505999d3a78f5ce",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/eeea561961bfbcd65c4cad94d151b2a88559cf06bbfe61f64b1325e99a6e31e4"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/d160b069620f969f18079de2269c6b362b3950d97feb0df60fc23ff9a325bade",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/09a2e3529bb6daee2c8bf034c5d3abd35af476ed7143f0a5339c6bdd39a78e31"
       ]
     },
     {
@@ -8849,8 +8949,8 @@
         "增加20%流血持續時間"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/514650cccd0f1649f68cbb3cd3066211be12e4b9dd98e098d73fd1b5bb1adec3",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/099b05a8da5529d99d02e0ae3ffbe6e1c8e723a60502bc42e9badbab4f5d4dd6"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/d9187d46f3e73e71d2dbb9bfae191b5e466950902c6bbb47db8d33b27a631e34",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b9bce82ecd999c2f97f9d3983b11654b8e7d0a168c2251740d0d6a15fb09cedd"
       ]
     },
     {
@@ -8931,7 +9031,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/a522c38a0ddda1d111381cb6cd562f3ae3972fdd5e49c1a28237726c2506cc60",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/ce00f2f424032a3ca2886c8d236597acc1f2208f6f3a5db5c516cfaf691ce5b1"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a53301a018bdd3bb456699cc6a57beda2b0947f7be88dff4ac57eecc46ef01ef"
       ]
     },
     {
@@ -9033,7 +9133,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/3f9b154aa69c91008ccf66c09ef611d1138dcbd38dff593e4c01965fc2be4e47",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b8c3b2e5e1e4b0882db4df54a07604332205277e9ce73fc0971fa7a7e85a4ace"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/4ab0fb6caffa1a1080ca8115acefc6c76623ecaf4fb44e99e8a4a7054c4baeb1"
       ]
     },
     {
@@ -9165,7 +9265,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/493687cb7c768a09f96da6519ab80ae991568cc03020c8426c1e730cf411b91e",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1f01a3cf9d5414106f46b621dafdce4ba40bf386349eb38647e9b6ecc8bab76a"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/cf071b35185215641b28a8bd625c682a4da845757932c3797fa98083ff9ae8e7"
       ]
     },
     {
@@ -9263,7 +9363,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/3cb823742f8a5ebdcbd758b00571bda70dc040b0e80b5bfd32cfc6c50af12ada",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/fe9d8ed292377383ffea075acc46fb40cff01ff7136ceb186f6921f6ce5778cb"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/23e39877e84d6ef6b1402529ff710a2a7a56160a92167ef1e9eb072955d645e5"
       ]
     },
     {
@@ -9310,7 +9410,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/977e7dae427feb3d91d25dc363ec9b44f57a9d92ee53ee6a85616b1b3f549cec",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/e95e453a1292315689cdaea0b1777c765047bc59a3f264440b4f4188bcec27f2"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b53064097e0fc48e41f5dd401b4eb62ec45626c36c9cc39c145b1fe8aab72af2"
       ]
     },
     {
@@ -9325,7 +9425,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/255ccc71d22a8c5dfc339653e6b758016f6029cabc6143b58615f9f16511c28b",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/18fd710b5376743ab717a520248d46875ae00dad4286af313c2520525b8ca3d2"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/e045b4d2f9e0dd1429a1c1d89979a43e893794ea2e38a6fb2c8cd87383c6d3fc"
       ]
     },
     {
@@ -9387,7 +9487,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/37257902da3ac01bad6e61303c6b1ccd583337cc411ae0a0276efd925e299126",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b248df25e82c22be3ea62048547f77b2f297529943237d9cbc8f9e07703e0907"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/7e99b0016879010673b1739c45ccc9cdd256020082594c8b4266be47938a71b6"
       ]
     },
     {
@@ -9569,8 +9669,8 @@
         "你施加的減益效果增加10%緩速幅度"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/7f1a781148472779f0299b420f4edc030fb18a0fb27e447d30ca70ff2a15959e",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/8e00658b8e1d3fcf60c7101cf9046ba6a8316d7562d5ca700a5ed225611ae7e5"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/24c422815503b8c5ba66ea797dba49c0eb8714566bec3ea64d5714c189e970ab",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/458c3f0cbfb43f1a9861992a599af15af9404a6502c89f7c0bb4ffc909346e12"
       ]
     },
     {
@@ -9602,7 +9702,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/ccadf3ef3fac1b05a90bb18f6c60b0d75e0718b077d9eebf296427f09eac3c21",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/efc3e7672c8f8b9b25aa03456798a541183c20bd87c0d064e7d89ac6d1b00e52"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/26ff76615b9a2c70d9921f7048636ffe675e500fb3f767517f0f44539b20700f"
       ]
     },
     {
@@ -9685,7 +9785,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/742e54e3193ae4fdd597a1b07e95cb0b0fcbf647aa3af25fb753468e6d1bb005",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a231f4d69b1e6b7914239c630f965619cf1a4dbb61090c50b723ed7a06eddc04"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6d210ff5b0cc38405bb93f0c478611cd93f8d81c03c6157f79768bf26a4ed51a"
       ]
     },
     {
@@ -9733,8 +9833,8 @@
         "增加40%你以暴擊施加之感電的幅度"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/05f0d2d6b597252b391ece0e566e699e4310aacb2320c52a45b3de856ed02956",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f7cfed84658290a73e4d37cec845d0c1b5ce5a527df5735d15890e154e8d8929"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/dbafab933a51e938610a4dcddb2c34256d6481482a9c1bb22f4abc79bf966e02",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1bd0e5790530f204c63213e858e1dd687359d7b8220b99c1457190217d98abe9"
       ]
     },
     {
@@ -9786,6 +9886,21 @@
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/5720979b9d8aae32ad2ce98b82678e01dcdc9f4fb807245c534d24df6de62984",
         "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/d2419f168d2675a955d9eb95f797cb20a7fd3507429297b5fefce9f3a71d97cf"
+      ]
+    },
+    {
+      "id": "40926",
+      "enName": "Despoliation",
+      "twName": "掠奪",
+      "en": [
+        "Fissures created by Empowered Attacks create Jagged Ground with a radius of 2 metres at the end of the Fissures"
+      ],
+      "tw": [
+        "透過強化的攻擊所創造的裂隙會在其尾端2公尺的範圍內創造碎裂地面"
+      ],
+      "urls": [
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/13db5d0a409e6db8fb068562dac7ad9e8a78f65bd96e94432b35c992549ae35a",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/98cee33e8a9d9a977f53f20642ace095ea135048f5ca34269fba9bcbc75c9984"
       ]
     },
     {
@@ -10034,7 +10149,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/6b03a86589f413e6d03a29ae539da5d281257a0a71612b5cc0c00d2b79e433d1",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/9eb6c68b136c97b2088b2161979a879582ff1004f7b31bc9e8172022f49e82f1"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/21e6712ef543b2a6b26b99207b7f1a043a51ccda80236dd0a4fb2b9f15c74b97"
       ]
     },
     {
@@ -10049,7 +10164,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/53945665d0cf09071c4db80c6c361bae28ee44c3ead167c6428add68ab047f5b",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/061852d410ba4e1e3c1a7f2fb3fef9df531d0504b59245840cacb879cd54b1d8"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f1757c5302f766d6894a85421cafc82a15860fda89391e1e7f425f97e174e09d"
       ]
     },
     {
@@ -10119,7 +10234,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/a8e482e6587f998f3d1343c8fbf559c5f0a3ac4aff4e4597b8adead57d8bdf6d",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/517d9b9a7f7a46ad84bea0853bac0af27b84c2233048d93a6c04d5dae36f0321"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/ac55d8cd06ca862422bb983b2aea5657114e1cd32e042eb0d2cf04902420b445"
       ]
     },
     {
@@ -10366,7 +10481,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/dc7034a53c8bf635c1814bf010dc3f6f82d761ef3ad2282e6d5d544906f6584e",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/8f766ee516682d6d054203019c0f2b54a4a6a2bd132d3340e13850a018f6d414"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b0d20d12d402310743b1d6978d162ec1e180972fdd4d682d30955f943cb7dba9"
       ]
     },
     {
@@ -10397,6 +10512,21 @@
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/3300f40396b9223a09e02de082167ae13789d3ae4a8e1b12aeb8eb4ef48840b4",
         "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/ed539ac0d4d38173810d8ca1b2c401caf2a7aaf7d429c5b1d9d685b5e99742c6"
+      ]
+    },
+    {
+      "id": "43370",
+      "enName": "Champion of Sarn",
+      "twName": "薩恩冠軍",
+      "en": [
+        "Gain Champion of Sarn for 8 seconds when you enter a Sand Stance"
+      ],
+      "tw": [
+        "在你進入沙戮姿態時獲得薩恩之冠，持續8秒"
+      ],
+      "urls": [
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/37ffd79e9c7a23131f0431e0c6a16fba8c8f03f9e80e4f887a27be28aaa388a9",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/dcc3e5b96cdcd6f24e8ccd9f501a32e2a12933e2f93ab264e0180c9b39c2cad9"
       ]
     },
     {
@@ -10449,7 +10579,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/dfa2ed0bbd390e28577a411b30eeeddb3edce14ea16ebed0cb19adb08374a93d",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/9e53aa05c81e6544be783bd1e6bea963e3979c1fd4895105d8d419286f928b84"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6d25288852c8c667bec17d5c62e5694d7e7c6bef79c1643621ae3072eca09850"
       ]
     },
     {
@@ -10560,7 +10690,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/9c43d76cfdfc6dc3d943c5a646c13dc69f17d52e983946b7c75d06129ba8d1f0",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a7a3695600dcc7d830bf5e27800822618b269d354afb4dc9e322f58a77593000"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/981c1359577d81f3d8d7c2f2769b4c31d4326d0d2fe5b71ca2fb85a57ecfafec"
       ]
     },
     {
@@ -10577,7 +10707,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/9bc51e5e549d5837c83f551798f59153fa2446bb4872bbc40dc069693a1f4c02",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/40c47843ca795e2be1de3cbba37913cda8f88994c731c683cbba1feee7d555cd"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/dac20aefd92121a46ecf93505702f61b0215729a2bf87d1858fef40e571c8fe5"
       ]
     },
     {
@@ -10811,7 +10941,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/ebfa2b4bf9b4ef830e27d83e34a2e935e0c827b015e124a717d4ecc1960f5e89",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/aec4b4c51b3e57a9b323b342de427dec4cf94f62a1a6e48db92a43c23d6cf960"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/655b4ac833e42f714b0f5881dc3f757eae316463df6e77810d9f56094337c23b"
       ]
     },
     {
@@ -10890,7 +11020,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/48419b554e07c8313ae28f47a3af6f2470cdad81ef6e2a7395db977a752b5f65",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/2861d9004319d597642c1edd15fac8c73943c59089fc60b3c18f985a0f18d74f"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6cacc4fd7b3effa4cb900185845c74d12d076813434a16854a7b281169587c02"
       ]
     },
     {
@@ -10909,7 +11039,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/954ce3a02463e5c3c923f3590e3e7d1241d06bd7943949ae2d07020b0433260b",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a01f59a19eb199901c0e10e1540de9115bd14e3c35968ed95bf77c23e6033cbb"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/d9994367e8bc944c902db4bfa427d68194ac347228de176cf6333a6c72ec162f"
       ]
     },
     {
@@ -10958,7 +11088,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4410b6aa8ba1396ab0e1113746ccc9aa98fe528eed67ed119a9de1b28dc9d326",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/ebe7ceb92a8e1a72f01dc99f2141414fef9f84474861f35e12bcff3f2f4c6c54"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/79ade1eefb1574d9aa86ee0632e65524dfe1f9b4f47902423859937ef21514a7"
       ]
     },
     {
@@ -10992,7 +11122,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/812211ebe979954f9cdb337942d367e3f32424fc45fc43b370c594735e265848",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/47a9d248e876d692dccaf560db0d55f1092485a25572abc3e6843291fbfe77ab"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6a7aa4778ce7b737b511beac8a8a127aa9386d3064398c90a0efca3ea3e0a4c5"
       ]
     },
     {
@@ -11120,7 +11250,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/28009c78bd6a987fe7b154a52facc87b032351f2c6146e631665825101d2b21d",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/0ead54684c5317bb60caf9a97fc9b15493664d0e7306b777902fc690ab2efec6"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/43813d5352e4c820bc496073fa3500af08740ed5ea845b47db43e54fbe0e6776"
       ]
     },
     {
@@ -11154,7 +11284,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/8dd9c3c852e10be7d9869541aa0ca971199fa57ad7a63a9cecaa8e8e29281dbc",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/16b4142f038441994952cb82d250d6329f41f4a261a836d2dfcf88f4a3e6d7eb"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f4fc59f3ff9eb26943104ba872cb7d8557fedcbfdc3237344ec5fe6dc6a63a8f"
       ]
     },
     {
@@ -11171,7 +11301,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/f06bfc119303cb6e4f00bfd2df771c1e1fef6310e7f4f52d7103d2978d862516",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/425f7871059b6fbecbfd4e78c120e0cbe102ff1fe5f569b1e1fa5c5113699cbe"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/fc46c4935671585cea40f9457829b32acd3a70f57253ad4957039c4641d0ee26"
       ]
     },
     {
@@ -11188,7 +11318,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/faafc6b7fd9d75dff2d015105d51f1dff68a22b13bab30db1bdc69cab27fbc84",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/528f21d20d8b02ae60e4c5197a86d8af6f38c016c212a0b6f79bd8d3a96d4078"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/3476052941f2496504152e3ebc24ca6924a303f2595e80f67b90603b6b77d1ae"
       ]
     },
     {
@@ -11218,7 +11348,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/2e2e1393d97ddd6b63756d3f4802a7e7bc798f674a78e7af3f352df4f7b90bdc",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/8497b34ca253e4374ab8e2a3d04c87e7d4b90d073288258af0100f73d1e2aa14"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/330f851adc43573deb837e8bd89d0491f9fe0da90df1e68fa40ee7b2f3f42c6f"
       ]
     },
     {
@@ -11235,7 +11365,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/ed7dc83ce3d8c95e671bf46dce725c9f05f96f96a09658b28dd566651a752692",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/46582776ff37c2a2c95d4175c0d02ec4acc1304c7b668a39a5dbb605b785cb3b"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/c598bb74913453fde6fe83be98428ff5b7067b1e412092469c0e9b619921d671"
       ]
     },
     {
@@ -11353,8 +11483,8 @@
         "增加15%你所施加之感電的幅度"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/c9d7b0d8d7dc95991e40f847ef72a7e9c9d99e31fc70dfa7b9b4e536ae88215d",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/7b8b2104c6c4228c97f96f312a9a604ba8c70dffa5a821fae1e9ba8865d7bd55"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/01bc6a81333bf6c927841c1b56d1ff1e92f329bc713dab5c0708e1fd9e655817",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/2aad35a9676f9d7d63afd7ec40ba11020f0404f441332de78c9612421be718bb"
       ]
     },
     {
@@ -11405,7 +11535,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/db99852e1644dc5c808f0865e069937ec4ef65223ff080bd80cd2ec395defaea",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b30055c140dbf1d289452fe364858a3ffe4bb07cf53640f9fbd4fc8850d76e9c"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/29d88c10f32bd16594f5ac7396e9841ce0bc07181492e21725a382aca6184334"
       ]
     },
     {
@@ -11452,7 +11582,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/74e099ce48aa4cd502aad9131458e81777344099b3ccdbaa58a96b2bb56843e6",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a6a38b646aae2b308660b43ae15d9f836d4644316a2764b2d0018c48b3c4a8c0"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/04f0a13f969d1bbc31bd3d3deedcd90076ea3fd7c7ddac50d5a259399d607bb1"
       ]
     },
     {
@@ -11552,7 +11682,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/bbe95fc21de4b5c75ed95cf2b995aa40f9ac4c2f2fd865241b2ad531abd2c26c",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/07e26a0ae7b32c79cbb27d5febc7d6da3cb4e14ffb120de584b9fed680e74bc7"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/3407c9b843b90387284a973a30232ce039c9e936b121d7926c871ccf9c0cf391"
       ]
     },
     {
@@ -11571,7 +11701,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/d24c0c830d32f9318e0fbe5e0512d9159f1cc49c3f731c1505ef5bf7b13048e6",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/8c46a1636d9eafee5098b2f3a82cd24294a7e0077bb0d2c5efa618fb26988b77"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f99169ad297af9538f5247ab0c1b40b3037e3bef8383495d352446e32335810e"
       ]
     },
     {
@@ -11588,7 +11718,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/dee37c3043872f5e60fce67ca4b8b5a5be51128a98460e944df0e44987a97be3",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b1efb3485c55961d652a3326980c185b2a3f9700c73f4c62a694ecd0f80f950c"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/4a27d7d7f60e5913dc03e5b3f1e1ae4a873c568ab5b1dd94a08360d606563d9a"
       ]
     },
     {
@@ -11637,7 +11767,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/ef6a330d2391b16d3751e4e45fde29587210516c4e5e0519e18ae192eb56874c",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/fccdc88eb1bb7a445e5f47af793731ed564b6a9453504a3fd2ef0003d9b4e8b0"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/0f9e65046e0735f87d36b313784acd62b6aff247f0131a92823bf91d554f8207"
       ]
     },
     {
@@ -11747,7 +11877,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/2fcc43c5de7b57fcb16562436234e78995024c21bce0486bcbd4104660e9dd26",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/2f0b2a35ed950bf5772d84aa64cd46afd237ae6935b0f8deee95e187cf84b282"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/c447bf2fe5267e8a71ee0865ae69a3361ffad91d29beb74572b2520b5c1b71d5"
       ]
     },
     {
@@ -11781,7 +11911,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4b883828d9844439743593a7c93a80a8a1bbe0e5ef7e75133a681d04cdfc2403",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/951a32f1af8938849ff1fbad5d70f39df3b0c511a9f04f1141fc423d0668f297"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/7cf07b6c8337a1449e20813710e054b2333404a01d42a8f4e69ede83f2598d8c"
       ]
     },
     {
@@ -11796,7 +11926,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/198e6a8834a03ddb8137aae1f50c67bbf36dfa47d54c72af6b0ee902a7cf9025",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f670a8e5a4c2be4094617a4150bd84b944c25aafa53018ca64ecc8deaae11e91"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/02f5015568ea31551d4a271314cff6a54288f0107e6b26e83f40a3521ce69864"
       ]
     },
     {
@@ -11813,7 +11943,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/0726984e63a2891b4837c0711f771b6aefe18e020ad18bb75b7206734c215aab",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1ecd29a848d61040d4915e02498d9c195f794c957b9ae579618889fafebe53a6"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b0b5213a11ab255c3f3db38ebe58f7e32aad46167d1d4c75cef11ce58dec4719"
       ]
     },
     {
@@ -11929,8 +12059,8 @@
         "增加30%你以暴擊施加之流血的幅度"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/c7b939d8568ad3ec91ab4c30e2f4510ee532406120ae5fc200b87b0edcdbc305",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/e3d0061492ffbf672e3b1523bdc0393967a3298be38692f74f14baf71eadec8f"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/b7d5cc2c9ad14cbb1fdb7270e3d3688945aa6d0c633af6903c0e1c81e212eaf4",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/2cc2917da9343c3e36810bc7feb9c7de12e8c83e32e6cb91a98a1a5299a16606"
       ]
     },
     {
@@ -11995,8 +12125,8 @@
         "未處於貧能量護盾狀態時，以120%的護甲值防禦"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/b87e64c6b6bb39eb8ad45acac476f3bfe13d6a69874ce53eee3c32bc9cdf8147",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/ba0ee194cd0d4438c38e5d343be95aec18535ff5963cc9dd13e0f41805c8a2d4"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/e46e7a391294ddf9143a5e87092e3ab0829d039da490ead008745d840fafb2b4",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/8800f5b4ed0a95296156869a136ea04d7fb30cf0efcf43e8f1dc38989a9c392e"
       ]
     },
     {
@@ -12015,7 +12145,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/a7bf76948fa16a62a76eb0d648774b143a2cf6119757f70c6a2f9fd7860fec75",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/38efdcb2c3ab4c55477e320bc4f98b76948270da4ea9588068fe0dced51a47a7"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/51f9c593225f48a49fbce17669b6624f3d7aa33ac43bfd9407dbb2ae6a9f7714"
       ]
     },
     {
@@ -12082,8 +12212,8 @@
         "你詛咒的敵人受到阻礙，減少15%移動速度"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/17e6574e1681ca509f2b6b3bbca3c9e25be59f801e41bb0a6185ed7d928085ab",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/01c6d9ffd9675cbe95f44409432ac75f483c0bb28fbded14246306b26174e32e"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/07a3d57aa2d8b58d1e142c9ef46a5d5fd65357a1b19b6e49cc14b2a74d1e110e",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/033147c036c3b714982519fb268fb1022eae35027c8aa8342e65d41d522dded7"
       ]
     },
     {
@@ -12136,7 +12266,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/680f7daeb19b6ac8c1efba62c2f2e48f3149f3a7aaa2d204197dde906212571d",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/bbba30d00959ffb65e4319eb62c031f5d9f5c83dfad694cc9e214bf67eb6090c"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b0892a3a4c1d69c9362de261651a619ee638710e0c9e68aa95222322693db96f"
       ]
     },
     {
@@ -12233,8 +12363,8 @@
         "增加10%圖騰使用技能的魔力消耗效用"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/2969e4246e07a35ee7f0610604a2d707116acb92f0566bebdc3e26b8b9600d96",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/d117d879ca13e1f67aaf0a5884624387a5532355dcd5455885bbc891ce32b3bd"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/d521dcda79b8c8125e5688346610d5905faaf1eb3a3ca4ce20fba1788cb133e7",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/93d9354c6cf56c12dab08c0b03b7f4435b421cce2be174f13e559c9b32844d54"
       ]
     },
     {
@@ -12264,7 +12394,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/e703c218d8486a49a36d757212c0d2e171393209e7d1e3f1a77e9a2a5dcb93f9",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/477f97db16704d1f395a634630205e0ac74c6e1733a3327bd636cd3a3f8dbaa5"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/c765d1c76faa5de0c5f5339f2a51f4687746a4ab471a3447e13ad772a0524364"
       ]
     },
     {
@@ -12451,7 +12581,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/7b633a1be92f892bab6caeef16179bd8bb0670da066e76b31a4c6322ff7c0f0e",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/9bc17208413a81fecb391260f6e677a43fe82c934e80300b5498b5691319b4bd"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/c79d410a8b31283511c09ea73cd9c00fd727160bbf55475d35ec2bd197bd0dd0"
       ]
     },
     {
@@ -12485,7 +12615,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/6f5de9e4e06de24595424be5762dd4f1fe938a302e7b1fd5d05e19dfa19e2513",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/417b2552fd7fbdebae422ad41532177bc054f8759947b5fa0c89e2d08b8b6c39"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/ee51fdbb961ce98d213b7b93b5c94a9f355b120bbcac77773b0c9cb0557c8190"
       ]
     },
     {
@@ -12583,7 +12713,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/1e0350da0439e9cc910bee79686d03a99be0462a0586f26d2a76b935e5b16275",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/df3e14640662bfc52771ef6946b9aa9a9cacea36b8e7e5cc91d3a59eb70dd6e5"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/9533abbb7a2531a7155773589497e820c45b4b21b82d7fa38a3371105ae9eace"
       ]
     },
     {
@@ -12670,7 +12800,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/06d68097c1c818b8856959679a0d38d0b9c7bd4d9cc96f7f144a3051ebb833ef",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/5e6b02cc9c76cc4e4e3bedb9e94c00bcdf3bd6c6ca8b368979bfc2f8561c8e20"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/21a0c71ff732de47d3af72fce85a102e119eed6962e6140cc268681bc1d7408a"
       ]
     },
     {
@@ -12689,7 +12819,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/efa65aa6b45c473ff0f14c02536bf7251ae3d50db32706a59a852f409b334609",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a06074ec30549e1e232ba8e74d21f2e6863a5f134b9fc2d14337211e1dbb0e56"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/53fd365ab62ebc920d834cfa0c75e0409e2c2c0400154f3a0acc173d6340adef"
       ]
     },
     {
@@ -12738,7 +12868,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/717aa065fc9d21ccb52e59a42d932d8bd2cbad5cf003c3b44153e7c5964f37b3",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/5042371ed9f6d4053eecc33cd6552893e94a47ad98bd2823b2dad7cddec5b0ab"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/af3e5798e5c26e3adfc8804fc32018217f0862c3d941a88d577c2549184c7f33"
       ]
     },
     {
@@ -12810,7 +12940,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/183c67aa2dc13899aa9eb6b0ad51bc72b59c65b5d91ddbdc27d6843c3a73f926",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b751d05bd1ced75af93e96f2e0d8af8be92cc369de6ba4cb0962df046304ae3b"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/3e3d8e3bb960f79d01b606bf2d4253b90e0b875abb9808a57e823ac2427f029f"
       ]
     },
     {
@@ -12944,7 +13074,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/c19627d280fd9e94da680c2a1e5a95c51e27edae79543b26fe2f8804c6414dae",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/5bd980554560e68d590cd58597d8febea67f7512eed93d7e948e433b554c7b45"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/27eb4088dd06ef0710e72953f70a5788fa94bb889c0c413e2a029d5d6aebad00"
       ]
     },
     {
@@ -12997,6 +13127,21 @@
       ]
     },
     {
+      "id": "53600",
+      "enName": "Throne of Blades",
+      "twName": "刀刃王座",
+      "en": [
+        "35% increased Damage while at least 5 Buried Blades are in your Presence"
+      ],
+      "tw": [
+        "若你的存在範圍內至少有5把埋藏之刃，增加35%傷害"
+      ],
+      "urls": [
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/ec9047ceddee42318b085aa989202720643c8954267d9aaa6473ee04b0aec246",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a82cb1b6b4a8d959ecdfb9316b011e692d529a83106d25b1baa8680621ad443f"
+      ]
+    },
+    {
       "id": "53607",
       "enName": "Fortified Location",
       "twName": "強化陣地",
@@ -13010,7 +13155,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/63f9e1de2b5c5edcff955eeac3473fd7655177e1ec25395e9fd4cffde87a31aa",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/c4099f218cf66594f22ea358a5418942e1b263a28c29d60835d2033bf168ca33"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/7f2c39d2b9dc6707df329c31b9f68227504ea301764fc4e79a2d27416c65d6ee"
       ]
     },
     {
@@ -13091,7 +13236,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/7edc55194eb5ecf1fe0c76e98853d86974d2ef404cff128dd1c6fc82b08e5e85",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/986244178d588280e9e10c18dd7d49860988b2f8727bc5754919efe66191bb97"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/86a476d4405138cb17887ec2c8527980fe1fe85c96099c7b9aebebfc5e3967b3"
       ]
     },
     {
@@ -13145,8 +13290,8 @@
         "增加15%敵人身上的傷害型異常狀態持續時間"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/2fb67754f9bf9dc2cae441abee3b18641508e6257d789a23673112c716cd5181",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/7872a22b6ffb37c9b36a07b7f2e3b71f2fef1468825b12d1532d8aa399f332c0"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/830d73e705e0bfa768b3fb3a345aebab50c43cf17e9c2198a2ecf40b5919e42e",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/9a2cd5f7ff55be4ad33e448ed84a64c4c96115ba9c75b0c0f09e335b36ff1473"
       ]
     },
     {
@@ -13307,12 +13452,12 @@
         "Projectiles have 10% chance to Chain an additional time from terrain"
       ],
       "tw": [
-        "有30%機率穿透一個敵人",
+        "有+30%滿溢機率穿透一名敵人",
         "投射物有10%機率從地形額外連鎖一次"
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/e53a8bedd0ec8a223e3e26cd13694627f80985ac9e6ead7f16bbc91de088909d",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/d4331a69322b9f3a5f87f7fc0058cdd5a024d69c4dcbca7f189baa1c8d9344a6"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/bcaf9582fbcef52a566d2aa65d3407ca11348f3916bf6529bb26667cc5c21621"
       ]
     },
     {
@@ -13416,7 +13561,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/6484bae690042d8cdd82023ccbe52581c212d4cf8760ba2c9bfb59f73564d0a0",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1c540585aa245ca98c42dfa97ba01b16b487c04b590e64b8f6c8fa3428f68c29"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/48e683af377bb812be5424a5dc1bec37034afd239556c64d4ac2796a6b7ef9ad"
       ]
     },
     {
@@ -13465,7 +13610,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/13a2bcd70b4f76d157bf54919584f6904fadcab5fc5a9fcdf3d3f1187fc9d2d9",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/548309d4682743fecd2d049c76bec987f7df4ee30d9c6d160cabc98f1effd04e"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/26b2cebe32d9833df067597c033e8e864a2363ba3ae569e34bfc1a45f70bb348"
       ]
     },
     {
@@ -13531,7 +13676,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4a45df4e87a14732dee46cddce8d9b307282080dcecc4179b53d5717127033ee",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f9ad992ad704da704c689edad3229e764dde2d2b1fdff575662d61c38ca22499"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/e505f15c4b27a7643c68ad9602f5936bedf7d79751b3356d14add5f703011642"
       ]
     },
     {
@@ -13545,8 +13690,8 @@
         "增加200%冰晶的生命"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/2df594a10e574b14952fcb6b49b51a5884ab4399a381e31269ed1d37994fe73f",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/8a9519ef874e786e0110e930c68754357feae45864ab288c3b80e56dc26b5b7c"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/27ef4087e472f86f2a41341f0f4b6544b403493838042b123cce0e23e2a991f5",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/285d1eeccde1ed3cd0a8faa6bda089bacb1c0675185d75fb5fc0836ce45de7d7"
       ]
     },
     {
@@ -13593,7 +13738,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/7381732ba47930c51aebf2dedd1b73a0d7a5a30f770f09a84ca2c077a86e8b50",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/981e240751602b33d2f5b657063d5d7271727ea2eb58ff293e56699da92ecde2"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/815dc32720c20d7670855d7d06346c2e95abb43a58d509050ad326e1d15579ac"
       ]
     },
     {
@@ -13625,7 +13770,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/d03ef36a3a116e9874358de6bc6c47e1c96af65b09d38828bb238b838b0a11f7",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/4d6c9c66711c5c0f4f5d1b95ff626f07c5af4395ce811ad01b1d625e5aedcab9"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/cf35ef29a58a242b7976be73a6640822f95cad9c608c013120f0609fe6733d1d"
       ]
     },
     {
@@ -13825,7 +13970,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/ed592b7efb2c1ca586f13aa05ea6ac7e813a8b775e9936687e2fbab7cb0c2175",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6fae22654f9458e28968e70ed20c21d645efb9d6bca9343dcd01aac993b86635"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b9fa036f5980e41bea57d2b889f07589ce9f52cb22d62323ea34c293d225bc6e"
       ]
     },
     {
@@ -13842,7 +13987,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/146e40522a84a251440c3a9d13b2c95f870da76f649cd213ecf1f9923616b1a4",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/75b98f7f3c3d387da04b34870d135a1cb20c5769ffcaefab5fa3b5d9af2a5179"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/376537a57d66900d400c5f60c4e5000efecadfd9ec7d45443d36e6442f607308"
       ]
     },
     {
@@ -13859,7 +14004,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/83c0a19ede7f92e0f4d99bbfa2ee77a53804a7bc44a6b015d776dbfe28f6ba47",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/0c859fd3bcd9dafba9944cbeb2e5acd8a82d10de9a81414689ec82b0347dc9b0"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/66ffeed90fb3666a1792338c38cdeb57f9757fd68955b40488965eee33863ba9"
       ]
     },
     {
@@ -13876,7 +14021,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/2cadeda7baf6a502e23965c9bad072145f9ddf5f1becbc3bdc40e8fd4d60deec",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/fcbbc062ae6497383103bf88545d1ffec501fc5ebae5607ef9b98f818ee7bafa"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/18116d150a06704378d117dbcc90090c738c123d2d7924dc7783bee643deb870"
       ]
     },
     {
@@ -13893,7 +14038,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/69dd718ad1ef9a9ddb5f00460aa240571d9aaba65df7d98440db24d55cbf5828",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/3c8dea7e475c94b438eaaad250d1d78c23672e1f4f8d054e5ac561fb238b65ae"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6f0b0f13e422839b48d40791e2f242dc2715fc3e8fca5cc1d3b89b4daaf0156d"
       ]
     },
     {
@@ -13926,8 +14071,8 @@
         "減少50%你身上的感電效果"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/9a60f69f0f86158196100cd989dabd3269de748a4b13bc091deb1cb4bb29dd21",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/18594c5844248a178c63e2779f9cabea05adc52bbf1310349cd973ad3f2125ef"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/7c4547c4e68b400f5571d48814c2c07a7453bc8e84f88341b3bb57aa7c34cbc3",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f13c076e82f88387a2a29e1830f718969acf7d8873be6deb59a6623535cfe769"
       ]
     },
     {
@@ -13959,7 +14104,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/f753bc30a775dd58440d84e5f1e2f21dc62be726fd61bb6a6e791609dedf784b",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/55e8dd6d60c1e18984290f6b0cd75b0536d3800acda26dc7cf70d2131ec97c46"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f00d588ede1e3bf17a89e69e6433e8cc35d488666963e31512f9d986f073252a"
       ]
     },
     {
@@ -13974,7 +14119,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/3b5fad09ed766b6235f66c087910b585832d5e04ec40d258f8fd644f6172653a",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/2e3ff348f6fb7a21b219acc9e94c856f18ef169b1434ba2f9ef7937a311f5161"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6dbc5dcca2a86ddfa31a49331bdc77c550cde30e9563e7367376982c7168c0db"
       ]
     },
     {
@@ -13991,7 +14136,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/88ee597b9fc633cd38fa2354ee800a043747b8a50854a842573646eaf307670d",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/486df2b13220a40db0797c316677b31f4f4237c82087edb50022362f25b00dfc"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/51bb13a19f9cf3f6b3b2ebe29353737d5acbfb3f0b98ec1eaa67c152a8f2d163"
       ]
     },
     {
@@ -14008,7 +14153,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/0b93c06197acfc2abc574f115001a9aee9c651a70ab9f0b19b560c1ccac8b45d",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/d641e4f89ada96d01e19c70cda2c85df3134ee6135ebbd99570b7b1141a98fb0"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/8a0dd0cab3953f4f0a778ecd8b1e3f3e378d6d2e643b3e253c3f97f1a1e8d0b4"
       ]
     },
     {
@@ -14023,7 +14168,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/70dcb0e23a4d355c2f0ef1dec0bbf6d9df62097a3ada93aef18b0befbc30fcd2",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/31a26c9f29a5989febb2fc53e53ce19718314cc2203ba65e69f6e9d9776abd59"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6000ee629dfe4a75277e6eaf50574de03a0ac7b18ff81afaf870f3dee4f57cb7"
       ]
     },
     {
@@ -14106,7 +14251,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/edc9d461cd9cb54c1409602694088efcf5843d2c097e9dfb068983265837a562",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/8d4cdccb33ad90b32425808a6bf08595efa079fa9d676ac637ce2fb806257f36"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/7a0bfbf0497a0b8c3232b1c7e26397911a363d3c4d1b2e598fed358a08e25b38"
       ]
     },
     {
@@ -14235,8 +14380,8 @@
         "增加50%致盲效果"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/7dae981a674670965848319cbacaeb9bc89d84afc02d6bf0aad4a220c18ad96e",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/278fd846bc0b99637a5eadaaf1ec05522204848bf86f60abf63088552dbe8484"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/61fb0098afeaaee2a87819945af8c9039e35c54052e9792b8ecf2fb6e0315021",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/fe9987ca6e16125c1d9bc487963311e773a8c5fbb6c061054f321e40440ca350"
       ]
     },
     {
@@ -14251,7 +14396,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/872f7d18f2dd35a817e0403d307f6165dbb10d00ef5b00357873213d4a83cd6a",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/3c2a1a631961cc48377421d4a376efe5dc88b3bf113462d44ab45b48acef8f77"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/cffd5c201cd3409985728e6d6b5d951da2300624cc5ba07c1875426177ec9c52"
       ]
     },
     {
@@ -14268,7 +14413,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/d36fe73efb1631681a6746e12be466d33d27b724f2fab2eb00f58185879f15f5",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/37839959e48399cd5bb7e127b25fb0d64c0ca8660db033ede724db2e2b51276d"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b17592ef64cf148edc18782dd44c9a786a5dcf2d1b020ec55f0265cbf8b7ac39"
       ]
     },
     {
@@ -14288,8 +14433,8 @@
         "免疫曝曬"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/2ab1b807492d6ab0f3347a25063652c04aeb244c3e36200760520de112429a09",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/19d3261ec0721804e9ef4f4b0bbac5f49f1f55bbe42ed2e5f2284b65fa781494"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/fe09082e9de5b8527c19aeb6ee53b97714951143205d8882af973540238082e1",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/9c2e0cb02d04919a1b1614add9369bf2cc1f12a3f824e36483f928531b8d80cd"
       ]
     },
     {
@@ -14304,7 +14449,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/1985b9f869d5339c68229351d7ef9641b140ee663ff68e45c1baf3a55ecaed50",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/86dccc6885d5f444a308d0c5169f86c55d7b9c945df90d7920704ee1d4d252a7"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6f093663e6a46c62ca1428b3aed7174d5a46b9a48ab8dd749b5eb9f409fc590d"
       ]
     },
     {
@@ -14417,7 +14562,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/0ee4ce780216f1dc82c6881cd0ec512129e35455ece9e34481ec38e7a9e4a559",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/7880cdf38360bbd49d1aa2fb85cb532e29a8312f59ca4fc79d6894196072d46a"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1de94ba651c0b931a41d0a16f0752c3f90b08803339fb96c8a2458d4f37d2057"
       ]
     },
     {
@@ -14434,7 +14579,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/22cdb011343343ccb2ed6310e8868e3125db33c41c08107c62e5610c6dc20030",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/ae2120db082bd38cb0f9a94c5600b25f14f575a30ebb28aaf10088fa532a2e20"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1670046badc1dfef6d15a9e831db37b9a30564062a1985841a16c29f045c1e56"
       ]
     },
     {
@@ -14620,8 +14765,8 @@
         "增加30%危險的禁錮累積"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/bd6276674c9135d5b3cc438f367eac2a3d8949f1e8883835ec172826292a9581",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/d4ba5bb7106417b726c47b80ff31a98191fc25f193af499d6614c0f7017c6d47"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/ca42609dc7461ff650e7fad0ef021ef3af8fe0f801bd35ec4fdba4ea1df957ae",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/861414547f6b4f3365e17f7373cbc1f567b369dc73559e9155bbabe4f1e75acd"
       ]
     },
     {
@@ -14655,7 +14800,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/c50bd3b642c3ee1cb8aab6a11d3e0abaf28f4e417e4205217a96358b0c522857",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/c157a1b746cc86f606996c07c7aa388ff45ccd160a07debec6ea95b0ff44a0e0"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/276dbd1160f4d830ba13725ffd4b79da47182eaaf32daac1e1f0cd3ef3893860"
       ]
     },
     {
@@ -14674,7 +14819,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/44edc0f1f46942a46f1e8789865ac33dc2a05f1775a8dd181d5d430918ac7fb1",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/eed0548b7a5e6025777578d43df63b8a53cbed7521dbf63e1b84c8f7a15eb219"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/34c41ebf6b5553ff2866c9dcb7542d5c31d2b2f8dee9478d0ed4d166f9dbd96e"
       ]
     },
     {
@@ -14689,7 +14834,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/bedcb6d4ec00bf21503f13c1a7814d6512871e7efea77ff881d10aa3279ffeb3",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/8261d9b290db150689bbedc0218d4cf5fb1869b699b4d311decc79f812ddf652"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/0aaf20327efed6e8b55bbc546895fa3d6d406d2ce480850484fe16cdd5c7eeec"
       ]
     },
     {
@@ -14722,8 +14867,8 @@
         "增加15%你所施加之感電的幅度"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/1a56d0ae3b4a52e79b77e3ce8359f257b2402469929bb8581c4f224c26174ee7",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b51285fa92a3009ae69e4b43d25da30888a745bbc7157dd66fa8bbb65e69d97b"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/407b4b9ff8d639d46b97afb8f6a9ea9d0ff56458a98b2675ac7745835e81b405",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/3ab9f7e0407b96295ade5b71d762d986611c27c6f90035d2e6ad9628c6400911"
       ]
     },
     {
@@ -14804,7 +14949,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/bec7990779442ebf25e5b803660580c061d965c4a1bfaeaf311714085fd252ec",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/5014a5ebd07ba4ef73c04d2f58eb11c462c5913800ea7dbafd36d8e2d7218f4f"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/325a8a2181cf5a18b009a2e7e7bc34f10e6143217ef2c49ece1bd3126f96eb77"
       ]
     },
     {
@@ -14855,7 +15000,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/d6d46f9ed7b9f665a0f1f79cfbb8580db2c9044f41abfc59dd3211a127c36f91",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b3dde14440d50f269434a7c79d842b7c72a5ba29336a1f005f00daa5cf909584"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/fce7894d13fbe469b98a7edc6ef35b5970a20f96cf1fbbac0a527fe4e19ff24a"
       ]
     },
     {
@@ -14887,7 +15032,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/5958e55f6b7dadaad127e8aef56cc2ca13d2c0b063a6b5087c0c5bc0accad8ed",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/93875651d429d56451c6273d760c254c848a3ed28f415cb080e379e89d419399"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/7e6a86dbc625439fc79018bf91d781de02c759c5934d13f5c786205b29f55d87"
       ]
     },
     {
@@ -15017,7 +15162,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/2293d85349abc3b52ad601b7ece95dd76ee5c95cb35d51eda62a5ce44f3ff755",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1661f60d7d7eeee508cbd46369290fee83ef0e287a03c524fe014e99970e39ce"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/42382b44d71a66b6199dd30e1f6e25ee7c44be6754169e92bbf71423176bbb0f"
       ]
     },
     {
@@ -15068,7 +15213,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/2086a7f16616521314577f260f0da9b896b77c08ced0583217c0a04d7218b395",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/66c06855a48efb571f75a047c1deb6939743e967bc4ddf62828b12644a7fef81"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/ccfb49461d7fc619686a831745fad47f63feabbba8acdbd64690c1c61f09cfb3"
       ]
     },
     {
@@ -15147,7 +15292,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/2955b6bb457ed567b2f3e4ae0ddb4fbfb1f8efb7fe218a66bbb06d16e702bf30",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/d50fb3ad1822ff88a1e6a404b9741283023793cff67b00480d1a40816944f8f3"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/5b7ebd15672f5795837964618bc478714829744e28e78eb31a04192b89d5a6cc"
       ]
     },
     {
@@ -15211,7 +15356,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/c26c1cd9488eef80f62f89256cfa2ba98e8e9c2142ee3598a8a0407f75655e95",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/37497f318ab0922c8312179e9ac8612989934bebe2e67eb479a2765276c7d328"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/13c579c39553e94d286755cb560a56a849a44a5e788aedb7285637c75e2b3f4b"
       ]
     },
     {
@@ -15326,7 +15471,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/0e85ce80401508e643c7c94f86cce65b6ef10de17f7e69400e785a321bea79cc",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6dbb6b52b6925130fe4f810e5eec036e0edc32478d5884394cd008207758cd8d"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/3335eb7467ef419d2a80d647e80c101a14719322141b64fdd73f6312a04b0ded"
       ]
     },
     {
@@ -15342,8 +15487,8 @@
         "遭暴擊擊中發動偏斜時，抵禦+15%的傷害"
       ],
       "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4d2447d9ec2cec07acc57aec7cb0af14c566ec8556faf979cf4063fe1e78219a",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1df100abf6eea8186be518d077928c722c787345f0ef00926451ed741d3a1eef"
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/d0f3d2d42f0d820c18d532ac8b837ab9846ac118dbc4d29bdfea17093611d89a",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/07e8a383fd3aa958dd3a91fa35723396b3b04f29ab56ee91e1d2241d79a70cff"
       ]
     },
     {
@@ -15492,6 +15637,23 @@
       ]
     },
     {
+      "id": "64326",
+      "enName": "Danger Close",
+      "twName": "危險近距",
+      "en": [
+        "Skills consuming Heat Gain 15% of Damage as Extra Fire damage",
+        "5% increased Area of Effect for Attacks"
+      ],
+      "tw": [
+        "技能會消耗熱能以獲得等同於15%傷害的額外火焰傷害",
+        "攻擊增加5%範圍效果"
+      ],
+      "urls": [
+        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/a55c7f486bcc9a3731d87c44d8c2db959a0f4983c21f6d02aa3588cf7f115a26",
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/03129c0105d5531c5f6eccc5884f4cf0cb67571ad4f11dc46a2ece2bba76636b"
+      ]
+    },
+    {
       "id": "64415",
       "enName": "Shattering Daze",
       "twName": "粉碎目眩",
@@ -15537,7 +15699,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/5cefd93a0e3fdbfd0d75354dddc01f1a07f67217a699ce0c1678a996d2769d9b",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/b5437904233df4a9794aca492993b8ea1ce66ecfc31b7ded33c9b7c743cd4160"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/5f4dcf0f452b34d4dfaeff309863c5d37dfd395e5751aecbcdf426b8f3b7c1f8"
       ]
     },
     {
@@ -15573,7 +15735,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/015f6a6456612870c3e320748270d3acee46ce4ab9ec7cc8e73b11b7ec796bc1",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/4c80eac6f7db71a929599fddffb250d4735eb6ee2e226d53a92589c364f0d02b"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/0317b179e7c02df0bd63745dbc3c8fffe957fcd5509d1e56afcfce5b79fd8227"
       ]
     },
     {
@@ -15590,7 +15752,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/f4225fa5726536b7ec5b6def719dabdeb15357bc4e77d966bd91cb8e640e94c0",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/27c32fb39032bcdf38591bc86b3a0ad234e1548874f31ae5d19b236a1a17d448"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1dd436d757350563ef002983fed019c26633ebaf6f04c70db8ac69ba5f075710"
       ]
     },
     {
@@ -15628,7 +15790,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/3d641c0ce65af01a249fc9d08b9dc54153a122c774c2676b6afae86ba120daf5",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/892ae4226582131784bde19a451047d7f8cfb85da19abfb12f9d303cfe5f6fe3"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/179bbfcb9cac45eae8aae83525974b7e1badfb47f20416a20f4899fd12dedad0"
       ]
     },
     {
@@ -15643,7 +15805,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/60e8b945fa2d377f694d591327b745381cf794a01fa8db3d690cacb1fa9cf211",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/320c61724dee9c188b411bb9c477332b17575c04029d77be5b0db4753e218109"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f11204d2319ba4452e302e626c2d214c3d873c5d48304163f7a9e5506d5f4ed5"
       ]
     },
     {
@@ -15658,7 +15820,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/541f3e55a485b0fd50c58d91dd344af91937b1c5bf1b107babb1122a067f7977",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/427bd4a2642ed74aa399238fe4a446a37aa00ec1ec2edae95f5895c7fa8cf902"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/ced54da1b25fdd3f92acdd1a5ccfcde615f5f39369982d844cc0359904e06c75"
       ]
     },
     {
@@ -15694,7 +15856,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/35b205fa5c7be1503061bcc5f92796c8ebf68fc8f0561a9bef709fde1b75db98",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/0154b454b42f21e7cf9f034ca2d45c62b5234e93b91a3e6968618ad9637073a1"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/07890fe9801feaab0e2619ec066dd9adae7bea4ea68ad1dc614337b09d7dc679"
       ]
     },
     {
@@ -15726,7 +15888,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4cf0ee3e4df57becdd1fd444cc81c8108638c7c886254a95841349b7bca5c94d",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/327389c1df32a3df15d7c91b3aaf34d85f813a28f2e372a4f35bbb88e8288387"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/031a142ef1d2b1071ce8bb1e4db180962ae17cd9920b31ecdff5eb550c199148"
       ]
     },
     {
@@ -15773,7 +15935,7 @@
       ],
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/96785236cc5dd3158142c4922f26f6288e8faf27dbfa0a98344a7cdb9134e441",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/690956aa338e52b3c6e8ccccb029621a4fd19cc8db760af8c5da57270909f7ba"
+        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/708dad2c80efbd3c9c96d99b11d283ef7cc9bea3e3ade0f8f23b8f0e9da61556"
       ]
     }
   ]

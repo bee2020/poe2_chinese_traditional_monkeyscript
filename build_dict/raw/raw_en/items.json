@@ -1068,6 +1068,9 @@
           "type": "Adorned Coat"
         },
         {
+          "type": "Runeforged Adorned Coat"
+        },
+        {
           "type": "Runemastered Adorned Coat"
         },
         {
@@ -1206,6 +1209,9 @@
           "type": "Runeforged Reckoner Jacket"
         },
         {
+          "type": "Runemastered Torment Jacket"
+        },
+        {
           "type": "Umbral Garb"
         },
         {
@@ -1213,6 +1219,9 @@
         },
         {
           "type": "Assassin Garb"
+        },
+        {
+          "type": "Runeforged Assassin Garb"
         },
         {
           "type": "Runemastered Assassin Garb"
@@ -1702,6 +1711,9 @@
         },
         {
           "type": "Overclad Armour"
+        },
+        {
+          "type": "Runeforged Overclad Armour"
         },
         {
           "type": "Ring Mail"
@@ -4134,6 +4146,9 @@
           "type": "Aegis Buckler"
         },
         {
+          "type": "Runeforged Aegis Buckler"
+        },
+        {
           "type": "Runeforged Leather Buckler"
         },
         {
@@ -4537,6 +4552,9 @@
         },
         {
           "type": "Deified Crest Shield"
+        },
+        {
+          "type": "Runeforged Deified Crest Shield"
         },
         {
           "type": "Painted Crest Shield"
@@ -7057,16 +7075,16 @@
           }
         },
         {
-          "type": "Runemastered Explorer Armour",
-          "text": "Pragmatism Runemastered Explorer Armour",
+          "type": "Maji Platemail",
+          "text": "Pragmatism Maji Platemail",
           "name": "Pragmatism",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Maji Platemail",
-          "text": "Pragmatism Maji Platemail",
+          "type": "Runemastered Explorer Armour",
+          "text": "Pragmatism Runemastered Explorer Armour",
           "name": "Pragmatism",
           "flags": {
             "unique": true
@@ -8524,6 +8542,14 @@
           }
         },
         {
+          "type": "Runemastered Torment Jacket",
+          "text": "Zerphi's Serape Runemastered Torment Jacket",
+          "name": "Zerphi's Serape",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Scalper's Jacket",
           "text": "Zerphi's Serape Scalper's Jacket (Legacy)",
           "name": "Zerphi's Serape",
@@ -9853,6 +9879,9 @@
           "type": "Legacy of Adonia's Ego"
         },
         {
+          "type": "Legacy of Aegis Aurora"
+        },
+        {
           "type": "Legacy of Alkem Eira"
         },
         {
@@ -9863,6 +9892,9 @@
         },
         {
           "type": "Legacy of Blackbraid"
+        },
+        {
+          "type": "Legacy of Bluetongue"
         },
         {
           "type": "Legacy of Brain Rattler"
@@ -9923,6 +9955,9 @@
         },
         {
           "type": "Legacy of Erian's Cobble"
+        },
+        {
+          "type": "Legacy of Ervig's Cane"
         },
         {
           "type": "Legacy of Eyes of the Runefather"
@@ -9995,6 +10030,9 @@
         },
         {
           "type": "Legacy of Serle's Grit"
+        },
+        {
+          "type": "Legacy of Seske's Spoon"
         },
         {
           "type": "Legacy of Shiversting"
@@ -10570,6 +10608,9 @@
           "type": "Ultimate Mana Flask"
         },
         {
+          "type": "Anemic Flask"
+        },
+        {
           "type": "Antidote Charm",
           "text": "Arakaali's Gift Antidote Charm",
           "name": "Arakaali's Gift",
@@ -10597,6 +10638,14 @@
           "type": "Sapphire Charm",
           "text": "Breath of the Mountains Sapphire Charm",
           "name": "Breath of the Mountains",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Anemic Flask",
+          "text": "Cradle of Blood Anemic Flask",
+          "name": "Cradle of Blood",
           "flags": {
             "unique": true
           }
@@ -12313,6 +12362,9 @@
           "type": "Gouge"
         },
         {
+          "type": "Greatwolf's Bane"
+        },
+        {
           "type": "Growing Storm"
         },
         {
@@ -12452,6 +12504,9 @@
         },
         {
           "type": "Lightning Mastery"
+        },
+        {
+          "type": "Viridi's Lead"
         },
         {
           "type": "Lockdown"
@@ -12691,6 +12746,9 @@
           "type": "Ruthless"
         },
         {
+          "type": "Sand and Death"
+        },
+        {
           "type": "Sandstorm"
         },
         {
@@ -12721,6 +12779,12 @@
           "type": "Second Wind II"
         },
         {
+          "type": "Sevira's Devotion"
+        },
+        {
+          "type": "Sevira's Malice"
+        },
+        {
           "type": "Sharpened Blades"
         },
         {
@@ -12730,6 +12794,9 @@
           "type": "Shock Siphon"
         },
         {
+          "type": "Silas' Hunger"
+        },
+        {
           "type": "Sitting Duck"
         },
         {
@@ -12737,6 +12804,9 @@
         },
         {
           "type": "Tectonic Slams"
+        },
+        {
+          "type": "Solerai's Spite"
         },
         {
           "type": "Soul Drain"
@@ -13384,6 +13454,9 @@
           "type": "Leverage"
         },
         {
+          "type": "Lightning Inhibitor"
+        },
+        {
           "type": "Living Lightning I"
         },
         {
@@ -13399,6 +13472,9 @@
           "type": "Loyalty"
         },
         {
+          "type": "Lundara's Gale"
+        },
+        {
           "type": "Magnetic Remnants"
         },
         {
@@ -13406,6 +13482,9 @@
         },
         {
           "type": "Medved's Felling"
+        },
+        {
+          "type": "Meginord's Pride"
         },
         {
           "type": "Minion Instability"
@@ -14004,7 +14083,13 @@
           "type": "Breachlord Sac"
         },
         {
+          "type": "Sevira's First Signet"
+        },
+        {
           "type": "Sevira's Third Signet"
+        },
+        {
+          "type": "Sevira's Second Signet"
         },
         {
           "type": "Raven's Reflection"
@@ -14307,6 +14392,9 @@
         },
         {
           "type": "Plate Piercer"
+        },
+        {
+          "type": "Winged Dagger"
         },
         {
           "type": "Splintered Flail"
@@ -15503,6 +15591,9 @@
           "type": "Arming Longsword"
         },
         {
+          "type": "Covetous Blade"
+        },
+        {
           "type": "Cursed Blade"
         },
         {
@@ -15590,6 +15681,14 @@
           "type": "Reflecting Staff",
           "text": "Atziri's Rule Reflecting Staff",
           "name": "Atziri's Rule",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Winged Dagger",
+          "text": "Belmund's Bane Winged Dagger",
+          "name": "Belmund's Bane",
           "flags": {
             "unique": true
           }
@@ -16526,16 +16625,16 @@
           }
         },
         {
-          "type": "Runemastered Tense Crossbow",
-          "text": "Rampart Raptor Runemastered Tense Crossbow",
+          "type": "Runeforged Tense Crossbow",
+          "text": "Rampart Raptor Runeforged Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runeforged Tense Crossbow",
-          "text": "Rampart Raptor Runeforged Tense Crossbow",
+          "type": "Runemastered Tense Crossbow",
+          "text": "Rampart Raptor Runemastered Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true
@@ -16577,6 +16676,14 @@
           "type": "Runic Fork",
           "text": "Runeseeker's Call Runic Fork",
           "name": "Runeseeker's Call",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Covetous Blade",
+          "text": "Sable Edge Covetous Blade",
+          "name": "Sable Edge",
           "flags": {
             "unique": true
           }
