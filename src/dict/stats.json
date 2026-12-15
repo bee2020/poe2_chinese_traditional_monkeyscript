@@ -351,7 +351,11 @@
         {
           "id": "explicit.forgemarked|11",
           "text": "Bloodmarked by Komaki",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "科馬凱的鮮血標記",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.forgemarked|12",
@@ -403,7 +407,11 @@
         {
           "id": "explicit.forgemarked|2",
           "text": "Greater Forgemark (Weapons)",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "高階熔爐標記 (武器)",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.forgemarked|3",
@@ -429,6 +437,11 @@
           }
         },
         {
+          "id": "explicit.forgemarked|6",
+          "text": "Perfect Forgemark (Armour)",
+          "type": "explicit"
+        },
+        {
           "id": "explicit.forgemarked|7",
           "text": "Forgemark (Jewellery)",
           "type": "explicit",
@@ -440,7 +453,20 @@
         {
           "id": "explicit.forgemarked|8",
           "text": "Greater Forgemark (Jewellery)",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "高階熔爐標記 (飾品)",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.forgemarked|9",
+          "text": "Perfect Forgemark (Jewellery)",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "完美熔爐標記 (飾品)",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1000566389",
@@ -1076,7 +1102,11 @@
         {
           "id": "explicit.stat_1094683419",
           "text": "Skills which can be boosted by Elemental Ground Surfaces can\nalso be Boosted by Blood Ground",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "可以被元素地面強化的技能\n同時可以被鮮血地面強化",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1094937621",
@@ -1419,7 +1449,11 @@
         {
           "id": "explicit.stat_1161309333",
           "text": "Sword Skills Convert #% of Physical Damage to Chaos Damage",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "劍技能會將#%的物理傷害轉換為混沌傷害",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1161337167",
@@ -2205,7 +2239,7 @@
           "text": "#% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half",
           "type": "explicit",
           "zh_tw": {
-            "text": "若能量護盾低於一半，承受擊中傷害的#%會穿透能量護盾",
+            "text": "若能量護盾低於一半，承受的#%擊中傷害會穿透能量護盾",
             "source": "official"
           }
         },
@@ -2455,7 +2489,11 @@
         {
           "id": "explicit.stat_1356088065",
           "text": "#% chance for Recouped Life or Mana to have #% increased Recoup Speed",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "#% 機率使補償的生命或魔力擁有增加 #% 補償速度",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1356652854",
@@ -2586,7 +2624,11 @@
         {
           "id": "explicit.stat_1374233449",
           "text": "Trigger Blood Nova when you use a Life Flask",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "當你使用生命藥劑時，觸發觸發鮮血新星",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1374654984",
@@ -2830,7 +2872,11 @@
         {
           "id": "explicit.stat_1427421137",
           "text": "Enemies in your Storms have #% to all Elemental Resistances",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "位於你風暴中的敵人會#%全元素抗性",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1428343098",
@@ -3137,7 +3183,11 @@
         {
           "id": "explicit.stat_1482706356",
           "text": "Inactive Ammunition Skills Overload a bolt every second",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "未啟用的彈藥技能會每秒過載裝填一發箭矢",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1484026495",
@@ -3392,8 +3442,8 @@
           "text": "Grants Skill: Purity of Fire",
           "type": "explicit",
           "zh_tw": {
-            "text": "賦予技能: 火焰淨化",
-            "source": "poe2db_dynamic"
+            "text": "賦予技能：火焰淨化",
+            "source": "official"
           }
         },
         {
@@ -3579,7 +3629,11 @@
         {
           "id": "explicit.stat_1549421412",
           "text": "Trigger Flesh Chunks on kill",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "擊殺時觸發血肉塊",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1549929584",
@@ -3719,7 +3773,11 @@
         {
           "id": "explicit.stat_1571939898",
           "text": "Skills have #% chance to not expend their Cooldowns when used",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "使用技能時有#%機率不消耗其冷卻時間",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1572579203",
@@ -3769,7 +3827,11 @@
         {
           "id": "explicit.stat_1574835914",
           "text": "Losing Life causes you to gain that much Corrupted Blood",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "失去生命會使你獲得等量的腐化之血",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1576794517",
@@ -3938,8 +4000,8 @@
           "text": "Grants Skill: Spellslinger",
           "type": "explicit",
           "zh_tw": {
-            "text": "賦予技能: 法術回音",
-            "source": "poe2db_dynamic"
+            "text": "賦予技能：法術回音",
+            "source": "official"
           }
         },
         {
@@ -4803,7 +4865,7 @@
           "text": "Notable Passive Skills in Radius also grant #% Surpassing chance to Pierce a target",
           "type": "explicit",
           "zh_tw": {
-            "text": "範圍內核心天賦也會賦予 有#%滿溢機率穿透一名敵人",
+            "text": "範圍內核心天賦也會賦予 有#%滿溢機率穿透一個目標",
             "source": "official"
           }
         },
@@ -5157,7 +5219,11 @@
         {
           "id": "explicit.stat_1867001943|10",
           "text": "Grants Lesser Elusion Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Lesser Elusion Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1867001943|11",
@@ -5189,7 +5255,11 @@
         {
           "id": "explicit.stat_1867001943|14",
           "text": "Grants Lesser Influence Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Lesser Influence Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1867001943|15",
@@ -5203,12 +5273,20 @@
         {
           "id": "explicit.stat_1867001943|16",
           "text": "Grants Lesser Arcana Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Lesser Arcana Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1867001943|17",
           "text": "Grants Lesser Defiance Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Lesser Defiance Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1867001943|18",
@@ -5231,7 +5309,11 @@
         {
           "id": "explicit.stat_1867001943|2",
           "text": "Grants Lesser Glacial Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Lesser Glacial Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1867001943|3",
@@ -5263,7 +5345,11 @@
         {
           "id": "explicit.stat_1867001943|6",
           "text": "Grants Lesser Leadership Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Lesser Leadership Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1867001943|7",
@@ -5277,7 +5363,11 @@
         {
           "id": "explicit.stat_1867001943|8",
           "text": "Grants Lesser Anima Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Lesser Anima Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1867001943|9",
@@ -5293,7 +5383,7 @@
           "text": "Hits with this Weapon have #% chance to Trigger Molten Shower per 25 Strength",
           "type": "explicit",
           "zh_tw": {
-            "text": "Hits with this Weapon have #% chance to Trigger Molten Shower per 25 Strength",
+            "text": "每25力量，此武器造成的擊中有#%機率觸發熔火噴濺",
             "source": "official"
           }
         },
@@ -5309,7 +5399,11 @@
         {
           "id": "explicit.stat_1870879728",
           "text": "Deflecting grants a Frenzy Charge if you haven't Deflected Recently",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "若你近期沒有偏斜，偏斜時賦予一顆狂怒球",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1873752457",
@@ -5593,7 +5687,11 @@
         {
           "id": "explicit.stat_1926991362",
           "text": "Warcries inflict Blind",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "戰吼施加致盲",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1927418181",
@@ -5607,7 +5705,11 @@
         {
           "id": "explicit.stat_1929400924",
           "text": "Targets you have Extracted Impale from cannot ever recover life",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "被你抽取穿刺的目標會再也無法恢復生命",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1936645603",
@@ -5704,7 +5806,7 @@
           "text": "Minions Break Armour equal to #% of Physical damage dealt",
           "type": "explicit",
           "zh_tw": {
-            "text": "召喚物破壞的護甲值等同於所造成物理傷害的#%",
+            "text": "召喚物會破壞等同於#%造成物理傷害的護甲",
             "source": "official"
           }
         },
@@ -6085,7 +6187,11 @@
         {
           "id": "explicit.stat_2055963604",
           "text": "#% increased Attack Speed while Leeching",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "增加#%偷取時攻擊速度",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2056107438",
@@ -6171,7 +6277,11 @@
         {
           "id": "explicit.stat_2075618365",
           "text": "#% increased Spell Damage per 10 Unreserved Spirit",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "每10未保留的精魂，即增加#%法術傷害",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2077117738",
@@ -7068,7 +7178,11 @@
         {
           "id": "explicit.stat_2256799691",
           "text": "Enemies killed with this Weapon explode, dealing #% of their maximum Life as Physical Damage per Impale on them to targets within 2 metres",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "使用此武器擊殺的敵人會爆炸，使 2 公尺內的目標每有一層穿刺，即造成等同於其#%最大生命的物理傷害",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2257118425",
@@ -7150,7 +7264,11 @@
         {
           "id": "explicit.stat_227374493",
           "text": "#% increased Movement Speed Penalty while Readied",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "增加#%在準備姿態下移動的移動速度懲罰",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2274473678",
@@ -7376,7 +7494,11 @@
         {
           "id": "explicit.stat_2316395378",
           "text": "Gain 1 Entropic Wasting every # seconds if you haven't Perfectly Timed a Skill Recently",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "若你近期並未捕捉技能的完美時機，每#秒獲得1熵蝕",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_231689132",
@@ -7442,7 +7564,7 @@
           "text": "#% Surpassing chance to Pierce a target",
           "type": "explicit",
           "zh_tw": {
-            "text": "有#%滿溢機率穿透一名敵人",
+            "text": "有#%滿溢機率穿透一個目標",
             "source": "official"
           }
         },
@@ -8107,7 +8229,11 @@
         {
           "id": "explicit.stat_2422708892|33255",
           "text": "Passives in Radius of Emergency Aid can be Allocated\nwithout being connected to your tree",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "範圍緊急援助內的天賦可以在沒有連結你的天賦樹下被配置",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2422708892|33369",
@@ -8279,7 +8405,11 @@
         {
           "id": "explicit.stat_2422708892|55208",
           "text": "Passives in Radius of Arcane Archery can be Allocated\nwithout being connected to your tree",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "範圍秘能箭術內的天賦可以在沒有連結你的天賦樹下被配置",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2422708892|56349",
@@ -8311,7 +8441,11 @@
         {
           "id": "explicit.stat_2422708892|59451",
           "text": "Passives in Radius of Withering Disintegration can be Allocated\nwithout being connected to your tree",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "範圍凋零衰解內的天賦可以在沒有連結你的天賦樹下被配置",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2422708892|61942",
@@ -8516,7 +8650,7 @@
           "text": "#% of Damage taken bypasses Energy Shield",
           "type": "explicit",
           "zh_tw": {
-            "text": "所受傷害的#%會穿透能量護盾",
+            "text": "#%的承受傷害會穿透能量護盾",
             "source": "official"
           }
         },
@@ -8660,7 +8794,7 @@
           "text": "#% more Spell Damage with Spells that cost Life",
           "type": "explicit",
           "zh_tw": {
-            "text": "消耗生命的法術會造成#%更多法術傷害",
+            "text": "消耗生命的法術有#%更多法術傷害",
             "source": "official"
           }
         },
@@ -8930,7 +9064,7 @@
           "text": "#% chance to double Projectiles of Merging Skills",
           "type": "explicit",
           "zh_tw": {
-            "text": "有#%機率會使融合技能的投射物數量變為兩倍",
+            "text": "融合技能有#%機率會使投射物數量變為兩倍",
             "source": "official"
           }
         },
@@ -9101,7 +9235,11 @@
         {
           "id": "explicit.stat_2541588780|14",
           "text": "Grants Greater Influence Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Greater Influence Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2541588780|15",
@@ -9116,12 +9254,20 @@
         {
           "id": "explicit.stat_2541588780|17",
           "text": "Grants Greater Defiance Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Greater Defiance Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2541588780|18",
           "text": "Grants Greater Wasting Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Greater Wasting Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2541588780|19",
@@ -9131,7 +9277,11 @@
         {
           "id": "explicit.stat_2541588780|2",
           "text": "Grants Greater Glacial Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Greater Glacial Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2541588780|3",
@@ -9146,12 +9296,20 @@
         {
           "id": "explicit.stat_2541588780|5",
           "text": "Grants Greater Impact Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Greater Impact Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2541588780|6",
           "text": "Grants Greater Leadership Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Greater Leadership Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2541588780|7",
@@ -9513,7 +9671,11 @@
         {
           "id": "explicit.stat_2606784727",
           "text": "On Freezing Enemies create Chilled Ground",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "冰凍敵人時產生冰緩地面",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2609822974",
@@ -10031,7 +10193,11 @@
         {
           "id": "explicit.stat_2684397842",
           "text": "Take # Chaos Damage per second per Entropic Wasting while not on Low Life",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "當你不為貧血時，每1熵蝕會使你每秒承受#混沌傷害",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2689440364",
@@ -10092,7 +10258,7 @@
           "text": "#% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead",
           "type": "explicit",
           "zh_tw": {
-            "text": "避免承受擊中傷害的#%生命損失，改為在4秒內逐漸被扣除",
+            "text": "避免#%承受擊中傷害的生命損失，改為在4秒內逐漸被扣除",
             "source": "official"
           }
         },
@@ -10189,7 +10355,11 @@
         {
           "id": "explicit.stat_2712223935",
           "text": "#% reduced Armour Break taken",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "減少#%承受的護甲破壞",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2714890129",
@@ -10439,8 +10609,8 @@
           "text": "Grants Skill: Purity of Ice",
           "type": "explicit",
           "zh_tw": {
-            "text": "賦予技能: 冰霜淨化",
-            "source": "poe2db_dynamic"
+            "text": "賦予技能：冰霜淨化",
+            "source": "official"
           }
         },
         {
@@ -10995,7 +11165,11 @@
         {
           "id": "explicit.stat_2853293879",
           "text": "Lose all Entropic Wasting when you Perfectly Time a Skill",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "當你在完美時機下使用技能時，失去所有熵蝕",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2853314994",
@@ -11099,7 +11273,11 @@
         {
           "id": "explicit.stat_2880392358",
           "text": "Invocated Spells deal #% increased Damage",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "祈願法術增加#%造成的傷害",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2880620593",
@@ -11672,7 +11850,11 @@
         {
           "id": "explicit.stat_2954116742|10201",
           "text": "Allocates Short Temper",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置急性子",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2954116742|10265",
@@ -11887,6 +12069,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置明察秋毫",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|11645",
+          "text": "Allocates Glaciated",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置冰封",
             "source": "official"
           }
         },
@@ -13250,6 +13441,11 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|23557",
+          "text": "Allocates Tawhoa's Overgrowth",
+          "type": "explicit"
+        },
+        {
           "id": "explicit.stat_2954116742|23630",
           "text": "Allocates Self Immolation",
           "type": "explicit",
@@ -13261,7 +13457,11 @@
         {
           "id": "explicit.stat_2954116742|23685",
           "text": "Allocates Emergency Cork",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置緊急堵漏",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2954116742|23736",
@@ -13370,6 +13570,11 @@
             "text": "配置時間操縱",
             "source": "official"
           }
+        },
+        {
+          "id": "explicit.stat_2954116742|24344",
+          "text": "Allocates Viridi's Will",
+          "type": "explicit"
         },
         {
           "id": "explicit.stat_2954116742|24438",
@@ -18642,6 +18847,11 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|63086",
+          "text": "Allocates Strike Fast",
+          "type": "explicit"
+        },
+        {
           "id": "explicit.stat_2954116742|63255",
           "text": "Allocates Savagery",
           "type": "explicit",
@@ -18926,6 +19136,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置連續爆炸",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|665",
+          "text": "Allocates Rivers of Blood",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置血流成河",
             "source": "official"
           }
         },
@@ -19481,7 +19700,11 @@
         {
           "id": "explicit.stat_2957328852",
           "text": "Your Strikes are Vampirically Boosted once every 6 seconds",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "你的打擊每6秒會被吸血強化一次",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2957407601",
@@ -19515,7 +19738,7 @@
           "text": "#% of Lightning Damage taken Recouped as Life",
           "type": "explicit",
           "zh_tw": {
-            "text": "所承受閃電傷害的#%補償為生命",
+            "text": "承受的#%閃電傷害補償為生命",
             "source": "official"
           }
         },
@@ -19576,7 +19799,11 @@
         {
           "id": "explicit.stat_2976823491",
           "text": "Inflict Haunted for # second on Blinding an enemy",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "致盲一名敵人時施加驚恐，持續#秒",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2980117882",
@@ -20382,7 +20609,11 @@
         {
           "id": "explicit.stat_3114348029",
           "text": "Spend an Endurance Charge if able when you Slam to Trigger Crater",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "重擊一名敵人時若允許，則消耗一顆耐力球並觸發隕坑衝擊",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3116298775",
@@ -20945,7 +21176,11 @@
         {
           "id": "explicit.stat_3201613524",
           "text": "Grants Skill: Withering Presence",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予技能：凋零光環",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3205239847",
@@ -21670,7 +21905,11 @@
         {
           "id": "explicit.stat_3348123876",
           "text": "#% of Elemental Damage taken Recouped as Life",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "承受的元素傷害的#%補償為生命",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3350232544",
@@ -21896,7 +22135,11 @@
         {
           "id": "explicit.stat_3386654651",
           "text": "Hits with this Weapon Impale",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "以此MartialWeapon造成的擊中會穿刺",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3387008487",
@@ -22216,7 +22459,11 @@
         {
           "id": "explicit.stat_3419511257",
           "text": "Break #% of Armour on Heavy Stunning an Enemy",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "對一個敵人造成沉重暈眩時，破壞其#%護甲值",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3422093970",
@@ -22475,7 +22722,7 @@
           "text": "#% of Damage taken from Deflected Hits Recouped as Life",
           "type": "explicit",
           "zh_tw": {
-            "text": "承受來自偏斜擊中的傷害時，受到傷害的#%補償為生命",
+            "text": "承受來自偏斜擊中的傷害時，會將承受的#%傷害補償為生命",
             "source": "official"
           }
         },
@@ -22550,7 +22797,11 @@
         {
           "id": "explicit.stat_3481131474",
           "text": "+1% to Maximum Cold Resistance per Blue Support Gem Socketed",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "每插入一顆藍色輔助寶石，最大冰冷抗性+1%",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3481736410",
@@ -22690,7 +22941,11 @@
         {
           "id": "explicit.stat_3504276588",
           "text": "Trigger Suspend in Time on casting a Spell",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "在施放法術時觸發時禁凝滯",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3504441212",
@@ -23219,7 +23474,7 @@
           "text": "#% of Damage taken during effect Recouped as Life",
           "type": "explicit",
           "zh_tw": {
-            "text": "在效果期間所受傷害的#%補償為生命",
+            "text": "效果期間內#%的承受傷害會補償為生命",
             "source": "official"
           }
         },
@@ -23793,7 +24048,11 @@
         {
           "id": "explicit.stat_3710790978",
           "text": "Invocated Spells deal #% more Damage",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "已祈求的法術會造成#%更多傷害",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3711973554",
@@ -24172,7 +24431,11 @@
         {
           "id": "explicit.stat_3793216008",
           "text": "Pinned you inflict on Rare or Unique targets can be Consumed # time before being removed",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "你施加於稀有或傳奇目標的釘身可以在被移除前消耗#次",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3796523155",
@@ -24615,7 +24878,11 @@
         {
           "id": "explicit.stat_3831171903|34",
           "text": "Indomitable Will",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "不摧堅志",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3831171903|35",
@@ -24852,7 +25119,11 @@
         {
           "id": "explicit.stat_3850797892|1",
           "text": "Grants Moderate Molten Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Molten Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|10",
@@ -24884,7 +25155,11 @@
         {
           "id": "explicit.stat_3850797892|13",
           "text": "Grants Moderate Subdual Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Subdual Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|14",
@@ -24907,12 +25182,20 @@
         {
           "id": "explicit.stat_3850797892|16",
           "text": "Grants Moderate Root Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Root Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|17",
           "text": "Grants Moderate Leadership Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Leadership Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|18",
@@ -24954,12 +25237,20 @@
         {
           "id": "explicit.stat_3850797892|22",
           "text": "Grants Moderate Thirst Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Thirst Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|23",
           "text": "Grants Moderate Hunger Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Hunger Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|24",
@@ -24973,27 +25264,47 @@
         {
           "id": "explicit.stat_3850797892|25",
           "text": "Grants Moderate Anima Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Anima Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|26",
           "text": "Grants Moderate Welling Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Welling Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|27",
           "text": "Grants Moderate Satiety Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Satiety Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|28",
           "text": "Grants Moderate Resilience Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Resilience Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|29",
           "text": "Grants Moderate Elusion Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Elusion Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|3",
@@ -25017,17 +25328,29 @@
         {
           "id": "explicit.stat_3850797892|32",
           "text": "Grants Moderate Marksman Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Marksman Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|33",
           "text": "Grants Moderate Reaper Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Reaper Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|34",
           "text": "Grants Moderate Skulking Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Skulking Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|35",
@@ -25041,17 +25364,29 @@
         {
           "id": "explicit.stat_3850797892|36",
           "text": "Grants Moderate Tumble Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Tumble Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|37",
           "text": "Grants Moderate Alacrity Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Alacrity Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|38",
           "text": "Grants Moderate Influence Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Influence Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|39",
@@ -25065,7 +25400,11 @@
         {
           "id": "explicit.stat_3850797892|4",
           "text": "Grants Moderate Glacial Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Glacial Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|40",
@@ -25097,7 +25436,11 @@
         {
           "id": "explicit.stat_3850797892|43",
           "text": "Grants Moderate Berserk Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Berserk Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|44",
@@ -25111,22 +25454,38 @@
         {
           "id": "explicit.stat_3850797892|45",
           "text": "Grants Moderate Boast Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Boast Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|46",
           "text": "Grants Moderate Monument Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Monument Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|47",
           "text": "Grants Moderate Siege Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Siege Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|48",
           "text": "Grants Moderate Slinger Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Slinger Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|49",
@@ -25149,12 +25508,20 @@
         {
           "id": "explicit.stat_3850797892|50",
           "text": "Grants Moderate Principle Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Principle Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|51",
           "text": "Grants Moderate Dispersion Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Dispersion Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|52",
@@ -25178,7 +25545,11 @@
         {
           "id": "explicit.stat_3850797892|55",
           "text": "Grants Moderate Virulence Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Virulence Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|56",
@@ -25188,12 +25559,20 @@
         {
           "id": "explicit.stat_3850797892|57",
           "text": "Grants Moderate Bewitchment Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Bewitchment Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|58",
           "text": "Grants Moderate Ruination Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Ruination Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|59",
@@ -25216,12 +25595,20 @@
         {
           "id": "explicit.stat_3850797892|7",
           "text": "Grants Moderate Fulmination Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Fulmination Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|8",
           "text": "Grants Moderate Static Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Static Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|9",
@@ -26515,7 +26902,11 @@
         {
           "id": "explicit.stat_4097332380",
           "text": "Trigger Engulf In Darkness on Hit with Chaos Skills",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "以混沌技能擊中時會觸發沒於影中",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_4097623660",
@@ -26547,7 +26938,11 @@
         {
           "id": "explicit.stat_4101210464",
           "text": "Trigger Skittering Stone on Slam",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "重擊會觸發飛掠之石",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_4101445926",
@@ -26624,7 +27019,11 @@
         {
           "id": "explicit.stat_4116806996",
           "text": "Extracting Impales causes you to recover #% of Extracted damage as life over 4 seconds",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "抽取穿刺會使你在4秒內恢復等同於#%抽取傷害的生命",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_4117005593",
@@ -26872,7 +27271,11 @@
         {
           "id": "explicit.stat_4155166839",
           "text": "+1% to Maximum Lightning Resistance per Green Support Gem Socketed",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "每插入一顆綠色輔助寶石，最大閃電抗性+1%",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_4157613372",
@@ -27062,7 +27465,11 @@
         {
           "id": "explicit.stat_4191816293",
           "text": "#% increased Mana Regeneration Rate per 10 Reserved Spirit",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "每10保留精魂，增加#%魔力回復率",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_4193188499",
@@ -27184,7 +27591,11 @@
         {
           "id": "explicit.stat_4224337800",
           "text": "Life Leech effects are not removed when Unreserved Life is Filled",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "未保留的生命已滿時，生命偷取效果不會被移除",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_4224832423",
@@ -30129,7 +30540,11 @@
         {
           "id": "explicit.stat_482932755",
           "text": "#% increased additional Life Loss from Corrupted Blood",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "增加#%來自腐化之血的額外生命失去",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_484792219",
@@ -30773,7 +31188,11 @@
         {
           "id": "explicit.stat_608798325",
           "text": "Spend a Power Charge if able when you Hit an enemy to Trigger Moonbeams",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "擊中一名敵人時若允許，則消耗一顆暴擊球並觸發映月光束",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_610095670",
@@ -30832,7 +31251,11 @@
         {
           "id": "explicit.stat_623135279",
           "text": "When Corrupted Blood reaches half your maximum Life, remove it to gain Petrified Blood",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "當腐化之血抵達你最大生命的一半時，將其移除以獲得石化之血",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_624534143",
@@ -31596,14 +32019,18 @@
           "text": "#% of Spell Damage Leeched as Life",
           "type": "explicit",
           "zh_tw": {
-            "text": "法術傷害的#%轉化為生命偷取",
+            "text": "#%的法術傷害偷取為生命",
             "source": "official"
           }
         },
         {
           "id": "explicit.stat_784771706",
           "text": "Trigger Toxic Pustule when you Poison an enemy",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "當你使一名敵人中毒時，觸發劇毒膿包",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_785351631",
@@ -32619,8 +33046,8 @@
           "text": "Grants Skill: Impurity",
           "type": "explicit",
           "zh_tw": {
-            "text": "賦予技能: 不淨",
-            "source": "poe2db_dynamic"
+            "text": "賦予技能：不淨",
+            "source": "official"
           }
         },
         {
@@ -32985,7 +33412,7 @@
           "text": "#% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half",
           "type": "implicit",
           "zh_tw": {
-            "text": "若能量護盾低於一半，承受擊中傷害的#%會穿透能量護盾",
+            "text": "若能量護盾低於一半，承受的#%擊中傷害會穿透能量護盾",
             "source": "official"
           }
         },
@@ -33741,7 +34168,7 @@
           "text": "#% Surpassing chance to Pierce a target",
           "type": "implicit",
           "zh_tw": {
-            "text": "有#%滿溢機率穿透一名敵人",
+            "text": "有#%滿溢機率穿透一個目標",
             "source": "official"
           }
         },
@@ -33854,7 +34281,7 @@
           "text": "#% chance to double Projectiles of Merging Skills",
           "type": "implicit",
           "zh_tw": {
-            "text": "有#%機率會使融合技能的投射物數量變為兩倍",
+            "text": "融合技能有#%機率會使投射物數量變為兩倍",
             "source": "official"
           }
         },
@@ -34320,7 +34747,11 @@
         {
           "id": "implicit.stat_3324146951",
           "text": "Your Sand Disks deal #% more Damage against Frozen enemies",
-          "type": "implicit"
+          "type": "implicit",
+          "zh_tw": {
+            "text": "你的沙盤會對被冰凍的敵人造成#%更多傷害",
+            "source": "official"
+          }
         },
         {
           "id": "implicit.stat_3325883026",
@@ -35271,14 +35702,97 @@
       "label": "Fractured",
       "entries": [
         {
+          "id": "fractured.forgemarked|1",
+          "text": "Forgemark (Weapons)",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "熔爐標記 (武器)",
+            "source": "official"
+          }
+        },
+        {
+          "id": "fractured.forgemarked|10",
+          "text": "Forgemark (Jewel)",
+          "type": "fractured"
+        },
+        {
           "id": "fractured.forgemarked|11",
           "text": "Bloodmarked by Komaki",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "科馬凱的鮮血標記",
+            "source": "official"
+          }
+        },
+        {
+          "id": "fractured.forgemarked|12",
+          "text": "Bloodmarked by Eldra",
+          "type": "fractured"
+        },
+        {
+          "id": "fractured.forgemarked|13",
+          "text": "Bloodmarked by Rithva",
+          "type": "fractured"
+        },
+        {
+          "id": "fractured.forgemarked|14",
+          "text": "Bloodmarked by Sevira (Jewellery)",
           "type": "fractured"
         },
         {
           "id": "fractured.forgemarked|2",
           "text": "Greater Forgemark (Weapons)",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "高階熔爐標記 (武器)",
+            "source": "official"
+          }
+        },
+        {
+          "id": "fractured.forgemarked|3",
+          "text": "Perfect Forgemark (Weapons)",
           "type": "fractured"
+        },
+        {
+          "id": "fractured.forgemarked|5",
+          "text": "Greater Forgemark (Armour)",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "高階熔爐標記 (護甲)",
+            "source": "official"
+          }
+        },
+        {
+          "id": "fractured.forgemarked|6",
+          "text": "Perfect Forgemark (Armour)",
+          "type": "fractured"
+        },
+        {
+          "id": "fractured.forgemarked|7",
+          "text": "Forgemark (Jewellery)",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "熔爐標記 (飾品)",
+            "source": "official"
+          }
+        },
+        {
+          "id": "fractured.forgemarked|8",
+          "text": "Greater Forgemark (Jewellery)",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "高階熔爐標記 (飾品)",
+            "source": "official"
+          }
+        },
+        {
+          "id": "fractured.forgemarked|9",
+          "text": "Perfect Forgemark (Jewellery)",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "完美熔爐標記 (飾品)",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_1002362373",
@@ -35468,7 +35982,11 @@
         {
           "id": "fractured.stat_1094683419",
           "text": "Skills which can be boosted by Elemental Ground Surfaces can\nalso be Boosted by Blood Ground",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "可以被元素地面強化的技能\n同時可以被鮮血地面強化",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_1104825894",
@@ -35914,7 +36432,11 @@
         {
           "id": "fractured.stat_1374233449",
           "text": "Trigger Blood Nova when you use a Life Flask",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "當你使用生命藥劑時，觸發觸發鮮血新星",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_1379411836",
@@ -36027,7 +36549,11 @@
         {
           "id": "fractured.stat_1427421137",
           "text": "Enemies in your Storms have #% to all Elemental Resistances",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "位於你風暴中的敵人會#%全元素抗性",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_1432756708",
@@ -36192,8 +36718,8 @@
           "text": "Grants Skill: Purity of Fire",
           "type": "fractured",
           "zh_tw": {
-            "text": "賦予技能: 火焰淨化",
-            "source": "poe2db_dynamic"
+            "text": "賦予技能：火焰淨化",
+            "source": "official"
           }
         },
         {
@@ -36226,7 +36752,11 @@
         {
           "id": "fractured.stat_1549421412",
           "text": "Trigger Flesh Chunks on kill",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "擊殺時觸發血肉塊",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_1552666713",
@@ -36368,8 +36898,8 @@
           "text": "Grants Skill: Spellslinger",
           "type": "fractured",
           "zh_tw": {
-            "text": "賦予技能: 法術回音",
-            "source": "poe2db_dynamic"
+            "text": "賦予技能：法術回音",
+            "source": "official"
           }
         },
         {
@@ -36629,7 +37159,7 @@
           "text": "Notable Passive Skills in Radius also grant #% Surpassing chance to Pierce a target",
           "type": "fractured",
           "zh_tw": {
-            "text": "範圍內核心天賦也會賦予 有#%滿溢機率穿透一名敵人",
+            "text": "範圍內核心天賦也會賦予 有#%滿溢機率穿透一個目標",
             "source": "official"
           }
         },
@@ -36852,7 +37382,11 @@
         {
           "id": "fractured.stat_1926991362",
           "text": "Warcries inflict Blind",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "戰吼施加致盲",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_1927418181",
@@ -36886,7 +37420,7 @@
           "text": "Minions Break Armour equal to #% of Physical damage dealt",
           "type": "fractured",
           "zh_tw": {
-            "text": "召喚物破壞的護甲值等同於所造成物理傷害的#%",
+            "text": "召喚物會破壞等同於#%造成物理傷害的護甲",
             "source": "official"
           }
         },
@@ -37440,7 +37974,7 @@
           "text": "#% Surpassing chance to Pierce a target",
           "type": "fractured",
           "zh_tw": {
-            "text": "有#%滿溢機率穿透一名敵人",
+            "text": "有#%滿溢機率穿透一個目標",
             "source": "official"
           }
         },
@@ -37742,7 +38276,7 @@
           "text": "#% chance to double Projectiles of Merging Skills",
           "type": "fractured",
           "zh_tw": {
-            "text": "有#%機率會使融合技能的投射物數量變為兩倍",
+            "text": "融合技能有#%機率會使投射物數量變為兩倍",
             "source": "official"
           }
         },
@@ -37945,6 +38479,15 @@
           }
         },
         {
+          "id": "fractured.stat_264262054|1",
+          "text": "Legacy of Amethyst",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "紫晶之遺",
+            "source": "official"
+          }
+        },
+        {
           "id": "fractured.stat_264262054|10",
           "text": "Legacy of Sapphire",
           "type": "fractured",
@@ -37954,11 +38497,38 @@
           }
         },
         {
+          "id": "fractured.stat_264262054|11",
+          "text": "Legacy of Silver",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "真銀之遺",
+            "source": "official"
+          }
+        },
+        {
           "id": "fractured.stat_264262054|12",
           "text": "Legacy of Stibnite",
           "type": "fractured",
           "zh_tw": {
             "text": "迷霧之遺",
+            "source": "official"
+          }
+        },
+        {
+          "id": "fractured.stat_264262054|13",
+          "text": "Legacy of Sulphur",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "硫磺之遺",
+            "source": "official"
+          }
+        },
+        {
+          "id": "fractured.stat_264262054|14",
+          "text": "Legacy of Topaz",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "黃玉之遺",
             "source": "official"
           }
         },
@@ -37990,11 +38560,47 @@
           }
         },
         {
+          "id": "fractured.stat_264262054|5",
+          "text": "Legacy of Gold",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "黃金之遺",
+            "source": "official"
+          }
+        },
+        {
           "id": "fractured.stat_264262054|6",
           "text": "Legacy of Granite",
           "type": "fractured",
           "zh_tw": {
             "text": "石化之遺",
+            "source": "official"
+          }
+        },
+        {
+          "id": "fractured.stat_264262054|7",
+          "text": "Legacy of Jade",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "翠玉之遺",
+            "source": "official"
+          }
+        },
+        {
+          "id": "fractured.stat_264262054|8",
+          "text": "Legacy of Quicksilver",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "水銀之遺",
+            "source": "official"
+          }
+        },
+        {
+          "id": "fractured.stat_264262054|9",
+          "text": "Legacy of Ruby",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "紅玉之遺",
             "source": "official"
           }
         },
@@ -38100,7 +38706,11 @@
         {
           "id": "fractured.stat_2712223935",
           "text": "#% reduced Armour Break taken",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "減少#%承受的護甲破壞",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_2720982137",
@@ -38170,8 +38780,8 @@
           "text": "Grants Skill: Purity of Ice",
           "type": "fractured",
           "zh_tw": {
-            "text": "賦予技能: 冰霜淨化",
-            "source": "poe2db_dynamic"
+            "text": "賦予技能：冰霜淨化",
+            "source": "official"
           }
         },
         {
@@ -44358,7 +44968,7 @@
           "text": "#% of Lightning Damage taken Recouped as Life",
           "type": "fractured",
           "zh_tw": {
-            "text": "所承受閃電傷害的#%補償為生命",
+            "text": "承受的#%閃電傷害補償為生命",
             "source": "official"
           }
         },
@@ -44383,7 +44993,11 @@
         {
           "id": "fractured.stat_2976823491",
           "text": "Inflict Haunted for # second on Blinding an enemy",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "致盲一名敵人時施加驚恐，持續#秒",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_2996445420",
@@ -44559,7 +45173,11 @@
         {
           "id": "fractured.stat_3114348029",
           "text": "Spend an Endurance Charge if able when you Slam to Trigger Crater",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "重擊一名敵人時若允許，則消耗一顆耐力球並觸發隕坑衝擊",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_3119612865",
@@ -44753,7 +45371,11 @@
         {
           "id": "fractured.stat_3201613524",
           "text": "Grants Skill: Withering Presence",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "賦予技能：凋零光環",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_3206904707",
@@ -45001,7 +45623,11 @@
         {
           "id": "fractured.stat_3348123876",
           "text": "#% of Elemental Damage taken Recouped as Life",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "承受的元素傷害的#%補償為生命",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_335885735",
@@ -45191,7 +45817,11 @@
         {
           "id": "fractured.stat_3419511257",
           "text": "Break #% of Armour on Heavy Stunning an Enemy",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "對一個敵人造成沉重暈眩時，破壞其#%護甲值",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_3422093970",
@@ -45741,7 +46371,11 @@
         {
           "id": "fractured.stat_3793216008",
           "text": "Pinned you inflict on Rare or Unique targets can be Consumed # time before being removed",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "你施加於稀有或傳奇目標的釘身可以在被移除前消耗#次",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_3796523155",
@@ -46215,12 +46849,20 @@
         {
           "id": "fractured.stat_4097332380",
           "text": "Trigger Engulf In Darkness on Hit with Chaos Skills",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "以混沌技能擊中時會觸發沒於影中",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_4101210464",
           "text": "Trigger Skittering Stone on Slam",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "重擊會觸發飛掠之石",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_4101445926",
@@ -46856,7 +47498,11 @@
         {
           "id": "fractured.stat_608798325",
           "text": "Spend a Power Charge if able when you Hit an enemy to Trigger Moonbeams",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "擊中一名敵人時若允許，則消耗一顆暴擊球並觸發映月光束",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_61644361",
@@ -47086,7 +47732,11 @@
         {
           "id": "fractured.stat_784771706",
           "text": "Trigger Toxic Pustule when you Poison an enemy",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "當你使一名敵人中毒時，觸發劇毒膿包",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_787297801",
@@ -47422,8 +48072,8 @@
           "text": "Grants Skill: Impurity",
           "type": "fractured",
           "zh_tw": {
-            "text": "賦予技能: 不淨",
-            "source": "poe2db_dynamic"
+            "text": "賦予技能：不淨",
+            "source": "official"
           }
         },
         {
@@ -47969,7 +48619,7 @@
           "text": "Minions Break Armour equal to #% of Physical damage dealt",
           "type": "crafted",
           "zh_tw": {
-            "text": "召喚物破壞的護甲值等同於所造成物理傷害的#%",
+            "text": "召喚物會破壞等同於#%造成物理傷害的護甲",
             "source": "official"
           }
         },
@@ -48449,7 +49099,11 @@
         {
           "id": "crafted.stat_2954116742|10201",
           "text": "Allocates Short Temper",
-          "type": "crafted"
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置急性子",
+            "source": "official"
+          }
         },
         {
           "id": "crafted.stat_2954116742|10265",
@@ -48664,6 +49318,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置明察秋毫",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|11645",
+          "text": "Allocates Glaciated",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置冰封",
             "source": "official"
           }
         },
@@ -50027,6 +50690,11 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|23557",
+          "text": "Allocates Tawhoa's Overgrowth",
+          "type": "crafted"
+        },
+        {
           "id": "crafted.stat_2954116742|23630",
           "text": "Allocates Self Immolation",
           "type": "crafted",
@@ -50038,7 +50706,11 @@
         {
           "id": "crafted.stat_2954116742|23685",
           "text": "Allocates Emergency Cork",
-          "type": "crafted"
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置緊急堵漏",
+            "source": "official"
+          }
         },
         {
           "id": "crafted.stat_2954116742|23736",
@@ -50147,6 +50819,11 @@
             "text": "配置時間操縱",
             "source": "official"
           }
+        },
+        {
+          "id": "crafted.stat_2954116742|24344",
+          "text": "Allocates Viridi's Will",
+          "type": "crafted"
         },
         {
           "id": "crafted.stat_2954116742|24438",
@@ -53151,6 +53828,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|46565",
+          "text": "Allocates Spirit of Daresso",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置德瑞索之靈",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|4661",
           "text": "Allocates Inspiring Leader",
           "type": "crafted",
@@ -55347,6 +56033,11 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|63086",
+          "text": "Allocates Strike Fast",
+          "type": "crafted"
+        },
+        {
           "id": "crafted.stat_2954116742|63255",
           "text": "Allocates Savagery",
           "type": "crafted",
@@ -55622,6 +56313,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置連續爆炸",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|665",
+          "text": "Allocates Rivers of Blood",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置血流成河",
             "source": "official"
           }
         },
@@ -56161,7 +56861,7 @@
           "text": "#% of Lightning Damage taken Recouped as Life",
           "type": "crafted",
           "zh_tw": {
-            "text": "所承受閃電傷害的#%補償為生命",
+            "text": "承受的#%閃電傷害補償為生命",
             "source": "official"
           }
         },
@@ -57507,7 +58207,7 @@
           "text": "#% Surpassing chance to Pierce a target",
           "type": "enchant",
           "zh_tw": {
-            "text": "有#%滿溢機率穿透一名敵人",
+            "text": "有#%滿溢機率穿透一個目標",
             "source": "official"
           }
         },
@@ -57681,7 +58381,11 @@
         {
           "id": "enchant.stat_2954116742|10201",
           "text": "Allocates Short Temper",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置急性子",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|10265",
@@ -57887,7 +58591,7 @@
           "type": "enchant",
           "zh_tw": {
             "text": "配置毀滅",
-            "source": "poe2db_dynamic"
+            "source": "official"
           }
         },
         {
@@ -57911,7 +58615,11 @@
         {
           "id": "enchant.stat_2954116742|11645",
           "text": "Allocates Glaciated",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置冰封",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|1169",
@@ -58218,7 +58926,11 @@
         {
           "id": "enchant.stat_2954116742|143",
           "text": "Allocates Blackfire Brew",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置黑炎密釀",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|14324",
@@ -58259,7 +58971,11 @@
         {
           "id": "enchant.stat_2954116742|14559",
           "text": "Allocates Prospero's Due",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置普洛斯彼羅之償",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|14602",
@@ -58391,7 +59107,11 @@
         {
           "id": "enchant.stat_2954116742|15435",
           "text": "Allocates Perpetual Motion",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置永動機",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|15443",
@@ -58464,7 +59184,11 @@
         {
           "id": "enchant.stat_2954116742|1594",
           "text": "Allocates Spring Forest",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置暖秋密林",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|15986",
@@ -58573,7 +59297,11 @@
         {
           "id": "enchant.stat_2954116742|16820",
           "text": "Allocates Heart of the Brave",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置勇敢之心",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|16940",
@@ -58895,14 +59623,18 @@
           "text": "Allocates Strike True",
           "type": "enchant",
           "zh_tw": {
-            "text": "配置真實打擊",
-            "source": "poe2db_dynamic"
+            "text": "配置打的好",
+            "source": "official"
           }
         },
         {
           "id": "enchant.stat_2954116742|19195",
           "text": "Allocates Grounded Chalice",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置埋藏聖杯",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|19206",
@@ -59132,7 +59864,11 @@
         {
           "id": "enchant.stat_2954116742|20827",
           "text": "Allocates Full Counter",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置全面反擊",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|20916",
@@ -59425,7 +60161,11 @@
         {
           "id": "enchant.stat_2954116742|23537",
           "text": "Allocates Champion of Theopolis",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置費歐普羅斯冠軍",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|23557",
@@ -59444,7 +60184,11 @@
         {
           "id": "enchant.stat_2954116742|23685",
           "text": "Allocates Emergency Cork",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置緊急堵漏",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|23736",
@@ -60243,7 +60987,11 @@
         {
           "id": "enchant.stat_2954116742|29274",
           "text": "Allocates Strong Brew",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置強勁燉湯",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|29288",
@@ -60501,7 +61249,11 @@
         {
           "id": "enchant.stat_2954116742|31356",
           "text": "Allocates Avalanche",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置雪崩",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|31364",
@@ -61084,7 +61836,11 @@
         {
           "id": "enchant.stat_2954116742|35220",
           "text": "Allocates Ruination",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置崩壞",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|35324",
@@ -61098,7 +61854,11 @@
         {
           "id": "enchant.stat_2954116742|35356",
           "text": "Allocates Conjurer's Catalyst",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置巫術師催化劑",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|35369",
@@ -61342,7 +62102,11 @@
         {
           "id": "enchant.stat_2954116742|36776",
           "text": "Allocates Veil Beyond Death",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置死亡彼端之幕",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|36808",
@@ -62956,7 +63720,11 @@
         {
           "id": "enchant.stat_2954116742|47569",
           "text": "Allocates A Debt to Darkness",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置黑暗之債",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|47635",
@@ -63296,7 +64064,11 @@
         {
           "id": "enchant.stat_2954116742|50362",
           "text": "Allocates Spring Well",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置春之井",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|50392",
@@ -63544,7 +64316,11 @@
         {
           "id": "enchant.stat_2954116742|5207",
           "text": "Allocates Dissimulation",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置偽裝",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|52180",
@@ -63612,7 +64388,11 @@
         {
           "id": "enchant.stat_2954116742|52308",
           "text": "Allocates Ready to Strike",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置蓄勢待擊",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|52348",
@@ -63721,7 +64501,11 @@
         {
           "id": "enchant.stat_2954116742|52977",
           "text": "Allocates Excruciation",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置折磨",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|53030",
@@ -63771,7 +64555,11 @@
         {
           "id": "enchant.stat_2954116742|53237",
           "text": "Allocates Bladekeeper",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置護刃者",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|53265",
@@ -63785,7 +64573,11 @@
         {
           "id": "enchant.stat_2954116742|53287",
           "text": "Allocates Engineering Enigma",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置工程謎團",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|53294",
@@ -63844,7 +64636,11 @@
         {
           "id": "enchant.stat_2954116742|53600",
           "text": "Allocates Throne of Blades",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置刀刃王座",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|53607",
@@ -64026,7 +64822,11 @@
         {
           "id": "enchant.stat_2954116742|55114",
           "text": "Allocates Specialty Sapper",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置專業工兵",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|55131",
@@ -64203,7 +65003,11 @@
         {
           "id": "enchant.stat_2954116742|56156",
           "text": "Allocates Tempered Chalice",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置焠火聖杯",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|56237",
@@ -64280,7 +65084,11 @@
         {
           "id": "enchant.stat_2954116742|5660",
           "text": "Allocates Hinekora's Protection",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置悉妮蔻拉的庇護",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|56616",
@@ -64506,7 +65314,11 @@
         {
           "id": "enchant.stat_2954116742|5780",
           "text": "Allocates Forager",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置採集者",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|57921",
@@ -65493,7 +66305,11 @@
         {
           "id": "enchant.stat_2954116742|665",
           "text": "Allocates Rivers of Blood",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置血流成河",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|6655",
@@ -65507,7 +66323,11 @@
         {
           "id": "enchant.stat_2954116742|6681",
           "text": "Allocates Ancestral Blockade",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置先祖壁壘",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|7062",
@@ -65647,7 +66467,11 @@
         {
           "id": "enchant.stat_2954116742|7706",
           "text": "Allocates Crypt Acolyte",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置地穴侍僧",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|7777",
@@ -66750,8 +67574,8 @@
             "template": "{0}層最大盛怒",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Rune",
-              "key": "[\"Legacy_of_Bristleboar\",\"bondedMod\",\"Body_Armours\",[]]"
+              "url": "https://poe2db.tw/us/Soul_Core",
+              "key": "[\"Tzamotos_Soul_Core_of_Ferocity\",\"implicitMod\",\"Helmets\",[]]"
             }
           }
         },
@@ -66815,8 +67639,8 @@
           "text": "Bonded: # to maximum Runic Ward",
           "type": "augment",
           "zh_tw": {
-            "text": "#最大符文保護",
-            "source": "poe2db_dynamic"
+            "text": "命定: #最大符文保護",
+            "source": "official"
           }
         },
         {
@@ -67000,7 +67824,7 @@
           "text": "#% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half",
           "type": "augment",
           "zh_tw": {
-            "text": "若能量護盾低於一半，承受擊中傷害的#%會穿透能量護盾",
+            "text": "若能量護盾低於一半，承受的#%擊中傷害會穿透能量護盾",
             "source": "official"
           }
         },
@@ -67045,7 +67869,7 @@
             "template": "增加{0}%命中值",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Armour",
+              "url": "https://poe2db.tw/us/Mark",
               "key": "[\"Carved_Cunning\",\"bondedMod\",\"Helmets\",[]]"
             }
           }
@@ -68482,7 +69306,11 @@
         {
           "id": "rune.stat_227374493",
           "text": "#% increased Movement Speed Penalty while Readied",
-          "type": "augment"
+          "type": "augment",
+          "zh_tw": {
+            "text": "增加#%在準備姿態下移動的移動速度懲罰",
+            "source": "official"
+          }
         },
         {
           "id": "rune.stat_227512798",
@@ -68769,7 +69597,7 @@
           "text": "#% of Damage taken bypasses Energy Shield",
           "type": "augment",
           "zh_tw": {
-            "text": "所受傷害的#%會穿透能量護盾",
+            "text": "#%的承受傷害會穿透能量護盾",
             "source": "official"
           }
         },
@@ -69744,7 +70572,7 @@
             "template": "增加{0}%招架距離",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Presence",
+              "url": "https://poe2db.tw/us/Block",
               "key": "[\"Idol_of_Silk\",\"bondedMod\",\"Bucklers\",[]]"
             }
           }
@@ -70444,7 +71272,7 @@
             "template": "若你近期以格擋技能格擋了一次擊中，{0}%最大格擋機率",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Stun",
+              "url": "https://poe2db.tw/us/Buffs",
               "key": "[\"Carved_Mischief\",\"implicitMod\",\"Gloves\",[]]"
             }
           }
@@ -71089,7 +71917,7 @@
             "template": "滿血的敵人無法閃避你的擊中",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Armour",
+              "url": "https://poe2db.tw/us/Mark",
               "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
             }
           }
@@ -72190,6 +73018,15 @@
           }
         },
         {
+          "id": "rune.stat_990861711",
+          "text": "Every Rage also grants # Life Regeneration per second",
+          "type": "augment",
+          "zh_tw": {
+            "text": "每一盛怒同時會賦予#每秒生命回復",
+            "source": "official"
+          }
+        },
+        {
           "id": "rune.stat_995044379",
           "text": "# to maximum Mana per 3 Item Armour on Equipped Helmet",
           "type": "augment",
@@ -72201,6 +73038,15 @@
               "url": "https://poe2db.tw/us/Soul_Core",
               "key": "[\"Jiquanis_Thesis\",\"implicitMod\",\"Helmets\",[]]"
             }
+          }
+        },
+        {
+          "id": "rune.stat_998711981",
+          "text": "Runic Influx",
+          "type": "augment",
+          "zh_tw": {
+            "text": "符文湧動",
+            "source": "official"
           }
         }
       ]
@@ -73083,6 +73929,15 @@
           }
         },
         {
+          "id": "desecrated.stat_1417549986",
+          "text": "Small Passive Skills in Radius also grant #% increased Damage with Swords",
+          "type": "desecrated",
+          "zh_tw": {
+            "text": "範圍內小型天賦也會賦予 增加#%劍的傷害",
+            "source": "official"
+          }
+        },
+        {
           "id": "desecrated.stat_1423639565",
           "text": "Minions have #% to all Elemental Resistances",
           "type": "desecrated",
@@ -73740,7 +74595,7 @@
           "text": "Notable Passive Skills in Radius also grant #% Surpassing chance to Pierce a target",
           "type": "desecrated",
           "zh_tw": {
-            "text": "範圍內核心天賦也會賦予 有#%滿溢機率穿透一名敵人",
+            "text": "範圍內核心天賦也會賦予 有#%滿溢機率穿透一個目標",
             "source": "official"
           }
         },
@@ -74046,7 +74901,7 @@
           "text": "Minions Break Armour equal to #% of Physical damage dealt",
           "type": "desecrated",
           "zh_tw": {
-            "text": "召喚物破壞的護甲值等同於所造成物理傷害的#%",
+            "text": "召喚物會破壞等同於#%造成物理傷害的護甲",
             "source": "official"
           }
         },
@@ -74593,7 +75448,11 @@
         {
           "id": "desecrated.stat_227374493",
           "text": "#% increased Movement Speed Penalty while Readied",
-          "type": "desecrated"
+          "type": "desecrated",
+          "zh_tw": {
+            "text": "增加#%在準備姿態下移動的移動速度懲罰",
+            "source": "official"
+          }
         },
         {
           "id": "desecrated.stat_2278777540",
@@ -74663,7 +75522,7 @@
           "text": "#% Surpassing chance to Pierce a target",
           "type": "desecrated",
           "zh_tw": {
-            "text": "有#%滿溢機率穿透一名敵人",
+            "text": "有#%滿溢機率穿透一個目標",
             "source": "official"
           }
         },
@@ -74987,7 +75846,7 @@
           "text": "#% more Spell Damage with Spells that cost Life",
           "type": "desecrated",
           "zh_tw": {
-            "text": "消耗生命的法術會造成#%更多法術傷害",
+            "text": "消耗生命的法術有#%更多法術傷害",
             "source": "official"
           }
         },
@@ -75795,7 +76654,11 @@
         {
           "id": "desecrated.stat_2880392358",
           "text": "Invocated Spells deal #% increased Damage",
-          "type": "desecrated"
+          "type": "desecrated",
+          "zh_tw": {
+            "text": "祈願法術增加#%造成的傷害",
+            "source": "official"
+          }
         },
         {
           "id": "desecrated.stat_2881298780",
@@ -76253,6 +77116,15 @@
           "type": "desecrated",
           "zh_tw": {
             "text": "召喚物有#%額外物理傷害減免",
+            "source": "official"
+          }
+        },
+        {
+          "id": "desecrated.stat_3121643068",
+          "text": "Notable Passive Skills in Radius also grant #% Surpassing chance to extract an additional Impale",
+          "type": "desecrated",
+          "zh_tw": {
+            "text": "範圍內核心天賦也會賦予 #%滿溢機率穿刺可以被額外抽取一次",
             "source": "official"
           }
         },
@@ -77429,7 +78301,11 @@
         {
           "id": "desecrated.stat_3710790978",
           "text": "Invocated Spells deal #% more Damage",
-          "type": "desecrated"
+          "type": "desecrated",
+          "zh_tw": {
+            "text": "已祈求的法術會造成#%更多傷害",
+            "source": "official"
+          }
         },
         {
           "id": "desecrated.stat_3711973554",
@@ -78180,6 +79056,15 @@
           "type": "desecrated",
           "zh_tw": {
             "text": "範圍內小型天賦也會賦予 鬥旗技能增加#%範圍效果",
+            "source": "official"
+          }
+        },
+        {
+          "id": "desecrated.stat_4145229342",
+          "text": "Notable Passive Skills in Radius also grant #% Surpassing Chance to create an additional Fissure",
+          "type": "desecrated",
+          "zh_tw": {
+            "text": "範圍內核心天賦也會賦予 #%滿溢機率創造一個額外裂縫",
             "source": "official"
           }
         },
@@ -81213,7 +82098,11 @@
         {
           "id": "skill.batwing_brume",
           "text": "Grants Skill: Level # Batwing Brume",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 蝠翼薄霧",
+            "source": "official"
+          }
         },
         {
           "id": "skill.bear_maul",
@@ -81299,7 +82188,11 @@
         {
           "id": "skill.blood_harvest_reservation",
           "text": "Grants Skill: Level # Feasting Blade",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 狂宴之刃",
+            "source": "official"
+          }
         },
         {
           "id": "skill.blood_sacrifice",
@@ -81651,7 +82544,11 @@
         {
           "id": "skill.engulfed_in_darkness",
           "text": "Grants Skill: Level # Grasp of Darkness",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 黑暗抓握",
+            "source": "official"
+          }
         },
         {
           "id": "skill.eternal_rage",
@@ -81836,7 +82733,11 @@
         {
           "id": "skill.graven_stakes_ammo",
           "text": "Grants Skill: Level # Load Graven Stakes",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 裝填銘文樁矢",
+            "source": "official"
+          }
         },
         {
           "id": "skill.grim_bargain",
@@ -81999,7 +82900,11 @@
         {
           "id": "skill.jagged_edge",
           "text": "Grants Skill: Level # Jagged Edge",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 裂碎刺刃",
+            "source": "official"
+          }
         },
         {
           "id": "skill.life_remnants",
@@ -82175,12 +83080,20 @@
         {
           "id": "skill.parts_scavenger",
           "text": "Grants Skill: Level # Scrap Collector",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 碎屑回收",
+            "source": "official"
+          }
         },
         {
           "id": "skill.perfect_draw",
           "text": "Grants Skill: Level # Perfect Draw",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 完美拔刀",
+            "source": "official"
+          }
         },
         {
           "id": "skill.perfect_squall",
@@ -82428,7 +83341,11 @@
         {
           "id": "skill.seething_metal",
           "text": "Grants Skill: Level # Seething Metal",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 狂躁金屬",
+            "source": "official"
+          }
         },
         {
           "id": "skill.self_sacrifice",
@@ -82672,7 +83589,11 @@
         {
           "id": "skill.suspend_in_time",
           "text": "Grants Skill: Level # Suspend in Time",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 時禁凝滯",
+            "source": "official"
+          }
         },
         {
           "id": "skill.tasalios_charge",
@@ -82749,12 +83670,20 @@
         {
           "id": "skill.triggered_blood_nova_from_life_flask",
           "text": "Grants Skill: Level # Blood Nova",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 鮮血新星",
+            "source": "official"
+          }
         },
         {
           "id": "skill.triggered_crater_from_endurance_charge",
           "text": "Grants Skill: Level # Crater",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 隕坑衝擊",
+            "source": "official"
+          }
         },
         {
           "id": "skill.triggered_elemental_discharge_on_consume_ignite",
@@ -82764,7 +83693,11 @@
         {
           "id": "skill.triggered_empowered_moonbeam_from_power_charge",
           "text": "Grants Skill: Level # Moonbeam",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 映月光束",
+            "source": "official"
+          }
         },
         {
           "id": "skill.triggered_explosive_growth_spell_on_drench",
@@ -82774,12 +83707,20 @@
         {
           "id": "skill.triggered_flesh_chunks_on_kill",
           "text": "Grants Skill: Level # Flesh Chunks",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 血肉塊",
+            "source": "official"
+          }
         },
         {
           "id": "skill.triggered_hatching_elementals_on_slam",
           "text": "Grants Skill: Level # Skittering Stone",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 飛掠之石",
+            "source": "official"
+          }
         },
         {
           "id": "skill.triggered_ice_fragments_attack_on_hit",
@@ -82830,7 +83771,11 @@
         {
           "id": "skill.triggered_toxic_pustule_on_poison",
           "text": "Grants Skill: Level # Poison Pustule",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 劇毒膿包",
+            "source": "official"
+          }
         },
         {
           "id": "skill.trinity",
