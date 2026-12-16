@@ -365,7 +365,11 @@
         {
           "id": "explicit.forgemarked|13",
           "text": "Bloodmarked by Rithva",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "瑞瑟瓦的鮮血標記",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.forgemarked|14",
@@ -2151,7 +2155,11 @@
         {
           "id": "explicit.stat_1292410993",
           "text": "#% increased effect of Small Passive Skills",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "增加#%小型天賦效果",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1294464552",
@@ -3151,7 +3159,11 @@
         {
           "id": "explicit.stat_1471804875",
           "text": "#% more Spell Damage while wielding a Melee Weapon",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "裝備近戰武器時有#%更多法術傷害",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_147764878",
@@ -7273,7 +7285,11 @@
         {
           "id": "explicit.stat_2274473678",
           "text": "Gain Combo from all Attack Hits",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "從所有攻擊擊中中獲得連擊",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_227523295",
@@ -8256,7 +8272,11 @@
         {
           "id": "explicit.stat_2422708892|33420",
           "text": "Passives in Radius of Trarthan Ingenuity can be Allocated\nwithout being connected to your tree",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "範圍特拉特斯獨創內的天賦可以在沒有連結你的天賦樹下被配置",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2422708892|33979",
@@ -9225,7 +9245,11 @@
         {
           "id": "explicit.stat_2541588780|12",
           "text": "Grants Greater Menace Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Greater Menace Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2541588780|13",
@@ -9324,7 +9348,11 @@
         {
           "id": "explicit.stat_2541588780|9",
           "text": "Grants Greater Resilience Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Greater Resilience Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2543331226",
@@ -12415,6 +12443,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|14559",
+          "text": "Allocates Prospero's Due",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置普洛斯彼羅之償",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|14602",
           "text": "Allocates Specialised Shots",
           "type": "explicit",
@@ -14986,6 +15023,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置燃盡",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|35356",
+          "text": "Allocates Conjurer's Catalyst",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置巫術師催化劑",
             "source": "official"
           }
         },
@@ -24472,7 +24518,11 @@
         {
           "id": "explicit.stat_3810671395",
           "text": "+1% to Maximum Fire Resistance per Red Support Gem Socketed",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "每插入一顆紅色輔助寶石，最大火焰抗性+1%",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3811191316",
@@ -25218,7 +25268,11 @@
         {
           "id": "explicit.stat_3850797892|2",
           "text": "Grants Moderate Scorching Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Scorching Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|20",
@@ -25232,7 +25286,11 @@
         {
           "id": "explicit.stat_3850797892|21",
           "text": "Grants Moderate Vitae Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Vitae Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|22",
@@ -25309,12 +25367,20 @@
         {
           "id": "explicit.stat_3850797892|3",
           "text": "Grants Moderate Infernal Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Infernal Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|30",
           "text": "Grants Moderate Aegis Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Aegis Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|31",
@@ -25526,7 +25592,11 @@
         {
           "id": "explicit.stat_3850797892|52",
           "text": "Grants Moderate Insulation Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Insulation Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|53",
@@ -25540,7 +25610,11 @@
         {
           "id": "explicit.stat_3850797892|54",
           "text": "Grants Moderate Order Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Order Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|55",
@@ -25554,7 +25628,11 @@
         {
           "id": "explicit.stat_3850797892|56",
           "text": "Grants Moderate Anemia Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Anemia Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3850797892|57",
@@ -25613,7 +25691,11 @@
         {
           "id": "explicit.stat_3850797892|9",
           "text": "Grants Moderate Charged Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Moderate Charged Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3851254963",
@@ -29606,11 +29688,134 @@
           }
         },
         {
+          "id": "explicit.stat_448592698|245",
+          "text": "+# to Level of all Soul Extraction Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部靈魂抽取技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|246",
+          "text": "+# to Level of all Viper Strike Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部毒蛇打擊技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|247",
+          "text": "+# to Level of all Earthrend Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部裂地斬技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|248",
+          "text": "+# to Level of all Blade Plunge Skills",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_448592698|249",
+          "text": "+# to Level of all Arcane Parry Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部祕法招架技能+#等級",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_448592698|25",
           "text": "+# to Level of all Plasma Blast Skills",
           "type": "explicit",
           "zh_tw": {
             "text": "全部電漿強擊矢技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|250",
+          "text": "+# to Level of all Bloodied Blade Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部浴血之刃技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|251",
+          "text": "+# to Level of all Sand Scour Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部沙塵斬技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|252",
+          "text": "+# to Level of all Cyclone Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部旋風斬技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|253",
+          "text": "+# to Level of all Engage Skills",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_448592698|254",
+          "text": "+# to Level of all Rending Dash Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部風切突刺技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|255",
+          "text": "+# to Level of all Perforate Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部裂地刺穿技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|256",
+          "text": "+# to Level of all Charged Slash Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部充能斬技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|257",
+          "text": "+# to Level of all Haemorrhage Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部弒血連斬技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|258",
+          "text": "+# to Level of all Echoing Strikes Skills",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_448592698|259",
+          "text": "+# to Level of all Worldcutter Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部滅世天切技能+#等級",
             "source": "official"
           }
         },
@@ -29624,11 +29829,183 @@
           }
         },
         {
+          "id": "explicit.stat_448592698|260",
+          "text": "+# to Level of all Slicing Winds Skills",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_448592698|261",
+          "text": "+# to Level of all Eviscerate Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部剔骨技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|262",
+          "text": "+# to Level of all Rain of Steel Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部鋼鐵暴雨技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|263",
+          "text": "+# to Level of all Intimidate Skills",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_448592698|264",
+          "text": "+# to Level of all Seething Metal Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部狂躁金屬技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|265",
+          "text": "+# to Level of all Blade Conduit Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部雷刃聚導技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|266",
+          "text": "+# to Level of all Shroud Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部暗影斗篷技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|267",
+          "text": "+# to Level of all Poison Trap Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部劇毒陷阱技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|268",
+          "text": "+# to Level of all Fire Trap Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部火焰陷阱技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|269",
+          "text": "+# to Level of all Concussive Trap Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部震盪陷阱技能+#等級",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_448592698|27",
           "text": "+# to Level of all Magnetic Salvo Skills",
           "type": "explicit",
           "zh_tw": {
             "text": "全部電磁齊射技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|270",
+          "text": "+# to Level of all Freezing Trap Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部急凍陷阱技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|271",
+          "text": "+# to Level of all Electrocution Trap Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部觸電陷阱技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|272",
+          "text": "+# to Level of all Blood Rage Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部鮮血狂怒技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|273",
+          "text": "+# to Level of all Detonate Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部引爆技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|274",
+          "text": "+# to Level of all Ethereal Knives Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部虛空匕首技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|275",
+          "text": "+# to Level of all Pestilent Volley Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部染疫齊射技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|276",
+          "text": "+# to Level of all Blade of Night Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部夜刃技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|277",
+          "text": "+# to Level of all Shadow Assault Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部潛影突襲技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|278",
+          "text": "+# to Level of all Shadow Extraction Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部潛影撤離技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|279",
+          "text": "+# to Level of all Whirling Blades Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部迴旋之刃技能+#等級",
             "source": "official"
           }
         },
@@ -29642,11 +30019,175 @@
           }
         },
         {
+          "id": "explicit.stat_448592698|280",
+          "text": "+# to Level of all Null Trap Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部空無陷阱技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|281",
+          "text": "+# to Level of all Cluster Trap Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部集束陷阱技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|282",
+          "text": "+# to Level of all Whispers of the Damned Skills",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_448592698|283",
+          "text": "+# to Level of all Contingency Plan Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部應急計畫技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|284",
+          "text": "+# to Level of all Blade Vortex Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部飛刃風暴技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|285",
+          "text": "+# to Level of all Viper's Bite Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部毒蛇噬咬技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|286",
+          "text": "+# to Level of all Cobra Lash Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部毒蛇鞭笞技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|287",
+          "text": "+# to Level of all Scrap Collector Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部碎屑回收技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|288",
+          "text": "+# to Level of all Grim Bargain Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部幽冥血契技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|289",
+          "text": "+# to Level of all Cloak of Darkness Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部Cloak of Darkness技能+#等級",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_448592698|29",
           "text": "+# to Level of all Firestorm Skills",
           "type": "explicit",
           "zh_tw": {
             "text": "全部烈炎風暴技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|290",
+          "text": "+# to Level of all Eclipse Skills",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_448592698|291",
+          "text": "+# to Level of all Jagged Edge Skills",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_448592698|292",
+          "text": "+# to Level of all Nightmare Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部夢魘技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|293",
+          "text": "+# to Level of all Duplicity Skills",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_448592698|294",
+          "text": "+# to Level of all Gladiator's Prowess Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部角鬥士之威技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|295",
+          "text": "+# to Level of all Skewer Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部無情刺穿技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|296",
+          "text": "+# to Level of all Shock and Awe Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部雷霆震懾技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|297",
+          "text": "+# to Level of all Sandblast Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部沙暴衝擊技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|298",
+          "text": "+# to Level of all Spirits of Solerai Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部索拉萊之魂技能+#等級",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_448592698|299",
+          "text": "+# to Level of all Rhoa Mount Skills",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部恐喙鳥坐騎技能+#等級",
             "source": "official"
           }
         },
@@ -29667,6 +30208,16 @@
             "text": "全部天雷之珠技能+#等級",
             "source": "official"
           }
+        },
+        {
+          "id": "explicit.stat_448592698|300",
+          "text": "+# to Level of all Molten Forge Skills",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_448592698|301",
+          "text": "+# to Level of all Weaver's Trap Skills",
+          "type": "explicit"
         },
         {
           "id": "explicit.stat_448592698|31",
@@ -32485,7 +33036,11 @@
         {
           "id": "explicit.stat_860496443",
           "text": "Physical Spell Hits inflict Bleeding",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "物理法術會於擊中時施加流血",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_864099561",
@@ -35732,7 +36287,11 @@
         {
           "id": "fractured.forgemarked|13",
           "text": "Bloodmarked by Rithva",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "瑞瑟瓦的鮮血標記",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.forgemarked|14",
@@ -47912,7 +48471,11 @@
         {
           "id": "fractured.stat_860496443",
           "text": "Physical Spell Hits inflict Bleeding",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "物理法術會於擊中時施加流血",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_868556494",
@@ -49660,6 +50223,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置靈貓之羈絆",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|14559",
+          "text": "Allocates Prospero's Due",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置普洛斯彼羅之償",
             "source": "official"
           }
         },
@@ -52217,6 +52789,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置燃盡",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|35356",
+          "text": "Allocates Conjurer's Catalyst",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置巫術師催化劑",
             "source": "official"
           }
         },
@@ -58367,7 +58948,11 @@
         {
           "id": "enchant.stat_2954116742|10048",
           "text": "Allocates Greatsword",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置宏偉巨劍",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|10169",
@@ -61055,7 +61640,11 @@
         {
           "id": "enchant.stat_2954116742|29726",
           "text": "Allocates Catalytic Trigger",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置催化觸發",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|29762",
@@ -62669,7 +63258,11 @@
         {
           "id": "enchant.stat_2954116742|40904",
           "text": "Allocates Vastiri Storm",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置瓦斯提里風暴",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|4091",
@@ -63747,7 +64340,11 @@
         {
           "id": "enchant.stat_2954116742|47994",
           "text": "Allocates Careful Planning",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置審慎計畫",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|48006",
@@ -63955,7 +64552,11 @@
         {
           "id": "enchant.stat_2954116742|49467",
           "text": "Allocates Vampiric Embrace",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置吸血之擁",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|49550",
@@ -64736,7 +65337,11 @@
         {
           "id": "enchant.stat_2954116742|54603",
           "text": "Allocates Cataclysm",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置浩劫",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|54640",
@@ -64885,7 +65490,11 @@
         {
           "id": "enchant.stat_2954116742|55449",
           "text": "Allocates Stopping Power",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置制止力",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|55450",
@@ -67869,7 +68478,7 @@
             "template": "增加{0}%命中值",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Mark",
+              "url": "https://poe2db.tw/us/Buffs",
               "key": "[\"Carved_Cunning\",\"bondedMod\",\"Helmets\",[]]"
             }
           }
@@ -69569,7 +70178,7 @@
             "template": "衝刺時增加{0}%符文保護回復率",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Rune",
+              "url": "https://poe2db.tw/us/Runic_Ward",
               "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
             }
           }
@@ -70242,8 +70851,8 @@
             "template": "增加{0}%存在範圍的範圍效果",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Rune",
-              "key": "[\"Legacy_of_The_Vile_Knight\",\"bondedMod\",\"Helmets\",[]]"
+              "url": "https://poe2db.tw/us/Bonded_Modifiers",
+              "key": "[\"Fox_Idol\",\"implicitMod\",\"Sceptres\",[]]"
             }
           }
         },
@@ -70572,7 +71181,7 @@
             "template": "增加{0}%招架距離",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Block",
+              "url": "https://poe2db.tw/us/Parry",
               "key": "[\"Idol_of_Silk\",\"bondedMod\",\"Bucklers\",[]]"
             }
           }
@@ -71498,8 +72107,8 @@
           "text": "Bonded: Gain #% of Damage as Extra Chaos Damage",
           "type": "augment",
           "zh_tw": {
-            "text": "獲得等同於傷害#%的額外混沌傷害",
-            "source": "poe2db_dynamic"
+            "text": "命定: 獲得等同於傷害#%的額外混沌傷害",
+            "source": "official"
           }
         },
         {
@@ -71917,7 +72526,7 @@
             "template": "滿血的敵人無法閃避你的擊中",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Mark",
+              "url": "https://poe2db.tw/us/Buffs",
               "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
             }
           }
@@ -71947,6 +72556,20 @@
           "zh_tw": {
             "text": "命定: 增加#%耐力球、狂怒球、以及暴擊球的持續時間",
             "source": "official"
+          }
+        },
+        {
+          "id": "rune.stat_4153164936",
+          "text": "Bonded: Gain #% of Damage as Extra Cold Damage",
+          "type": "augment",
+          "zh_tw": {
+            "text": "獲得等同於傷害#%的額外冰冷傷害",
+            "template": "獲得等同於傷害{0}%的額外冰冷傷害",
+            "source": "poe2db_verified_html",
+            "evidence": {
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Shiversting\",\"bondedMod\",\"Two_Hand_Swords\",[]]"
+            }
           }
         },
         {
@@ -72811,6 +73434,15 @@
           "type": "augment",
           "zh_tw": {
             "text": "命定: 暫時召喚物技能具有 # 召出召喚物上限",
+            "source": "official"
+          }
+        },
+        {
+          "id": "rune.stat_876831634",
+          "text": "Cannot be Frozen",
+          "type": "augment",
+          "zh_tw": {
+            "text": "無法被冰凍",
             "source": "official"
           }
         },
@@ -74021,7 +74653,11 @@
         {
           "id": "desecrated.stat_1471804875",
           "text": "#% more Spell Damage while wielding a Melee Weapon",
-          "type": "desecrated"
+          "type": "desecrated",
+          "zh_tw": {
+            "text": "裝備近戰武器時有#%更多法術傷害",
+            "source": "official"
+          }
         },
         {
           "id": "desecrated.stat_147764878",

@@ -320,9 +320,33 @@
               },
               {
                 "id": "armour.shield",
-                "text": "Shield",
+                "text": "Any Shield",
                 "zh_tw": {
-                  "text": "盾",
+                  "text": "Any Shield",
+                  "source": "official"
+                }
+              },
+              {
+                "id": "armour.towershield",
+                "text": "Tower Shield",
+                "zh_tw": {
+                  "text": "Tower Shield",
+                  "source": "official"
+                }
+              },
+              {
+                "id": "armour.targe",
+                "text": "Targe",
+                "zh_tw": {
+                  "text": "Targe",
+                  "source": "official"
+                }
+              },
+              {
+                "id": "armour.crestshield",
+                "text": "Crest Shield",
+                "zh_tw": {
+                  "text": "Crest Shield",
                   "source": "official"
                 }
               },
