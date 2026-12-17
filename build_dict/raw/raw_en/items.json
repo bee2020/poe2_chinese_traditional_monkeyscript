@@ -2100,6 +2100,9 @@
           "type": "Runeforged Cavalry Boots"
         },
         {
+          "type": "Runemastered Studded Boots"
+        },
+        {
           "type": "Lizardscale Boots"
         },
         {
@@ -4432,6 +4435,9 @@
         },
         {
           "type": "Runeforged Golden Targe"
+        },
+        {
+          "type": "Runeforged Aureate Targe"
         },
         {
           "type": "Grand Targe"
@@ -8211,6 +8217,14 @@
           }
         },
         {
+          "type": "Runemastered Studded Boots",
+          "text": "Thunderstep Runemastered Studded Boots",
+          "name": "Thunderstep",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Maraketh Cuirass",
           "text": "Titanrot Cataphract Maraketh Cuirass",
           "name": "Titanrot Cataphract",
@@ -8633,7 +8647,7 @@
           "type": "Scarlet Hide"
         },
         {
-          "type": "Crimson Leather"
+          "type": "Sanguar Thread"
         },
         {
           "type": "Bloodvial of Eldra"
@@ -8651,7 +8665,7 @@
           "type": "Vermilion Gold"
         },
         {
-          "type": "Crimson Silver"
+          "type": "Sanguar Oil"
         },
         {
           "type": "Bloodvial of Komaki"
@@ -8672,7 +8686,7 @@
           "type": "Crimson Iron"
         },
         {
-          "type": "Crimson Copper"
+          "type": "Sanguar Resin"
         },
         {
           "type": "Artificer's Orb"
@@ -16270,16 +16284,16 @@
           }
         },
         {
-          "type": "Splintered Flail",
-          "text": "INCOMPLETE Splintered Flail",
+          "type": "Bearded Axe",
+          "text": "INCOMPLETE Bearded Axe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Bearded Axe",
-          "text": "INCOMPLETE Bearded Axe",
+          "type": "Splintered Flail",
+          "text": "INCOMPLETE Splintered Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16648,16 +16662,16 @@
           }
         },
         {
-          "type": "Runemastered Tense Crossbow",
-          "text": "Rampart Raptor Runemastered Tense Crossbow",
+          "type": "Runeforged Tense Crossbow",
+          "text": "Rampart Raptor Runeforged Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runeforged Tense Crossbow",
-          "text": "Rampart Raptor Runeforged Tense Crossbow",
+          "type": "Runemastered Tense Crossbow",
+          "text": "Rampart Raptor Runemastered Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true

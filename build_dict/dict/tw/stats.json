@@ -360,7 +360,11 @@
         {
           "id": "explicit.forgemarked|12",
           "text": "Bloodmarked by Eldra",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "艾爾德拉的鮮血標記",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.forgemarked|13",
@@ -443,7 +447,11 @@
         {
           "id": "explicit.forgemarked|6",
           "text": "Perfect Forgemark (Armour)",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "完美熔爐標記 (護甲)",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.forgemarked|7",
@@ -4648,15 +4656,6 @@
           }
         },
         {
-          "id": "explicit.stat_175767143",
-          "text": "Every 4 seconds, Recover 4 Life for every # Life Recovery per second from Regeneration",
-          "type": "explicit",
-          "zh_tw": {
-            "text": "每4秒，根據每#每秒回復的生命恢復4生命",
-            "source": "official"
-          }
-        },
-        {
           "id": "explicit.stat_1769611692",
           "text": "Delirium Fog in Area applies #% increased Deliriousness to Players",
           "type": "explicit",
@@ -5999,6 +5998,15 @@
           }
         },
         {
+          "id": "explicit.stat_1994321115",
+          "text": "Enemy Critical Hit Chance against you is Unlucky",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "敵人對你的暴擊率不幸",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_1994551050",
           "text": "Monsters have #% increased Ailment Threshold",
           "type": "explicit",
@@ -7238,6 +7246,15 @@
           }
         },
         {
+          "id": "explicit.stat_2262081212",
+          "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2262736444",
           "text": "Eldritch Battery",
           "type": "explicit",
@@ -7758,7 +7775,11 @@
         {
           "id": "explicit.stat_2352969338",
           "text": "Opening Blows Leech #% of Physical Attack Damage as Life",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "起手打擊會偷取等同於#%的物理攻擊傷害為生命",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2353271269",
@@ -8177,7 +8198,11 @@
         {
           "id": "explicit.stat_2422708892|14793",
           "text": "Passives in Radius of Embrace the Night can be Allocated\nwithout being connected to your tree",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "範圍擁抱黑夜內的天賦可以在沒有連結你的天賦樹下被配置",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2422708892|16498",
@@ -9215,6 +9240,15 @@
           }
         },
         {
+          "id": "explicit.stat_2540310085",
+          "text": "Ambushing Hits inflict Poison",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "Ambushing Hits inflict Poison",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2541588185",
           "text": "#% increased Duration (Charm)",
           "type": "explicit",
@@ -9235,12 +9269,20 @@
         {
           "id": "explicit.stat_2541588780|10",
           "text": "Grants Greater Elusion Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Greater Elusion Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2541588780|11",
           "text": "Grants Greater Aegis Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Greater Aegis Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2541588780|12",
@@ -9254,7 +9296,11 @@
         {
           "id": "explicit.stat_2541588780|13",
           "text": "Grants Greater Agility Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Greater Agility Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2541588780|14",
@@ -9273,7 +9319,11 @@
         {
           "id": "explicit.stat_2541588780|16",
           "text": "Grants Greater Arcana Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Greater Arcana Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2541588780|17",
@@ -9296,7 +9346,11 @@
         {
           "id": "explicit.stat_2541588780|19",
           "text": "Grants Greater Bewitchment Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Greater Bewitchment Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2541588780|2",
@@ -9315,7 +9369,11 @@
         {
           "id": "explicit.stat_2541588780|4",
           "text": "Grants Greater Entropy Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Greater Entropy Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2541588780|5",
@@ -9338,12 +9396,20 @@
         {
           "id": "explicit.stat_2541588780|7",
           "text": "Grants Greater Vitae Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Greater Vitae Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2541588780|8",
           "text": "Grants Greater Anima Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Greater Anima Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2541588780|9",
@@ -10750,6 +10816,15 @@
           }
         },
         {
+          "id": "explicit.stat_2776884566",
+          "text": "#% of Elemental Damage is taken from Mana before Life",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "承受的#%元素傷害在減少生命之前會先減少魔力",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2777224821",
           "text": "#% increased Quantity of Waystones found in Map",
           "type": "explicit",
@@ -11828,7 +11903,11 @@
         {
           "id": "explicit.stat_2951841104",
           "text": "Shrine Buffs you gain become Vampiric Shrine Buffs",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "你所獲得的神殿增益會改為吸血神殿增益",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2951965588",
@@ -14132,6 +14211,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置暴擊傷害核心",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|28272",
+          "text": "Allocates Autumn Forest",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置深秋密林",
             "source": "official"
           }
         },
@@ -17147,6 +17235,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|50362",
+          "text": "Allocates Spring Well",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置春之井",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|50392",
           "text": "Allocates Brute Strength",
           "type": "explicit",
@@ -17606,6 +17703,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|53287",
+          "text": "Allocates Engineering Enigma",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置工程謎團",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|53294",
           "text": "Allocates Burn Away",
           "type": "explicit",
@@ -17656,6 +17762,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置打帶跑",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|53600",
+          "text": "Allocates Throne of Blades",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置刀刃王座",
             "source": "official"
           }
         },
@@ -18232,6 +18347,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置蹲守",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|57538",
+          "text": "Allocates Blighted Barbs",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置凋落尖刺",
             "source": "official"
           }
         },
@@ -18895,7 +19019,11 @@
         {
           "id": "explicit.stat_2954116742|63086",
           "text": "Allocates Strike Fast",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置打的快",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2954116742|63255",
@@ -22775,7 +22903,11 @@
         {
           "id": "explicit.stat_3471964705",
           "text": "Lunar Blessing remains active in Bear and Wyvern Forms",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "月光賜福會於巨熊和飛龍型態期間保持啟用",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_347220474",
@@ -24495,7 +24627,11 @@
         {
           "id": "explicit.stat_3799657280",
           "text": "Skills which leap into the air Trigger Thunderous Impact when you land",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "會躍至空中的技能會於落地時觸發雷霆衝擊",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3801067695",
@@ -24952,7 +25088,11 @@
         {
           "id": "explicit.stat_3831171903|38",
           "text": "Emergency Aid",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "緊急援助",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3831171903|4",
@@ -25020,7 +25160,11 @@
         {
           "id": "explicit.stat_3834562438",
           "text": "Gain # Darkness on Hit with Chaos Skills",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "混沌技能擊中時獲得#黑暗",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3835522656",
@@ -26874,6 +27018,15 @@
           }
         },
         {
+          "id": "explicit.stat_4075649078",
+          "text": "#% increased Effect of Arcane Surge on you per ten percent missing Mana",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "每損失10%魔力，增加#%你身上的秘能波動效果",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_4077035099",
           "text": "Passives in Radius can be Allocated without being connected to your tree",
           "type": "explicit",
@@ -27434,7 +27587,11 @@
         {
           "id": "explicit.stat_4172329735",
           "text": "Trigger Ice Fragments when you Hit a Frozen enemy",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "當你擊中一名冰凍敵人時，觸發寒冰碎片",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_4173554949",
@@ -29767,7 +29924,11 @@
         {
           "id": "explicit.stat_448592698|253",
           "text": "+# to Level of all Engage Skills",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部無畏突刺技能+#等級",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_448592698|254",
@@ -29831,7 +29992,11 @@
         {
           "id": "explicit.stat_448592698|260",
           "text": "+# to Level of all Slicing Winds Skills",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部風切居合技能+#等級",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_448592698|261",
@@ -29854,7 +30019,11 @@
         {
           "id": "explicit.stat_448592698|263",
           "text": "+# to Level of all Intimidate Skills",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部威嚇技能+#等級",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_448592698|264",
@@ -30039,7 +30208,11 @@
         {
           "id": "explicit.stat_448592698|282",
           "text": "+# to Level of all Whispers of the Damned Skills",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部詛亡低語技能+#等級",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_448592698|283",
@@ -30212,12 +30385,20 @@
         {
           "id": "explicit.stat_448592698|300",
           "text": "+# to Level of all Molten Forge Skills",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部炎火熔爐技能+#等級",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_448592698|301",
           "text": "+# to Level of all Weaver's Trap Skills",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部編織者陷阱技能+#等級",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_448592698|31",
@@ -31602,6 +31783,15 @@
           }
         },
         {
+          "id": "explicit.stat_582172718",
+          "text": "Spells which do not already consume Power Charges consume a Power Charge if able to deal #% more Damage",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "原先不會消耗暴擊球的法術若允許，則會消耗一顆暴擊球並造成#%更多傷害",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_585231074",
           "text": "No Movement Speed Penalty from Blocking Skills",
           "type": "explicit",
@@ -31946,7 +32136,11 @@
         {
           "id": "explicit.stat_650991853",
           "text": "Skills can build and retain Combo regardless of Weapon Set",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "技能可以無視武器組合累積並維持連擊數",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_65133983",
@@ -36282,7 +36476,11 @@
         {
           "id": "fractured.forgemarked|12",
           "text": "Bloodmarked by Eldra",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "艾爾德拉的鮮血標記",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.forgemarked|13",
@@ -36324,7 +36522,11 @@
         {
           "id": "fractured.forgemarked|6",
           "text": "Perfect Forgemark (Armour)",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "完美熔爐標記 (護甲)",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.forgemarked|7",
@@ -38576,7 +38778,11 @@
         {
           "id": "fractured.stat_2352969338",
           "text": "Opening Blows Leech #% of Physical Attack Damage as Life",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "起手打擊會偷取等同於#%的物理攻擊傷害為生命",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_2353576063",
@@ -39634,7 +39840,11 @@
         {
           "id": "fractured.stat_2951841104",
           "text": "Shrine Buffs you gain become Vampiric Shrine Buffs",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "你所獲得的神殿增益會改為吸血神殿增益",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_2951965588",
@@ -45739,6 +45949,15 @@
           }
         },
         {
+          "id": "fractured.stat_311641062",
+          "text": "#% chance for Flasks you use to not consume Charges",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "當你使用藥劑時，有#%機率不消耗充能",
+            "source": "official"
+          }
+        },
+        {
           "id": "fractured.stat_3119612865",
           "text": "Minions have #% additional Physical Damage Reduction",
           "type": "fractured",
@@ -46421,7 +46640,11 @@
         {
           "id": "fractured.stat_3471964705",
           "text": "Lunar Blessing remains active in Bear and Wyvern Forms",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "月光賜福會於巨熊和飛龍型態期間保持啟用",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_3473929743",
@@ -46975,7 +47198,11 @@
         {
           "id": "fractured.stat_3834562438",
           "text": "Gain # Darkness on Hit with Chaos Skills",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "混沌技能擊中時獲得#黑暗",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_3837707023",
@@ -47543,7 +47770,11 @@
         {
           "id": "fractured.stat_4172329735",
           "text": "Trigger Ice Fragments when you Hit a Frozen enemy",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "當你擊中一名冰凍敵人時，觸發寒冰碎片",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_4173554949",
@@ -51758,6 +51989,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|27290",
+          "text": "Allocates Heavy Blade",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置沉重之刃",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|27303",
           "text": "Allocates Vulgar Methods",
           "type": "crafted",
@@ -51898,6 +52138,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置暴擊傷害核心",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|28272",
+          "text": "Allocates Autumn Forest",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置深秋密林",
             "source": "official"
           }
         },
@@ -54895,6 +55144,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|50362",
+          "text": "Allocates Spring Well",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置春之井",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|50392",
           "text": "Allocates Brute Strength",
           "type": "crafted",
@@ -55354,6 +55612,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|53287",
+          "text": "Allocates Engineering Enigma",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置工程謎團",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|53294",
           "text": "Allocates Burn Away",
           "type": "crafted",
@@ -55404,6 +55671,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置打帶跑",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|53600",
+          "text": "Allocates Throne of Blades",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置刀刃王座",
             "source": "official"
           }
         },
@@ -55971,6 +56247,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置蹲守",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|57538",
+          "text": "Allocates Blighted Barbs",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置凋落尖刺",
             "source": "official"
           }
         },
@@ -56616,7 +56901,11 @@
         {
           "id": "crafted.stat_2954116742|63086",
           "text": "Allocates Strike Fast",
-          "type": "crafted"
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置打的快",
+            "source": "official"
+          }
         },
         {
           "id": "crafted.stat_2954116742|63255",
@@ -59470,7 +59759,11 @@
         {
           "id": "enchant.stat_2954116742|1403",
           "text": "Allocates Mechanical Genius",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置機械天才",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|1420",
@@ -59574,7 +59867,11 @@
         {
           "id": "enchant.stat_2954116742|1466",
           "text": "Allocates Clawed Hammer",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置羊角錘",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|14761",
@@ -59832,7 +60129,11 @@
         {
           "id": "enchant.stat_2954116742|16330",
           "text": "Allocates A Thirst for More",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置渴求更多",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|16466",
@@ -61157,7 +61458,11 @@
         {
           "id": "enchant.stat_2954116742|26278",
           "text": "Allocates Giants Bellow",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置巨人咆哮",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|26291",
@@ -61450,7 +61755,11 @@
         {
           "id": "enchant.stat_2954116742|28195",
           "text": "Allocates Potent Port",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置強勁烈酒",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|28267",
@@ -61892,7 +62201,11 @@
         {
           "id": "enchant.stat_2954116742|31755",
           "text": "Allocates Vivisection",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置活體解剖",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|31773",
@@ -62605,7 +62918,11 @@
         {
           "id": "enchant.stat_2954116742|3608",
           "text": "Allocates Battle Dance",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置戰舞",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|36085",
@@ -65332,7 +65649,11 @@
         {
           "id": "enchant.stat_2954116742|54425",
           "text": "Allocates Celestial Concoction",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置天界調劑",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|54603",
@@ -66589,7 +66910,11 @@
         {
           "id": "enchant.stat_2954116742|63086",
           "text": "Allocates Strike Fast",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置打的快",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|63255",
@@ -68478,7 +68803,7 @@
             "template": "增加{0}%命中值",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Buffs",
+              "url": "https://poe2db.tw/us/Mark",
               "key": "[\"Carved_Cunning\",\"bondedMod\",\"Helmets\",[]]"
             }
           }
@@ -68757,6 +69082,15 @@
               "url": "https://poe2db.tw/us/Rune",
               "key": "[\"Legacy_of_Tyrannys_Grip\",\"bondedMod\",\"Spears\",[]]"
             }
+          }
+        },
+        {
+          "id": "rune.stat_1513447578",
+          "text": "#% increased Damage while on Low Life",
+          "type": "augment",
+          "zh_tw": {
+            "text": "貧血狀態時增加#%傷害",
+            "source": "official"
           }
         },
         {
@@ -69286,7 +69620,11 @@
         {
           "id": "rune.stat_1839315243",
           "text": "# to Level of all Slam Skill Gems",
-          "type": "augment"
+          "type": "augment",
+          "zh_tw": {
+            "text": "#全部重擊技能寶石等級",
+            "source": "official"
+          }
         },
         {
           "id": "rune.stat_185580205",
@@ -70178,7 +70516,7 @@
             "template": "衝刺時增加{0}%符文保護回復率",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Runic_Ward",
+              "url": "https://poe2db.tw/us/Rune",
               "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
             }
           }
@@ -70771,6 +71109,20 @@
           }
         },
         {
+          "id": "rune.stat_2863421619",
+          "text": "Bonded: #% increased Energy Shield Recharge Rate",
+          "type": "augment",
+          "zh_tw": {
+            "text": "增加#%能量護盾充能率",
+            "template": "增加{0}%能量護盾充能率",
+            "source": "poe2db_verified_html",
+            "evidence": {
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Craiceanns_Rune_of_Recovery\",\"implicitMod\",\"Body_Armours\",[]]"
+            }
+          }
+        },
+        {
           "id": "rune.stat_2875218423",
           "text": "Damage Blocked is Recouped as Mana",
           "type": "augment",
@@ -70851,8 +71203,8 @@
             "template": "增加{0}%存在範圍的範圍效果",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Bonded_Modifiers",
-              "key": "[\"Fox_Idol\",\"implicitMod\",\"Sceptres\",[]]"
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_The_Vile_Knight\",\"bondedMod\",\"Helmets\",[]]"
             }
           }
         },
@@ -71181,7 +71533,7 @@
             "template": "增加{0}%招架距離",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Parry",
+              "url": "https://poe2db.tw/us/Block",
               "key": "[\"Idol_of_Silk\",\"bondedMod\",\"Bucklers\",[]]"
             }
           }
@@ -71881,7 +72233,7 @@
             "template": "若你近期以格擋技能格擋了一次擊中，{0}%最大格擋機率",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Buffs",
+              "url": "https://poe2db.tw/us/Hit_Damage",
               "key": "[\"Carved_Mischief\",\"implicitMod\",\"Gloves\",[]]"
             }
           }
@@ -72144,6 +72496,15 @@
           "type": "augment",
           "zh_tw": {
             "text": "命定: 衝刺時增加#%移動速度",
+            "source": "official"
+          }
+        },
+        {
+          "id": "rune.stat_3848047105",
+          "text": "Physical Damage from Hits also Contributes to Shock Chance",
+          "type": "augment",
+          "zh_tw": {
+            "text": "擊中的物理傷害也會貢獻至感電機率",
             "source": "official"
           }
         },
@@ -72526,7 +72887,7 @@
             "template": "滿血的敵人無法閃避你的擊中",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Buffs",
+              "url": "https://poe2db.tw/us/Mark",
               "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
             }
           }
@@ -72661,6 +73022,11 @@
             "text": "增加#%主要技能獲得能量",
             "source": "official"
           }
+        },
+        {
+          "id": "rune.stat_4253454700",
+          "text": "#% Chance to Block",
+          "type": "augment"
         },
         {
           "id": "rune.stat_4254029169",
@@ -73228,6 +73594,15 @@
           "zh_tw": {
             "text": "命定: 每級#最大生命",
             "source": "official"
+          }
+        },
+        {
+          "id": "rune.stat_770512872",
+          "text": "Bonded: Loads an additional bolt",
+          "type": "augment",
+          "zh_tw": {
+            "text": "裝填額外1發弩箭",
+            "source": "poe2db_dynamic"
           }
         },
         {
@@ -83378,7 +83753,11 @@
         {
           "id": "skill.grim_bargain",
           "text": "Grants Skill: Level # Grim Bargain",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 幽冥血契",
+            "source": "official"
+          }
         },
         {
           "id": "skill.guillotine_drop",
@@ -84361,7 +84740,11 @@
         {
           "id": "skill.triggered_ice_fragments_attack_on_hit",
           "text": "Grants Skill: Level # Ice Fragments",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 寒冰碎片",
+            "source": "official"
+          }
         },
         {
           "id": "skill.triggered_impaling_blade_on_stun",
@@ -84402,7 +84785,11 @@
         {
           "id": "skill.triggered_thunderous_impact",
           "text": "Grants Skill: Level # Thunderous Impact",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 雷霆衝擊",
+            "source": "official"
+          }
         },
         {
           "id": "skill.triggered_toxic_pustule_on_poison",

@@ -7345,6 +7345,9 @@
         }
       },
       {
+        "type": "Runeforged Aureate Targe"
+      },
+      {
         "type": "Runeforged Austere Garb",
         "zh_tw": {
           "type": "符鍛樸素裝束",
@@ -14081,6 +14084,23 @@
         }
       },
       {
+        "type": "Runemastered Studded Boots"
+      },
+      {
+        "type": "Runemastered Studded Boots",
+        "text": "Thunderstep Runemastered Studded Boots",
+        "name": "Thunderstep",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "Runemastered Studded Boots",
+          "name": "雷霆步伐",
+          "text": "雷霆步伐 Runemastered Studded Boots",
+          "source": "poe2db_partial"
+        }
+      },
+      {
         "type": "Runemastered Studded Vest",
         "zh_tw": {
           "type": "符煉鑲釘背心",
@@ -17938,30 +17958,9 @@
         }
       },
       {
-        "type": "Crimson Copper",
-        "zh_tw": {
-          "type": "腥紅銅錠",
-          "source": "poe2db"
-        }
-      },
-      {
         "type": "Crimson Iron",
         "zh_tw": {
           "type": "腥紅鐵錠",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Crimson Leather",
-        "zh_tw": {
-          "type": "腥紅皮革",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Crimson Silver",
-        "zh_tw": {
-          "type": "腥紅銀錠",
           "source": "poe2db"
         }
       },
@@ -20953,6 +20952,15 @@
           "type": "聖綻之花",
           "source": "poe2db"
         }
+      },
+      {
+        "type": "Sanguar Oil"
+      },
+      {
+        "type": "Sanguar Resin"
+      },
+      {
+        "type": "Sanguar Thread"
       },
       {
         "type": "Sanguine Iron",
