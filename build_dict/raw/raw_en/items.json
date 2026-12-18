@@ -4146,6 +4146,9 @@
           "type": "Array Buckler"
         },
         {
+          "type": "Runeforged Array Buckler"
+        },
+        {
           "type": "Runemastered Array Buckler"
         },
         {
@@ -15755,16 +15758,16 @@
           }
         },
         {
-          "type": "Runemastered Studded Greatclub",
-          "text": "Brain Rattler Runemastered Studded Greatclub",
+          "type": "Runeforged Studded Greatclub",
+          "text": "Brain Rattler Runeforged Studded Greatclub",
           "name": "Brain Rattler",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runeforged Studded Greatclub",
-          "text": "Brain Rattler Runeforged Studded Greatclub",
+          "type": "Runemastered Studded Greatclub",
+          "text": "Brain Rattler Runemastered Studded Greatclub",
           "name": "Brain Rattler",
           "flags": {
             "unique": true
@@ -16662,16 +16665,16 @@
           }
         },
         {
-          "type": "Runeforged Tense Crossbow",
-          "text": "Rampart Raptor Runeforged Tense Crossbow",
+          "type": "Runemastered Tense Crossbow",
+          "text": "Rampart Raptor Runemastered Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Tense Crossbow",
-          "text": "Rampart Raptor Runemastered Tense Crossbow",
+          "type": "Runeforged Tense Crossbow",
+          "text": "Rampart Raptor Runeforged Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true

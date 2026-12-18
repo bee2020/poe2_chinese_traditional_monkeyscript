@@ -4,135 +4,282 @@
     "items": {
       "added": [
         {
+          "key": "[\"entry\",\"armour\",[\"Runeforged Array Buckler\",\"\"]]",
+          "desc": "[armour] Runeforged Array Buckler",
+          "original": {
+            "type": "Runeforged Array Buckler"
+          },
+          "translation": {
+            "type": "符鍛排列輕盾"
+          },
+          "metadata": {
+            "source": "poe2db_crawler"
+          },
+          "occurrences": 1
+        }
+      ],
+      "removed": [],
+      "modified": [
+        {
+          "key": "[\"entry\",\"armour\",[\"Chain Tiara\",\"Forbidden Gaze\"]]",
+          "desc": "[armour] Forbidden Gaze Chain Tiara",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[armour] Forbidden Gaze Chain Tiara",
+            "original": {
+              "type": "Chain Tiara",
+              "text": "Forbidden Gaze Chain Tiara",
+              "name": "Forbidden Gaze",
+              "flags": {
+                "unique": true
+              }
+            },
+            "translation": {
+              "type": "鎖鍊頭冠",
+              "name": "Forbidden Gaze",
+              "text": "Forbidden Gaze 鎖鍊頭冠"
+            },
+            "metadata": {
+              "source": "poe2db_partial"
+            },
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[armour] Forbidden Gaze Chain Tiara",
+            "original": {
+              "type": "Chain Tiara",
+              "text": "Forbidden Gaze Chain Tiara",
+              "name": "Forbidden Gaze",
+              "flags": {
+                "unique": true
+              }
+            },
+            "translation": {
+              "type": "鎖鍊頭冠",
+              "name": "禁忌凝視 鎖鍊頭冠",
+              "text": "禁忌凝視 鎖鍊頭冠 鎖鍊頭冠"
+            },
+            "metadata": {
+              "source": "poe2db_crawler"
+            },
+            "occurrences": 1
+          }
+        },
+        {
           "key": "[\"entry\",\"armour\",[\"Runeforged Aureate Targe\",\"\"]]",
           "desc": "[armour] Runeforged Aureate Targe",
-          "original": {
-            "type": "Runeforged Aureate Targe"
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[armour] Runeforged Aureate Targe",
+            "original": {
+              "type": "Runeforged Aureate Targe"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
           },
-          "translation": {},
-          "metadata": {},
-          "occurrences": 1
+          "after": {
+            "desc": "[armour] Runeforged Aureate Targe",
+            "original": {
+              "type": "Runeforged Aureate Targe"
+            },
+            "translation": {
+              "type": "符鍛鍍金圓盾"
+            },
+            "metadata": {
+              "source": "poe2db_crawler"
+            },
+            "occurrences": 1
+          }
         },
         {
           "key": "[\"entry\",\"armour\",[\"Runemastered Studded Boots\",\"\"]]",
           "desc": "[armour] Runemastered Studded Boots",
-          "original": {
-            "type": "Runemastered Studded Boots"
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[armour] Runemastered Studded Boots",
+            "original": {
+              "type": "Runemastered Studded Boots"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
           },
-          "translation": {},
-          "metadata": {},
-          "occurrences": 1
+          "after": {
+            "desc": "[armour] Runemastered Studded Boots",
+            "original": {
+              "type": "Runemastered Studded Boots"
+            },
+            "translation": {
+              "type": "符煉鉚釘長靴"
+            },
+            "metadata": {
+              "source": "poe2db_crawler"
+            },
+            "occurrences": 1
+          }
         },
         {
           "key": "[\"entry\",\"armour\",[\"Runemastered Studded Boots\",\"Thunderstep\"]]",
           "desc": "[armour] Thunderstep Runemastered Studded Boots",
-          "original": {
-            "type": "Runemastered Studded Boots",
-            "text": "Thunderstep Runemastered Studded Boots",
-            "name": "Thunderstep",
-            "flags": {
-              "unique": true
-            }
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[armour] Thunderstep Runemastered Studded Boots",
+            "original": {
+              "type": "Runemastered Studded Boots",
+              "text": "Thunderstep Runemastered Studded Boots",
+              "name": "Thunderstep",
+              "flags": {
+                "unique": true
+              }
+            },
+            "translation": {
+              "type": "Runemastered Studded Boots",
+              "name": "雷霆步伐",
+              "text": "雷霆步伐 Runemastered Studded Boots"
+            },
+            "metadata": {
+              "source": "poe2db_partial"
+            },
+            "occurrences": 1
           },
-          "translation": {
-            "type": "Runemastered Studded Boots",
-            "name": "雷霆步伐",
-            "text": "雷霆步伐 Runemastered Studded Boots"
-          },
-          "metadata": {
-            "source": "poe2db_partial"
-          },
-          "occurrences": 1
+          "after": {
+            "desc": "[armour] Thunderstep Runemastered Studded Boots",
+            "original": {
+              "type": "Runemastered Studded Boots",
+              "text": "Thunderstep Runemastered Studded Boots",
+              "name": "Thunderstep",
+              "flags": {
+                "unique": true
+              }
+            },
+            "translation": {
+              "type": "符煉鉚釘長靴",
+              "name": "雷霆步伐",
+              "text": "雷霆步伐 符煉鉚釘長靴"
+            },
+            "metadata": {
+              "source": "poe2db_crawler"
+            },
+            "occurrences": 1
+          }
         },
         {
           "key": "[\"entry\",\"currency\",[\"Sanguar Oil\",\"\"]]",
           "desc": "[currency] Sanguar Oil",
-          "original": {
-            "type": "Sanguar Oil"
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[currency] Sanguar Oil",
+            "original": {
+              "type": "Sanguar Oil"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
           },
-          "translation": {},
-          "metadata": {},
-          "occurrences": 1
+          "after": {
+            "desc": "[currency] Sanguar Oil",
+            "original": {
+              "type": "Sanguar Oil"
+            },
+            "translation": {
+              "type": "腥紅銀錠"
+            },
+            "metadata": {
+              "source": "poe2db_crawler"
+            },
+            "occurrences": 1
+          }
         },
         {
           "key": "[\"entry\",\"currency\",[\"Sanguar Resin\",\"\"]]",
           "desc": "[currency] Sanguar Resin",
-          "original": {
-            "type": "Sanguar Resin"
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[currency] Sanguar Resin",
+            "original": {
+              "type": "Sanguar Resin"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
           },
-          "translation": {},
-          "metadata": {},
-          "occurrences": 1
+          "after": {
+            "desc": "[currency] Sanguar Resin",
+            "original": {
+              "type": "Sanguar Resin"
+            },
+            "translation": {
+              "type": "腥紅銅錠"
+            },
+            "metadata": {
+              "source": "poe2db_crawler"
+            },
+            "occurrences": 1
+          }
         },
         {
           "key": "[\"entry\",\"currency\",[\"Sanguar Thread\",\"\"]]",
           "desc": "[currency] Sanguar Thread",
-          "original": {
-            "type": "Sanguar Thread"
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[currency] Sanguar Thread",
+            "original": {
+              "type": "Sanguar Thread"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
           },
-          "translation": {},
-          "metadata": {},
-          "occurrences": 1
+          "after": {
+            "desc": "[currency] Sanguar Thread",
+            "original": {
+              "type": "Sanguar Thread"
+            },
+            "translation": {
+              "type": "腥紅皮革"
+            },
+            "metadata": {
+              "source": "poe2db_crawler"
+            },
+            "occurrences": 1
+          }
         }
-      ],
-      "removed": [
-        {
-          "key": "[\"entry\",\"currency\",[\"Crimson Copper\",\"\"]]",
-          "desc": "[currency] Crimson Copper",
-          "original": {
-            "type": "Crimson Copper"
-          },
-          "translation": {
-            "type": "腥紅銅錠"
-          },
-          "metadata": {
-            "source": "poe2db"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"currency\",[\"Crimson Leather\",\"\"]]",
-          "desc": "[currency] Crimson Leather",
-          "original": {
-            "type": "Crimson Leather"
-          },
-          "translation": {
-            "type": "腥紅皮革"
-          },
-          "metadata": {
-            "source": "poe2db"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"currency\",[\"Crimson Silver\",\"\"]]",
-          "desc": "[currency] Crimson Silver",
-          "original": {
-            "type": "Crimson Silver"
-          },
-          "translation": {
-            "type": "腥紅銀錠"
-          },
-          "metadata": {
-            "source": "poe2db"
-          },
-          "occurrences": 1
-        }
-      ],
-      "modified": []
+      ]
     },
     "stats": {
       "added": [
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|27290\"]",
-          "desc": "[crafted] Allocates Heavy Blade",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|1466\"]",
+          "desc": "[crafted] Allocates Clawed Hammer",
           "original": {
-            "id": "crafted.stat_2954116742|27290",
-            "text": "Allocates Heavy Blade",
+            "id": "crafted.stat_2954116742|1466",
+            "text": "Allocates Clawed Hammer",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置沉重之刃"
+            "text": "配置羊角錘"
           },
           "metadata": {
             "source": "official"
@@ -140,15 +287,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|28272\"]",
-          "desc": "[crafted] Allocates Autumn Forest",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|23935\"]",
+          "desc": "[crafted] Allocates Hinekora's Fury",
           "original": {
-            "id": "crafted.stat_2954116742|28272",
-            "text": "Allocates Autumn Forest",
+            "id": "crafted.stat_2954116742|23935",
+            "text": "Allocates Hinekora's Fury",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置深秋密林"
+            "text": "配置悉妮蔻拉之怒"
           },
           "metadata": {
             "source": "official"
@@ -156,15 +303,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|50362\"]",
-          "desc": "[crafted] Allocates Spring Well",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|31356\"]",
+          "desc": "[crafted] Allocates Avalanche",
           "original": {
-            "id": "crafted.stat_2954116742|50362",
-            "text": "Allocates Spring Well",
+            "id": "crafted.stat_2954116742|31356",
+            "text": "Allocates Avalanche",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置春之井"
+            "text": "配置雪崩"
           },
           "metadata": {
             "source": "official"
@@ -172,15 +319,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|53287\"]",
-          "desc": "[crafted] Allocates Engineering Enigma",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|63659\"]",
+          "desc": "[crafted] Allocates Clever Construction",
           "original": {
-            "id": "crafted.stat_2954116742|53287",
-            "text": "Allocates Engineering Enigma",
+            "id": "crafted.stat_2954116742|63659",
+            "text": "Allocates Clever Construction",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置工程謎團"
+            "text": "配置巧妙構築"
           },
           "metadata": {
             "source": "official"
@@ -188,47 +335,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|53600\"]",
-          "desc": "[crafted] Allocates Throne of Blades",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|1466\"]",
+          "desc": "[explicit] Allocates Clawed Hammer",
           "original": {
-            "id": "crafted.stat_2954116742|53600",
-            "text": "Allocates Throne of Blades",
-            "type": "crafted"
-          },
-          "translation": {
-            "text": "配置刀刃王座"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|57538\"]",
-          "desc": "[crafted] Allocates Blighted Barbs",
-          "original": {
-            "id": "crafted.stat_2954116742|57538",
-            "text": "Allocates Blighted Barbs",
-            "type": "crafted"
-          },
-          "translation": {
-            "text": "配置凋落尖刺"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_1994321115\"]",
-          "desc": "[explicit] Enemy Critical Hit Chance against you is Unlucky",
-          "original": {
-            "id": "explicit.stat_1994321115",
-            "text": "Enemy Critical Hit Chance against you is Unlucky",
+            "id": "explicit.stat_2954116742|1466",
+            "text": "Allocates Clawed Hammer",
             "type": "explicit"
           },
           "translation": {
-            "text": "敵人對你的暴擊率不幸"
+            "text": "配置羊角錘"
           },
           "metadata": {
             "source": "official"
@@ -236,15 +351,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2262081212\"]",
-          "desc": "[explicit] Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|23935\"]",
+          "desc": "[explicit] Allocates Hinekora's Fury",
           "original": {
-            "id": "explicit.stat_2262081212",
-            "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
+            "id": "explicit.stat_2954116742|23935",
+            "text": "Allocates Hinekora's Fury",
             "type": "explicit"
           },
           "translation": {
-            "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration"
+            "text": "配置悉妮蔻拉之怒"
           },
           "metadata": {
             "source": "official"
@@ -252,15 +367,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2540310085\"]",
-          "desc": "[explicit] Ambushing Hits inflict Poison",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|31356\"]",
+          "desc": "[explicit] Allocates Avalanche",
           "original": {
-            "id": "explicit.stat_2540310085",
-            "text": "Ambushing Hits inflict Poison",
+            "id": "explicit.stat_2954116742|31356",
+            "text": "Allocates Avalanche",
             "type": "explicit"
           },
           "translation": {
-            "text": "Ambushing Hits inflict Poison"
+            "text": "配置雪崩"
           },
           "metadata": {
             "source": "official"
@@ -268,143 +383,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2776884566\"]",
-          "desc": "[explicit] #% of Elemental Damage is taken from Mana before Life",
+          "key": "[\"entry\",\"fractured\",\"fractured.forgemarked|18\"]",
+          "desc": "[fractured] Upgrading Forgemark (Armour)",
           "original": {
-            "id": "explicit.stat_2776884566",
-            "text": "#% of Elemental Damage is taken from Mana before Life",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "承受的#%元素傷害在減少生命之前會先減少魔力"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|28272\"]",
-          "desc": "[explicit] Allocates Autumn Forest",
-          "original": {
-            "id": "explicit.stat_2954116742|28272",
-            "text": "Allocates Autumn Forest",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置深秋密林"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|50362\"]",
-          "desc": "[explicit] Allocates Spring Well",
-          "original": {
-            "id": "explicit.stat_2954116742|50362",
-            "text": "Allocates Spring Well",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置春之井"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|53287\"]",
-          "desc": "[explicit] Allocates Engineering Enigma",
-          "original": {
-            "id": "explicit.stat_2954116742|53287",
-            "text": "Allocates Engineering Enigma",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置工程謎團"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|53600\"]",
-          "desc": "[explicit] Allocates Throne of Blades",
-          "original": {
-            "id": "explicit.stat_2954116742|53600",
-            "text": "Allocates Throne of Blades",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置刀刃王座"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|57538\"]",
-          "desc": "[explicit] Allocates Blighted Barbs",
-          "original": {
-            "id": "explicit.stat_2954116742|57538",
-            "text": "Allocates Blighted Barbs",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置凋落尖刺"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_4075649078\"]",
-          "desc": "[explicit] #% increased Effect of Arcane Surge on you per ten percent missing Mana",
-          "original": {
-            "id": "explicit.stat_4075649078",
-            "text": "#% increased Effect of Arcane Surge on you per ten percent missing Mana",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "每損失10%魔力，增加#%你身上的秘能波動效果"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_582172718\"]",
-          "desc": "[explicit] Spells which do not already consume Power Charges consume a Power Charge if able to deal #% more Damage",
-          "original": {
-            "id": "explicit.stat_582172718",
-            "text": "Spells which do not already consume Power Charges consume a Power Charge if able to deal #% more Damage",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "原先不會消耗暴擊球的法術若允許，則會消耗一顆暴擊球並造成#%更多傷害"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_311641062\"]",
-          "desc": "[fractured] #% chance for Flasks you use to not consume Charges",
-          "original": {
-            "id": "fractured.stat_311641062",
-            "text": "#% chance for Flasks you use to not consume Charges",
+            "id": "fractured.forgemarked|18",
+            "text": "Upgrading Forgemark (Armour)",
             "type": "fractured"
           },
           "translation": {
-            "text": "當你使用藥劑時，有#%機率不消耗充能"
+            "text": "升階熔爐標記 (護甲)"
           },
           "metadata": {
             "source": "official"
@@ -412,98 +399,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"rune\",\"rune.stat_1513447578\"]",
-          "desc": "[rune] #% increased Damage while on Low Life",
+          "key": "[\"entry\",\"rune\",\"rune.stat_3703496511\"]",
+          "desc": "[rune] Intimidate Enemies on Block for # second",
           "original": {
-            "id": "rune.stat_1513447578",
-            "text": "#% increased Damage while on Low Life",
+            "id": "rune.stat_3703496511",
+            "text": "Intimidate Enemies on Block for # second",
             "type": "augment"
           },
           "translation": {
-            "text": "貧血狀態時增加#%傷害"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_2863421619\"]",
-          "desc": "[rune] Bonded: #% increased Energy Shield Recharge Rate",
-          "original": {
-            "id": "rune.stat_2863421619",
-            "text": "Bonded: #% increased Energy Shield Recharge Rate",
-            "type": "augment"
-          },
-          "translation": {
-            "text": "增加#%能量護盾充能率",
-            "template": "增加{0}%能量護盾充能率",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Rune",
-              "key": "[\"Craiceanns_Rune_of_Recovery\",\"implicitMod\",\"Body_Armours\",[]]"
-            }
-          },
-          "metadata": {
-            "source": "poe2db_verified_html"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_3848047105\"]",
-          "desc": "[rune] Physical Damage from Hits also Contributes to Shock Chance",
-          "original": {
-            "id": "rune.stat_3848047105",
-            "text": "Physical Damage from Hits also Contributes to Shock Chance",
-            "type": "augment"
-          },
-          "translation": {
-            "text": "擊中的物理傷害也會貢獻至感電機率"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_4253454700\"]",
-          "desc": "[rune] #% Chance to Block",
-          "original": {
-            "id": "rune.stat_4253454700",
-            "text": "#% Chance to Block",
-            "type": "augment"
-          },
-          "translation": {},
-          "metadata": {},
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_770512872\"]",
-          "desc": "[rune] Bonded: Loads an additional bolt",
-          "original": {
-            "id": "rune.stat_770512872",
-            "text": "Bonded: Loads an additional bolt",
-            "type": "augment"
-          },
-          "translation": {
-            "text": "裝填額外1發弩箭"
-          },
-          "metadata": {
-            "source": "poe2db_dynamic"
-          },
-          "occurrences": 1
-        }
-      ],
-      "removed": [
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_175767143\"]",
-          "desc": "[explicit] Every 4 seconds, Recover 4 Life for every # Life Recovery per second from Regeneration",
-          "original": {
-            "id": "explicit.stat_175767143",
-            "text": "Every 4 seconds, Recover 4 Life for every # Life Recovery per second from Regeneration",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "每4秒，根據每#每秒回復的生命恢復4生命"
+            "text": "格擋時威嚇敵人，持續#秒"
           },
           "metadata": {
             "source": "official"
@@ -511,19 +415,20 @@
           "occurrences": 1
         }
       ],
+      "removed": [],
       "modified": [
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|63086\"]",
-          "desc": "[crafted] Allocates Strike Fast",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|23557\"]",
+          "desc": "[crafted] Allocates Tawhoa's Overgrowth",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[crafted] Allocates Strike Fast",
+            "desc": "[crafted] Allocates Tawhoa's Overgrowth",
             "original": {
-              "id": "crafted.stat_2954116742|63086",
-              "text": "Allocates Strike Fast",
+              "id": "crafted.stat_2954116742|23557",
+              "text": "Allocates Tawhoa's Overgrowth",
               "type": "crafted"
             },
             "translation": {},
@@ -531,14 +436,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[crafted] Allocates Strike Fast",
+            "desc": "[crafted] Allocates Tawhoa's Overgrowth",
             "original": {
-              "id": "crafted.stat_2954116742|63086",
-              "text": "Allocates Strike Fast",
+              "id": "crafted.stat_2954116742|23557",
+              "text": "Allocates Tawhoa's Overgrowth",
               "type": "crafted"
             },
             "translation": {
-              "text": "配置打的快"
+              "text": "配置塔赫亞的蔓生"
             },
             "metadata": {
               "source": "official"
@@ -547,17 +452,51 @@
           }
         },
         {
-          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|1403\"]",
-          "desc": "[enchant] Allocates Mechanical Genius",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|24344\"]",
+          "desc": "[crafted] Allocates Viridi's Will",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[enchant] Allocates Mechanical Genius",
+            "desc": "[crafted] Allocates Viridi's Will",
             "original": {
-              "id": "enchant.stat_2954116742|1403",
-              "text": "Allocates Mechanical Genius",
+              "id": "crafted.stat_2954116742|24344",
+              "text": "Allocates Viridi's Will",
+              "type": "crafted"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[crafted] Allocates Viridi's Will",
+            "original": {
+              "id": "crafted.stat_2954116742|24344",
+              "text": "Allocates Viridi's Will",
+              "type": "crafted"
+            },
+            "translation": {
+              "text": "配置維里迪之志"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"enchant\",\"enchant.stat_1030618737\"]",
+          "desc": "[enchant] When stealing #, instead gain a random Rare Monster Modifier for 20 seconds",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[enchant] When stealing #, instead gain a random Rare Monster Modifier for 20 seconds",
+            "original": {
+              "id": "enchant.stat_1030618737",
+              "text": "When stealing #, instead gain a random Rare Monster Modifier for 20 seconds",
               "type": "enchant"
             },
             "translation": {},
@@ -565,14 +504,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[enchant] Allocates Mechanical Genius",
+            "desc": "[enchant] When stealing #, instead gain a random Rare Monster Modifier for 20 seconds",
             "original": {
-              "id": "enchant.stat_2954116742|1403",
-              "text": "Allocates Mechanical Genius",
+              "id": "enchant.stat_1030618737",
+              "text": "When stealing #, instead gain a random Rare Monster Modifier for 20 seconds",
               "type": "enchant"
             },
             "translation": {
-              "text": "配置機械天才"
+              "text": "偷取#時，改為獲得一條隨機的稀有怪物詞綴，持續20秒"
             },
             "metadata": {
               "source": "official"
@@ -581,51 +520,17 @@
           }
         },
         {
-          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|1466\"]",
-          "desc": "[enchant] Allocates Clawed Hammer",
+          "key": "[\"entry\",\"enchant\",\"enchant.stat_1263439668\"]",
+          "desc": "[enchant] When stealing #, instead gain a random Shrine buff for 20 seconds",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[enchant] Allocates Clawed Hammer",
+            "desc": "[enchant] When stealing #, instead gain a random Shrine buff for 20 seconds",
             "original": {
-              "id": "enchant.stat_2954116742|1466",
-              "text": "Allocates Clawed Hammer",
-              "type": "enchant"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[enchant] Allocates Clawed Hammer",
-            "original": {
-              "id": "enchant.stat_2954116742|1466",
-              "text": "Allocates Clawed Hammer",
-              "type": "enchant"
-            },
-            "translation": {
-              "text": "配置羊角錘"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|16330\"]",
-          "desc": "[enchant] Allocates A Thirst for More",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[enchant] Allocates A Thirst for More",
-            "original": {
-              "id": "enchant.stat_2954116742|16330",
-              "text": "Allocates A Thirst for More",
+              "id": "enchant.stat_1263439668",
+              "text": "When stealing #, instead gain a random Shrine buff for 20 seconds",
               "type": "enchant"
             },
             "translation": {},
@@ -633,14 +538,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[enchant] Allocates A Thirst for More",
+            "desc": "[enchant] When stealing #, instead gain a random Shrine buff for 20 seconds",
             "original": {
-              "id": "enchant.stat_2954116742|16330",
-              "text": "Allocates A Thirst for More",
+              "id": "enchant.stat_1263439668",
+              "text": "When stealing #, instead gain a random Shrine buff for 20 seconds",
               "type": "enchant"
             },
             "translation": {
-              "text": "配置渴求更多"
+              "text": "偷取#時，改為獲得一個隨機神殿增益，持續20秒"
             },
             "metadata": {
               "source": "official"
@@ -649,51 +554,17 @@
           }
         },
         {
-          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|26278\"]",
-          "desc": "[enchant] Allocates Giants Bellow",
+          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|14865\"]",
+          "desc": "[enchant] Allocates Grandstanding",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[enchant] Allocates Giants Bellow",
+            "desc": "[enchant] Allocates Grandstanding",
             "original": {
-              "id": "enchant.stat_2954116742|26278",
-              "text": "Allocates Giants Bellow",
-              "type": "enchant"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[enchant] Allocates Giants Bellow",
-            "original": {
-              "id": "enchant.stat_2954116742|26278",
-              "text": "Allocates Giants Bellow",
-              "type": "enchant"
-            },
-            "translation": {
-              "text": "配置巨人咆哮"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|28195\"]",
-          "desc": "[enchant] Allocates Potent Port",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[enchant] Allocates Potent Port",
-            "original": {
-              "id": "enchant.stat_2954116742|28195",
-              "text": "Allocates Potent Port",
+              "id": "enchant.stat_2954116742|14865",
+              "text": "Allocates Grandstanding",
               "type": "enchant"
             },
             "translation": {},
@@ -701,14 +572,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[enchant] Allocates Potent Port",
+            "desc": "[enchant] Allocates Grandstanding",
             "original": {
-              "id": "enchant.stat_2954116742|28195",
-              "text": "Allocates Potent Port",
+              "id": "enchant.stat_2954116742|14865",
+              "text": "Allocates Grandstanding",
               "type": "enchant"
             },
             "translation": {
-              "text": "配置強勁烈酒"
+              "text": "配置譁眾取寵"
             },
             "metadata": {
               "source": "official"
@@ -717,51 +588,17 @@
           }
         },
         {
-          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|31755\"]",
-          "desc": "[enchant] Allocates Vivisection",
+          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|23557\"]",
+          "desc": "[enchant] Allocates Tawhoa's Overgrowth",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[enchant] Allocates Vivisection",
+            "desc": "[enchant] Allocates Tawhoa's Overgrowth",
             "original": {
-              "id": "enchant.stat_2954116742|31755",
-              "text": "Allocates Vivisection",
-              "type": "enchant"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[enchant] Allocates Vivisection",
-            "original": {
-              "id": "enchant.stat_2954116742|31755",
-              "text": "Allocates Vivisection",
-              "type": "enchant"
-            },
-            "translation": {
-              "text": "配置活體解剖"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|3608\"]",
-          "desc": "[enchant] Allocates Battle Dance",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[enchant] Allocates Battle Dance",
-            "original": {
-              "id": "enchant.stat_2954116742|3608",
-              "text": "Allocates Battle Dance",
+              "id": "enchant.stat_2954116742|23557",
+              "text": "Allocates Tawhoa's Overgrowth",
               "type": "enchant"
             },
             "translation": {},
@@ -769,14 +606,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[enchant] Allocates Battle Dance",
+            "desc": "[enchant] Allocates Tawhoa's Overgrowth",
             "original": {
-              "id": "enchant.stat_2954116742|3608",
-              "text": "Allocates Battle Dance",
+              "id": "enchant.stat_2954116742|23557",
+              "text": "Allocates Tawhoa's Overgrowth",
               "type": "enchant"
             },
             "translation": {
-              "text": "配置戰舞"
+              "text": "配置塔赫亞的蔓生"
             },
             "metadata": {
               "source": "official"
@@ -785,51 +622,17 @@
           }
         },
         {
-          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|54425\"]",
-          "desc": "[enchant] Allocates Celestial Concoction",
+          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|23935\"]",
+          "desc": "[enchant] Allocates Hinekora's Fury",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[enchant] Allocates Celestial Concoction",
+            "desc": "[enchant] Allocates Hinekora's Fury",
             "original": {
-              "id": "enchant.stat_2954116742|54425",
-              "text": "Allocates Celestial Concoction",
-              "type": "enchant"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[enchant] Allocates Celestial Concoction",
-            "original": {
-              "id": "enchant.stat_2954116742|54425",
-              "text": "Allocates Celestial Concoction",
-              "type": "enchant"
-            },
-            "translation": {
-              "text": "配置天界調劑"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|63086\"]",
-          "desc": "[enchant] Allocates Strike Fast",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[enchant] Allocates Strike Fast",
-            "original": {
-              "id": "enchant.stat_2954116742|63086",
-              "text": "Allocates Strike Fast",
+              "id": "enchant.stat_2954116742|23935",
+              "text": "Allocates Hinekora's Fury",
               "type": "enchant"
             },
             "translation": {},
@@ -837,14 +640,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[enchant] Allocates Strike Fast",
+            "desc": "[enchant] Allocates Hinekora's Fury",
             "original": {
-              "id": "enchant.stat_2954116742|63086",
-              "text": "Allocates Strike Fast",
+              "id": "enchant.stat_2954116742|23935",
+              "text": "Allocates Hinekora's Fury",
               "type": "enchant"
             },
             "translation": {
-              "text": "配置打的快"
+              "text": "配置悉妮蔻拉之怒"
             },
             "metadata": {
               "source": "official"
@@ -853,17 +656,391 @@
           }
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.forgemarked|12\"]",
-          "desc": "[explicit] Bloodmarked by Eldra",
+          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|24344\"]",
+          "desc": "[enchant] Allocates Viridi's Will",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[explicit] Bloodmarked by Eldra",
+            "desc": "[enchant] Allocates Viridi's Will",
             "original": {
-              "id": "explicit.forgemarked|12",
-              "text": "Bloodmarked by Eldra",
+              "id": "enchant.stat_2954116742|24344",
+              "text": "Allocates Viridi's Will",
+              "type": "enchant"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[enchant] Allocates Viridi's Will",
+            "original": {
+              "id": "enchant.stat_2954116742|24344",
+              "text": "Allocates Viridi's Will",
+              "type": "enchant"
+            },
+            "translation": {
+              "text": "配置維里迪之志"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|29530\"]",
+          "desc": "[enchant] Allocates Solaris' Wrath",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[enchant] Allocates Solaris' Wrath",
+            "original": {
+              "id": "enchant.stat_2954116742|29530",
+              "text": "Allocates Solaris' Wrath",
+              "type": "enchant"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[enchant] Allocates Solaris' Wrath",
+            "original": {
+              "id": "enchant.stat_2954116742|29530",
+              "text": "Allocates Solaris' Wrath",
+              "type": "enchant"
+            },
+            "translation": {
+              "text": "配置日耀之怒"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|32094\"]",
+          "desc": "[enchant] Allocates Congelation",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[enchant] Allocates Congelation",
+            "original": {
+              "id": "enchant.stat_2954116742|32094",
+              "text": "Allocates Congelation",
+              "type": "enchant"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[enchant] Allocates Congelation",
+            "original": {
+              "id": "enchant.stat_2954116742|32094",
+              "text": "Allocates Congelation",
+              "type": "enchant"
+            },
+            "translation": {
+              "text": "配置冰凝"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|32979\"]",
+          "desc": "[enchant] Allocates Blademaster",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[enchant] Allocates Blademaster",
+            "original": {
+              "id": "enchant.stat_2954116742|32979",
+              "text": "Allocates Blademaster",
+              "type": "enchant"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[enchant] Allocates Blademaster",
+            "original": {
+              "id": "enchant.stat_2954116742|32979",
+              "text": "Allocates Blademaster",
+              "type": "enchant"
+            },
+            "translation": {
+              "text": "配置刀刃宗師"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|33755\"]",
+          "desc": "[enchant] Allocates Instilled Venom",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[enchant] Allocates Instilled Venom",
+            "original": {
+              "id": "enchant.stat_2954116742|33755",
+              "text": "Allocates Instilled Venom",
+              "type": "enchant"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[enchant] Allocates Instilled Venom",
+            "original": {
+              "id": "enchant.stat_2954116742|33755",
+              "text": "Allocates Instilled Venom",
+              "type": "enchant"
+            },
+            "translation": {
+              "text": "配置灌注劇毒"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|40926\"]",
+          "desc": "[enchant] Allocates Despoliation",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[enchant] Allocates Despoliation",
+            "original": {
+              "id": "enchant.stat_2954116742|40926",
+              "text": "Allocates Despoliation",
+              "type": "enchant"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[enchant] Allocates Despoliation",
+            "original": {
+              "id": "enchant.stat_2954116742|40926",
+              "text": "Allocates Despoliation",
+              "type": "enchant"
+            },
+            "translation": {
+              "text": "配置掠奪"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|47490\"]",
+          "desc": "[enchant] Allocates For Honour",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[enchant] Allocates For Honour",
+            "original": {
+              "id": "enchant.stat_2954116742|47490",
+              "text": "Allocates For Honour",
+              "type": "enchant"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[enchant] Allocates For Honour",
+            "original": {
+              "id": "enchant.stat_2954116742|47490",
+              "text": "Allocates For Honour",
+              "type": "enchant"
+            },
+            "translation": {
+              "text": "配置為了榮譽"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|52880\"]",
+          "desc": "[enchant] Allocates Vampiric Transfusion",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[enchant] Allocates Vampiric Transfusion",
+            "original": {
+              "id": "enchant.stat_2954116742|52880",
+              "text": "Allocates Vampiric Transfusion",
+              "type": "enchant"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[enchant] Allocates Vampiric Transfusion",
+            "original": {
+              "id": "enchant.stat_2954116742|52880",
+              "text": "Allocates Vampiric Transfusion",
+              "type": "enchant"
+            },
+            "translation": {
+              "text": "配置吸血傳輸"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|53835\"]",
+          "desc": "[enchant] Allocates Lunaris' Despair",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[enchant] Allocates Lunaris' Despair",
+            "original": {
+              "id": "enchant.stat_2954116742|53835",
+              "text": "Allocates Lunaris' Despair",
+              "type": "enchant"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[enchant] Allocates Lunaris' Despair",
+            "original": {
+              "id": "enchant.stat_2954116742|53835",
+              "text": "Allocates Lunaris' Despair",
+              "type": "enchant"
+            },
+            "translation": {
+              "text": "配置月影之哀"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|56959\"]",
+          "desc": "[enchant] Allocates Groundbreaking",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[enchant] Allocates Groundbreaking",
+            "original": {
+              "id": "enchant.stat_2954116742|56959",
+              "text": "Allocates Groundbreaking",
+              "type": "enchant"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[enchant] Allocates Groundbreaking",
+            "original": {
+              "id": "enchant.stat_2954116742|56959",
+              "text": "Allocates Groundbreaking",
+              "type": "enchant"
+            },
+            "translation": {
+              "text": "配置撼地"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"enchant\",\"enchant.stat_3139889462\"]",
+          "desc": "[enchant] When stealing #, instead gain a random Abyss Modifier for 20 seconds",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[enchant] When stealing #, instead gain a random Abyss Modifier for 20 seconds",
+            "original": {
+              "id": "enchant.stat_3139889462",
+              "text": "When stealing #, instead gain a random Abyss Modifier for 20 seconds",
+              "type": "enchant"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[enchant] When stealing #, instead gain a random Abyss Modifier for 20 seconds",
+            "original": {
+              "id": "enchant.stat_3139889462",
+              "text": "When stealing #, instead gain a random Abyss Modifier for 20 seconds",
+              "type": "enchant"
+            },
+            "translation": {
+              "text": "偷取#時，改為獲得一條隨機的深淵詞綴，持續20秒"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.forgemarked|3\"]",
+          "desc": "[explicit] Perfect Forgemark (Weapons)",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[explicit] Perfect Forgemark (Weapons)",
+            "original": {
+              "id": "explicit.forgemarked|3",
+              "text": "Perfect Forgemark (Weapons)",
               "type": "explicit"
             },
             "translation": {},
@@ -871,14 +1048,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[explicit] Bloodmarked by Eldra",
+            "desc": "[explicit] Perfect Forgemark (Weapons)",
             "original": {
-              "id": "explicit.forgemarked|12",
-              "text": "Bloodmarked by Eldra",
+              "id": "explicit.forgemarked|3",
+              "text": "Perfect Forgemark (Weapons)",
               "type": "explicit"
             },
             "translation": {
-              "text": "艾爾德拉的鮮血標記"
+              "text": "完美熔爐標記 (武器)"
             },
             "metadata": {
               "source": "official"
@@ -887,17 +1064,17 @@
           }
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.forgemarked|6\"]",
-          "desc": "[explicit] Perfect Forgemark (Armour)",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_101185621\"]",
+          "desc": "[explicit] Trigger Accelerated Growth when you Drench an enemy",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[explicit] Perfect Forgemark (Armour)",
+            "desc": "[explicit] Trigger Accelerated Growth when you Drench an enemy",
             "original": {
-              "id": "explicit.forgemarked|6",
-              "text": "Perfect Forgemark (Armour)",
+              "id": "explicit.stat_101185621",
+              "text": "Trigger Accelerated Growth when you Drench an enemy",
               "type": "explicit"
             },
             "translation": {},
@@ -905,14 +1082,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[explicit] Perfect Forgemark (Armour)",
+            "desc": "[explicit] Trigger Accelerated Growth when you Drench an enemy",
             "original": {
-              "id": "explicit.forgemarked|6",
-              "text": "Perfect Forgemark (Armour)",
+              "id": "explicit.stat_101185621",
+              "text": "Trigger Accelerated Growth when you Drench an enemy",
               "type": "explicit"
             },
             "translation": {
-              "text": "完美熔爐標記 (護甲)"
+              "text": "當你使一名敵人濕透時，觸發飛速生長"
             },
             "metadata": {
               "source": "official"
@@ -921,1118 +1098,654 @@
           }
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2352969338\"]",
-          "desc": "[explicit] Opening Blows Leech #% of Physical Attack Damage as Life",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_1753977518\"]",
+          "desc": "[explicit] #% of Thorns Damage Leeched as Life",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[explicit] Opening Blows Leech #% of Physical Attack Damage as Life",
+            "desc": "[explicit] #% of Thorns Damage Leeched as Life",
             "original": {
-              "id": "explicit.stat_2352969338",
-              "text": "Opening Blows Leech #% of Physical Attack Damage as Life",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Opening Blows Leech #% of Physical Attack Damage as Life",
-            "original": {
-              "id": "explicit.stat_2352969338",
-              "text": "Opening Blows Leech #% of Physical Attack Damage as Life",
+              "id": "explicit.stat_1753977518",
+              "text": "#% of Thorns Damage Leeched as Life",
               "type": "explicit"
             },
             "translation": {
-              "text": "起手打擊會偷取等同於#%的物理攻擊傷害為生命"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2422708892|14793\"]",
-          "desc": "[explicit] Passives in Radius of Embrace the Night can be Allocated\nwithout being connected to your tree",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Passives in Radius of Embrace the Night can be Allocated\nwithout being connected to your tree",
-            "original": {
-              "id": "explicit.stat_2422708892|14793",
-              "text": "Passives in Radius of Embrace the Night can be Allocated\nwithout being connected to your tree",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Passives in Radius of Embrace the Night can be Allocated\nwithout being connected to your tree",
-            "original": {
-              "id": "explicit.stat_2422708892|14793",
-              "text": "Passives in Radius of Embrace the Night can be Allocated\nwithout being connected to your tree",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "範圍擁抱黑夜內的天賦可以在沒有連結你的天賦樹下被配置"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2541588780|10\"]",
-          "desc": "[explicit] Grants Greater Elusion Affinity",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Grants Greater Elusion Affinity",
-            "original": {
-              "id": "explicit.stat_2541588780|10",
-              "text": "Grants Greater Elusion Affinity",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Grants Greater Elusion Affinity",
-            "original": {
-              "id": "explicit.stat_2541588780|10",
-              "text": "Grants Greater Elusion Affinity",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "賦予Greater Elusion Affinity"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2541588780|11\"]",
-          "desc": "[explicit] Grants Greater Aegis Affinity",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Grants Greater Aegis Affinity",
-            "original": {
-              "id": "explicit.stat_2541588780|11",
-              "text": "Grants Greater Aegis Affinity",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Grants Greater Aegis Affinity",
-            "original": {
-              "id": "explicit.stat_2541588780|11",
-              "text": "Grants Greater Aegis Affinity",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "賦予Greater Aegis Affinity"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2541588780|13\"]",
-          "desc": "[explicit] Grants Greater Agility Affinity",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Grants Greater Agility Affinity",
-            "original": {
-              "id": "explicit.stat_2541588780|13",
-              "text": "Grants Greater Agility Affinity",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Grants Greater Agility Affinity",
-            "original": {
-              "id": "explicit.stat_2541588780|13",
-              "text": "Grants Greater Agility Affinity",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "賦予Greater Agility Affinity"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2541588780|16\"]",
-          "desc": "[explicit] Grants Greater Arcana Affinity",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Grants Greater Arcana Affinity",
-            "original": {
-              "id": "explicit.stat_2541588780|16",
-              "text": "Grants Greater Arcana Affinity",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Grants Greater Arcana Affinity",
-            "original": {
-              "id": "explicit.stat_2541588780|16",
-              "text": "Grants Greater Arcana Affinity",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "賦予Greater Arcana Affinity"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2541588780|19\"]",
-          "desc": "[explicit] Grants Greater Bewitchment Affinity",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Grants Greater Bewitchment Affinity",
-            "original": {
-              "id": "explicit.stat_2541588780|19",
-              "text": "Grants Greater Bewitchment Affinity",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Grants Greater Bewitchment Affinity",
-            "original": {
-              "id": "explicit.stat_2541588780|19",
-              "text": "Grants Greater Bewitchment Affinity",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "賦予Greater Bewitchment Affinity"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2541588780|4\"]",
-          "desc": "[explicit] Grants Greater Entropy Affinity",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Grants Greater Entropy Affinity",
-            "original": {
-              "id": "explicit.stat_2541588780|4",
-              "text": "Grants Greater Entropy Affinity",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Grants Greater Entropy Affinity",
-            "original": {
-              "id": "explicit.stat_2541588780|4",
-              "text": "Grants Greater Entropy Affinity",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "賦予Greater Entropy Affinity"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2541588780|7\"]",
-          "desc": "[explicit] Grants Greater Vitae Affinity",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Grants Greater Vitae Affinity",
-            "original": {
-              "id": "explicit.stat_2541588780|7",
-              "text": "Grants Greater Vitae Affinity",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Grants Greater Vitae Affinity",
-            "original": {
-              "id": "explicit.stat_2541588780|7",
-              "text": "Grants Greater Vitae Affinity",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "賦予Greater Vitae Affinity"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2541588780|8\"]",
-          "desc": "[explicit] Grants Greater Anima Affinity",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Grants Greater Anima Affinity",
-            "original": {
-              "id": "explicit.stat_2541588780|8",
-              "text": "Grants Greater Anima Affinity",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Grants Greater Anima Affinity",
-            "original": {
-              "id": "explicit.stat_2541588780|8",
-              "text": "Grants Greater Anima Affinity",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "賦予Greater Anima Affinity"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2951841104\"]",
-          "desc": "[explicit] Shrine Buffs you gain become Vampiric Shrine Buffs",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Shrine Buffs you gain become Vampiric Shrine Buffs",
-            "original": {
-              "id": "explicit.stat_2951841104",
-              "text": "Shrine Buffs you gain become Vampiric Shrine Buffs",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Shrine Buffs you gain become Vampiric Shrine Buffs",
-            "original": {
-              "id": "explicit.stat_2951841104",
-              "text": "Shrine Buffs you gain become Vampiric Shrine Buffs",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "你所獲得的神殿增益會改為吸血神殿增益"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|63086\"]",
-          "desc": "[explicit] Allocates Strike Fast",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Allocates Strike Fast",
-            "original": {
-              "id": "explicit.stat_2954116742|63086",
-              "text": "Allocates Strike Fast",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Allocates Strike Fast",
-            "original": {
-              "id": "explicit.stat_2954116742|63086",
-              "text": "Allocates Strike Fast",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "配置打的快"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_3471964705\"]",
-          "desc": "[explicit] Lunar Blessing remains active in Bear and Wyvern Forms",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Lunar Blessing remains active in Bear and Wyvern Forms",
-            "original": {
-              "id": "explicit.stat_3471964705",
-              "text": "Lunar Blessing remains active in Bear and Wyvern Forms",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Lunar Blessing remains active in Bear and Wyvern Forms",
-            "original": {
-              "id": "explicit.stat_3471964705",
-              "text": "Lunar Blessing remains active in Bear and Wyvern Forms",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "月光賜福會於巨熊和飛龍型態期間保持啟用"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_3799657280\"]",
-          "desc": "[explicit] Skills which leap into the air Trigger Thunderous Impact when you land",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Skills which leap into the air Trigger Thunderous Impact when you land",
-            "original": {
-              "id": "explicit.stat_3799657280",
-              "text": "Skills which leap into the air Trigger Thunderous Impact when you land",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Skills which leap into the air Trigger Thunderous Impact when you land",
-            "original": {
-              "id": "explicit.stat_3799657280",
-              "text": "Skills which leap into the air Trigger Thunderous Impact when you land",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "會躍至空中的技能會於落地時觸發雷霆衝擊"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_3831171903|38\"]",
-          "desc": "[explicit] Emergency Aid",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Emergency Aid",
-            "original": {
-              "id": "explicit.stat_3831171903|38",
-              "text": "Emergency Aid",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Emergency Aid",
-            "original": {
-              "id": "explicit.stat_3831171903|38",
-              "text": "Emergency Aid",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "緊急援助"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_3834562438\"]",
-          "desc": "[explicit] Gain # Darkness on Hit with Chaos Skills",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Gain # Darkness on Hit with Chaos Skills",
-            "original": {
-              "id": "explicit.stat_3834562438",
-              "text": "Gain # Darkness on Hit with Chaos Skills",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Gain # Darkness on Hit with Chaos Skills",
-            "original": {
-              "id": "explicit.stat_3834562438",
-              "text": "Gain # Darkness on Hit with Chaos Skills",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "混沌技能擊中時獲得#黑暗"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_4172329735\"]",
-          "desc": "[explicit] Trigger Ice Fragments when you Hit a Frozen enemy",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Trigger Ice Fragments when you Hit a Frozen enemy",
-            "original": {
-              "id": "explicit.stat_4172329735",
-              "text": "Trigger Ice Fragments when you Hit a Frozen enemy",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Trigger Ice Fragments when you Hit a Frozen enemy",
-            "original": {
-              "id": "explicit.stat_4172329735",
-              "text": "Trigger Ice Fragments when you Hit a Frozen enemy",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "當你擊中一名冰凍敵人時，觸發寒冰碎片"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_448592698|253\"]",
-          "desc": "[explicit] +# to Level of all Engage Skills",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] +# to Level of all Engage Skills",
-            "original": {
-              "id": "explicit.stat_448592698|253",
-              "text": "+# to Level of all Engage Skills",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] +# to Level of all Engage Skills",
-            "original": {
-              "id": "explicit.stat_448592698|253",
-              "text": "+# to Level of all Engage Skills",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "全部無畏突刺技能+#等級"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_448592698|260\"]",
-          "desc": "[explicit] +# to Level of all Slicing Winds Skills",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] +# to Level of all Slicing Winds Skills",
-            "original": {
-              "id": "explicit.stat_448592698|260",
-              "text": "+# to Level of all Slicing Winds Skills",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] +# to Level of all Slicing Winds Skills",
-            "original": {
-              "id": "explicit.stat_448592698|260",
-              "text": "+# to Level of all Slicing Winds Skills",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "全部風切居合技能+#等級"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_448592698|263\"]",
-          "desc": "[explicit] +# to Level of all Intimidate Skills",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] +# to Level of all Intimidate Skills",
-            "original": {
-              "id": "explicit.stat_448592698|263",
-              "text": "+# to Level of all Intimidate Skills",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] +# to Level of all Intimidate Skills",
-            "original": {
-              "id": "explicit.stat_448592698|263",
-              "text": "+# to Level of all Intimidate Skills",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "全部威嚇技能+#等級"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_448592698|282\"]",
-          "desc": "[explicit] +# to Level of all Whispers of the Damned Skills",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] +# to Level of all Whispers of the Damned Skills",
-            "original": {
-              "id": "explicit.stat_448592698|282",
-              "text": "+# to Level of all Whispers of the Damned Skills",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] +# to Level of all Whispers of the Damned Skills",
-            "original": {
-              "id": "explicit.stat_448592698|282",
-              "text": "+# to Level of all Whispers of the Damned Skills",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "全部詛亡低語技能+#等級"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_448592698|300\"]",
-          "desc": "[explicit] +# to Level of all Molten Forge Skills",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] +# to Level of all Molten Forge Skills",
-            "original": {
-              "id": "explicit.stat_448592698|300",
-              "text": "+# to Level of all Molten Forge Skills",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] +# to Level of all Molten Forge Skills",
-            "original": {
-              "id": "explicit.stat_448592698|300",
-              "text": "+# to Level of all Molten Forge Skills",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "全部炎火熔爐技能+#等級"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_448592698|301\"]",
-          "desc": "[explicit] +# to Level of all Weaver's Trap Skills",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] +# to Level of all Weaver's Trap Skills",
-            "original": {
-              "id": "explicit.stat_448592698|301",
-              "text": "+# to Level of all Weaver's Trap Skills",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] +# to Level of all Weaver's Trap Skills",
-            "original": {
-              "id": "explicit.stat_448592698|301",
-              "text": "+# to Level of all Weaver's Trap Skills",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "全部編織者陷阱技能+#等級"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_650991853\"]",
-          "desc": "[explicit] Skills can build and retain Combo regardless of Weapon Set",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Skills can build and retain Combo regardless of Weapon Set",
-            "original": {
-              "id": "explicit.stat_650991853",
-              "text": "Skills can build and retain Combo regardless of Weapon Set",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Skills can build and retain Combo regardless of Weapon Set",
-            "original": {
-              "id": "explicit.stat_650991853",
-              "text": "Skills can build and retain Combo regardless of Weapon Set",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "技能可以無視武器組合累積並維持連擊數"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"fractured\",\"fractured.forgemarked|12\"]",
-          "desc": "[fractured] Bloodmarked by Eldra",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[fractured] Bloodmarked by Eldra",
-            "original": {
-              "id": "fractured.forgemarked|12",
-              "text": "Bloodmarked by Eldra",
-              "type": "fractured"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[fractured] Bloodmarked by Eldra",
-            "original": {
-              "id": "fractured.forgemarked|12",
-              "text": "Bloodmarked by Eldra",
-              "type": "fractured"
-            },
-            "translation": {
-              "text": "艾爾德拉的鮮血標記"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"fractured\",\"fractured.forgemarked|6\"]",
-          "desc": "[fractured] Perfect Forgemark (Armour)",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[fractured] Perfect Forgemark (Armour)",
-            "original": {
-              "id": "fractured.forgemarked|6",
-              "text": "Perfect Forgemark (Armour)",
-              "type": "fractured"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[fractured] Perfect Forgemark (Armour)",
-            "original": {
-              "id": "fractured.forgemarked|6",
-              "text": "Perfect Forgemark (Armour)",
-              "type": "fractured"
-            },
-            "translation": {
-              "text": "完美熔爐標記 (護甲)"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_2352969338\"]",
-          "desc": "[fractured] Opening Blows Leech #% of Physical Attack Damage as Life",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[fractured] Opening Blows Leech #% of Physical Attack Damage as Life",
-            "original": {
-              "id": "fractured.stat_2352969338",
-              "text": "Opening Blows Leech #% of Physical Attack Damage as Life",
-              "type": "fractured"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[fractured] Opening Blows Leech #% of Physical Attack Damage as Life",
-            "original": {
-              "id": "fractured.stat_2352969338",
-              "text": "Opening Blows Leech #% of Physical Attack Damage as Life",
-              "type": "fractured"
-            },
-            "translation": {
-              "text": "起手打擊會偷取等同於#%的物理攻擊傷害為生命"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_2951841104\"]",
-          "desc": "[fractured] Shrine Buffs you gain become Vampiric Shrine Buffs",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[fractured] Shrine Buffs you gain become Vampiric Shrine Buffs",
-            "original": {
-              "id": "fractured.stat_2951841104",
-              "text": "Shrine Buffs you gain become Vampiric Shrine Buffs",
-              "type": "fractured"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[fractured] Shrine Buffs you gain become Vampiric Shrine Buffs",
-            "original": {
-              "id": "fractured.stat_2951841104",
-              "text": "Shrine Buffs you gain become Vampiric Shrine Buffs",
-              "type": "fractured"
-            },
-            "translation": {
-              "text": "你所獲得的神殿增益會改為吸血神殿增益"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_3471964705\"]",
-          "desc": "[fractured] Lunar Blessing remains active in Bear and Wyvern Forms",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[fractured] Lunar Blessing remains active in Bear and Wyvern Forms",
-            "original": {
-              "id": "fractured.stat_3471964705",
-              "text": "Lunar Blessing remains active in Bear and Wyvern Forms",
-              "type": "fractured"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[fractured] Lunar Blessing remains active in Bear and Wyvern Forms",
-            "original": {
-              "id": "fractured.stat_3471964705",
-              "text": "Lunar Blessing remains active in Bear and Wyvern Forms",
-              "type": "fractured"
-            },
-            "translation": {
-              "text": "月光賜福會於巨熊和飛龍型態期間保持啟用"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_3834562438\"]",
-          "desc": "[fractured] Gain # Darkness on Hit with Chaos Skills",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[fractured] Gain # Darkness on Hit with Chaos Skills",
-            "original": {
-              "id": "fractured.stat_3834562438",
-              "text": "Gain # Darkness on Hit with Chaos Skills",
-              "type": "fractured"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[fractured] Gain # Darkness on Hit with Chaos Skills",
-            "original": {
-              "id": "fractured.stat_3834562438",
-              "text": "Gain # Darkness on Hit with Chaos Skills",
-              "type": "fractured"
-            },
-            "translation": {
-              "text": "混沌技能擊中時獲得#黑暗"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_4172329735\"]",
-          "desc": "[fractured] Trigger Ice Fragments when you Hit a Frozen enemy",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[fractured] Trigger Ice Fragments when you Hit a Frozen enemy",
-            "original": {
-              "id": "fractured.stat_4172329735",
-              "text": "Trigger Ice Fragments when you Hit a Frozen enemy",
-              "type": "fractured"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[fractured] Trigger Ice Fragments when you Hit a Frozen enemy",
-            "original": {
-              "id": "fractured.stat_4172329735",
-              "text": "Trigger Ice Fragments when you Hit a Frozen enemy",
-              "type": "fractured"
-            },
-            "translation": {
-              "text": "當你擊中一名冰凍敵人時，觸發寒冰碎片"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_1340512754\"]",
-          "desc": "[rune] Bonded: #% increased Accuracy Rating",
-          "fields": [
-            "translation"
-          ],
-          "before": {
-            "desc": "[rune] Bonded: #% increased Accuracy Rating",
-            "original": {
-              "id": "rune.stat_1340512754",
-              "text": "Bonded: #% increased Accuracy Rating",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "增加#%命中值",
-              "template": "增加{0}%命中值",
+              "text": "荊棘傷害的#%轉化為生命偷取",
+              "template": "荊棘傷害的{0}%轉化為生命偷取",
               "evidence": {
-                "url": "https://poe2db.tw/us/Buffs",
-                "key": "[\"Carved_Cunning\",\"bondedMod\",\"Helmets\",[]]"
+                "url": "https://poe2db.tw/us/Vaal_Cultivation_Orb",
+                "key": "[\"Belly_of_the_Beast\",\"mutatedMod\",\"\",[\"LifeLeech\",\"Thorns\"]]"
               }
             },
             "metadata": {
-              "source": "poe2db_verified_html"
+              "source": "poe2db_verified_cache"
             },
             "occurrences": 1
           },
           "after": {
-            "desc": "[rune] Bonded: #% increased Accuracy Rating",
+            "desc": "[explicit] #% of Thorns Damage Leeched as Life",
             "original": {
-              "id": "rune.stat_1340512754",
-              "text": "Bonded: #% increased Accuracy Rating",
-              "type": "augment"
+              "id": "explicit.stat_1753977518",
+              "text": "#% of Thorns Damage Leeched as Life",
+              "type": "explicit"
             },
             "translation": {
-              "text": "增加#%命中值",
-              "template": "增加{0}%命中值",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Mark",
-                "key": "[\"Carved_Cunning\",\"bondedMod\",\"Helmets\",[]]"
-              }
+              "text": "#%的荊棘傷害偷取為生命"
             },
             "metadata": {
-              "source": "poe2db_verified_html"
+              "source": "official"
             },
             "occurrences": 1
           }
         },
         {
-          "key": "[\"entry\",\"rune\",\"rune.stat_1839315243\"]",
-          "desc": "[rune] # to Level of all Slam Skill Gems",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_1927418181\"]",
+          "desc": "[explicit] Grants Skill: Sigil of Power",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[rune] # to Level of all Slam Skill Gems",
+            "desc": "[explicit] Grants Skill: Sigil of Power",
             "original": {
-              "id": "rune.stat_1839315243",
-              "text": "# to Level of all Slam Skill Gems",
+              "id": "explicit.stat_1927418181",
+              "text": "Grants Skill: Sigil of Power",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "賦予技能: 咒符之力"
+            },
+            "metadata": {
+              "source": "poe2db_dynamic"
+            },
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[explicit] Grants Skill: Sigil of Power",
+            "original": {
+              "id": "explicit.stat_1927418181",
+              "text": "Grants Skill: Sigil of Power",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "賦予技能："
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2083919829\"]",
+          "desc": "[explicit] Trigger Elemental Discharge when you Consume Ignite",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[explicit] Trigger Elemental Discharge when you Consume Ignite",
+            "original": {
+              "id": "explicit.stat_2083919829",
+              "text": "Trigger Elemental Discharge when you Consume Ignite",
+              "type": "explicit"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[explicit] Trigger Elemental Discharge when you Consume Ignite",
+            "original": {
+              "id": "explicit.stat_2083919829",
+              "text": "Trigger Elemental Discharge when you Consume Ignite",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "消耗點燃時，觸發元素解放"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2541588780|15\"]",
+          "desc": "[explicit] Grants Greater Assault Affinity",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[explicit] Grants Greater Assault Affinity",
+            "original": {
+              "id": "explicit.stat_2541588780|15",
+              "text": "Grants Greater Assault Affinity",
+              "type": "explicit"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[explicit] Grants Greater Assault Affinity",
+            "original": {
+              "id": "explicit.stat_2541588780|15",
+              "text": "Grants Greater Assault Affinity",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "賦予Greater Assault Affinity"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2541588780|3\"]",
+          "desc": "[explicit] Grants Greater Fulmination Affinity",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[explicit] Grants Greater Fulmination Affinity",
+            "original": {
+              "id": "explicit.stat_2541588780|3",
+              "text": "Grants Greater Fulmination Affinity",
+              "type": "explicit"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[explicit] Grants Greater Fulmination Affinity",
+            "original": {
+              "id": "explicit.stat_2541588780|3",
+              "text": "Grants Greater Fulmination Affinity",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "賦予Greater Fulmination Affinity"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|23557\"]",
+          "desc": "[explicit] Allocates Tawhoa's Overgrowth",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[explicit] Allocates Tawhoa's Overgrowth",
+            "original": {
+              "id": "explicit.stat_2954116742|23557",
+              "text": "Allocates Tawhoa's Overgrowth",
+              "type": "explicit"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[explicit] Allocates Tawhoa's Overgrowth",
+            "original": {
+              "id": "explicit.stat_2954116742|23557",
+              "text": "Allocates Tawhoa's Overgrowth",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "配置塔赫亞的蔓生"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|24344\"]",
+          "desc": "[explicit] Allocates Viridi's Will",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[explicit] Allocates Viridi's Will",
+            "original": {
+              "id": "explicit.stat_2954116742|24344",
+              "text": "Allocates Viridi's Will",
+              "type": "explicit"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[explicit] Allocates Viridi's Will",
+            "original": {
+              "id": "explicit.stat_2954116742|24344",
+              "text": "Allocates Viridi's Will",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "配置維里迪之志"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_309313137\"]",
+          "desc": "[explicit] Grants Skill: Heart of Ice",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[explicit] Grants Skill: Heart of Ice",
+            "original": {
+              "id": "explicit.stat_309313137",
+              "text": "Grants Skill: Heart of Ice",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "賦予技能: 冰雪之心"
+            },
+            "metadata": {
+              "source": "poe2db_dynamic"
+            },
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[explicit] Grants Skill: Heart of Ice",
+            "original": {
+              "id": "explicit.stat_309313137",
+              "text": "Grants Skill: Heart of Ice",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "賦予技能：冰雪之心"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_3831171903|36\"]",
+          "desc": "[explicit] Embrace the Night",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[explicit] Embrace the Night",
+            "original": {
+              "id": "explicit.stat_3831171903|36",
+              "text": "Embrace the Night",
+              "type": "explicit"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[explicit] Embrace the Night",
+            "original": {
+              "id": "explicit.stat_3831171903|36",
+              "text": "Embrace the Night",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "擁抱黑夜"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_448592698|248\"]",
+          "desc": "[explicit] +# to Level of all Blade Plunge Skills",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[explicit] +# to Level of all Blade Plunge Skills",
+            "original": {
+              "id": "explicit.stat_448592698|248",
+              "text": "+# to Level of all Blade Plunge Skills",
+              "type": "explicit"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[explicit] +# to Level of all Blade Plunge Skills",
+            "original": {
+              "id": "explicit.stat_448592698|248",
+              "text": "+# to Level of all Blade Plunge Skills",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "全部裂地刃落技能+#等級"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_448592698|290\"]",
+          "desc": "[explicit] +# to Level of all Eclipse Skills",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[explicit] +# to Level of all Eclipse Skills",
+            "original": {
+              "id": "explicit.stat_448592698|290",
+              "text": "+# to Level of all Eclipse Skills",
+              "type": "explicit"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[explicit] +# to Level of all Eclipse Skills",
+            "original": {
+              "id": "explicit.stat_448592698|290",
+              "text": "+# to Level of all Eclipse Skills",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "全部日蝕技能+#等級"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_448592698|293\"]",
+          "desc": "[explicit] +# to Level of all Duplicity Skills",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[explicit] +# to Level of all Duplicity Skills",
+            "original": {
+              "id": "explicit.stat_448592698|293",
+              "text": "+# to Level of all Duplicity Skills",
+              "type": "explicit"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[explicit] +# to Level of all Duplicity Skills",
+            "original": {
+              "id": "explicit.stat_448592698|293",
+              "text": "+# to Level of all Duplicity Skills",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "全部複影瞬身技能+#等級"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"fractured\",\"fractured.forgemarked|3\"]",
+          "desc": "[fractured] Perfect Forgemark (Weapons)",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[fractured] Perfect Forgemark (Weapons)",
+            "original": {
+              "id": "fractured.forgemarked|3",
+              "text": "Perfect Forgemark (Weapons)",
+              "type": "fractured"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[fractured] Perfect Forgemark (Weapons)",
+            "original": {
+              "id": "fractured.forgemarked|3",
+              "text": "Perfect Forgemark (Weapons)",
+              "type": "fractured"
+            },
+            "translation": {
+              "text": "完美熔爐標記 (武器)"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"fractured\",\"fractured.stat_101185621\"]",
+          "desc": "[fractured] Trigger Accelerated Growth when you Drench an enemy",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[fractured] Trigger Accelerated Growth when you Drench an enemy",
+            "original": {
+              "id": "fractured.stat_101185621",
+              "text": "Trigger Accelerated Growth when you Drench an enemy",
+              "type": "fractured"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[fractured] Trigger Accelerated Growth when you Drench an enemy",
+            "original": {
+              "id": "fractured.stat_101185621",
+              "text": "Trigger Accelerated Growth when you Drench an enemy",
+              "type": "fractured"
+            },
+            "translation": {
+              "text": "當你使一名敵人濕透時，觸發飛速生長"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"fractured\",\"fractured.stat_1927418181\"]",
+          "desc": "[fractured] Grants Skill: Sigil of Power",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[fractured] Grants Skill: Sigil of Power",
+            "original": {
+              "id": "fractured.stat_1927418181",
+              "text": "Grants Skill: Sigil of Power",
+              "type": "fractured"
+            },
+            "translation": {
+              "text": "賦予技能: 咒符之力"
+            },
+            "metadata": {
+              "source": "poe2db_dynamic"
+            },
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[fractured] Grants Skill: Sigil of Power",
+            "original": {
+              "id": "fractured.stat_1927418181",
+              "text": "Grants Skill: Sigil of Power",
+              "type": "fractured"
+            },
+            "translation": {
+              "text": "賦予技能："
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"fractured\",\"fractured.stat_2083919829\"]",
+          "desc": "[fractured] Trigger Elemental Discharge when you Consume Ignite",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[fractured] Trigger Elemental Discharge when you Consume Ignite",
+            "original": {
+              "id": "fractured.stat_2083919829",
+              "text": "Trigger Elemental Discharge when you Consume Ignite",
+              "type": "fractured"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[fractured] Trigger Elemental Discharge when you Consume Ignite",
+            "original": {
+              "id": "fractured.stat_2083919829",
+              "text": "Trigger Elemental Discharge when you Consume Ignite",
+              "type": "fractured"
+            },
+            "translation": {
+              "text": "消耗點燃時，觸發元素解放"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"fractured\",\"fractured.stat_309313137\"]",
+          "desc": "[fractured] Grants Skill: Heart of Ice",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[fractured] Grants Skill: Heart of Ice",
+            "original": {
+              "id": "fractured.stat_309313137",
+              "text": "Grants Skill: Heart of Ice",
+              "type": "fractured"
+            },
+            "translation": {
+              "text": "賦予技能: 冰雪之心"
+            },
+            "metadata": {
+              "source": "poe2db_dynamic"
+            },
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[fractured] Grants Skill: Heart of Ice",
+            "original": {
+              "id": "fractured.stat_309313137",
+              "text": "Grants Skill: Heart of Ice",
+              "type": "fractured"
+            },
+            "translation": {
+              "text": "賦予技能：冰雪之心"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"implicit\",\"implicit.stat_2515915065\"]",
+          "desc": "[implicit] Fangs of Agnar inflicts Bleeding",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[implicit] Fangs of Agnar inflicts Bleeding",
+            "original": {
+              "id": "implicit.stat_2515915065",
+              "text": "Fangs of Agnar inflicts Bleeding",
+              "type": "implicit"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[implicit] Fangs of Agnar inflicts Bleeding",
+            "original": {
+              "id": "implicit.stat_2515915065",
+              "text": "Fangs of Agnar inflicts Bleeding",
+              "type": "implicit"
+            },
+            "translation": {
+              "text": "艾格納之牙會施加流血"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"rune\",\"rune.stat_1062190843\"]",
+          "desc": "[rune] # to Level of all Storm Skill Gems",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[rune] # to Level of all Storm Skill Gems",
+            "original": {
+              "id": "rune.stat_1062190843",
+              "text": "# to Level of all Storm Skill Gems",
               "type": "augment"
             },
             "translation": {},
@@ -2040,14 +1753,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[rune] # to Level of all Slam Skill Gems",
+            "desc": "[rune] # to Level of all Storm Skill Gems",
             "original": {
-              "id": "rune.stat_1839315243",
-              "text": "# to Level of all Slam Skill Gems",
+              "id": "rune.stat_1062190843",
+              "text": "# to Level of all Storm Skill Gems",
               "type": "augment"
             },
             "translation": {
-              "text": "#全部重擊技能寶石等級"
+              "text": "#全部風暴技能寶石等級"
             },
             "metadata": {
               "source": "official"
@@ -2072,7 +1785,7 @@
               "text": "衝刺時增加#%符文保護回復率",
               "template": "衝刺時增加{0}%符文保護回復率",
               "evidence": {
-                "url": "https://poe2db.tw/us/Runic_Ward",
+                "url": "https://poe2db.tw/us/Rune",
                 "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
               }
             },
@@ -2092,7 +1805,7 @@
               "text": "衝刺時增加#%符文保護回復率",
               "template": "衝刺時增加{0}%符文保護回復率",
               "evidence": {
-                "url": "https://poe2db.tw/us/Rune",
+                "url": "https://poe2db.tw/us/Runic_Ward",
                 "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
               }
             },
@@ -2103,24 +1816,25 @@
           }
         },
         {
-          "key": "[\"entry\",\"rune\",\"rune.stat_2894111835\"]",
-          "desc": "[rune] Bonded: #% increased Presence Area of Effect",
+          "key": "[\"entry\",\"rune\",\"rune.stat_2849118560\"]",
+          "desc": "[rune] Bonded: #% reduced Damage taken from Projectile Hits",
           "fields": [
-            "translation"
+            "translation",
+            "metadata"
           ],
           "before": {
-            "desc": "[rune] Bonded: #% increased Presence Area of Effect",
+            "desc": "[rune] Bonded: #% reduced Damage taken from Projectile Hits",
             "original": {
-              "id": "rune.stat_2894111835",
-              "text": "Bonded: #% increased Presence Area of Effect",
+              "id": "rune.stat_2849118560",
+              "text": "Bonded: #% reduced Damage taken from Projectile Hits",
               "type": "augment"
             },
             "translation": {
-              "text": "增加#%存在範圍的範圍效果",
-              "template": "增加{0}%存在範圍的範圍效果",
+              "text": "減少#%承受來自投射物擊中的傷害",
+              "template": "減少{0}%承受來自投射物擊中的傷害",
               "evidence": {
-                "url": "https://poe2db.tw/us/Bonded_Modifiers",
-                "key": "[\"Fox_Idol\",\"implicitMod\",\"Sceptres\",[]]"
+                "url": "https://poe2db.tw/us/Rune",
+                "key": "[\"Legacy_of_Legionstride\",\"bondedMod\",\"Boots\",[]]"
               }
             },
             "metadata": {
@@ -2129,22 +1843,17 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[rune] Bonded: #% increased Presence Area of Effect",
+            "desc": "[rune] Bonded: #% reduced Damage taken from Projectile Hits",
             "original": {
-              "id": "rune.stat_2894111835",
-              "text": "Bonded: #% increased Presence Area of Effect",
+              "id": "rune.stat_2849118560",
+              "text": "Bonded: #% reduced Damage taken from Projectile Hits",
               "type": "augment"
             },
             "translation": {
-              "text": "增加#%存在範圍的範圍效果",
-              "template": "增加{0}%存在範圍的範圍效果",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Rune",
-                "key": "[\"Legacy_of_The_Vile_Knight\",\"bondedMod\",\"Helmets\",[]]"
-              }
+              "text": "命定: 減少#%承受來自投射物擊中的傷害"
             },
             "metadata": {
-              "source": "poe2db_verified_html"
+              "source": "official"
             },
             "occurrences": 1
           }
@@ -2166,7 +1875,7 @@
               "text": "增加#%招架距離",
               "template": "增加{0}%招架距離",
               "evidence": {
-                "url": "https://poe2db.tw/us/Parry",
+                "url": "https://poe2db.tw/us/Block",
                 "key": "[\"Idol_of_Silk\",\"bondedMod\",\"Bucklers\",[]]"
               }
             },
@@ -2186,7 +1895,7 @@
               "text": "增加#%招架距離",
               "template": "增加{0}%招架距離",
               "evidence": {
-                "url": "https://poe2db.tw/us/Block",
+                "url": "https://poe2db.tw/us/Parry",
                 "key": "[\"Idol_of_Silk\",\"bondedMod\",\"Bucklers\",[]]"
               }
             },
@@ -2197,111 +1906,17 @@
           }
         },
         {
-          "key": "[\"entry\",\"rune\",\"rune.stat_3617372509\"]",
-          "desc": "[rune] #% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
-          "fields": [
-            "translation"
-          ],
-          "before": {
-            "desc": "[rune] #% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
-            "original": {
-              "id": "rune.stat_3617372509",
-              "text": "#% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "若你近期以格擋技能格擋了一次擊中，#%最大格擋機率",
-              "template": "若你近期以格擋技能格擋了一次擊中，{0}%最大格擋機率",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Buffs",
-                "key": "[\"Carved_Mischief\",\"implicitMod\",\"Gloves\",[]]"
-              }
-            },
-            "metadata": {
-              "source": "poe2db_verified_html"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[rune] #% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
-            "original": {
-              "id": "rune.stat_3617372509",
-              "text": "#% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "若你近期以格擋技能格擋了一次擊中，#%最大格擋機率",
-              "template": "若你近期以格擋技能格擋了一次擊中，{0}%最大格擋機率",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Hit_Damage",
-                "key": "[\"Carved_Mischief\",\"implicitMod\",\"Gloves\",[]]"
-              }
-            },
-            "metadata": {
-              "source": "poe2db_verified_html"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_4111745607\"]",
-          "desc": "[rune] Enemies which are on Full Life cannot Evade your Hits",
-          "fields": [
-            "translation"
-          ],
-          "before": {
-            "desc": "[rune] Enemies which are on Full Life cannot Evade your Hits",
-            "original": {
-              "id": "rune.stat_4111745607",
-              "text": "Enemies which are on Full Life cannot Evade your Hits",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "滿血的敵人無法閃避你的擊中",
-              "template": "滿血的敵人無法閃避你的擊中",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Buffs",
-                "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
-              }
-            },
-            "metadata": {
-              "source": "poe2db_verified_html"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[rune] Enemies which are on Full Life cannot Evade your Hits",
-            "original": {
-              "id": "rune.stat_4111745607",
-              "text": "Enemies which are on Full Life cannot Evade your Hits",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "滿血的敵人無法閃避你的擊中",
-              "template": "滿血的敵人無法閃避你的擊中",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Mark",
-                "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
-              }
-            },
-            "metadata": {
-              "source": "poe2db_verified_html"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"skill\",\"skill.grim_bargain\"]",
-          "desc": "[skill] Grants Skill: Level # Grim Bargain",
+          "key": "[\"entry\",\"skill\",\"skill.triggered_elemental_discharge_on_consume_ignite\"]",
+          "desc": "[skill] Grants Skill: Level # Elemental Discharge",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[skill] Grants Skill: Level # Grim Bargain",
+            "desc": "[skill] Grants Skill: Level # Elemental Discharge",
             "original": {
-              "id": "skill.grim_bargain",
-              "text": "Grants Skill: Level # Grim Bargain",
+              "id": "skill.triggered_elemental_discharge_on_consume_ignite",
+              "text": "Grants Skill: Level # Elemental Discharge",
               "type": "skill"
             },
             "translation": {},
@@ -2309,14 +1924,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[skill] Grants Skill: Level # Grim Bargain",
+            "desc": "[skill] Grants Skill: Level # Elemental Discharge",
             "original": {
-              "id": "skill.grim_bargain",
-              "text": "Grants Skill: Level # Grim Bargain",
+              "id": "skill.triggered_elemental_discharge_on_consume_ignite",
+              "text": "Grants Skill: Level # Elemental Discharge",
               "type": "skill"
             },
             "translation": {
-              "text": "賦予技能: 等級 # 幽冥血契"
+              "text": "賦予技能: 等級 # 元素解放"
             },
             "metadata": {
               "source": "official"
@@ -2325,17 +1940,17 @@
           }
         },
         {
-          "key": "[\"entry\",\"skill\",\"skill.triggered_ice_fragments_attack_on_hit\"]",
-          "desc": "[skill] Grants Skill: Level # Ice Fragments",
+          "key": "[\"entry\",\"skill\",\"skill.triggered_explosive_growth_spell_on_drench\"]",
+          "desc": "[skill] Grants Skill: Level # Accelerated Growth",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[skill] Grants Skill: Level # Ice Fragments",
+            "desc": "[skill] Grants Skill: Level # Accelerated Growth",
             "original": {
-              "id": "skill.triggered_ice_fragments_attack_on_hit",
-              "text": "Grants Skill: Level # Ice Fragments",
+              "id": "skill.triggered_explosive_growth_spell_on_drench",
+              "text": "Grants Skill: Level # Accelerated Growth",
               "type": "skill"
             },
             "translation": {},
@@ -2343,48 +1958,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[skill] Grants Skill: Level # Ice Fragments",
+            "desc": "[skill] Grants Skill: Level # Accelerated Growth",
             "original": {
-              "id": "skill.triggered_ice_fragments_attack_on_hit",
-              "text": "Grants Skill: Level # Ice Fragments",
+              "id": "skill.triggered_explosive_growth_spell_on_drench",
+              "text": "Grants Skill: Level # Accelerated Growth",
               "type": "skill"
             },
             "translation": {
-              "text": "賦予技能: 等級 # 寒冰碎片"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"skill\",\"skill.triggered_thunderous_impact\"]",
-          "desc": "[skill] Grants Skill: Level # Thunderous Impact",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[skill] Grants Skill: Level # Thunderous Impact",
-            "original": {
-              "id": "skill.triggered_thunderous_impact",
-              "text": "Grants Skill: Level # Thunderous Impact",
-              "type": "skill"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[skill] Grants Skill: Level # Thunderous Impact",
-            "original": {
-              "id": "skill.triggered_thunderous_impact",
-              "text": "Grants Skill: Level # Thunderous Impact",
-              "type": "skill"
-            },
-            "translation": {
-              "text": "賦予技能: 等級 # 雷霆衝擊"
+              "text": "賦予技能: 等級 # 飛速生長"
             },
             "metadata": {
               "source": "official"
@@ -2397,119 +1978,7 @@
     "static": {
       "added": [],
       "removed": [],
-      "modified": [
-        {
-          "key": "[\"entry\",\"Forgemarks\",\"crimson-copper\"]",
-          "desc": "[Forgemarks] Sanguar Resin",
-          "fields": [
-            "original"
-          ],
-          "before": {
-            "desc": "[Forgemarks] Crimson Copper",
-            "original": {
-              "id": "crimson-copper",
-              "text": "Crimson Copper",
-              "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25Db3BwZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/20c1c74385/CrimsonCopper.png"
-            },
-            "translation": {
-              "text": "腥紅銅錠"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[Forgemarks] Sanguar Resin",
-            "original": {
-              "id": "crimson-copper",
-              "text": "Sanguar Resin",
-              "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJSZXNpbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/28a9d4b76a/SanguarResin.png"
-            },
-            "translation": {
-              "text": "腥紅銅錠"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"Forgemarks\",\"crimson-leather\"]",
-          "desc": "[Forgemarks] Sanguar Thread",
-          "fields": [
-            "original"
-          ],
-          "before": {
-            "desc": "[Forgemarks] Crimson Leather",
-            "original": {
-              "id": "crimson-leather",
-              "text": "Crimson Leather",
-              "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25MZWF0aGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f8caa0955a/CrimsonLeather.png"
-            },
-            "translation": {
-              "text": "腥紅皮革"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[Forgemarks] Sanguar Thread",
-            "original": {
-              "id": "crimson-leather",
-              "text": "Sanguar Thread",
-              "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJUaHJlYWQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/0238cb87ab/SanguarThread.png"
-            },
-            "translation": {
-              "text": "腥紅皮革"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"Forgemarks\",\"crimson-silver\"]",
-          "desc": "[Forgemarks] Sanguar Oil",
-          "fields": [
-            "original"
-          ],
-          "before": {
-            "desc": "[Forgemarks] Crimson Silver",
-            "original": {
-              "id": "crimson-silver",
-              "text": "Crimson Silver",
-              "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25TaWx2ZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1ebcd536bf/CrimsonSilver.png"
-            },
-            "translation": {
-              "text": "腥紅銀錠"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[Forgemarks] Sanguar Oil",
-            "original": {
-              "id": "crimson-silver",
-              "text": "Sanguar Oil",
-              "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJPaWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/65eb5ac9e4/SanguarOil.png"
-            },
-            "translation": {
-              "text": "腥紅銀錠"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        }
-      ]
+      "modified": []
     },
     "filters": {
       "added": [],
@@ -2519,88 +1988,18 @@
   },
   "summary": {
     "items": {
-      "total": 4380,
-      "eligible": 4378,
-      "complete": 4368,
-      "partial": 3,
-      "missing": 7,
+      "total": 4381,
+      "eligible": 4379,
+      "complete": 4376,
+      "partial": 1,
+      "missing": 2,
       "excluded": 2,
       "untranslated": [
-        {
-          "category": "armour",
-          "type": "Chain Tiara",
-          "name": "Forbidden Gaze",
-          "text": "Forbidden Gaze Chain Tiara",
-          "missingFields": [
-            "name"
-          ],
-          "state": "partial"
-        },
-        {
-          "category": "armour",
-          "type": "Runeforged Aureate Targe",
-          "name": "",
-          "text": "Runeforged Aureate Targe",
-          "missingFields": [
-            "type"
-          ],
-          "state": "missing"
-        },
-        {
-          "category": "armour",
-          "type": "Runemastered Studded Boots",
-          "name": "",
-          "text": "Runemastered Studded Boots",
-          "missingFields": [
-            "type"
-          ],
-          "state": "missing"
-        },
-        {
-          "category": "armour",
-          "type": "Runemastered Studded Boots",
-          "name": "Thunderstep",
-          "text": "Thunderstep Runemastered Studded Boots",
-          "missingFields": [
-            "type"
-          ],
-          "state": "partial"
-        },
         {
           "category": "currency",
           "type": "Aldur's Legacy",
           "name": "",
           "text": "Aldur's Legacy",
-          "missingFields": [
-            "type"
-          ],
-          "state": "missing"
-        },
-        {
-          "category": "currency",
-          "type": "Sanguar Oil",
-          "name": "",
-          "text": "Sanguar Oil",
-          "missingFields": [
-            "type"
-          ],
-          "state": "missing"
-        },
-        {
-          "category": "currency",
-          "type": "Sanguar Resin",
-          "name": "",
-          "text": "Sanguar Resin",
-          "missingFields": [
-            "type"
-          ],
-          "state": "missing"
-        },
-        {
-          "category": "currency",
-          "type": "Sanguar Thread",
-          "name": "",
-          "text": "Sanguar Thread",
           "missingFields": [
             "type"
           ],
@@ -2627,15 +2026,15 @@
           "state": "partial"
         }
       ],
-      "finalTranslated": 4368,
-      "finalRate": "99.77%"
+      "finalTranslated": 4376,
+      "finalRate": "99.93%"
     },
     "stats": {
-      "total": 9447,
-      "eligible": 9447,
-      "complete": 9346,
+      "total": 9456,
+      "eligible": 9456,
+      "complete": 9391,
       "partial": 0,
-      "missing": 101,
+      "missing": 65,
       "excluded": 0,
       "untranslated": [
         {
@@ -2654,18 +2053,6 @@
           "category": "explicit",
           "id": "explicit.forgemarked|19",
           "en": "Upgrading Forgemark (Jewellery)",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
-          "id": "explicit.forgemarked|3",
-          "en": "Perfect Forgemark (Weapons)",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
-          "id": "explicit.stat_101185621",
-          "en": "Trigger Accelerated Growth when you Drench an enemy",
           "state": "missing"
         },
         {
@@ -2706,12 +2093,6 @@
         },
         {
           "category": "explicit",
-          "id": "explicit.stat_2083919829",
-          "en": "Trigger Elemental Discharge when you Consume Ignite",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
           "id": "explicit.stat_2103621252",
           "en": "Eat a Soul when you Hit a Unique Enemy, no more than once every second",
           "state": "missing"
@@ -2730,32 +2111,8 @@
         },
         {
           "category": "explicit",
-          "id": "explicit.stat_2541588780|15",
-          "en": "Grants Greater Assault Affinity",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
-          "id": "explicit.stat_2541588780|3",
-          "en": "Grants Greater Fulmination Affinity",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
           "id": "explicit.stat_2888350852",
           "en": "Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
-          "id": "explicit.stat_2954116742|23557",
-          "en": "Allocates Tawhoa's Overgrowth",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
-          "id": "explicit.stat_2954116742|24344",
-          "en": "Allocates Viridi's Will",
           "state": "missing"
         },
         {
@@ -2786,12 +2143,6 @@
           "category": "explicit",
           "id": "explicit.stat_3831171903|35",
           "en": "Arcane Archery",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
-          "id": "explicit.stat_3831171903|36",
-          "en": "Embrace the Night",
           "state": "missing"
         },
         {
@@ -2832,32 +2183,14 @@
         },
         {
           "category": "explicit",
-          "id": "explicit.stat_448592698|248",
-          "en": "+# to Level of all Blade Plunge Skills",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
           "id": "explicit.stat_448592698|258",
           "en": "+# to Level of all Echoing Strikes Skills",
           "state": "missing"
         },
         {
           "category": "explicit",
-          "id": "explicit.stat_448592698|290",
-          "en": "+# to Level of all Eclipse Skills",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
           "id": "explicit.stat_448592698|291",
           "en": "+# to Level of all Jagged Edge Skills",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
-          "id": "explicit.stat_448592698|293",
-          "en": "+# to Level of all Duplicity Skills",
           "state": "missing"
         },
         {
@@ -2876,12 +2209,6 @@
           "category": "explicit",
           "id": "explicit.stat_895564377",
           "en": "Increases and Reductions to\n Cold and Fire Damage in Radius are transformed to apply to Lightning Damage",
-          "state": "missing"
-        },
-        {
-          "category": "implicit",
-          "id": "implicit.stat_2515915065",
-          "en": "Fangs of Agnar inflicts Bleeding",
           "state": "missing"
         },
         {
@@ -2910,26 +2237,8 @@
         },
         {
           "category": "fractured",
-          "id": "fractured.forgemarked|3",
-          "en": "Perfect Forgemark (Weapons)",
-          "state": "missing"
-        },
-        {
-          "category": "fractured",
-          "id": "fractured.stat_101185621",
-          "en": "Trigger Accelerated Growth when you Drench an enemy",
-          "state": "missing"
-        },
-        {
-          "category": "fractured",
           "id": "fractured.stat_1516616862",
           "en": "Walking Calamity remains active in Werewolf and Wyvern Forms",
-          "state": "missing"
-        },
-        {
-          "category": "fractured",
-          "id": "fractured.stat_2083919829",
-          "en": "Trigger Elemental Discharge when you Consume Ignite",
           "state": "missing"
         },
         {
@@ -2970,18 +2279,6 @@
         },
         {
           "category": "crafted",
-          "id": "crafted.stat_2954116742|23557",
-          "en": "Allocates Tawhoa's Overgrowth",
-          "state": "missing"
-        },
-        {
-          "category": "crafted",
-          "id": "crafted.stat_2954116742|24344",
-          "en": "Allocates Viridi's Will",
-          "state": "missing"
-        },
-        {
-          "category": "crafted",
           "id": "crafted.stat_2954116742|44322",
           "en": "Allocates Substitution",
           "state": "missing"
@@ -3018,74 +2315,8 @@
         },
         {
           "category": "enchant",
-          "id": "enchant.stat_1030618737",
-          "en": "When stealing #, instead gain a random Rare Monster Modifier for 20 seconds",
-          "state": "missing"
-        },
-        {
-          "category": "enchant",
-          "id": "enchant.stat_1263439668",
-          "en": "When stealing #, instead gain a random Shrine buff for 20 seconds",
-          "state": "missing"
-        },
-        {
-          "category": "enchant",
-          "id": "enchant.stat_2954116742|14865",
-          "en": "Allocates Grandstanding",
-          "state": "missing"
-        },
-        {
-          "category": "enchant",
           "id": "enchant.stat_2954116742|15740",
           "en": "Allocates Conjurer's Cocktail",
-          "state": "missing"
-        },
-        {
-          "category": "enchant",
-          "id": "enchant.stat_2954116742|23557",
-          "en": "Allocates Tawhoa's Overgrowth",
-          "state": "missing"
-        },
-        {
-          "category": "enchant",
-          "id": "enchant.stat_2954116742|23935",
-          "en": "Allocates Hinekora's Fury",
-          "state": "missing"
-        },
-        {
-          "category": "enchant",
-          "id": "enchant.stat_2954116742|24344",
-          "en": "Allocates Viridi's Will",
-          "state": "missing"
-        },
-        {
-          "category": "enchant",
-          "id": "enchant.stat_2954116742|29530",
-          "en": "Allocates Solaris' Wrath",
-          "state": "missing"
-        },
-        {
-          "category": "enchant",
-          "id": "enchant.stat_2954116742|32094",
-          "en": "Allocates Congelation",
-          "state": "missing"
-        },
-        {
-          "category": "enchant",
-          "id": "enchant.stat_2954116742|32979",
-          "en": "Allocates Blademaster",
-          "state": "missing"
-        },
-        {
-          "category": "enchant",
-          "id": "enchant.stat_2954116742|33755",
-          "en": "Allocates Instilled Venom",
-          "state": "missing"
-        },
-        {
-          "category": "enchant",
-          "id": "enchant.stat_2954116742|40926",
-          "en": "Allocates Despoliation",
           "state": "missing"
         },
         {
@@ -3102,12 +2333,6 @@
         },
         {
           "category": "enchant",
-          "id": "enchant.stat_2954116742|47490",
-          "en": "Allocates For Honour",
-          "state": "missing"
-        },
-        {
-          "category": "enchant",
           "id": "enchant.stat_2954116742|4914",
           "en": "Allocates Deep Chalice",
           "state": "missing"
@@ -3120,38 +2345,14 @@
         },
         {
           "category": "enchant",
-          "id": "enchant.stat_2954116742|52880",
-          "en": "Allocates Vampiric Transfusion",
-          "state": "missing"
-        },
-        {
-          "category": "enchant",
-          "id": "enchant.stat_2954116742|53835",
-          "en": "Allocates Lunaris' Despair",
-          "state": "missing"
-        },
-        {
-          "category": "enchant",
           "id": "enchant.stat_2954116742|55982",
           "en": "Allocates Necrosectomy",
           "state": "missing"
         },
         {
           "category": "enchant",
-          "id": "enchant.stat_2954116742|56959",
-          "en": "Allocates Groundbreaking",
-          "state": "missing"
-        },
-        {
-          "category": "enchant",
           "id": "enchant.stat_2954116742|6475",
           "en": "Allocates Vial of Blood",
-          "state": "missing"
-        },
-        {
-          "category": "enchant",
-          "id": "enchant.stat_3139889462",
-          "en": "When stealing #, instead gain a random Abyss Modifier for 20 seconds",
           "state": "missing"
         },
         {
@@ -3164,12 +2365,6 @@
           "category": "enchant",
           "id": "enchant.stat_507999380",
           "en": "When stealing #, instead gain a random Runic Modifier for 20 seconds",
-          "state": "missing"
-        },
-        {
-          "category": "rune",
-          "id": "rune.stat_1062190843",
-          "en": "# to Level of all Storm Skill Gems",
           "state": "missing"
         },
         {
@@ -3231,26 +2426,14 @@
           "id": "skill.spirits_of_solerai",
           "en": "Grants Skill: Level # Spirits of Solerai",
           "state": "missing"
-        },
-        {
-          "category": "skill",
-          "id": "skill.triggered_elemental_discharge_on_consume_ignite",
-          "en": "Grants Skill: Level # Elemental Discharge",
-          "state": "missing"
-        },
-        {
-          "category": "skill",
-          "id": "skill.triggered_explosive_growth_spell_on_drench",
-          "en": "Grants Skill: Level # Accelerated Growth",
-          "state": "missing"
         }
       ],
-      "finalTranslated": 9346,
-      "finalRate": "98.93%",
+      "finalTranslated": 9391,
+      "finalRate": "99.31%",
       "templateAudit": {
-        "total": 9447,
-        "missing": 98,
-        "usable": 9250,
+        "total": 9456,
+        "missing": 62,
+        "usable": 9295,
         "unsafe": 99,
         "issues": [
           {

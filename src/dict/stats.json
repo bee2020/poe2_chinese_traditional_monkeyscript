@@ -424,7 +424,11 @@
         {
           "id": "explicit.forgemarked|3",
           "text": "Perfect Forgemark (Weapons)",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "完美熔爐標記 (武器)",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.forgemarked|4",
@@ -609,7 +613,11 @@
         {
           "id": "explicit.stat_101185621",
           "text": "Trigger Accelerated Growth when you Drench an enemy",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "當你使一名敵人濕透時，觸發飛速生長",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1013492127",
@@ -4619,13 +4627,8 @@
           "text": "#% of Thorns Damage Leeched as Life",
           "type": "explicit",
           "zh_tw": {
-            "text": "荊棘傷害的#%轉化為生命偷取",
-            "template": "荊棘傷害的{0}%轉化為生命偷取",
-            "source": "poe2db_verified_cache",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Vaal_Cultivation_Orb",
-              "key": "[\"Belly_of_the_Beast\",\"mutatedMod\",\"\",[\"LifeLeech\",\"Thorns\"]]"
-            }
+            "text": "#%的荊棘傷害偷取為生命",
+            "source": "official"
           }
         },
         {
@@ -5709,8 +5712,8 @@
           "text": "Grants Skill: Sigil of Power",
           "type": "explicit",
           "zh_tw": {
-            "text": "賦予技能: 咒符之力",
-            "source": "poe2db_dynamic"
+            "text": "賦予技能：",
+            "source": "official"
           }
         },
         {
@@ -6351,7 +6354,11 @@
         {
           "id": "explicit.stat_2083919829",
           "text": "Trigger Elemental Discharge when you Consume Ignite",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "消耗點燃時，觸發元素解放",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2087242495",
@@ -9314,7 +9321,11 @@
         {
           "id": "explicit.stat_2541588780|15",
           "text": "Grants Greater Assault Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Greater Assault Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2541588780|16",
@@ -9364,7 +9375,11 @@
         {
           "id": "explicit.stat_2541588780|3",
           "text": "Grants Greater Fulmination Affinity",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "賦予Greater Fulmination Affinity",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2541588780|4",
@@ -12540,6 +12555,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|1466",
+          "text": "Allocates Clawed Hammer",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置羊角錘",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|14761",
           "text": "Allocates Warlord Leader",
           "type": "explicit",
@@ -13559,7 +13583,11 @@
         {
           "id": "explicit.stat_2954116742|23557",
           "text": "Allocates Tawhoa's Overgrowth",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置塔赫亞的蔓生",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2954116742|23630",
@@ -13612,6 +13640,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置冰風暴",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|23935",
+          "text": "Allocates Hinekora's Fury",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置悉妮蔻拉之怒",
             "source": "official"
           }
         },
@@ -13690,7 +13727,11 @@
         {
           "id": "explicit.stat_2954116742|24344",
           "text": "Allocates Viridi's Will",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置維里迪之志",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2954116742|24438",
@@ -14544,6 +14585,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置緩慢燃燒",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|31356",
+          "text": "Allocates Avalanche",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置雪崩",
             "source": "official"
           }
         },
@@ -20686,8 +20736,8 @@
           "text": "Grants Skill: Heart of Ice",
           "type": "explicit",
           "zh_tw": {
-            "text": "賦予技能: 冰雪之心",
-            "source": "poe2db_dynamic"
+            "text": "賦予技能：冰雪之心",
+            "source": "official"
           }
         },
         {
@@ -25078,7 +25128,11 @@
         {
           "id": "explicit.stat_3831171903|36",
           "text": "Embrace the Night",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "擁抱黑夜",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3831171903|37",
@@ -29874,7 +29928,11 @@
         {
           "id": "explicit.stat_448592698|248",
           "text": "+# to Level of all Blade Plunge Skills",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部裂地刃落技能+#等級",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_448592698|249",
@@ -30289,7 +30347,11 @@
         {
           "id": "explicit.stat_448592698|290",
           "text": "+# to Level of all Eclipse Skills",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部日蝕技能+#等級",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_448592698|291",
@@ -30308,7 +30370,11 @@
         {
           "id": "explicit.stat_448592698|293",
           "text": "+# to Level of all Duplicity Skills",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部複影瞬身技能+#等級",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_448592698|294",
@@ -35023,7 +35089,11 @@
         {
           "id": "implicit.stat_2515915065",
           "text": "Fangs of Agnar inflicts Bleeding",
-          "type": "implicit"
+          "type": "implicit",
+          "zh_tw": {
+            "text": "艾格納之牙會施加流血",
+            "source": "official"
+          }
         },
         {
           "id": "implicit.stat_2523260499",
@@ -36497,6 +36567,15 @@
           "type": "fractured"
         },
         {
+          "id": "fractured.forgemarked|18",
+          "text": "Upgrading Forgemark (Armour)",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "升階熔爐標記 (護甲)",
+            "source": "official"
+          }
+        },
+        {
           "id": "fractured.forgemarked|2",
           "text": "Greater Forgemark (Weapons)",
           "type": "fractured",
@@ -36508,7 +36587,11 @@
         {
           "id": "fractured.forgemarked|3",
           "text": "Perfect Forgemark (Weapons)",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "完美熔爐標記 (武器)",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.forgemarked|5",
@@ -36603,7 +36686,11 @@
         {
           "id": "fractured.stat_101185621",
           "text": "Trigger Accelerated Growth when you Drench an enemy",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "當你使一名敵人濕透時，觸發飛速生長",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_1014398896",
@@ -38154,8 +38241,8 @@
           "text": "Grants Skill: Sigil of Power",
           "type": "fractured",
           "zh_tw": {
-            "text": "賦予技能: 咒符之力",
-            "source": "poe2db_dynamic"
+            "text": "賦予技能：",
+            "source": "official"
           }
         },
         {
@@ -38395,7 +38482,11 @@
         {
           "id": "fractured.stat_2083919829",
           "text": "Trigger Elemental Discharge when you Consume Ignite",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "消耗點燃時，觸發元素解放",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_2087242495",
@@ -45899,8 +45990,8 @@
           "text": "Grants Skill: Heart of Ice",
           "type": "fractured",
           "zh_tw": {
-            "text": "賦予技能: 冰雪之心",
-            "source": "poe2db_dynamic"
+            "text": "賦予技能：冰雪之心",
+            "source": "official"
           }
         },
         {
@@ -50476,6 +50567,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|1466",
+          "text": "Allocates Clawed Hammer",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置羊角錘",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|14761",
           "text": "Allocates Warlord Leader",
           "type": "crafted",
@@ -51495,7 +51595,11 @@
         {
           "id": "crafted.stat_2954116742|23557",
           "text": "Allocates Tawhoa's Overgrowth",
-          "type": "crafted"
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置塔赫亞的蔓生",
+            "source": "official"
+          }
         },
         {
           "id": "crafted.stat_2954116742|23630",
@@ -51548,6 +51652,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置冰風暴",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|23935",
+          "text": "Allocates Hinekora's Fury",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置悉妮蔻拉之怒",
             "source": "official"
           }
         },
@@ -51626,7 +51739,11 @@
         {
           "id": "crafted.stat_2954116742|24344",
           "text": "Allocates Viridi's Will",
-          "type": "crafted"
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置維里迪之志",
+            "source": "official"
+          }
         },
         {
           "id": "crafted.stat_2954116742|24438",
@@ -52471,6 +52588,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置緩慢燃燒",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|31356",
+          "text": "Allocates Avalanche",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置雪崩",
             "source": "official"
           }
         },
@@ -56962,6 +57088,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|63659",
+          "text": "Allocates Clever Construction",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置巧妙構築",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|63739",
           "text": "Allocates Vigorous Remnants",
           "type": "crafted",
@@ -58705,7 +58840,11 @@
         {
           "id": "enchant.stat_1030618737",
           "text": "When stealing #, instead gain a random Rare Monster Modifier for 20 seconds",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "偷取#時，改為獲得一條隨機的稀有怪物詞綴，持續20秒",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_1037193709",
@@ -58755,7 +58894,11 @@
         {
           "id": "enchant.stat_1263439668",
           "text": "When stealing #, instead gain a random Shrine buff for 20 seconds",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "偷取#時，改為獲得一個隨機神殿增益，持續20秒",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_1315743832",
@@ -59903,7 +60046,11 @@
         {
           "id": "enchant.stat_2954116742|14865",
           "text": "Allocates Grandstanding",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置譁眾取寵",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|14934",
@@ -61056,7 +61203,11 @@
         {
           "id": "enchant.stat_2954116742|23557",
           "text": "Allocates Tawhoa's Overgrowth",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置塔赫亞的蔓生",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|23630",
@@ -61115,7 +61266,11 @@
         {
           "id": "enchant.stat_2954116742|23935",
           "text": "Allocates Hinekora's Fury",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置悉妮蔻拉之怒",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|23939",
@@ -61192,7 +61347,11 @@
         {
           "id": "enchant.stat_2954116742|24344",
           "text": "Allocates Viridi's Will",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置維里迪之志",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|24387",
@@ -61935,7 +62094,11 @@
         {
           "id": "enchant.stat_2954116742|29530",
           "text": "Allocates Solaris' Wrath",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置日耀之怒",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|2967",
@@ -62264,7 +62427,11 @@
         {
           "id": "enchant.stat_2954116742|32094",
           "text": "Allocates Congelation",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置冰凝",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|32128",
@@ -62422,7 +62589,11 @@
         {
           "id": "enchant.stat_2954116742|32979",
           "text": "Allocates Blademaster",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置刀刃宗師",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|33059",
@@ -62535,7 +62706,11 @@
         {
           "id": "enchant.stat_2954116742|33755",
           "text": "Allocates Instilled Venom",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置灌注劇毒",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|338",
@@ -63593,7 +63768,11 @@
         {
           "id": "enchant.stat_2954116742|40926",
           "text": "Allocates Despoliation",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置掠奪",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|40985",
@@ -64607,7 +64786,11 @@
         {
           "id": "enchant.stat_2954116742|47490",
           "text": "Allocates For Honour",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置為了榮譽",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|47514",
@@ -65405,7 +65588,11 @@
         {
           "id": "enchant.stat_2954116742|52880",
           "text": "Allocates Vampiric Transfusion",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置吸血傳輸",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|52971",
@@ -65590,7 +65777,11 @@
         {
           "id": "enchant.stat_2954116742|53835",
           "text": "Allocates Lunaris' Despair",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置月影之哀",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|53853",
@@ -66113,7 +66304,11 @@
         {
           "id": "enchant.stat_2954116742|56959",
           "text": "Allocates Groundbreaking",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置撼地",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|56988",
@@ -67824,7 +68019,11 @@
         {
           "id": "enchant.stat_3139889462",
           "text": "When stealing #, instead gain a random Abyss Modifier for 20 seconds",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "偷取#時，改為獲得一條隨機的深淵詞綴，持續20秒",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_3175163625",
@@ -68516,7 +68715,11 @@
         {
           "id": "rune.stat_1062190843",
           "text": "# to Level of all Storm Skill Gems",
-          "type": "augment"
+          "type": "augment",
+          "zh_tw": {
+            "text": "#全部風暴技能寶石等級",
+            "source": "official"
+          }
         },
         {
           "id": "rune.stat_1073847159",
@@ -70516,7 +70719,7 @@
             "template": "衝刺時增加{0}%符文保護回復率",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Rune",
+              "url": "https://poe2db.tw/us/Runic_Ward",
               "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
             }
           }
@@ -71072,13 +71275,8 @@
           "text": "Bonded: #% reduced Damage taken from Projectile Hits",
           "type": "augment",
           "zh_tw": {
-            "text": "減少#%承受來自投射物擊中的傷害",
-            "template": "減少{0}%承受來自投射物擊中的傷害",
-            "source": "poe2db_verified_html",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Rune",
-              "key": "[\"Legacy_of_Legionstride\",\"bondedMod\",\"Boots\",[]]"
-            }
+            "text": "命定: 減少#%承受來自投射物擊中的傷害",
+            "source": "official"
           }
         },
         {
@@ -71533,7 +71731,7 @@
             "template": "增加{0}%招架距離",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Block",
+              "url": "https://poe2db.tw/us/Parry",
               "key": "[\"Idol_of_Silk\",\"bondedMod\",\"Bucklers\",[]]"
             }
           }
@@ -72325,6 +72523,15 @@
           "type": "augment",
           "zh_tw": {
             "text": "每個被擊殺的敵人，獲得#生命",
+            "source": "official"
+          }
+        },
+        {
+          "id": "rune.stat_3703496511",
+          "text": "Intimidate Enemies on Block for # second",
+          "type": "augment",
+          "zh_tw": {
+            "text": "格擋時威嚇敵人，持續#秒",
             "source": "official"
           }
         },
@@ -84703,7 +84910,11 @@
         {
           "id": "skill.triggered_elemental_discharge_on_consume_ignite",
           "text": "Grants Skill: Level # Elemental Discharge",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 元素解放",
+            "source": "official"
+          }
         },
         {
           "id": "skill.triggered_empowered_moonbeam_from_power_charge",
@@ -84717,7 +84928,11 @@
         {
           "id": "skill.triggered_explosive_growth_spell_on_drench",
           "text": "Grants Skill: Level # Accelerated Growth",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 飛速生長",
+            "source": "official"
+          }
         },
         {
           "id": "skill.triggered_flesh_chunks_on_kill",
