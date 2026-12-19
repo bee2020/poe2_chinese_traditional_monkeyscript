@@ -346,7 +346,11 @@
         {
           "id": "explicit.forgemarked|10",
           "text": "Forgemark (Jewel)",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "熔爐標記 (珠寶)",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.forgemarked|11",
@@ -12717,6 +12721,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|1594",
+          "text": "Allocates Spring Forest",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置暖秋密林",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|15986",
           "text": "Allocates Building Toxins",
           "type": "explicit",
@@ -13316,6 +13329,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置模範",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|20827",
+          "text": "Allocates Full Counter",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置全面反擊",
             "source": "official"
           }
         },
@@ -14247,6 +14269,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|28195",
+          "text": "Allocates Potent Port",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置強勁烈酒",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|28267",
           "text": "Allocates Desensitisation",
           "type": "explicit",
@@ -14639,6 +14670,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置封鎖",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|31755",
+          "text": "Allocates Vivisection",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置活體解剖",
             "source": "official"
           }
         },
@@ -16454,7 +16494,11 @@
         {
           "id": "explicit.stat_2954116742|44322",
           "text": "Allocates Substitution",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置替身",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2954116742|44330",
@@ -16525,6 +16569,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置氣勢",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|44914",
+          "text": "Allocates Eye for Trouble",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置洞察麻煩",
             "source": "official"
           }
         },
@@ -16988,6 +17041,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|47994",
+          "text": "Allocates Careful Planning",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置審慎計畫",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|48006",
           "text": "Allocates Devastation",
           "type": "explicit",
@@ -17155,6 +17217,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置武裝力量",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|4914",
+          "text": "Allocates Deep Chalice",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置深厚聖杯",
             "source": "official"
           }
         },
@@ -18140,6 +18211,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|56156",
+          "text": "Allocates Tempered Chalice",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置焠火聖杯",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|56237",
           "text": "Allocates Enhancing Attacks",
           "type": "explicit",
@@ -18424,6 +18504,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置受訓哨戒塔",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|5780",
+          "text": "Allocates Forager",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置採集者",
             "source": "official"
           }
         },
@@ -23203,6 +23292,11 @@
           }
         },
         {
+          "id": "explicit.stat_3509044263",
+          "text": "Unaffected by Bleeding",
+          "type": "explicit"
+        },
+        {
           "id": "explicit.stat_3509362078",
           "text": "#% increased Evasion Rating from Equipped Body Armour",
           "type": "explicit",
@@ -25123,7 +25217,11 @@
         {
           "id": "explicit.stat_3831171903|35",
           "text": "Arcane Archery",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "秘能箭術",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3831171903|36",
@@ -25137,7 +25235,11 @@
         {
           "id": "explicit.stat_3831171903|37",
           "text": "Trarthan Rebellion Technique",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "特拉特斯叛軍之技",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3831171903|38",
@@ -27015,7 +27117,11 @@
         {
           "id": "explicit.stat_4055634389",
           "text": "Minions deal #% increased Damage per 100 of your maximum Life",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "你每有100最大生命，即增加#%召喚物傷害",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_4056809290",
@@ -28001,7 +28107,11 @@
         {
           "id": "explicit.stat_4239475342",
           "text": "Minions have #% increased Critical Hit Chance per 100 of your maximum Life",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "你每有100最大生命，即增加#%召喚物暴擊率",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_4240116297",
@@ -30027,7 +30137,11 @@
         {
           "id": "explicit.stat_448592698|258",
           "text": "+# to Level of all Echoing Strikes Skills",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部迴響打擊技能+#等級",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_448592698|259",
@@ -30356,7 +30470,11 @@
         {
           "id": "explicit.stat_448592698|291",
           "text": "+# to Level of all Jagged Edge Skills",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "全部裂碎刺刃技能+#等級",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_448592698|292",
@@ -36532,7 +36650,11 @@
         {
           "id": "fractured.forgemarked|10",
           "text": "Forgemark (Jewel)",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "熔爐標記 (珠寶)",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.forgemarked|11",
@@ -46499,6 +46621,15 @@
           }
         },
         {
+          "id": "fractured.stat_3350279336",
+          "text": "#% increased Cost Efficiency of Attacks",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "增加#%攻擊消耗效用",
+            "source": "official"
+          }
+        },
+        {
           "id": "fractured.stat_335885735",
           "text": "Bears the Mark of the Abyssal Lord",
           "type": "fractured",
@@ -50729,6 +50860,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|1594",
+          "text": "Allocates Spring Forest",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置暖秋密林",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|15986",
           "text": "Allocates Building Toxins",
           "type": "crafted",
@@ -51328,6 +51468,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置模範",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|20827",
+          "text": "Allocates Full Counter",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置全面反擊",
             "source": "official"
           }
         },
@@ -52250,6 +52399,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|28195",
+          "text": "Allocates Potent Port",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置強勁烈酒",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|28267",
           "text": "Allocates Desensitisation",
           "type": "crafted",
@@ -52642,6 +52800,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置封鎖",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|31755",
+          "text": "Allocates Vivisection",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置活體解剖",
             "source": "official"
           }
         },
@@ -54439,7 +54606,11 @@
         {
           "id": "crafted.stat_2954116742|44322",
           "text": "Allocates Substitution",
-          "type": "crafted"
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置替身",
+            "source": "official"
+          }
         },
         {
           "id": "crafted.stat_2954116742|44330",
@@ -54510,6 +54681,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置氣勢",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|44914",
+          "text": "Allocates Eye for Trouble",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置洞察麻煩",
             "source": "official"
           }
         },
@@ -54973,6 +55153,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|47994",
+          "text": "Allocates Careful Planning",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置審慎計畫",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|48006",
           "text": "Allocates Devastation",
           "type": "crafted",
@@ -55140,6 +55329,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置武裝力量",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|4914",
+          "text": "Allocates Deep Chalice",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置深厚聖杯",
             "source": "official"
           }
         },
@@ -56125,6 +56323,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|56156",
+          "text": "Allocates Tempered Chalice",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置焠火聖杯",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|56237",
           "text": "Allocates Enhancing Attacks",
           "type": "crafted",
@@ -56400,6 +56607,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置受訓哨戒塔",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|5780",
+          "text": "Allocates Forager",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置採集者",
             "source": "official"
           }
         },
@@ -64272,7 +64488,11 @@
         {
           "id": "enchant.stat_2954116742|44322",
           "text": "Allocates Substitution",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置替身",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|44330",
@@ -64358,7 +64578,11 @@
         {
           "id": "enchant.stat_2954116742|44914",
           "text": "Allocates Eye for Trouble",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置洞察麻煩",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|44917",
@@ -65020,7 +65244,11 @@
         {
           "id": "enchant.stat_2954116742|4914",
           "text": "Allocates Deep Chalice",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置深厚聖杯",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|49214",
@@ -65106,7 +65334,11 @@
         {
           "id": "enchant.stat_2954116742|49770",
           "text": "Allocates Blade Transistor",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置刀刃電晶體",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|4985",
@@ -68447,7 +68679,11 @@
         {
           "id": "enchant.stat_507999380",
           "text": "When stealing #, instead gain a random Runic Modifier for 20 seconds",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "偷取#時，改為獲得一條隨機符文詞綴，持續20秒",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_548198834",
@@ -68844,6 +69080,15 @@
           }
         },
         {
+          "id": "rune.stat_1207517985",
+          "text": "Use a Random Charm when you Deflect a Hit",
+          "type": "augment",
+          "zh_tw": {
+            "text": "當你偏斜一次擊中使用一個隨機護符",
+            "source": "official"
+          }
+        },
+        {
           "id": "rune.stat_1228682002",
           "text": "#% chance when you gain an Endurance Charge to gain an additional Endurance Charge",
           "type": "augment",
@@ -69006,7 +69251,7 @@
             "template": "增加{0}%命中值",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Mark",
+              "url": "https://poe2db.tw/us/Hit_Damage",
               "key": "[\"Carved_Cunning\",\"bondedMod\",\"Helmets\",[]]"
             }
           }
@@ -70269,6 +70514,20 @@
           }
         },
         {
+          "id": "rune.stat_2140782379",
+          "text": "Bonded: #% increased Parry Damage",
+          "type": "augment",
+          "zh_tw": {
+            "text": "增加#%招架傷害",
+            "template": "增加{0}%招架傷害",
+            "source": "poe2db_verified_html",
+            "evidence": {
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Dunkelhalt\",\"bondedMod\",\"Bucklers\",[]]"
+            }
+          }
+        },
+        {
           "id": "rune.stat_2148999925",
           "text": "# to Level of all Warcry Skill Gems",
           "type": "augment",
@@ -70719,7 +70978,7 @@
             "template": "衝刺時增加{0}%符文保護回復率",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Runic_Ward",
+              "url": "https://poe2db.tw/us/Rune",
               "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
             }
           }
@@ -71893,6 +72152,20 @@
           "id": "rune.stat_3257561708",
           "text": "When you generate an Endurance Charge, Allies in your Presence generate that Charge instead",
           "type": "augment"
+        },
+        {
+          "id": "rune.stat_3257673347",
+          "text": "Bonded: #% to Thorns Critical Hit Chance",
+          "type": "augment",
+          "zh_tw": {
+            "text": "#%荊棘的暴擊率",
+            "template": "{0}%荊棘的暴擊率",
+            "source": "poe2db_verified_html",
+            "evidence": {
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Briarpatch\",\"implicitMod\",\"Boots\",[]]"
+            }
+          }
         },
         {
           "id": "rune.stat_3261801346",
@@ -73094,7 +73367,7 @@
             "template": "滿血的敵人無法閃避你的擊中",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Mark",
+              "url": "https://poe2db.tw/us/Hit_Damage",
               "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
             }
           }
@@ -73173,6 +73446,15 @@
           "type": "augment",
           "zh_tw": {
             "text": "你存在範圍中盟友獲得等同於#%傷害的額外隨機一種元素傷害",
+            "source": "official"
+          }
+        },
+        {
+          "id": "rune.stat_420762674",
+          "text": "Allies in your Presence Regenerate Mana equal to #% of your maximum Mana per second",
+          "type": "augment",
+          "zh_tw": {
+            "text": "你存在範圍內的友方會每秒回復等同於你#%最大魔力的魔力",
             "source": "official"
           }
         },
@@ -73966,6 +74248,15 @@
           }
         },
         {
+          "id": "rune.stat_839061788",
+          "text": "Allies in your Presence Regenerate Life equal to #% of your maximum Life per second",
+          "type": "augment",
+          "zh_tw": {
+            "text": "你存在範圍內的友方會每秒回復等同於你#%最大生命的生命",
+            "source": "official"
+          }
+        },
+        {
           "id": "rune.stat_839375491",
           "text": "Bonded: Minions Revive #% faster",
           "type": "augment",
@@ -74177,13 +74468,8 @@
           "text": "Bonded: #% increased Impale Magnitude",
           "type": "augment",
           "zh_tw": {
-            "text": "增加#%穿刺幅度",
-            "template": "增加{0}%穿刺幅度",
-            "source": "poe2db_verified_html",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Rune",
-              "key": "[\"Ancient_Rune_of_Mechanism\",\"bondedMod\",\"Traps\",[]]"
-            }
+            "text": "命定: 增加#%穿刺幅度",
+            "source": "official"
           }
         },
         {
@@ -83586,7 +83872,11 @@
         {
           "id": "skill.cloak_of_darkness",
           "text": "Grants Skill: Level # Cloak of Darkness",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 影蔽防護",
+            "source": "official"
+          }
         },
         {
           "id": "skill.coiling_bolts",
@@ -84734,7 +85024,11 @@
         {
           "id": "skill.spirits_of_solerai",
           "text": "Grants Skill: Level # Spirits of Solerai",
-          "type": "skill"
+          "type": "skill",
+          "zh_tw": {
+            "text": "賦予技能: 等級 # 索拉萊之魂",
+            "source": "official"
+          }
         },
         {
           "id": "skill.starborn_onslaught",

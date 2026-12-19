@@ -2899,7 +2899,7 @@
           "type": "鎖鍊頭冠",
           "name": "禁忌凝視 鎖鍊頭冠",
           "text": "禁忌凝視 鎖鍊頭冠 鎖鍊頭冠",
-          "source": "poe2db_crawler"
+          "source": "cache"
         }
       },
       {
@@ -7320,7 +7320,7 @@
         "type": "Runeforged Array Buckler",
         "zh_tw": {
           "type": "符鍛排列輕盾",
-          "source": "poe2db_crawler"
+          "source": "cache"
         }
       },
       {
@@ -7355,7 +7355,7 @@
         "type": "Runeforged Aureate Targe",
         "zh_tw": {
           "type": "符鍛鍍金圓盾",
-          "source": "poe2db_crawler"
+          "source": "cache"
         }
       },
       {
@@ -14098,7 +14098,7 @@
         "type": "Runemastered Studded Boots",
         "zh_tw": {
           "type": "符煉鉚釘長靴",
-          "source": "poe2db_crawler"
+          "source": "cache"
         }
       },
       {
@@ -14112,7 +14112,7 @@
           "type": "符煉鉚釘長靴",
           "name": "雷霆步伐",
           "text": "雷霆步伐 符煉鉚釘長靴",
-          "source": "poe2db_crawler"
+          "source": "cache"
         }
       },
       {
@@ -20972,21 +20972,21 @@
         "type": "Sanguar Oil",
         "zh_tw": {
           "type": "腥紅銀錠",
-          "source": "poe2db_crawler"
+          "source": "cache"
         }
       },
       {
         "type": "Sanguar Resin",
         "zh_tw": {
           "type": "腥紅銅錠",
-          "source": "poe2db_crawler"
+          "source": "cache"
         }
       },
       {
         "type": "Sanguar Thread",
         "zh_tw": {
           "type": "腥紅皮革",
-          "source": "poe2db_crawler"
+          "source": "cache"
         }
       },
       {
