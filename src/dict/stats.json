@@ -382,7 +382,11 @@
         {
           "id": "explicit.forgemarked|14",
           "text": "Bloodmarked by Sevira (Jewellery)",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "瑟薇拉的鮮血標記 (飾品)",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.forgemarked|16",
@@ -5169,7 +5173,11 @@
         {
           "id": "explicit.stat_1855381243",
           "text": "#% increased Damage over Time per 100 maximum Life",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "每100最大生命，即增加#%持續傷害",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_185580205",
@@ -5894,7 +5902,11 @@
         {
           "id": "explicit.stat_1969228249",
           "text": "#% increased Decay inflicted per 100 maximum Life",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "每100最大生命，即增加#%施加的衰敗量",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1972391381",
@@ -12586,6 +12598,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|14865",
+          "text": "Allocates Grandstanding",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置譁眾取寵",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|14934",
           "text": "Allocates Spiral into Mania",
           "type": "explicit",
@@ -13995,6 +14016,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置統御",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|26278",
+          "text": "Allocates Giants Bellow",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置巨人咆哮",
             "source": "official"
           }
         },
@@ -16006,6 +16036,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|40904",
+          "text": "Allocates Vastiri Storm",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置瓦斯提里風暴",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|4091",
           "text": "Allocates Left Ventricle",
           "type": "explicit",
@@ -16362,6 +16401,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置引領之手",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|43370",
+          "text": "Allocates Champion of Sarn",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置薩恩冠軍",
             "source": "official"
           }
         },
@@ -17019,6 +17067,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置多重箭矢",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|47569",
+          "text": "Allocates A Debt to Darkness",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置黑暗之債",
             "source": "official"
           }
         },
@@ -18182,6 +18239,11 @@
             "text": "配置衰老詛咒",
             "source": "official"
           }
+        },
+        {
+          "id": "explicit.stat_2954116742|55982",
+          "text": "Allocates Necrosectomy",
+          "type": "explicit"
         },
         {
           "id": "explicit.stat_2954116742|56016",
@@ -36686,7 +36748,11 @@
         {
           "id": "fractured.forgemarked|14",
           "text": "Bloodmarked by Sevira (Jewellery)",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "瑟薇拉的鮮血標記 (飾品)",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.forgemarked|18",
@@ -36712,6 +36778,15 @@
           "type": "fractured",
           "zh_tw": {
             "text": "完美熔爐標記 (武器)",
+            "source": "official"
+          }
+        },
+        {
+          "id": "fractured.forgemarked|4",
+          "text": "Forgemark (Armour)",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "熔爐標記 (護甲)",
             "source": "official"
           }
         },
@@ -50725,6 +50800,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|14865",
+          "text": "Allocates Grandstanding",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置譁眾取寵",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|14934",
           "text": "Allocates Spiral into Mania",
           "type": "crafted",
@@ -52134,6 +52218,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置統御",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|26278",
+          "text": "Allocates Giants Bellow",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置巨人咆哮",
             "source": "official"
           }
         },
@@ -54127,6 +54220,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|40904",
+          "text": "Allocates Vastiri Storm",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置瓦斯提里風暴",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|4091",
           "text": "Allocates Left Ventricle",
           "type": "crafted",
@@ -54487,6 +54589,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|43370",
+          "text": "Allocates Champion of Sarn",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置薩恩冠軍",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|43396",
           "text": "Allocates Tasalio's Torrent",
           "type": "crafted",
@@ -54582,6 +54693,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置連續施法",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|4423",
+          "text": "Allocates Blighted Blade",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置凋落之刃",
             "source": "official"
           }
         },
@@ -55131,6 +55251,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置多重箭矢",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|47569",
+          "text": "Allocates A Debt to Darkness",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置黑暗之債",
             "source": "official"
           }
         },
@@ -56294,6 +56423,11 @@
             "text": "配置衰老詛咒",
             "source": "official"
           }
+        },
+        {
+          "id": "crafted.stat_2954116742|55982",
+          "text": "Allocates Necrosectomy",
+          "type": "crafted"
         },
         {
           "id": "crafted.stat_2954116742|56016",
@@ -60406,7 +60540,11 @@
         {
           "id": "enchant.stat_2954116742|15740",
           "text": "Allocates Conjurer's Cocktail",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置法師雞尾酒",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|15825",
@@ -69251,7 +69389,7 @@
             "template": "增加{0}%命中值",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Hit_Damage",
+              "url": "https://poe2db.tw/us/Mark",
               "key": "[\"Carved_Cunning\",\"bondedMod\",\"Helmets\",[]]"
             }
           }
@@ -73367,7 +73505,7 @@
             "template": "滿血的敵人無法閃避你的擊中",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Hit_Damage",
+              "url": "https://poe2db.tw/us/Mark",
               "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
             }
           }
@@ -73556,7 +73694,11 @@
         {
           "id": "rune.stat_4267287107",
           "text": "Bonded: #% increased effects of Rage",
-          "type": "augment"
+          "type": "augment",
+          "zh_tw": {
+            "text": "命定: 增加#%盛怒效果",
+            "source": "official"
+          }
         },
         {
           "id": "rune.stat_4282982513",
@@ -74041,6 +74183,20 @@
           }
         },
         {
+          "id": "rune.stat_759088670",
+          "text": "Bonded: #% increased Critical Hit chance with Ambushing Skills",
+          "type": "augment",
+          "zh_tw": {
+            "text": "伏擊技能增加#%暴擊率",
+            "template": "伏擊技能增加{0}%暴擊率",
+            "source": "poe2db_verified_html",
+            "evidence": {
+              "url": "https://poe2db.tw/us/Rune",
+              "key": "[\"Legacy_of_Seskes_Spoon\",\"bondedMod\",\"Daggers\",[]]"
+            }
+          }
+        },
+        {
           "id": "rune.stat_762761075",
           "text": "#% less Mana Regeneration Rate",
           "type": "augment",
@@ -74478,6 +74634,15 @@
           "type": "augment",
           "zh_tw": {
             "text": "增加#%技能速度",
+            "source": "official"
+          }
+        },
+        {
+          "id": "rune.stat_973826230",
+          "text": "Hits Daze enemies that are on full life",
+          "type": "augment",
+          "zh_tw": {
+            "text": "擊中會使滿血的敵人目眩",
             "source": "official"
           }
         },

@@ -4,313 +4,20 @@
     "items": {
       "added": [],
       "removed": [],
-      "modified": [
-        {
-          "key": "[\"entry\",\"armour\",[\"Chain Tiara\",\"Forbidden Gaze\"]]",
-          "desc": "[armour] Forbidden Gaze Chain Tiara",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Forbidden Gaze Chain Tiara",
-            "original": {
-              "type": "Chain Tiara",
-              "text": "Forbidden Gaze Chain Tiara",
-              "name": "Forbidden Gaze",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "鎖鍊頭冠",
-              "name": "禁忌凝視 鎖鍊頭冠",
-              "text": "禁忌凝視 鎖鍊頭冠 鎖鍊頭冠"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Forbidden Gaze Chain Tiara",
-            "original": {
-              "type": "Chain Tiara",
-              "text": "Forbidden Gaze Chain Tiara",
-              "name": "Forbidden Gaze",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "鎖鍊頭冠",
-              "name": "禁忌凝視 鎖鍊頭冠",
-              "text": "禁忌凝視 鎖鍊頭冠 鎖鍊頭冠"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runeforged Array Buckler\",\"\"]]",
-          "desc": "[armour] Runeforged Array Buckler",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runeforged Array Buckler",
-            "original": {
-              "type": "Runeforged Array Buckler"
-            },
-            "translation": {
-              "type": "符鍛排列輕盾"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runeforged Array Buckler",
-            "original": {
-              "type": "Runeforged Array Buckler"
-            },
-            "translation": {
-              "type": "符鍛排列輕盾"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runeforged Aureate Targe\",\"\"]]",
-          "desc": "[armour] Runeforged Aureate Targe",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runeforged Aureate Targe",
-            "original": {
-              "type": "Runeforged Aureate Targe"
-            },
-            "translation": {
-              "type": "符鍛鍍金圓盾"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runeforged Aureate Targe",
-            "original": {
-              "type": "Runeforged Aureate Targe"
-            },
-            "translation": {
-              "type": "符鍛鍍金圓盾"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Studded Boots\",\"\"]]",
-          "desc": "[armour] Runemastered Studded Boots",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runemastered Studded Boots",
-            "original": {
-              "type": "Runemastered Studded Boots"
-            },
-            "translation": {
-              "type": "符煉鉚釘長靴"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runemastered Studded Boots",
-            "original": {
-              "type": "Runemastered Studded Boots"
-            },
-            "translation": {
-              "type": "符煉鉚釘長靴"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Studded Boots\",\"Thunderstep\"]]",
-          "desc": "[armour] Thunderstep Runemastered Studded Boots",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Thunderstep Runemastered Studded Boots",
-            "original": {
-              "type": "Runemastered Studded Boots",
-              "text": "Thunderstep Runemastered Studded Boots",
-              "name": "Thunderstep",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉鉚釘長靴",
-              "name": "雷霆步伐",
-              "text": "雷霆步伐 符煉鉚釘長靴"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Thunderstep Runemastered Studded Boots",
-            "original": {
-              "type": "Runemastered Studded Boots",
-              "text": "Thunderstep Runemastered Studded Boots",
-              "name": "Thunderstep",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉鉚釘長靴",
-              "name": "雷霆步伐",
-              "text": "雷霆步伐 符煉鉚釘長靴"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"currency\",[\"Sanguar Oil\",\"\"]]",
-          "desc": "[currency] Sanguar Oil",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[currency] Sanguar Oil",
-            "original": {
-              "type": "Sanguar Oil"
-            },
-            "translation": {
-              "type": "腥紅銀錠"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[currency] Sanguar Oil",
-            "original": {
-              "type": "Sanguar Oil"
-            },
-            "translation": {
-              "type": "腥紅銀錠"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"currency\",[\"Sanguar Resin\",\"\"]]",
-          "desc": "[currency] Sanguar Resin",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[currency] Sanguar Resin",
-            "original": {
-              "type": "Sanguar Resin"
-            },
-            "translation": {
-              "type": "腥紅銅錠"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[currency] Sanguar Resin",
-            "original": {
-              "type": "Sanguar Resin"
-            },
-            "translation": {
-              "type": "腥紅銅錠"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"currency\",[\"Sanguar Thread\",\"\"]]",
-          "desc": "[currency] Sanguar Thread",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[currency] Sanguar Thread",
-            "original": {
-              "type": "Sanguar Thread"
-            },
-            "translation": {
-              "type": "腥紅皮革"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[currency] Sanguar Thread",
-            "original": {
-              "type": "Sanguar Thread"
-            },
-            "translation": {
-              "type": "腥紅皮革"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        }
-      ]
+      "modified": []
     },
     "stats": {
       "added": [
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|1594\"]",
-          "desc": "[crafted] Allocates Spring Forest",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|14865\"]",
+          "desc": "[crafted] Allocates Grandstanding",
           "original": {
-            "id": "crafted.stat_2954116742|1594",
-            "text": "Allocates Spring Forest",
+            "id": "crafted.stat_2954116742|14865",
+            "text": "Allocates Grandstanding",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置暖秋密林"
+            "text": "配置譁眾取寵"
           },
           "metadata": {
             "source": "official"
@@ -318,15 +25,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|20827\"]",
-          "desc": "[crafted] Allocates Full Counter",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|26278\"]",
+          "desc": "[crafted] Allocates Giants Bellow",
           "original": {
-            "id": "crafted.stat_2954116742|20827",
-            "text": "Allocates Full Counter",
+            "id": "crafted.stat_2954116742|26278",
+            "text": "Allocates Giants Bellow",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置全面反擊"
+            "text": "配置巨人咆哮"
           },
           "metadata": {
             "source": "official"
@@ -334,15 +41,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|28195\"]",
-          "desc": "[crafted] Allocates Potent Port",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|40904\"]",
+          "desc": "[crafted] Allocates Vastiri Storm",
           "original": {
-            "id": "crafted.stat_2954116742|28195",
-            "text": "Allocates Potent Port",
+            "id": "crafted.stat_2954116742|40904",
+            "text": "Allocates Vastiri Storm",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置強勁烈酒"
+            "text": "配置瓦斯提里風暴"
           },
           "metadata": {
             "source": "official"
@@ -350,15 +57,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|31755\"]",
-          "desc": "[crafted] Allocates Vivisection",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|43370\"]",
+          "desc": "[crafted] Allocates Champion of Sarn",
           "original": {
-            "id": "crafted.stat_2954116742|31755",
-            "text": "Allocates Vivisection",
+            "id": "crafted.stat_2954116742|43370",
+            "text": "Allocates Champion of Sarn",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置活體解剖"
+            "text": "配置薩恩冠軍"
           },
           "metadata": {
             "source": "official"
@@ -366,15 +73,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|44914\"]",
-          "desc": "[crafted] Allocates Eye for Trouble",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|4423\"]",
+          "desc": "[crafted] Allocates Blighted Blade",
           "original": {
-            "id": "crafted.stat_2954116742|44914",
-            "text": "Allocates Eye for Trouble",
+            "id": "crafted.stat_2954116742|4423",
+            "text": "Allocates Blighted Blade",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置洞察麻煩"
+            "text": "配置凋落之刃"
           },
           "metadata": {
             "source": "official"
@@ -382,15 +89,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|47994\"]",
-          "desc": "[crafted] Allocates Careful Planning",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|47569\"]",
+          "desc": "[crafted] Allocates A Debt to Darkness",
           "original": {
-            "id": "crafted.stat_2954116742|47994",
-            "text": "Allocates Careful Planning",
+            "id": "crafted.stat_2954116742|47569",
+            "text": "Allocates A Debt to Darkness",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置審慎計畫"
+            "text": "配置黑暗之債"
           },
           "metadata": {
             "source": "official"
@@ -398,63 +105,27 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|4914\"]",
-          "desc": "[crafted] Allocates Deep Chalice",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|55982\"]",
+          "desc": "[crafted] Allocates Necrosectomy",
           "original": {
-            "id": "crafted.stat_2954116742|4914",
-            "text": "Allocates Deep Chalice",
+            "id": "crafted.stat_2954116742|55982",
+            "text": "Allocates Necrosectomy",
             "type": "crafted"
           },
-          "translation": {
-            "text": "配置深厚聖杯"
-          },
-          "metadata": {
-            "source": "official"
-          },
+          "translation": {},
+          "metadata": {},
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|56156\"]",
-          "desc": "[crafted] Allocates Tempered Chalice",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|14865\"]",
+          "desc": "[explicit] Allocates Grandstanding",
           "original": {
-            "id": "crafted.stat_2954116742|56156",
-            "text": "Allocates Tempered Chalice",
-            "type": "crafted"
-          },
-          "translation": {
-            "text": "配置焠火聖杯"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|5780\"]",
-          "desc": "[crafted] Allocates Forager",
-          "original": {
-            "id": "crafted.stat_2954116742|5780",
-            "text": "Allocates Forager",
-            "type": "crafted"
-          },
-          "translation": {
-            "text": "配置採集者"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|1594\"]",
-          "desc": "[explicit] Allocates Spring Forest",
-          "original": {
-            "id": "explicit.stat_2954116742|1594",
-            "text": "Allocates Spring Forest",
+            "id": "explicit.stat_2954116742|14865",
+            "text": "Allocates Grandstanding",
             "type": "explicit"
           },
           "translation": {
-            "text": "配置暖秋密林"
+            "text": "配置譁眾取寵"
           },
           "metadata": {
             "source": "official"
@@ -462,15 +133,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|20827\"]",
-          "desc": "[explicit] Allocates Full Counter",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|26278\"]",
+          "desc": "[explicit] Allocates Giants Bellow",
           "original": {
-            "id": "explicit.stat_2954116742|20827",
-            "text": "Allocates Full Counter",
+            "id": "explicit.stat_2954116742|26278",
+            "text": "Allocates Giants Bellow",
             "type": "explicit"
           },
           "translation": {
-            "text": "配置全面反擊"
+            "text": "配置巨人咆哮"
           },
           "metadata": {
             "source": "official"
@@ -478,15 +149,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|28195\"]",
-          "desc": "[explicit] Allocates Potent Port",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|40904\"]",
+          "desc": "[explicit] Allocates Vastiri Storm",
           "original": {
-            "id": "explicit.stat_2954116742|28195",
-            "text": "Allocates Potent Port",
+            "id": "explicit.stat_2954116742|40904",
+            "text": "Allocates Vastiri Storm",
             "type": "explicit"
           },
           "translation": {
-            "text": "配置強勁烈酒"
+            "text": "配置瓦斯提里風暴"
           },
           "metadata": {
             "source": "official"
@@ -494,15 +165,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|31755\"]",
-          "desc": "[explicit] Allocates Vivisection",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|43370\"]",
+          "desc": "[explicit] Allocates Champion of Sarn",
           "original": {
-            "id": "explicit.stat_2954116742|31755",
-            "text": "Allocates Vivisection",
+            "id": "explicit.stat_2954116742|43370",
+            "text": "Allocates Champion of Sarn",
             "type": "explicit"
           },
           "translation": {
-            "text": "配置活體解剖"
+            "text": "配置薩恩冠軍"
           },
           "metadata": {
             "source": "official"
@@ -510,15 +181,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|44914\"]",
-          "desc": "[explicit] Allocates Eye for Trouble",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|47569\"]",
+          "desc": "[explicit] Allocates A Debt to Darkness",
           "original": {
-            "id": "explicit.stat_2954116742|44914",
-            "text": "Allocates Eye for Trouble",
+            "id": "explicit.stat_2954116742|47569",
+            "text": "Allocates A Debt to Darkness",
             "type": "explicit"
           },
           "translation": {
-            "text": "配置洞察麻煩"
+            "text": "配置黑暗之債"
           },
           "metadata": {
             "source": "official"
@@ -526,75 +197,11 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|47994\"]",
-          "desc": "[explicit] Allocates Careful Planning",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|55982\"]",
+          "desc": "[explicit] Allocates Necrosectomy",
           "original": {
-            "id": "explicit.stat_2954116742|47994",
-            "text": "Allocates Careful Planning",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置審慎計畫"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|4914\"]",
-          "desc": "[explicit] Allocates Deep Chalice",
-          "original": {
-            "id": "explicit.stat_2954116742|4914",
-            "text": "Allocates Deep Chalice",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置深厚聖杯"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|56156\"]",
-          "desc": "[explicit] Allocates Tempered Chalice",
-          "original": {
-            "id": "explicit.stat_2954116742|56156",
-            "text": "Allocates Tempered Chalice",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置焠火聖杯"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|5780\"]",
-          "desc": "[explicit] Allocates Forager",
-          "original": {
-            "id": "explicit.stat_2954116742|5780",
-            "text": "Allocates Forager",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置採集者"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_3509044263\"]",
-          "desc": "[explicit] Unaffected by Bleeding",
-          "original": {
-            "id": "explicit.stat_3509044263",
-            "text": "Unaffected by Bleeding",
+            "id": "explicit.stat_2954116742|55982",
+            "text": "Allocates Necrosectomy",
             "type": "explicit"
           },
           "translation": {},
@@ -602,15 +209,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_3350279336\"]",
-          "desc": "[fractured] #% increased Cost Efficiency of Attacks",
+          "key": "[\"entry\",\"fractured\",\"fractured.forgemarked|4\"]",
+          "desc": "[fractured] Forgemark (Armour)",
           "original": {
-            "id": "fractured.stat_3350279336",
-            "text": "#% increased Cost Efficiency of Attacks",
+            "id": "fractured.forgemarked|4",
+            "text": "Forgemark (Armour)",
             "type": "fractured"
           },
           "translation": {
-            "text": "增加#%攻擊消耗效用"
+            "text": "熔爐標記 (護甲)"
           },
           "metadata": {
             "source": "official"
@@ -618,35 +225,19 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"rune\",\"rune.stat_1207517985\"]",
-          "desc": "[rune] Use a Random Charm when you Deflect a Hit",
+          "key": "[\"entry\",\"rune\",\"rune.stat_759088670\"]",
+          "desc": "[rune] Bonded: #% increased Critical Hit chance with Ambushing Skills",
           "original": {
-            "id": "rune.stat_1207517985",
-            "text": "Use a Random Charm when you Deflect a Hit",
+            "id": "rune.stat_759088670",
+            "text": "Bonded: #% increased Critical Hit chance with Ambushing Skills",
             "type": "augment"
           },
           "translation": {
-            "text": "當你偏斜一次擊中使用一個隨機護符"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_2140782379\"]",
-          "desc": "[rune] Bonded: #% increased Parry Damage",
-          "original": {
-            "id": "rune.stat_2140782379",
-            "text": "Bonded: #% increased Parry Damage",
-            "type": "augment"
-          },
-          "translation": {
-            "text": "增加#%招架傷害",
-            "template": "增加{0}%招架傷害",
+            "text": "伏擊技能增加#%暴擊率",
+            "template": "伏擊技能增加{0}%暴擊率",
             "evidence": {
               "url": "https://poe2db.tw/us/Rune",
-              "key": "[\"Legacy_of_Dunkelhalt\",\"bondedMod\",\"Bucklers\",[]]"
+              "key": "[\"Legacy_of_Seskes_Spoon\",\"bondedMod\",\"Daggers\",[]]"
             }
           },
           "metadata": {
@@ -655,52 +246,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"rune\",\"rune.stat_3257673347\"]",
-          "desc": "[rune] Bonded: #% to Thorns Critical Hit Chance",
+          "key": "[\"entry\",\"rune\",\"rune.stat_973826230\"]",
+          "desc": "[rune] Hits Daze enemies that are on full life",
           "original": {
-            "id": "rune.stat_3257673347",
-            "text": "Bonded: #% to Thorns Critical Hit Chance",
+            "id": "rune.stat_973826230",
+            "text": "Hits Daze enemies that are on full life",
             "type": "augment"
           },
           "translation": {
-            "text": "#%荊棘的暴擊率",
-            "template": "{0}%荊棘的暴擊率",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Rune",
-              "key": "[\"Legacy_of_Briarpatch\",\"implicitMod\",\"Boots\",[]]"
-            }
-          },
-          "metadata": {
-            "source": "poe2db_verified_html"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_420762674\"]",
-          "desc": "[rune] Allies in your Presence Regenerate Mana equal to #% of your maximum Mana per second",
-          "original": {
-            "id": "rune.stat_420762674",
-            "text": "Allies in your Presence Regenerate Mana equal to #% of your maximum Mana per second",
-            "type": "augment"
-          },
-          "translation": {
-            "text": "你存在範圍內的友方會每秒回復等同於你#%最大魔力的魔力"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_839061788\"]",
-          "desc": "[rune] Allies in your Presence Regenerate Life equal to #% of your maximum Life per second",
-          "original": {
-            "id": "rune.stat_839061788",
-            "text": "Allies in your Presence Regenerate Life equal to #% of your maximum Life per second",
-            "type": "augment"
-          },
-          "translation": {
-            "text": "你存在範圍內的友方會每秒回復等同於你#%最大生命的生命"
+            "text": "擊中會使滿血的敵人目眩"
           },
           "metadata": {
             "source": "official"
@@ -711,51 +265,17 @@
       "removed": [],
       "modified": [
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|44322\"]",
-          "desc": "[crafted] Allocates Substitution",
+          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|15740\"]",
+          "desc": "[enchant] Allocates Conjurer's Cocktail",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[crafted] Allocates Substitution",
+            "desc": "[enchant] Allocates Conjurer's Cocktail",
             "original": {
-              "id": "crafted.stat_2954116742|44322",
-              "text": "Allocates Substitution",
-              "type": "crafted"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[crafted] Allocates Substitution",
-            "original": {
-              "id": "crafted.stat_2954116742|44322",
-              "text": "Allocates Substitution",
-              "type": "crafted"
-            },
-            "translation": {
-              "text": "配置替身"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|44322\"]",
-          "desc": "[enchant] Allocates Substitution",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[enchant] Allocates Substitution",
-            "original": {
-              "id": "enchant.stat_2954116742|44322",
-              "text": "Allocates Substitution",
+              "id": "enchant.stat_2954116742|15740",
+              "text": "Allocates Conjurer's Cocktail",
               "type": "enchant"
             },
             "translation": {},
@@ -763,14 +283,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[enchant] Allocates Substitution",
+            "desc": "[enchant] Allocates Conjurer's Cocktail",
             "original": {
-              "id": "enchant.stat_2954116742|44322",
-              "text": "Allocates Substitution",
+              "id": "enchant.stat_2954116742|15740",
+              "text": "Allocates Conjurer's Cocktail",
               "type": "enchant"
             },
             "translation": {
-              "text": "配置替身"
+              "text": "配置法師雞尾酒"
             },
             "metadata": {
               "source": "official"
@@ -779,153 +299,17 @@
           }
         },
         {
-          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|44914\"]",
-          "desc": "[enchant] Allocates Eye for Trouble",
+          "key": "[\"entry\",\"explicit\",\"explicit.forgemarked|14\"]",
+          "desc": "[explicit] Bloodmarked by Sevira (Jewellery)",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[enchant] Allocates Eye for Trouble",
+            "desc": "[explicit] Bloodmarked by Sevira (Jewellery)",
             "original": {
-              "id": "enchant.stat_2954116742|44914",
-              "text": "Allocates Eye for Trouble",
-              "type": "enchant"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[enchant] Allocates Eye for Trouble",
-            "original": {
-              "id": "enchant.stat_2954116742|44914",
-              "text": "Allocates Eye for Trouble",
-              "type": "enchant"
-            },
-            "translation": {
-              "text": "配置洞察麻煩"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|4914\"]",
-          "desc": "[enchant] Allocates Deep Chalice",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[enchant] Allocates Deep Chalice",
-            "original": {
-              "id": "enchant.stat_2954116742|4914",
-              "text": "Allocates Deep Chalice",
-              "type": "enchant"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[enchant] Allocates Deep Chalice",
-            "original": {
-              "id": "enchant.stat_2954116742|4914",
-              "text": "Allocates Deep Chalice",
-              "type": "enchant"
-            },
-            "translation": {
-              "text": "配置深厚聖杯"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|49770\"]",
-          "desc": "[enchant] Allocates Blade Transistor",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[enchant] Allocates Blade Transistor",
-            "original": {
-              "id": "enchant.stat_2954116742|49770",
-              "text": "Allocates Blade Transistor",
-              "type": "enchant"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[enchant] Allocates Blade Transistor",
-            "original": {
-              "id": "enchant.stat_2954116742|49770",
-              "text": "Allocates Blade Transistor",
-              "type": "enchant"
-            },
-            "translation": {
-              "text": "配置刀刃電晶體"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"enchant\",\"enchant.stat_507999380\"]",
-          "desc": "[enchant] When stealing #, instead gain a random Runic Modifier for 20 seconds",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[enchant] When stealing #, instead gain a random Runic Modifier for 20 seconds",
-            "original": {
-              "id": "enchant.stat_507999380",
-              "text": "When stealing #, instead gain a random Runic Modifier for 20 seconds",
-              "type": "enchant"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[enchant] When stealing #, instead gain a random Runic Modifier for 20 seconds",
-            "original": {
-              "id": "enchant.stat_507999380",
-              "text": "When stealing #, instead gain a random Runic Modifier for 20 seconds",
-              "type": "enchant"
-            },
-            "translation": {
-              "text": "偷取#時，改為獲得一條隨機符文詞綴，持續20秒"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.forgemarked|10\"]",
-          "desc": "[explicit] Forgemark (Jewel)",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Forgemark (Jewel)",
-            "original": {
-              "id": "explicit.forgemarked|10",
-              "text": "Forgemark (Jewel)",
+              "id": "explicit.forgemarked|14",
+              "text": "Bloodmarked by Sevira (Jewellery)",
               "type": "explicit"
             },
             "translation": {},
@@ -933,14 +317,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[explicit] Forgemark (Jewel)",
+            "desc": "[explicit] Bloodmarked by Sevira (Jewellery)",
             "original": {
-              "id": "explicit.forgemarked|10",
-              "text": "Forgemark (Jewel)",
+              "id": "explicit.forgemarked|14",
+              "text": "Bloodmarked by Sevira (Jewellery)",
               "type": "explicit"
             },
             "translation": {
-              "text": "熔爐標記 (珠寶)"
+              "text": "瑟薇拉的鮮血標記 (飾品)"
             },
             "metadata": {
               "source": "official"
@@ -949,17 +333,17 @@
           }
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|44322\"]",
-          "desc": "[explicit] Allocates Substitution",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_1855381243\"]",
+          "desc": "[explicit] #% increased Damage over Time per 100 maximum Life",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[explicit] Allocates Substitution",
+            "desc": "[explicit] #% increased Damage over Time per 100 maximum Life",
             "original": {
-              "id": "explicit.stat_2954116742|44322",
-              "text": "Allocates Substitution",
+              "id": "explicit.stat_1855381243",
+              "text": "#% increased Damage over Time per 100 maximum Life",
               "type": "explicit"
             },
             "translation": {},
@@ -967,14 +351,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[explicit] Allocates Substitution",
+            "desc": "[explicit] #% increased Damage over Time per 100 maximum Life",
             "original": {
-              "id": "explicit.stat_2954116742|44322",
-              "text": "Allocates Substitution",
+              "id": "explicit.stat_1855381243",
+              "text": "#% increased Damage over Time per 100 maximum Life",
               "type": "explicit"
             },
             "translation": {
-              "text": "配置替身"
+              "text": "每100最大生命，即增加#%持續傷害"
             },
             "metadata": {
               "source": "official"
@@ -983,17 +367,17 @@
           }
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_3831171903|35\"]",
-          "desc": "[explicit] Arcane Archery",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_1969228249\"]",
+          "desc": "[explicit] #% increased Decay inflicted per 100 maximum Life",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[explicit] Arcane Archery",
+            "desc": "[explicit] #% increased Decay inflicted per 100 maximum Life",
             "original": {
-              "id": "explicit.stat_3831171903|35",
-              "text": "Arcane Archery",
+              "id": "explicit.stat_1969228249",
+              "text": "#% increased Decay inflicted per 100 maximum Life",
               "type": "explicit"
             },
             "translation": {},
@@ -1001,14 +385,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[explicit] Arcane Archery",
+            "desc": "[explicit] #% increased Decay inflicted per 100 maximum Life",
             "original": {
-              "id": "explicit.stat_3831171903|35",
-              "text": "Arcane Archery",
+              "id": "explicit.stat_1969228249",
+              "text": "#% increased Decay inflicted per 100 maximum Life",
               "type": "explicit"
             },
             "translation": {
-              "text": "秘能箭術"
+              "text": "每100最大生命，即增加#%施加的衰敗量"
             },
             "metadata": {
               "source": "official"
@@ -1017,187 +401,17 @@
           }
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_3831171903|37\"]",
-          "desc": "[explicit] Trarthan Rebellion Technique",
+          "key": "[\"entry\",\"fractured\",\"fractured.forgemarked|14\"]",
+          "desc": "[fractured] Bloodmarked by Sevira (Jewellery)",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[explicit] Trarthan Rebellion Technique",
+            "desc": "[fractured] Bloodmarked by Sevira (Jewellery)",
             "original": {
-              "id": "explicit.stat_3831171903|37",
-              "text": "Trarthan Rebellion Technique",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Trarthan Rebellion Technique",
-            "original": {
-              "id": "explicit.stat_3831171903|37",
-              "text": "Trarthan Rebellion Technique",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "特拉特斯叛軍之技"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_4055634389\"]",
-          "desc": "[explicit] Minions deal #% increased Damage per 100 of your maximum Life",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Minions deal #% increased Damage per 100 of your maximum Life",
-            "original": {
-              "id": "explicit.stat_4055634389",
-              "text": "Minions deal #% increased Damage per 100 of your maximum Life",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Minions deal #% increased Damage per 100 of your maximum Life",
-            "original": {
-              "id": "explicit.stat_4055634389",
-              "text": "Minions deal #% increased Damage per 100 of your maximum Life",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "你每有100最大生命，即增加#%召喚物傷害"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_4239475342\"]",
-          "desc": "[explicit] Minions have #% increased Critical Hit Chance per 100 of your maximum Life",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Minions have #% increased Critical Hit Chance per 100 of your maximum Life",
-            "original": {
-              "id": "explicit.stat_4239475342",
-              "text": "Minions have #% increased Critical Hit Chance per 100 of your maximum Life",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Minions have #% increased Critical Hit Chance per 100 of your maximum Life",
-            "original": {
-              "id": "explicit.stat_4239475342",
-              "text": "Minions have #% increased Critical Hit Chance per 100 of your maximum Life",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "你每有100最大生命，即增加#%召喚物暴擊率"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_448592698|258\"]",
-          "desc": "[explicit] +# to Level of all Echoing Strikes Skills",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] +# to Level of all Echoing Strikes Skills",
-            "original": {
-              "id": "explicit.stat_448592698|258",
-              "text": "+# to Level of all Echoing Strikes Skills",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] +# to Level of all Echoing Strikes Skills",
-            "original": {
-              "id": "explicit.stat_448592698|258",
-              "text": "+# to Level of all Echoing Strikes Skills",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "全部迴響打擊技能+#等級"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_448592698|291\"]",
-          "desc": "[explicit] +# to Level of all Jagged Edge Skills",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] +# to Level of all Jagged Edge Skills",
-            "original": {
-              "id": "explicit.stat_448592698|291",
-              "text": "+# to Level of all Jagged Edge Skills",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] +# to Level of all Jagged Edge Skills",
-            "original": {
-              "id": "explicit.stat_448592698|291",
-              "text": "+# to Level of all Jagged Edge Skills",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "全部裂碎刺刃技能+#等級"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"fractured\",\"fractured.forgemarked|10\"]",
-          "desc": "[fractured] Forgemark (Jewel)",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[fractured] Forgemark (Jewel)",
-            "original": {
-              "id": "fractured.forgemarked|10",
-              "text": "Forgemark (Jewel)",
+              "id": "fractured.forgemarked|14",
+              "text": "Bloodmarked by Sevira (Jewellery)",
               "type": "fractured"
             },
             "translation": {},
@@ -1205,14 +419,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[fractured] Forgemark (Jewel)",
+            "desc": "[fractured] Bloodmarked by Sevira (Jewellery)",
             "original": {
-              "id": "fractured.forgemarked|10",
-              "text": "Forgemark (Jewel)",
+              "id": "fractured.forgemarked|14",
+              "text": "Bloodmarked by Sevira (Jewellery)",
               "type": "fractured"
             },
             "translation": {
-              "text": "熔爐標記 (珠寶)"
+              "text": "瑟薇拉的鮮血標記 (飾品)"
             },
             "metadata": {
               "source": "official"
@@ -1237,7 +451,7 @@
               "text": "增加#%命中值",
               "template": "增加{0}%命中值",
               "evidence": {
-                "url": "https://poe2db.tw/us/Mark",
+                "url": "https://poe2db.tw/us/Hit_Damage",
                 "key": "[\"Carved_Cunning\",\"bondedMod\",\"Helmets\",[]]"
               }
             },
@@ -1257,55 +471,8 @@
               "text": "增加#%命中值",
               "template": "增加{0}%命中值",
               "evidence": {
-                "url": "https://poe2db.tw/us/Hit_Damage",
+                "url": "https://poe2db.tw/us/Mark",
                 "key": "[\"Carved_Cunning\",\"bondedMod\",\"Helmets\",[]]"
-              }
-            },
-            "metadata": {
-              "source": "poe2db_verified_html"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_2441825294\"]",
-          "desc": "[rune] #% increased Runic Ward Regeneration Rate while Sprinting",
-          "fields": [
-            "translation"
-          ],
-          "before": {
-            "desc": "[rune] #% increased Runic Ward Regeneration Rate while Sprinting",
-            "original": {
-              "id": "rune.stat_2441825294",
-              "text": "#% increased Runic Ward Regeneration Rate while Sprinting",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "衝刺時增加#%符文保護回復率",
-              "template": "衝刺時增加{0}%符文保護回復率",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Runic_Ward",
-                "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
-              }
-            },
-            "metadata": {
-              "source": "poe2db_verified_html"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[rune] #% increased Runic Ward Regeneration Rate while Sprinting",
-            "original": {
-              "id": "rune.stat_2441825294",
-              "text": "#% increased Runic Ward Regeneration Rate while Sprinting",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "衝刺時增加#%符文保護回復率",
-              "template": "衝刺時增加{0}%符文保護回復率",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Rune",
-                "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
               }
             },
             "metadata": {
@@ -1331,7 +498,7 @@
               "text": "滿血的敵人無法閃避你的擊中",
               "template": "滿血的敵人無法閃避你的擊中",
               "evidence": {
-                "url": "https://poe2db.tw/us/Mark",
+                "url": "https://poe2db.tw/us/Hit_Damage",
                 "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
               }
             },
@@ -1351,7 +518,7 @@
               "text": "滿血的敵人無法閃避你的擊中",
               "template": "滿血的敵人無法閃避你的擊中",
               "evidence": {
-                "url": "https://poe2db.tw/us/Hit_Damage",
+                "url": "https://poe2db.tw/us/Mark",
                 "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
               }
             },
@@ -1362,109 +529,32 @@
           }
         },
         {
-          "key": "[\"entry\",\"rune\",\"rune.stat_970154089\"]",
-          "desc": "[rune] Bonded: #% increased Impale Magnitude",
+          "key": "[\"entry\",\"rune\",\"rune.stat_4267287107\"]",
+          "desc": "[rune] Bonded: #% increased effects of Rage",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[rune] Bonded: #% increased Impale Magnitude",
+            "desc": "[rune] Bonded: #% increased effects of Rage",
             "original": {
-              "id": "rune.stat_970154089",
-              "text": "Bonded: #% increased Impale Magnitude",
+              "id": "rune.stat_4267287107",
+              "text": "Bonded: #% increased effects of Rage",
               "type": "augment"
-            },
-            "translation": {
-              "text": "增加#%穿刺幅度",
-              "template": "增加{0}%穿刺幅度",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Rune",
-                "key": "[\"Ancient_Rune_of_Mechanism\",\"bondedMod\",\"Traps\",[]]"
-              }
-            },
-            "metadata": {
-              "source": "poe2db_verified_html"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[rune] Bonded: #% increased Impale Magnitude",
-            "original": {
-              "id": "rune.stat_970154089",
-              "text": "Bonded: #% increased Impale Magnitude",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "命定: 增加#%穿刺幅度"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"skill\",\"skill.cloak_of_darkness\"]",
-          "desc": "[skill] Grants Skill: Level # Cloak of Darkness",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[skill] Grants Skill: Level # Cloak of Darkness",
-            "original": {
-              "id": "skill.cloak_of_darkness",
-              "text": "Grants Skill: Level # Cloak of Darkness",
-              "type": "skill"
             },
             "translation": {},
             "metadata": {},
             "occurrences": 1
           },
           "after": {
-            "desc": "[skill] Grants Skill: Level # Cloak of Darkness",
+            "desc": "[rune] Bonded: #% increased effects of Rage",
             "original": {
-              "id": "skill.cloak_of_darkness",
-              "text": "Grants Skill: Level # Cloak of Darkness",
-              "type": "skill"
+              "id": "rune.stat_4267287107",
+              "text": "Bonded: #% increased effects of Rage",
+              "type": "augment"
             },
             "translation": {
-              "text": "賦予技能: 等級 # 影蔽防護"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"skill\",\"skill.spirits_of_solerai\"]",
-          "desc": "[skill] Grants Skill: Level # Spirits of Solerai",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[skill] Grants Skill: Level # Spirits of Solerai",
-            "original": {
-              "id": "skill.spirits_of_solerai",
-              "text": "Grants Skill: Level # Spirits of Solerai",
-              "type": "skill"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[skill] Grants Skill: Level # Spirits of Solerai",
-            "original": {
-              "id": "skill.spirits_of_solerai",
-              "text": "Grants Skill: Level # Spirits of Solerai",
-              "type": "skill"
-            },
-            "translation": {
-              "text": "賦予技能: 等級 # 索拉萊之魂"
+              "text": "命定: 增加#%盛怒效果"
             },
             "metadata": {
               "source": "official"
@@ -1529,19 +619,13 @@
       "finalRate": "99.93%"
     },
     "stats": {
-      "total": 9481,
-      "eligible": 9481,
-      "complete": 9432,
+      "total": 9497,
+      "eligible": 9497,
+      "complete": 9452,
       "partial": 0,
-      "missing": 49,
+      "missing": 45,
       "excluded": 0,
       "untranslated": [
-        {
-          "category": "explicit",
-          "id": "explicit.forgemarked|14",
-          "en": "Bloodmarked by Sevira (Jewellery)",
-          "state": "missing"
-        },
         {
           "category": "explicit",
           "id": "explicit.forgemarked|19",
@@ -1574,18 +658,6 @@
         },
         {
           "category": "explicit",
-          "id": "explicit.stat_1855381243",
-          "en": "#% increased Damage over Time per 100 maximum Life",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
-          "id": "explicit.stat_1969228249",
-          "en": "#% increased Decay inflicted per 100 maximum Life",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
           "id": "explicit.stat_2103621252",
           "en": "Eat a Soul when you Hit a Unique Enemy, no more than once every second",
           "state": "missing"
@@ -1606,6 +678,12 @@
           "category": "explicit",
           "id": "explicit.stat_2888350852",
           "en": "Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward",
+          "state": "missing"
+        },
+        {
+          "category": "explicit",
+          "id": "explicit.stat_2954116742|55982",
+          "en": "Allocates Necrosectomy",
           "state": "missing"
         },
         {
@@ -1682,12 +760,6 @@
         },
         {
           "category": "fractured",
-          "id": "fractured.forgemarked|14",
-          "en": "Bloodmarked by Sevira (Jewellery)",
-          "state": "missing"
-        },
-        {
-          "category": "fractured",
           "id": "fractured.stat_1516616862",
           "en": "Walking Calamity remains active in Werewolf and Wyvern Forms",
           "state": "missing"
@@ -1730,6 +802,12 @@
         },
         {
           "category": "crafted",
+          "id": "crafted.stat_2954116742|55982",
+          "en": "Allocates Necrosectomy",
+          "state": "missing"
+        },
+        {
+          "category": "crafted",
           "id": "crafted.stat_3368921525",
           "en": "Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
           "state": "missing"
@@ -1756,12 +834,6 @@
           "category": "crafted",
           "id": "crafted.stat_895564377",
           "en": "Increases and Reductions to\n Cold and Fire Damage in Radius are transformed to apply to Lightning Damage",
-          "state": "missing"
-        },
-        {
-          "category": "enchant",
-          "id": "enchant.stat_2954116742|15740",
-          "en": "Allocates Conjurer's Cocktail",
           "state": "missing"
         },
         {
@@ -1819,24 +891,18 @@
           "state": "missing"
         },
         {
-          "category": "rune",
-          "id": "rune.stat_4267287107",
-          "en": "Bonded: #% increased effects of Rage",
-          "state": "missing"
-        },
-        {
           "category": "desecrated",
           "id": "desecrated.stat_3762412853",
           "en": "Attacks with this Weapon Penetrate #% Chaos Resistance",
           "state": "missing"
         }
       ],
-      "finalTranslated": 9432,
-      "finalRate": "99.48%",
+      "finalTranslated": 9452,
+      "finalRate": "99.53%",
       "templateAudit": {
-        "total": 9481,
-        "missing": 46,
-        "usable": 9336,
+        "total": 9497,
+        "missing": 42,
+        "usable": 9356,
         "unsafe": 99,
         "issues": [
           {

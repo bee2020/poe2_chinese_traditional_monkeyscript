@@ -16295,16 +16295,16 @@
           }
         },
         {
-          "type": "Splintered Flail",
-          "text": "INCOMPLETE Splintered Flail",
+          "type": "Arched Greataxe",
+          "text": "INCOMPLETE Arched Greataxe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Arched Greataxe",
-          "text": "INCOMPLETE Arched Greataxe",
+          "type": "Splintered Flail",
+          "text": "INCOMPLETE Splintered Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16609,16 +16609,16 @@
           }
         },
         {
-          "type": "Runeforged Long Quarterstaff",
-          "text": "Pillar of the Caged God Runeforged Long Quarterstaff",
+          "type": "Runemastered Long Quarterstaff",
+          "text": "Pillar of the Caged God Runemastered Long Quarterstaff",
           "name": "Pillar of the Caged God",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Long Quarterstaff",
-          "text": "Pillar of the Caged God Runemastered Long Quarterstaff",
+          "type": "Runeforged Long Quarterstaff",
+          "text": "Pillar of the Caged God Runeforged Long Quarterstaff",
           "name": "Pillar of the Caged God",
           "flags": {
             "unique": true
