@@ -15758,16 +15758,16 @@
           }
         },
         {
-          "type": "Runeforged Studded Greatclub",
-          "text": "Brain Rattler Runeforged Studded Greatclub",
+          "type": "Runemastered Studded Greatclub",
+          "text": "Brain Rattler Runemastered Studded Greatclub",
           "name": "Brain Rattler",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Studded Greatclub",
-          "text": "Brain Rattler Runemastered Studded Greatclub",
+          "type": "Runeforged Studded Greatclub",
+          "text": "Brain Rattler Runeforged Studded Greatclub",
           "name": "Brain Rattler",
           "flags": {
             "unique": true
@@ -16127,16 +16127,16 @@
           }
         },
         {
-          "type": "Runeforged Felled Greatclub",
-          "text": "Hoghunt Runeforged Felled Greatclub",
+          "type": "Runemastered Felled Greatclub",
+          "text": "Hoghunt Runemastered Felled Greatclub",
           "name": "Hoghunt",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Felled Greatclub",
-          "text": "Hoghunt Runemastered Felled Greatclub",
+          "type": "Runeforged Felled Greatclub",
+          "text": "Hoghunt Runeforged Felled Greatclub",
           "name": "Hoghunt",
           "flags": {
             "unique": true
@@ -16191,6 +16191,14 @@
           }
         },
         {
+          "type": "Dull Hatchet",
+          "text": "INCOMPLETE Dull Hatchet",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Charred Shortsword",
           "text": "INCOMPLETE Charred Shortsword",
           "name": "INCOMPLETE",
@@ -16201,14 +16209,6 @@
         {
           "type": "Skinning Knife",
           "text": "INCOMPLETE Skinning Knife",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Dull Hatchet",
-          "text": "INCOMPLETE Dull Hatchet",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16263,14 +16263,6 @@
           }
         },
         {
-          "type": "Broadsword",
-          "text": "INCOMPLETE Broadsword",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
           "type": "Simple Dagger",
           "text": "INCOMPLETE Simple Dagger",
           "name": "INCOMPLETE",
@@ -16279,16 +16271,24 @@
           }
         },
         {
-          "type": "Bastard Sword",
-          "text": "INCOMPLETE Bastard Sword",
+          "type": "Bearded Axe",
+          "text": "INCOMPLETE Bearded Axe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Bearded Axe",
-          "text": "INCOMPLETE Bearded Axe",
+          "type": "Broadsword",
+          "text": "INCOMPLETE Broadsword",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Bastard Sword",
+          "text": "INCOMPLETE Bastard Sword",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16665,16 +16665,16 @@
           }
         },
         {
-          "type": "Runeforged Tense Crossbow",
-          "text": "Rampart Raptor Runeforged Tense Crossbow",
+          "type": "Runemastered Tense Crossbow",
+          "text": "Rampart Raptor Runemastered Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Tense Crossbow",
-          "text": "Rampart Raptor Runemastered Tense Crossbow",
+          "type": "Runeforged Tense Crossbow",
+          "text": "Rampart Raptor Runeforged Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true

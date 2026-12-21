@@ -12670,6 +12670,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|15287",
+          "text": "Allocates Might of the Ossuary",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置葬骨禮堂之力",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|15374",
           "text": "Allocates Hale Heart",
           "type": "explicit",
@@ -12801,6 +12810,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置以太湧流",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|16330",
+          "text": "Allocates A Thirst for More",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置渴求更多",
             "source": "official"
           }
         },
@@ -13147,6 +13165,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|19195",
+          "text": "Allocates Grounded Chalice",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置埋藏聖杯",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|19236",
           "text": "Allocates Projectile Bulwark",
           "type": "explicit",
@@ -13485,6 +13512,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置鼓勵裝套",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|21877",
+          "text": "Allocates Whispers from the Dark",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置來自黑暗的低語",
             "source": "official"
           }
         },
@@ -14466,6 +14502,24 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置初次嘗試",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|29530",
+          "text": "Allocates Solaris' Wrath",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置日耀之怒",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|2967",
+          "text": "Allocates Eternal Agony",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置永恆苦痛",
             "source": "official"
           }
         },
@@ -15474,6 +15528,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置非致命",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|36776",
+          "text": "Allocates Veil Beyond Death",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置死亡彼端之幕",
             "source": "official"
           }
         },
@@ -17314,6 +17377,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|49467",
+          "text": "Allocates Vampiric Embrace",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置吸血之擁",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|49550",
           "text": "Allocates Prolonged Fury",
           "type": "explicit",
@@ -17661,6 +17733,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置祈願之語",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|5207",
+          "text": "Allocates Dissimulation",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置偽裝",
             "source": "official"
           }
         },
@@ -18111,6 +18192,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置彈片",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|55114",
+          "text": "Allocates Specialty Sapper",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置專業工兵",
             "source": "official"
           }
         },
@@ -28394,7 +28484,11 @@
         {
           "id": "explicit.stat_4272554393",
           "text": "Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "擊中時施加等同於#%造成物理傷害的腐化之血",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_4273473110",
@@ -48220,7 +48314,11 @@
         {
           "id": "fractured.stat_4272554393",
           "text": "Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "擊中時施加等同於#%造成物理傷害的腐化之血",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_4273473110",
@@ -50872,6 +50970,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|15287",
+          "text": "Allocates Might of the Ossuary",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置葬骨禮堂之力",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|15374",
           "text": "Allocates Hale Heart",
           "type": "crafted",
@@ -51003,6 +51110,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置以太湧流",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|16330",
+          "text": "Allocates A Thirst for More",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置渴求更多",
             "source": "official"
           }
         },
@@ -51349,6 +51465,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|19195",
+          "text": "Allocates Grounded Chalice",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置埋藏聖杯",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|19236",
           "text": "Allocates Projectile Bulwark",
           "type": "crafted",
@@ -51687,6 +51812,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置鼓勵裝套",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|21877",
+          "text": "Allocates Whispers from the Dark",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置來自黑暗的低語",
             "source": "official"
           }
         },
@@ -52659,6 +52793,24 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置初次嘗試",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|29530",
+          "text": "Allocates Solaris' Wrath",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置日耀之怒",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|2967",
+          "text": "Allocates Eternal Agony",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置永恆苦痛",
             "source": "official"
           }
         },
@@ -53667,6 +53819,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置非致命",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|36776",
+          "text": "Allocates Veil Beyond Death",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置死亡彼端之幕",
             "source": "official"
           }
         },
@@ -55498,6 +55659,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|49467",
+          "text": "Allocates Vampiric Embrace",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置吸血之擁",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|49550",
           "text": "Allocates Prolonged Fury",
           "type": "crafted",
@@ -55845,6 +56015,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置祈願之語",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|5207",
+          "text": "Allocates Dissimulation",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置偽裝",
             "source": "official"
           }
         },
@@ -56295,6 +56474,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置彈片",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|55114",
+          "text": "Allocates Specialty Sapper",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置專業工兵",
             "source": "official"
           }
         },
@@ -68704,7 +68892,11 @@
         {
           "id": "enchant.stat_4029996157",
           "text": "When stealing #, instead become possessed by a random Azmerian Spirit for 20 seconds",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "在偷取#時，會改為被一個隨機的阿茲莫里魂靈附身，持續20秒",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_4078695",
@@ -71116,7 +71308,7 @@
             "template": "衝刺時增加{0}%符文保護回復率",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Rune",
+              "url": "https://poe2db.tw/us/Runic_Ward",
               "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
             }
           }
@@ -72842,7 +73034,7 @@
             "template": "若你近期以格擋技能格擋了一次擊中，{0}%最大格擋機率",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Hit_Damage",
+              "url": "https://poe2db.tw/us/Block",
               "key": "[\"Carved_Mischief\",\"implicitMod\",\"Gloves\",[]]"
             }
           }
