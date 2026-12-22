@@ -7,357 +7,70 @@
       "modified": []
     },
     "stats": {
-      "added": [
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|15287\"]",
-          "desc": "[crafted] Allocates Might of the Ossuary",
-          "original": {
-            "id": "crafted.stat_2954116742|15287",
-            "text": "Allocates Might of the Ossuary",
-            "type": "crafted"
-          },
-          "translation": {
-            "text": "配置葬骨禮堂之力"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|16330\"]",
-          "desc": "[crafted] Allocates A Thirst for More",
-          "original": {
-            "id": "crafted.stat_2954116742|16330",
-            "text": "Allocates A Thirst for More",
-            "type": "crafted"
-          },
-          "translation": {
-            "text": "配置渴求更多"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|19195\"]",
-          "desc": "[crafted] Allocates Grounded Chalice",
-          "original": {
-            "id": "crafted.stat_2954116742|19195",
-            "text": "Allocates Grounded Chalice",
-            "type": "crafted"
-          },
-          "translation": {
-            "text": "配置埋藏聖杯"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|21877\"]",
-          "desc": "[crafted] Allocates Whispers from the Dark",
-          "original": {
-            "id": "crafted.stat_2954116742|21877",
-            "text": "Allocates Whispers from the Dark",
-            "type": "crafted"
-          },
-          "translation": {
-            "text": "配置來自黑暗的低語"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|29530\"]",
-          "desc": "[crafted] Allocates Solaris' Wrath",
-          "original": {
-            "id": "crafted.stat_2954116742|29530",
-            "text": "Allocates Solaris' Wrath",
-            "type": "crafted"
-          },
-          "translation": {
-            "text": "配置日耀之怒"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|2967\"]",
-          "desc": "[crafted] Allocates Eternal Agony",
-          "original": {
-            "id": "crafted.stat_2954116742|2967",
-            "text": "Allocates Eternal Agony",
-            "type": "crafted"
-          },
-          "translation": {
-            "text": "配置永恆苦痛"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|36776\"]",
-          "desc": "[crafted] Allocates Veil Beyond Death",
-          "original": {
-            "id": "crafted.stat_2954116742|36776",
-            "text": "Allocates Veil Beyond Death",
-            "type": "crafted"
-          },
-          "translation": {
-            "text": "配置死亡彼端之幕"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|49467\"]",
-          "desc": "[crafted] Allocates Vampiric Embrace",
-          "original": {
-            "id": "crafted.stat_2954116742|49467",
-            "text": "Allocates Vampiric Embrace",
-            "type": "crafted"
-          },
-          "translation": {
-            "text": "配置吸血之擁"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|5207\"]",
-          "desc": "[crafted] Allocates Dissimulation",
-          "original": {
-            "id": "crafted.stat_2954116742|5207",
-            "text": "Allocates Dissimulation",
-            "type": "crafted"
-          },
-          "translation": {
-            "text": "配置偽裝"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|55114\"]",
-          "desc": "[crafted] Allocates Specialty Sapper",
-          "original": {
-            "id": "crafted.stat_2954116742|55114",
-            "text": "Allocates Specialty Sapper",
-            "type": "crafted"
-          },
-          "translation": {
-            "text": "配置專業工兵"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|15287\"]",
-          "desc": "[explicit] Allocates Might of the Ossuary",
-          "original": {
-            "id": "explicit.stat_2954116742|15287",
-            "text": "Allocates Might of the Ossuary",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置葬骨禮堂之力"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|16330\"]",
-          "desc": "[explicit] Allocates A Thirst for More",
-          "original": {
-            "id": "explicit.stat_2954116742|16330",
-            "text": "Allocates A Thirst for More",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置渴求更多"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|19195\"]",
-          "desc": "[explicit] Allocates Grounded Chalice",
-          "original": {
-            "id": "explicit.stat_2954116742|19195",
-            "text": "Allocates Grounded Chalice",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置埋藏聖杯"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|21877\"]",
-          "desc": "[explicit] Allocates Whispers from the Dark",
-          "original": {
-            "id": "explicit.stat_2954116742|21877",
-            "text": "Allocates Whispers from the Dark",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置來自黑暗的低語"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|29530\"]",
-          "desc": "[explicit] Allocates Solaris' Wrath",
-          "original": {
-            "id": "explicit.stat_2954116742|29530",
-            "text": "Allocates Solaris' Wrath",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置日耀之怒"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|2967\"]",
-          "desc": "[explicit] Allocates Eternal Agony",
-          "original": {
-            "id": "explicit.stat_2954116742|2967",
-            "text": "Allocates Eternal Agony",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置永恆苦痛"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|36776\"]",
-          "desc": "[explicit] Allocates Veil Beyond Death",
-          "original": {
-            "id": "explicit.stat_2954116742|36776",
-            "text": "Allocates Veil Beyond Death",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置死亡彼端之幕"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|49467\"]",
-          "desc": "[explicit] Allocates Vampiric Embrace",
-          "original": {
-            "id": "explicit.stat_2954116742|49467",
-            "text": "Allocates Vampiric Embrace",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置吸血之擁"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|5207\"]",
-          "desc": "[explicit] Allocates Dissimulation",
-          "original": {
-            "id": "explicit.stat_2954116742|5207",
-            "text": "Allocates Dissimulation",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置偽裝"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|55114\"]",
-          "desc": "[explicit] Allocates Specialty Sapper",
-          "original": {
-            "id": "explicit.stat_2954116742|55114",
-            "text": "Allocates Specialty Sapper",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置專業工兵"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        }
-      ],
+      "added": [],
       "removed": [],
       "modified": [
         {
-          "key": "[\"entry\",\"enchant\",\"enchant.stat_4029996157\"]",
-          "desc": "[enchant] When stealing #, instead become possessed by a random Azmerian Spirit for 20 seconds",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_1400313697\"]",
+          "desc": "[crafted] Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[enchant] When stealing #, instead become possessed by a random Azmerian Spirit for 20 seconds",
+            "desc": "[crafted] Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
             "original": {
-              "id": "enchant.stat_4029996157",
-              "text": "When stealing #, instead become possessed by a random Azmerian Spirit for 20 seconds",
-              "type": "enchant"
+              "id": "crafted.stat_1400313697",
+              "text": "Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
+              "type": "crafted"
             },
             "translation": {},
             "metadata": {},
             "occurrences": 1
           },
           "after": {
-            "desc": "[enchant] When stealing #, instead become possessed by a random Azmerian Spirit for 20 seconds",
+            "desc": "[crafted] Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
             "original": {
-              "id": "enchant.stat_4029996157",
-              "text": "When stealing #, instead become possessed by a random Azmerian Spirit for 20 seconds",
-              "type": "enchant"
+              "id": "crafted.stat_1400313697",
+              "text": "Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
+              "type": "crafted"
             },
             "translation": {
-              "text": "在偷取#時，會改為被一個隨機的阿茲莫里魂靈附身，持續20秒"
+              "text": "範圍內對冰冷和閃電傷害的增減 會改為套用至火焰傷害"
+            },
+            "metadata": {
+              "source": "poe2db_dynamic"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|55982\"]",
+          "desc": "[crafted] Allocates Necrosectomy",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[crafted] Allocates Necrosectomy",
+            "original": {
+              "id": "crafted.stat_2954116742|55982",
+              "text": "Allocates Necrosectomy",
+              "type": "crafted"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[crafted] Allocates Necrosectomy",
+            "original": {
+              "id": "crafted.stat_2954116742|55982",
+              "text": "Allocates Necrosectomy",
+              "type": "crafted"
+            },
+            "translation": {
+              "text": "配置組織切除"
             },
             "metadata": {
               "source": "official"
@@ -366,32 +79,66 @@
           }
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_4272554393\"]",
-          "desc": "[explicit] Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_3368921525\"]",
+          "desc": "[crafted] Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[explicit] Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
+            "desc": "[crafted] Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
             "original": {
-              "id": "explicit.stat_4272554393",
-              "text": "Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
-              "type": "explicit"
+              "id": "crafted.stat_3368921525",
+              "text": "Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+              "type": "crafted"
             },
             "translation": {},
             "metadata": {},
             "occurrences": 1
           },
           "after": {
-            "desc": "[explicit] Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
+            "desc": "[crafted] Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
             "original": {
-              "id": "explicit.stat_4272554393",
-              "text": "Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
-              "type": "explicit"
+              "id": "crafted.stat_3368921525",
+              "text": "Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+              "type": "crafted"
             },
             "translation": {
-              "text": "擊中時施加等同於#%造成物理傷害的腐化之血"
+              "text": "範圍內對火焰和閃電傷害的增減 會改為套用至冰冷傷害"
+            },
+            "metadata": {
+              "source": "poe2db_dynamic"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|55982\"]",
+          "desc": "[enchant] Allocates Necrosectomy",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[enchant] Allocates Necrosectomy",
+            "original": {
+              "id": "enchant.stat_2954116742|55982",
+              "text": "Allocates Necrosectomy",
+              "type": "enchant"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[enchant] Allocates Necrosectomy",
+            "original": {
+              "id": "enchant.stat_2954116742|55982",
+              "text": "Allocates Necrosectomy",
+              "type": "enchant"
+            },
+            "translation": {
+              "text": "配置組織切除"
             },
             "metadata": {
               "source": "official"
@@ -400,17 +147,153 @@
           }
         },
         {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_4272554393\"]",
-          "desc": "[fractured] Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_1400313697\"]",
+          "desc": "[explicit] Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[fractured] Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
+            "desc": "[explicit] Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
             "original": {
-              "id": "fractured.stat_4272554393",
-              "text": "Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
+              "id": "explicit.stat_1400313697",
+              "text": "Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
+              "type": "explicit"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[explicit] Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
+            "original": {
+              "id": "explicit.stat_1400313697",
+              "text": "Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "範圍內對冰冷和閃電傷害的增減 會改為套用至火焰傷害"
+            },
+            "metadata": {
+              "source": "poe2db_dynamic"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_1516616862\"]",
+          "desc": "[explicit] Walking Calamity remains active in Werewolf and Wyvern Forms",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[explicit] Walking Calamity remains active in Werewolf and Wyvern Forms",
+            "original": {
+              "id": "explicit.stat_1516616862",
+              "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
+              "type": "explicit"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[explicit] Walking Calamity remains active in Werewolf and Wyvern Forms",
+            "original": {
+              "id": "explicit.stat_1516616862",
+              "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "行走災厄會於狼人和飛龍型態期間保持啟用"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|55982\"]",
+          "desc": "[explicit] Allocates Necrosectomy",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[explicit] Allocates Necrosectomy",
+            "original": {
+              "id": "explicit.stat_2954116742|55982",
+              "text": "Allocates Necrosectomy",
+              "type": "explicit"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[explicit] Allocates Necrosectomy",
+            "original": {
+              "id": "explicit.stat_2954116742|55982",
+              "text": "Allocates Necrosectomy",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "配置組織切除"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_3368921525\"]",
+          "desc": "[explicit] Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[explicit] Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+            "original": {
+              "id": "explicit.stat_3368921525",
+              "text": "Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+              "type": "explicit"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[explicit] Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+            "original": {
+              "id": "explicit.stat_3368921525",
+              "text": "Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "範圍內對火焰和閃電傷害的增減 會改為套用至冰冷傷害"
+            },
+            "metadata": {
+              "source": "poe2db_dynamic"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"fractured\",\"fractured.stat_1516616862\"]",
+          "desc": "[fractured] Walking Calamity remains active in Werewolf and Wyvern Forms",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[fractured] Walking Calamity remains active in Werewolf and Wyvern Forms",
+            "original": {
+              "id": "fractured.stat_1516616862",
+              "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
               "type": "fractured"
             },
             "translation": {},
@@ -418,14 +301,82 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[fractured] Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
+            "desc": "[fractured] Walking Calamity remains active in Werewolf and Wyvern Forms",
             "original": {
-              "id": "fractured.stat_4272554393",
-              "text": "Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
+              "id": "fractured.stat_1516616862",
+              "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
               "type": "fractured"
             },
             "translation": {
-              "text": "擊中時施加等同於#%造成物理傷害的腐化之血"
+              "text": "行走災厄會於狼人和飛龍型態期間保持啟用"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"fractured\",\"fractured.stat_3368921525\"]",
+          "desc": "[fractured] Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[fractured] Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+            "original": {
+              "id": "fractured.stat_3368921525",
+              "text": "Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+              "type": "fractured"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[fractured] Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+            "original": {
+              "id": "fractured.stat_3368921525",
+              "text": "Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+              "type": "fractured"
+            },
+            "translation": {
+              "text": "範圍內對火焰和閃電傷害的增減 會改為套用至冰冷傷害"
+            },
+            "metadata": {
+              "source": "poe2db_dynamic"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"rune\",\"rune.stat_1078570138\"]",
+          "desc": "[rune] # to Level of all Hazard Skill Gems",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[rune] # to Level of all Hazard Skill Gems",
+            "original": {
+              "id": "rune.stat_1078570138",
+              "text": "# to Level of all Hazard Skill Gems",
+              "type": "augment"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[rune] # to Level of all Hazard Skill Gems",
+            "original": {
+              "id": "rune.stat_1078570138",
+              "text": "# to Level of all Hazard Skill Gems",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "#全部危險技能寶石等級"
             },
             "metadata": {
               "source": "official"
@@ -450,7 +401,7 @@
               "text": "衝刺時增加#%符文保護回復率",
               "template": "衝刺時增加{0}%符文保護回復率",
               "evidence": {
-                "url": "https://poe2db.tw/us/Rune",
+                "url": "https://poe2db.tw/us/Runic_Ward",
                 "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
               }
             },
@@ -470,55 +421,8 @@
               "text": "衝刺時增加#%符文保護回復率",
               "template": "衝刺時增加{0}%符文保護回復率",
               "evidence": {
-                "url": "https://poe2db.tw/us/Runic_Ward",
+                "url": "https://poe2db.tw/us/Rune",
                 "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
-              }
-            },
-            "metadata": {
-              "source": "poe2db_verified_html"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_3617372509\"]",
-          "desc": "[rune] #% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
-          "fields": [
-            "translation"
-          ],
-          "before": {
-            "desc": "[rune] #% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
-            "original": {
-              "id": "rune.stat_3617372509",
-              "text": "#% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "若你近期以格擋技能格擋了一次擊中，#%最大格擋機率",
-              "template": "若你近期以格擋技能格擋了一次擊中，{0}%最大格擋機率",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Hit_Damage",
-                "key": "[\"Carved_Mischief\",\"implicitMod\",\"Gloves\",[]]"
-              }
-            },
-            "metadata": {
-              "source": "poe2db_verified_html"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[rune] #% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
-            "original": {
-              "id": "rune.stat_3617372509",
-              "text": "#% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "若你近期以格擋技能格擋了一次擊中，#%最大格擋機率",
-              "template": "若你近期以格擋技能格擋了一次擊中，{0}%最大格擋機率",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Block",
-                "key": "[\"Carved_Mischief\",\"implicitMod\",\"Gloves\",[]]"
               }
             },
             "metadata": {
@@ -586,9 +490,9 @@
     "stats": {
       "total": 9517,
       "eligible": 9517,
-      "complete": 9475,
+      "complete": 9486,
       "partial": 0,
-      "missing": 42,
+      "missing": 31,
       "excluded": 0,
       "untranslated": [
         {
@@ -601,18 +505,6 @@
           "category": "explicit",
           "id": "explicit.stat_1138742368",
           "en": "Increases and Reductions to Light Radius also apply to Area of Effect at #% of their value",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
-          "id": "explicit.stat_1400313697",
-          "en": "Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
-          "id": "explicit.stat_1516616862",
-          "en": "Walking Calamity remains active in Werewolf and Wyvern Forms",
           "state": "missing"
         },
         {
@@ -643,18 +535,6 @@
           "category": "explicit",
           "id": "explicit.stat_2888350852",
           "en": "Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
-          "id": "explicit.stat_2954116742|55982",
-          "en": "Allocates Necrosectomy",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
-          "id": "explicit.stat_3368921525",
-          "en": "Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
           "state": "missing"
         },
         {
@@ -719,26 +599,8 @@
         },
         {
           "category": "fractured",
-          "id": "fractured.stat_1516616862",
-          "en": "Walking Calamity remains active in Werewolf and Wyvern Forms",
-          "state": "missing"
-        },
-        {
-          "category": "fractured",
-          "id": "fractured.stat_3368921525",
-          "en": "Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
-          "state": "missing"
-        },
-        {
-          "category": "fractured",
           "id": "fractured.stat_3946450303",
           "en": "Notable Passive Skills in Radius also grant #% to Cold Resistance",
-          "state": "missing"
-        },
-        {
-          "category": "crafted",
-          "id": "crafted.stat_1400313697",
-          "en": "Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
           "state": "missing"
         },
         {
@@ -751,18 +613,6 @@
           "category": "crafted",
           "id": "crafted.stat_2888350852",
           "en": "Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward",
-          "state": "missing"
-        },
-        {
-          "category": "crafted",
-          "id": "crafted.stat_2954116742|55982",
-          "en": "Allocates Necrosectomy",
-          "state": "missing"
-        },
-        {
-          "category": "crafted",
-          "id": "crafted.stat_3368921525",
-          "en": "Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
           "state": "missing"
         },
         {
@@ -791,20 +641,8 @@
         },
         {
           "category": "enchant",
-          "id": "enchant.stat_2954116742|55982",
-          "en": "Allocates Necrosectomy",
-          "state": "missing"
-        },
-        {
-          "category": "enchant",
           "id": "enchant.stat_2954116742|6475",
           "en": "Allocates Vial of Blood",
-          "state": "missing"
-        },
-        {
-          "category": "rune",
-          "id": "rune.stat_1078570138",
-          "en": "# to Level of all Hazard Skill Gems",
           "state": "missing"
         },
         {
@@ -844,12 +682,12 @@
           "state": "missing"
         }
       ],
-      "finalTranslated": 9475,
-      "finalRate": "99.56%",
+      "finalTranslated": 9486,
+      "finalRate": "99.67%",
       "templateAudit": {
         "total": 9517,
-        "missing": 39,
-        "usable": 9379,
+        "missing": 28,
+        "usable": 9390,
         "unsafe": 99,
         "issues": [
           {
@@ -1668,22 +1506,22 @@
     {
       "language": "en",
       "kind": "items",
-      "mode": "network"
+      "mode": "cache"
     },
     {
       "language": "en",
       "kind": "stats",
-      "mode": "network"
+      "mode": "cache"
     },
     {
       "language": "en",
       "kind": "static",
-      "mode": "network"
+      "mode": "cache"
     },
     {
       "language": "en",
       "kind": "filters",
-      "mode": "network"
+      "mode": "cache"
     },
     {
       "language": "tw",

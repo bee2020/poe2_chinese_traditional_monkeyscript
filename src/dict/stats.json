@@ -2791,7 +2791,11 @@
         {
           "id": "explicit.stat_1400313697",
           "text": "Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "範圍內對冰冷和閃電傷害的增減 會改為套用至火焰傷害",
+            "source": "poe2db_dynamic"
+          }
         },
         {
           "id": "explicit.stat_1404134612",
@@ -3435,7 +3439,11 @@
         {
           "id": "explicit.stat_1516616862",
           "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "行走災厄會於狼人和飛龍型態期間保持啟用",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1517628125",
@@ -18333,7 +18341,11 @@
         {
           "id": "explicit.stat_2954116742|55982",
           "text": "Allocates Necrosectomy",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置組織切除",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2954116742|56016",
@@ -22478,7 +22490,11 @@
         {
           "id": "explicit.stat_3368921525",
           "text": "Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "範圍內對火焰和閃電傷害的增減 會改為套用至冰冷傷害",
+            "source": "poe2db_dynamic"
+          }
         },
         {
           "id": "explicit.stat_3371085671",
@@ -37850,7 +37866,11 @@
         {
           "id": "fractured.stat_1516616862",
           "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "行走災厄會於狼人和飛龍型態期間保持啟用",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_1523029617",
@@ -46819,7 +46839,11 @@
         {
           "id": "fractured.stat_3368921525",
           "text": "Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "範圍內對火焰和閃電傷害的增減 會改為套用至冰冷傷害",
+            "source": "poe2db_dynamic"
+          }
         },
         {
           "id": "fractured.stat_3372524247",
@@ -49589,7 +49613,11 @@
         {
           "id": "crafted.stat_1400313697",
           "text": "Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
-          "type": "crafted"
+          "type": "crafted",
+          "zh_tw": {
+            "text": "範圍內對冰冷和閃電傷害的增減 會改為套用至火焰傷害",
+            "source": "poe2db_dynamic"
+          }
         },
         {
           "id": "crafted.stat_1417267954",
@@ -56615,7 +56643,11 @@
         {
           "id": "crafted.stat_2954116742|55982",
           "text": "Allocates Necrosectomy",
-          "type": "crafted"
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置組織切除",
+            "source": "official"
+          }
         },
         {
           "id": "crafted.stat_2954116742|56016",
@@ -58627,7 +58659,11 @@
         {
           "id": "crafted.stat_3368921525",
           "text": "Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
-          "type": "crafted"
+          "type": "crafted",
+          "zh_tw": {
+            "text": "範圍內對火焰和閃電傷害的增減 會改為套用至冰冷傷害",
+            "source": "poe2db_dynamic"
+          }
         },
         {
           "id": "crafted.stat_3372524247",
@@ -66650,7 +66686,11 @@
         {
           "id": "enchant.stat_2954116742|55982",
           "text": "Allocates Necrosectomy",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置組織切除",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|56016",
@@ -69299,7 +69339,11 @@
         {
           "id": "rune.stat_1078570138",
           "text": "# to Level of all Hazard Skill Gems",
-          "type": "augment"
+          "type": "augment",
+          "zh_tw": {
+            "text": "#全部危險技能寶石等級",
+            "source": "official"
+          }
         },
         {
           "id": "rune.stat_1083521623",
@@ -71308,7 +71352,7 @@
             "template": "衝刺時增加{0}%符文保護回復率",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Runic_Ward",
+              "url": "https://poe2db.tw/us/Rune",
               "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
             }
           }
