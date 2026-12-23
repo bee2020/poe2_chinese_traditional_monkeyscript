@@ -4303,7 +4303,11 @@
         {
           "id": "explicit.stat_1687542781",
           "text": "Notable Passive Skills in Radius also grant #% to Lightning Resistance",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "範圍內核心天賦也會賦予 #%閃電抗性",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1688294122",
@@ -12606,6 +12610,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|14799",
+          "text": "Allocates Necrolyte",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置瘟疫法師",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|14865",
           "text": "Allocates Grandstanding",
           "type": "explicit",
@@ -12881,6 +12894,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置奧術本質",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|16981",
+          "text": "Allocates For Justice",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置為了正義",
             "source": "official"
           }
         },
@@ -13209,6 +13231,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|19391",
+          "text": "Allocates Sweeping Flame",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置橫掃烈焰",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|19442",
           "text": "Allocates Prolonged Assault",
           "type": "explicit",
@@ -13533,6 +13564,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|2226",
+          "text": "Allocates Apostle of Decay",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置衰敗使徒",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|22532",
           "text": "Allocates Fearful Paralysis",
           "type": "explicit",
@@ -13821,6 +13861,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|24387",
+          "text": "Allocates Dekhara Swiftness",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置部下迅捷",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|24438",
           "text": "Allocates Ngamahu's Scorching",
           "type": "explicit",
@@ -14105,6 +14154,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置準備引爆",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|26363",
+          "text": "Allocates Weary Traveller",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置疲憊旅者",
             "source": "official"
           }
         },
@@ -15455,6 +15513,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置心臟組織",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|3608",
+          "text": "Allocates Battle Dance",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置戰舞",
             "source": "official"
           }
         },
@@ -17439,6 +17506,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|49770",
+          "text": "Allocates Blade Transistor",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置刀刃電晶體",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|4985",
           "text": "Allocates Flip the Script",
           "type": "explicit",
@@ -18123,6 +18199,24 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|54425",
+          "text": "Allocates Celestial Concoction",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置天界調劑",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|54603",
+          "text": "Allocates Cataclysm",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置浩劫",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|54640",
           "text": "Allocates Constricting",
           "type": "explicit",
@@ -18263,6 +18357,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置舔舐傷口",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|55449",
+          "text": "Allocates Stopping Power",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置制止力",
             "source": "official"
           }
         },
@@ -19023,6 +19126,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|60955",
+          "text": "Allocates Kaom's Roar",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置岡姆的咆哮",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|60992",
           "text": "Allocates Nurturing Guardian",
           "type": "explicit",
@@ -19446,6 +19558,24 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|64321",
+          "text": "Allocates Stomped",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置踐踏",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|64326",
+          "text": "Allocates Danger Close",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置危險近距",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|64415",
           "text": "Allocates Shattering Daze",
           "type": "explicit",
@@ -19766,6 +19896,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置死懼碎擊",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|7706",
+          "text": "Allocates Crypt Acolyte",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置地穴侍僧",
             "source": "official"
           }
         },
@@ -24772,7 +24911,11 @@
         {
           "id": "explicit.stat_3762412853",
           "text": "Attacks with this Weapon Penetrate #% Chaos Resistance",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "此武器的攻擊穿透#%的混沌抗性",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3762913035",
@@ -26717,7 +26860,11 @@
         {
           "id": "explicit.stat_3946450303",
           "text": "Notable Passive Skills in Radius also grant #% to Cold Resistance",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "範圍內核心天賦也會賦予 #%冰冷抗性",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3947148752",
@@ -43597,6 +43744,15 @@
           }
         },
         {
+          "id": "fractured.stat_2954116742|43791",
+          "text": "Allocates Rallying Icon",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "配置激勵圖樣",
+            "source": "official"
+          }
+        },
+        {
           "id": "fractured.stat_2954116742|43829",
           "text": "Allocates Advanced Munitions",
           "type": "fractured",
@@ -47829,7 +47985,11 @@
         {
           "id": "fractured.stat_3946450303",
           "text": "Notable Passive Skills in Radius also grant #% to Cold Resistance",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "範圍內核心天賦也會賦予 #%冰冷抗性",
+            "source": "official"
+          }
         },
         {
           "id": "fractured.stat_3954735777",
@@ -49721,7 +49881,11 @@
         {
           "id": "crafted.stat_1687542781",
           "text": "Notable Passive Skills in Radius also grant #% to Lightning Resistance",
-          "type": "crafted"
+          "type": "crafted",
+          "zh_tw": {
+            "text": "範圍內核心天賦也會賦予 #%閃電抗性",
+            "source": "official"
+          }
         },
         {
           "id": "crafted.stat_1691403182",
@@ -50926,6 +51090,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|14799",
+          "text": "Allocates Necrolyte",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置瘟疫法師",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|14865",
           "text": "Allocates Grandstanding",
           "type": "crafted",
@@ -51201,6 +51374,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置奧術本質",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|16981",
+          "text": "Allocates For Justice",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置為了正義",
             "source": "official"
           }
         },
@@ -51529,6 +51711,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|19391",
+          "text": "Allocates Sweeping Flame",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置橫掃烈焰",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|19442",
           "text": "Allocates Prolonged Assault",
           "type": "crafted",
@@ -51853,6 +52044,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|2226",
+          "text": "Allocates Apostle of Decay",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置衰敗使徒",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|22532",
           "text": "Allocates Fearful Paralysis",
           "type": "crafted",
@@ -52137,6 +52337,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置維里迪之志",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|24387",
+          "text": "Allocates Dekhara Swiftness",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置部下迅捷",
             "source": "official"
           }
         },
@@ -52429,6 +52638,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|26363",
+          "text": "Allocates Weary Traveller",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置疲憊旅者",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|26447",
           "text": "Allocates Refocus",
           "type": "crafted",
@@ -52533,6 +52751,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置野心天才",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|27417",
+          "text": "Allocates Prospero's Pact",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置普洛斯彼羅的協議",
             "source": "official"
           }
         },
@@ -53766,6 +53993,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置心臟組織",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|3608",
+          "text": "Allocates Battle Dance",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置戰舞",
             "source": "official"
           }
         },
@@ -55741,6 +55977,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|49770",
+          "text": "Allocates Blade Transistor",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置刀刃電晶體",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|4985",
           "text": "Allocates Flip the Script",
           "type": "crafted",
@@ -56425,6 +56670,24 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|54425",
+          "text": "Allocates Celestial Concoction",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置天界調劑",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|54603",
+          "text": "Allocates Cataclysm",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置浩劫",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|54640",
           "text": "Allocates Constricting",
           "type": "crafted",
@@ -56565,6 +56828,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置舔舐傷口",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|55449",
+          "text": "Allocates Stopping Power",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置制止力",
             "source": "official"
           }
         },
@@ -57307,6 +57579,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|60955",
+          "text": "Allocates Kaom's Roar",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置岡姆的咆哮",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|60992",
           "text": "Allocates Nurturing Guardian",
           "type": "crafted",
@@ -57721,6 +58002,24 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|64321",
+          "text": "Allocates Stomped",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置踐踏",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|64326",
+          "text": "Allocates Danger Close",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置危險近距",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|64415",
           "text": "Allocates Shattering Daze",
           "type": "crafted",
@@ -58041,6 +58340,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置死懼碎擊",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|7706",
+          "text": "Allocates Crypt Acolyte",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置地穴侍僧",
             "source": "official"
           }
         },
@@ -58902,7 +59210,11 @@
         {
           "id": "crafted.stat_3946450303",
           "text": "Notable Passive Skills in Radius also grant #% to Cold Resistance",
-          "type": "crafted"
+          "type": "crafted",
+          "zh_tw": {
+            "text": "範圍內核心天賦也會賦予 #%冰冷抗性",
+            "source": "official"
+          }
         },
         {
           "id": "crafted.stat_3962278098",
@@ -69829,13 +70141,8 @@
           "text": "Bonded: #% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
           "type": "augment",
           "zh_tw": {
-            "text": "由你自身使用的重擊技能有#%滿溢機率造成餘震",
-            "template": "由你自身使用的重擊技能有{0}%滿溢機率造成餘震",
-            "source": "poe2db_verified_html",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Rune",
-              "key": "[\"Ancient_Rune_of_the_Titan\",\"implicitMod\",\"Two_Hand_Maces\",[]]"
-            }
+            "text": "命定: 由你自身使用的重擊技能有#%滿溢機率造成餘震",
+            "source": "official"
           }
         },
         {
@@ -69862,6 +70169,15 @@
           "type": "augment",
           "zh_tw": {
             "text": "當一個奉獻效果持續時間結束時，復活你的一名永久召喚物",
+            "source": "official"
+          }
+        },
+        {
+          "id": "rune.stat_1482170859",
+          "text": "#% increased Damage while on Low Mana",
+          "type": "augment",
+          "zh_tw": {
+            "text": "貧魔時增加#%傷害",
             "source": "official"
           }
         },
@@ -73078,7 +73394,7 @@
             "template": "若你近期以格擋技能格擋了一次擊中，{0}%最大格擋機率",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Block",
+              "url": "https://poe2db.tw/us/Armour",
               "key": "[\"Carved_Mischief\",\"implicitMod\",\"Gloves\",[]]"
             }
           }
@@ -80287,7 +80603,11 @@
         {
           "id": "desecrated.stat_3762412853",
           "text": "Attacks with this Weapon Penetrate #% Chaos Resistance",
-          "type": "desecrated"
+          "type": "desecrated",
+          "zh_tw": {
+            "text": "此武器的攻擊穿透#%的混沌抗性",
+            "source": "official"
+          }
         },
         {
           "id": "desecrated.stat_3771516363",

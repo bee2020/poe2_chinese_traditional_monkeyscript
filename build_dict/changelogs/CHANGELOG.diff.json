@@ -7,21 +7,550 @@
       "modified": []
     },
     "stats": {
-      "added": [],
+      "added": [
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|14799\"]",
+          "desc": "[crafted] Allocates Necrolyte",
+          "original": {
+            "id": "crafted.stat_2954116742|14799",
+            "text": "Allocates Necrolyte",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置瘟疫法師"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|16981\"]",
+          "desc": "[crafted] Allocates For Justice",
+          "original": {
+            "id": "crafted.stat_2954116742|16981",
+            "text": "Allocates For Justice",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置為了正義"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|19391\"]",
+          "desc": "[crafted] Allocates Sweeping Flame",
+          "original": {
+            "id": "crafted.stat_2954116742|19391",
+            "text": "Allocates Sweeping Flame",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置橫掃烈焰"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|2226\"]",
+          "desc": "[crafted] Allocates Apostle of Decay",
+          "original": {
+            "id": "crafted.stat_2954116742|2226",
+            "text": "Allocates Apostle of Decay",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置衰敗使徒"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|24387\"]",
+          "desc": "[crafted] Allocates Dekhara Swiftness",
+          "original": {
+            "id": "crafted.stat_2954116742|24387",
+            "text": "Allocates Dekhara Swiftness",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置部下迅捷"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|26363\"]",
+          "desc": "[crafted] Allocates Weary Traveller",
+          "original": {
+            "id": "crafted.stat_2954116742|26363",
+            "text": "Allocates Weary Traveller",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置疲憊旅者"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|27417\"]",
+          "desc": "[crafted] Allocates Prospero's Pact",
+          "original": {
+            "id": "crafted.stat_2954116742|27417",
+            "text": "Allocates Prospero's Pact",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置普洛斯彼羅的協議"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|3608\"]",
+          "desc": "[crafted] Allocates Battle Dance",
+          "original": {
+            "id": "crafted.stat_2954116742|3608",
+            "text": "Allocates Battle Dance",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置戰舞"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|49770\"]",
+          "desc": "[crafted] Allocates Blade Transistor",
+          "original": {
+            "id": "crafted.stat_2954116742|49770",
+            "text": "Allocates Blade Transistor",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置刀刃電晶體"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|54425\"]",
+          "desc": "[crafted] Allocates Celestial Concoction",
+          "original": {
+            "id": "crafted.stat_2954116742|54425",
+            "text": "Allocates Celestial Concoction",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置天界調劑"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|54603\"]",
+          "desc": "[crafted] Allocates Cataclysm",
+          "original": {
+            "id": "crafted.stat_2954116742|54603",
+            "text": "Allocates Cataclysm",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置浩劫"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|55449\"]",
+          "desc": "[crafted] Allocates Stopping Power",
+          "original": {
+            "id": "crafted.stat_2954116742|55449",
+            "text": "Allocates Stopping Power",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置制止力"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|60955\"]",
+          "desc": "[crafted] Allocates Kaom's Roar",
+          "original": {
+            "id": "crafted.stat_2954116742|60955",
+            "text": "Allocates Kaom's Roar",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置岡姆的咆哮"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|64321\"]",
+          "desc": "[crafted] Allocates Stomped",
+          "original": {
+            "id": "crafted.stat_2954116742|64321",
+            "text": "Allocates Stomped",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置踐踏"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|64326\"]",
+          "desc": "[crafted] Allocates Danger Close",
+          "original": {
+            "id": "crafted.stat_2954116742|64326",
+            "text": "Allocates Danger Close",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置危險近距"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|7706\"]",
+          "desc": "[crafted] Allocates Crypt Acolyte",
+          "original": {
+            "id": "crafted.stat_2954116742|7706",
+            "text": "Allocates Crypt Acolyte",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置地穴侍僧"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|14799\"]",
+          "desc": "[explicit] Allocates Necrolyte",
+          "original": {
+            "id": "explicit.stat_2954116742|14799",
+            "text": "Allocates Necrolyte",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置瘟疫法師"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|16981\"]",
+          "desc": "[explicit] Allocates For Justice",
+          "original": {
+            "id": "explicit.stat_2954116742|16981",
+            "text": "Allocates For Justice",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置為了正義"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|19391\"]",
+          "desc": "[explicit] Allocates Sweeping Flame",
+          "original": {
+            "id": "explicit.stat_2954116742|19391",
+            "text": "Allocates Sweeping Flame",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置橫掃烈焰"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|2226\"]",
+          "desc": "[explicit] Allocates Apostle of Decay",
+          "original": {
+            "id": "explicit.stat_2954116742|2226",
+            "text": "Allocates Apostle of Decay",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置衰敗使徒"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|24387\"]",
+          "desc": "[explicit] Allocates Dekhara Swiftness",
+          "original": {
+            "id": "explicit.stat_2954116742|24387",
+            "text": "Allocates Dekhara Swiftness",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置部下迅捷"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|26363\"]",
+          "desc": "[explicit] Allocates Weary Traveller",
+          "original": {
+            "id": "explicit.stat_2954116742|26363",
+            "text": "Allocates Weary Traveller",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置疲憊旅者"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|3608\"]",
+          "desc": "[explicit] Allocates Battle Dance",
+          "original": {
+            "id": "explicit.stat_2954116742|3608",
+            "text": "Allocates Battle Dance",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置戰舞"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|49770\"]",
+          "desc": "[explicit] Allocates Blade Transistor",
+          "original": {
+            "id": "explicit.stat_2954116742|49770",
+            "text": "Allocates Blade Transistor",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置刀刃電晶體"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|54425\"]",
+          "desc": "[explicit] Allocates Celestial Concoction",
+          "original": {
+            "id": "explicit.stat_2954116742|54425",
+            "text": "Allocates Celestial Concoction",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置天界調劑"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|54603\"]",
+          "desc": "[explicit] Allocates Cataclysm",
+          "original": {
+            "id": "explicit.stat_2954116742|54603",
+            "text": "Allocates Cataclysm",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置浩劫"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|55449\"]",
+          "desc": "[explicit] Allocates Stopping Power",
+          "original": {
+            "id": "explicit.stat_2954116742|55449",
+            "text": "Allocates Stopping Power",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置制止力"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|60955\"]",
+          "desc": "[explicit] Allocates Kaom's Roar",
+          "original": {
+            "id": "explicit.stat_2954116742|60955",
+            "text": "Allocates Kaom's Roar",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置岡姆的咆哮"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|64321\"]",
+          "desc": "[explicit] Allocates Stomped",
+          "original": {
+            "id": "explicit.stat_2954116742|64321",
+            "text": "Allocates Stomped",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置踐踏"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|64326\"]",
+          "desc": "[explicit] Allocates Danger Close",
+          "original": {
+            "id": "explicit.stat_2954116742|64326",
+            "text": "Allocates Danger Close",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置危險近距"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|7706\"]",
+          "desc": "[explicit] Allocates Crypt Acolyte",
+          "original": {
+            "id": "explicit.stat_2954116742|7706",
+            "text": "Allocates Crypt Acolyte",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置地穴侍僧"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"fractured\",\"fractured.stat_2954116742|43791\"]",
+          "desc": "[fractured] Allocates Rallying Icon",
+          "original": {
+            "id": "fractured.stat_2954116742|43791",
+            "text": "Allocates Rallying Icon",
+            "type": "fractured"
+          },
+          "translation": {
+            "text": "配置激勵圖樣"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"rune\",\"rune.stat_1482170859\"]",
+          "desc": "[rune] #% increased Damage while on Low Mana",
+          "original": {
+            "id": "rune.stat_1482170859",
+            "text": "#% increased Damage while on Low Mana",
+            "type": "augment"
+          },
+          "translation": {
+            "text": "貧魔時增加#%傷害"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        }
+      ],
       "removed": [],
       "modified": [
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_1400313697\"]",
-          "desc": "[crafted] Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_1687542781\"]",
+          "desc": "[crafted] Notable Passive Skills in Radius also grant #% to Lightning Resistance",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[crafted] Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
+            "desc": "[crafted] Notable Passive Skills in Radius also grant #% to Lightning Resistance",
             "original": {
-              "id": "crafted.stat_1400313697",
-              "text": "Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
+              "id": "crafted.stat_1687542781",
+              "text": "Notable Passive Skills in Radius also grant #% to Lightning Resistance",
               "type": "crafted"
             },
             "translation": {},
@@ -29,48 +558,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[crafted] Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
+            "desc": "[crafted] Notable Passive Skills in Radius also grant #% to Lightning Resistance",
             "original": {
-              "id": "crafted.stat_1400313697",
-              "text": "Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
+              "id": "crafted.stat_1687542781",
+              "text": "Notable Passive Skills in Radius also grant #% to Lightning Resistance",
               "type": "crafted"
             },
             "translation": {
-              "text": "範圍內對冰冷和閃電傷害的增減 會改為套用至火焰傷害"
-            },
-            "metadata": {
-              "source": "poe2db_dynamic"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|55982\"]",
-          "desc": "[crafted] Allocates Necrosectomy",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[crafted] Allocates Necrosectomy",
-            "original": {
-              "id": "crafted.stat_2954116742|55982",
-              "text": "Allocates Necrosectomy",
-              "type": "crafted"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[crafted] Allocates Necrosectomy",
-            "original": {
-              "id": "crafted.stat_2954116742|55982",
-              "text": "Allocates Necrosectomy",
-              "type": "crafted"
-            },
-            "translation": {
-              "text": "配置組織切除"
+              "text": "範圍內核心天賦也會賦予 #%閃電抗性"
             },
             "metadata": {
               "source": "official"
@@ -79,17 +574,17 @@
           }
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_3368921525\"]",
-          "desc": "[crafted] Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_3946450303\"]",
+          "desc": "[crafted] Notable Passive Skills in Radius also grant #% to Cold Resistance",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[crafted] Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+            "desc": "[crafted] Notable Passive Skills in Radius also grant #% to Cold Resistance",
             "original": {
-              "id": "crafted.stat_3368921525",
-              "text": "Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+              "id": "crafted.stat_3946450303",
+              "text": "Notable Passive Skills in Radius also grant #% to Cold Resistance",
               "type": "crafted"
             },
             "translation": {},
@@ -97,48 +592,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[crafted] Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+            "desc": "[crafted] Notable Passive Skills in Radius also grant #% to Cold Resistance",
             "original": {
-              "id": "crafted.stat_3368921525",
-              "text": "Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+              "id": "crafted.stat_3946450303",
+              "text": "Notable Passive Skills in Radius also grant #% to Cold Resistance",
               "type": "crafted"
             },
             "translation": {
-              "text": "範圍內對火焰和閃電傷害的增減 會改為套用至冰冷傷害"
-            },
-            "metadata": {
-              "source": "poe2db_dynamic"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|55982\"]",
-          "desc": "[enchant] Allocates Necrosectomy",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[enchant] Allocates Necrosectomy",
-            "original": {
-              "id": "enchant.stat_2954116742|55982",
-              "text": "Allocates Necrosectomy",
-              "type": "enchant"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[enchant] Allocates Necrosectomy",
-            "original": {
-              "id": "enchant.stat_2954116742|55982",
-              "text": "Allocates Necrosectomy",
-              "type": "enchant"
-            },
-            "translation": {
-              "text": "配置組織切除"
+              "text": "範圍內核心天賦也會賦予 #%冰冷抗性"
             },
             "metadata": {
               "source": "official"
@@ -147,66 +608,32 @@
           }
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_1400313697\"]",
-          "desc": "[explicit] Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
+          "key": "[\"entry\",\"desecrated\",\"desecrated.stat_3762412853\"]",
+          "desc": "[desecrated] Attacks with this Weapon Penetrate #% Chaos Resistance",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[explicit] Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
+            "desc": "[desecrated] Attacks with this Weapon Penetrate #% Chaos Resistance",
             "original": {
-              "id": "explicit.stat_1400313697",
-              "text": "Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
-              "type": "explicit"
+              "id": "desecrated.stat_3762412853",
+              "text": "Attacks with this Weapon Penetrate #% Chaos Resistance",
+              "type": "desecrated"
             },
             "translation": {},
             "metadata": {},
             "occurrences": 1
           },
           "after": {
-            "desc": "[explicit] Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
+            "desc": "[desecrated] Attacks with this Weapon Penetrate #% Chaos Resistance",
             "original": {
-              "id": "explicit.stat_1400313697",
-              "text": "Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
-              "type": "explicit"
+              "id": "desecrated.stat_3762412853",
+              "text": "Attacks with this Weapon Penetrate #% Chaos Resistance",
+              "type": "desecrated"
             },
             "translation": {
-              "text": "範圍內對冰冷和閃電傷害的增減 會改為套用至火焰傷害"
-            },
-            "metadata": {
-              "source": "poe2db_dynamic"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_1516616862\"]",
-          "desc": "[explicit] Walking Calamity remains active in Werewolf and Wyvern Forms",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Walking Calamity remains active in Werewolf and Wyvern Forms",
-            "original": {
-              "id": "explicit.stat_1516616862",
-              "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Walking Calamity remains active in Werewolf and Wyvern Forms",
-            "original": {
-              "id": "explicit.stat_1516616862",
-              "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "行走災厄會於狼人和飛龍型態期間保持啟用"
+              "text": "此武器的攻擊穿透#%的混沌抗性"
             },
             "metadata": {
               "source": "official"
@@ -215,17 +642,17 @@
           }
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|55982\"]",
-          "desc": "[explicit] Allocates Necrosectomy",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_1687542781\"]",
+          "desc": "[explicit] Notable Passive Skills in Radius also grant #% to Lightning Resistance",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[explicit] Allocates Necrosectomy",
+            "desc": "[explicit] Notable Passive Skills in Radius also grant #% to Lightning Resistance",
             "original": {
-              "id": "explicit.stat_2954116742|55982",
-              "text": "Allocates Necrosectomy",
+              "id": "explicit.stat_1687542781",
+              "text": "Notable Passive Skills in Radius also grant #% to Lightning Resistance",
               "type": "explicit"
             },
             "translation": {},
@@ -233,14 +660,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[explicit] Allocates Necrosectomy",
+            "desc": "[explicit] Notable Passive Skills in Radius also grant #% to Lightning Resistance",
             "original": {
-              "id": "explicit.stat_2954116742|55982",
-              "text": "Allocates Necrosectomy",
+              "id": "explicit.stat_1687542781",
+              "text": "Notable Passive Skills in Radius also grant #% to Lightning Resistance",
               "type": "explicit"
             },
             "translation": {
-              "text": "配置組織切除"
+              "text": "範圍內核心天賦也會賦予 #%閃電抗性"
             },
             "metadata": {
               "source": "official"
@@ -249,17 +676,17 @@
           }
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_3368921525\"]",
-          "desc": "[explicit] Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_3762412853\"]",
+          "desc": "[explicit] Attacks with this Weapon Penetrate #% Chaos Resistance",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[explicit] Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+            "desc": "[explicit] Attacks with this Weapon Penetrate #% Chaos Resistance",
             "original": {
-              "id": "explicit.stat_3368921525",
-              "text": "Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+              "id": "explicit.stat_3762412853",
+              "text": "Attacks with this Weapon Penetrate #% Chaos Resistance",
               "type": "explicit"
             },
             "translation": {},
@@ -267,33 +694,67 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[explicit] Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+            "desc": "[explicit] Attacks with this Weapon Penetrate #% Chaos Resistance",
             "original": {
-              "id": "explicit.stat_3368921525",
-              "text": "Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+              "id": "explicit.stat_3762412853",
+              "text": "Attacks with this Weapon Penetrate #% Chaos Resistance",
               "type": "explicit"
             },
             "translation": {
-              "text": "範圍內對火焰和閃電傷害的增減 會改為套用至冰冷傷害"
+              "text": "此武器的攻擊穿透#%的混沌抗性"
             },
             "metadata": {
-              "source": "poe2db_dynamic"
+              "source": "official"
             },
             "occurrences": 1
           }
         },
         {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_1516616862\"]",
-          "desc": "[fractured] Walking Calamity remains active in Werewolf and Wyvern Forms",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_3946450303\"]",
+          "desc": "[explicit] Notable Passive Skills in Radius also grant #% to Cold Resistance",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[fractured] Walking Calamity remains active in Werewolf and Wyvern Forms",
+            "desc": "[explicit] Notable Passive Skills in Radius also grant #% to Cold Resistance",
             "original": {
-              "id": "fractured.stat_1516616862",
-              "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
+              "id": "explicit.stat_3946450303",
+              "text": "Notable Passive Skills in Radius also grant #% to Cold Resistance",
+              "type": "explicit"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[explicit] Notable Passive Skills in Radius also grant #% to Cold Resistance",
+            "original": {
+              "id": "explicit.stat_3946450303",
+              "text": "Notable Passive Skills in Radius also grant #% to Cold Resistance",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "範圍內核心天賦也會賦予 #%冰冷抗性"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"fractured\",\"fractured.stat_3946450303\"]",
+          "desc": "[fractured] Notable Passive Skills in Radius also grant #% to Cold Resistance",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[fractured] Notable Passive Skills in Radius also grant #% to Cold Resistance",
+            "original": {
+              "id": "fractured.stat_3946450303",
+              "text": "Notable Passive Skills in Radius also grant #% to Cold Resistance",
               "type": "fractured"
             },
             "translation": {},
@@ -301,14 +762,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[fractured] Walking Calamity remains active in Werewolf and Wyvern Forms",
+            "desc": "[fractured] Notable Passive Skills in Radius also grant #% to Cold Resistance",
             "original": {
-              "id": "fractured.stat_1516616862",
-              "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
+              "id": "fractured.stat_3946450303",
+              "text": "Notable Passive Skills in Radius also grant #% to Cold Resistance",
               "type": "fractured"
             },
             "translation": {
-              "text": "行走災厄會於狼人和飛龍型態期間保持啟用"
+              "text": "範圍內核心天賦也會賦予 #%冰冷抗性"
             },
             "metadata": {
               "source": "official"
@@ -317,92 +778,25 @@
           }
         },
         {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_3368921525\"]",
-          "desc": "[fractured] Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+          "key": "[\"entry\",\"rune\",\"rune.stat_1457312571\"]",
+          "desc": "[rune] Bonded: #% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[fractured] Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+            "desc": "[rune] Bonded: #% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
             "original": {
-              "id": "fractured.stat_3368921525",
-              "text": "Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
-              "type": "fractured"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[fractured] Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
-            "original": {
-              "id": "fractured.stat_3368921525",
-              "text": "Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
-              "type": "fractured"
-            },
-            "translation": {
-              "text": "範圍內對火焰和閃電傷害的增減 會改為套用至冰冷傷害"
-            },
-            "metadata": {
-              "source": "poe2db_dynamic"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_1078570138\"]",
-          "desc": "[rune] # to Level of all Hazard Skill Gems",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[rune] # to Level of all Hazard Skill Gems",
-            "original": {
-              "id": "rune.stat_1078570138",
-              "text": "# to Level of all Hazard Skill Gems",
-              "type": "augment"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[rune] # to Level of all Hazard Skill Gems",
-            "original": {
-              "id": "rune.stat_1078570138",
-              "text": "# to Level of all Hazard Skill Gems",
+              "id": "rune.stat_1457312571",
+              "text": "Bonded: #% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
               "type": "augment"
             },
             "translation": {
-              "text": "#全部危險技能寶石等級"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_2441825294\"]",
-          "desc": "[rune] #% increased Runic Ward Regeneration Rate while Sprinting",
-          "fields": [
-            "translation"
-          ],
-          "before": {
-            "desc": "[rune] #% increased Runic Ward Regeneration Rate while Sprinting",
-            "original": {
-              "id": "rune.stat_2441825294",
-              "text": "#% increased Runic Ward Regeneration Rate while Sprinting",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "衝刺時增加#%符文保護回復率",
-              "template": "衝刺時增加{0}%符文保護回復率",
+              "text": "由你自身使用的重擊技能有#%滿溢機率造成餘震",
+              "template": "由你自身使用的重擊技能有{0}%滿溢機率造成餘震",
               "evidence": {
-                "url": "https://poe2db.tw/us/Runic_Ward",
-                "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
+                "url": "https://poe2db.tw/us/Rune",
+                "key": "[\"Ancient_Rune_of_the_Titan\",\"implicitMod\",\"Two_Hand_Maces\",[]]"
               }
             },
             "metadata": {
@@ -411,18 +805,60 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[rune] #% increased Runic Ward Regeneration Rate while Sprinting",
+            "desc": "[rune] Bonded: #% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
             "original": {
-              "id": "rune.stat_2441825294",
-              "text": "#% increased Runic Ward Regeneration Rate while Sprinting",
+              "id": "rune.stat_1457312571",
+              "text": "Bonded: #% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
               "type": "augment"
             },
             "translation": {
-              "text": "衝刺時增加#%符文保護回復率",
-              "template": "衝刺時增加{0}%符文保護回復率",
+              "text": "命定: 由你自身使用的重擊技能有#%滿溢機率造成餘震"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"rune\",\"rune.stat_3617372509\"]",
+          "desc": "[rune] #% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
+          "fields": [
+            "translation"
+          ],
+          "before": {
+            "desc": "[rune] #% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
+            "original": {
+              "id": "rune.stat_3617372509",
+              "text": "#% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "若你近期以格擋技能格擋了一次擊中，#%最大格擋機率",
+              "template": "若你近期以格擋技能格擋了一次擊中，{0}%最大格擋機率",
               "evidence": {
-                "url": "https://poe2db.tw/us/Rune",
-                "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
+                "url": "https://poe2db.tw/us/Block",
+                "key": "[\"Carved_Mischief\",\"implicitMod\",\"Gloves\",[]]"
+              }
+            },
+            "metadata": {
+              "source": "poe2db_verified_html"
+            },
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[rune] #% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
+            "original": {
+              "id": "rune.stat_3617372509",
+              "text": "#% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "若你近期以格擋技能格擋了一次擊中，#%最大格擋機率",
+              "template": "若你近期以格擋技能格擋了一次擊中，{0}%最大格擋機率",
+              "evidence": {
+                "url": "https://poe2db.tw/us/Armour",
+                "key": "[\"Carved_Mischief\",\"implicitMod\",\"Gloves\",[]]"
               }
             },
             "metadata": {
@@ -488,11 +924,11 @@
       "finalRate": "99.93%"
     },
     "stats": {
-      "total": 9517,
-      "eligible": 9517,
-      "complete": 9486,
+      "total": 9550,
+      "eligible": 9550,
+      "complete": 9526,
       "partial": 0,
-      "missing": 31,
+      "missing": 24,
       "excluded": 0,
       "untranslated": [
         {
@@ -505,12 +941,6 @@
           "category": "explicit",
           "id": "explicit.stat_1138742368",
           "en": "Increases and Reductions to Light Radius also apply to Area of Effect at #% of their value",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
-          "id": "explicit.stat_1687542781",
-          "en": "Notable Passive Skills in Radius also grant #% to Lightning Resistance",
           "state": "missing"
         },
         {
@@ -551,18 +981,6 @@
         },
         {
           "category": "explicit",
-          "id": "explicit.stat_3762412853",
-          "en": "Attacks with this Weapon Penetrate #% Chaos Resistance",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
-          "id": "explicit.stat_3946450303",
-          "en": "Notable Passive Skills in Radius also grant #% to Cold Resistance",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
           "id": "explicit.stat_4011431182",
           "en": "Gain #% of Damage as Extra Chaos Damage while you are missing Runic Ward",
           "state": "missing"
@@ -598,27 +1016,9 @@
           "state": "missing"
         },
         {
-          "category": "fractured",
-          "id": "fractured.stat_3946450303",
-          "en": "Notable Passive Skills in Radius also grant #% to Cold Resistance",
-          "state": "missing"
-        },
-        {
-          "category": "crafted",
-          "id": "crafted.stat_1687542781",
-          "en": "Notable Passive Skills in Radius also grant #% to Lightning Resistance",
-          "state": "missing"
-        },
-        {
           "category": "crafted",
           "id": "crafted.stat_2888350852",
           "en": "Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward",
-          "state": "missing"
-        },
-        {
-          "category": "crafted",
-          "id": "crafted.stat_3946450303",
-          "en": "Notable Passive Skills in Radius also grant #% to Cold Resistance",
           "state": "missing"
         },
         {
@@ -674,20 +1074,14 @@
           "id": "rune.stat_4253454700",
           "en": "#% Chance to Block",
           "state": "missing"
-        },
-        {
-          "category": "desecrated",
-          "id": "desecrated.stat_3762412853",
-          "en": "Attacks with this Weapon Penetrate #% Chaos Resistance",
-          "state": "missing"
         }
       ],
-      "finalTranslated": 9486,
-      "finalRate": "99.67%",
+      "finalTranslated": 9526,
+      "finalRate": "99.75%",
       "templateAudit": {
-        "total": 9517,
-        "missing": 28,
-        "usable": 9390,
+        "total": 9550,
+        "missing": 21,
+        "usable": 9430,
         "unsafe": 99,
         "issues": [
           {
@@ -1506,22 +1900,22 @@
     {
       "language": "en",
       "kind": "items",
-      "mode": "cache"
+      "mode": "network"
     },
     {
       "language": "en",
       "kind": "stats",
-      "mode": "cache"
+      "mode": "network"
     },
     {
       "language": "en",
       "kind": "static",
-      "mode": "cache"
+      "mode": "network"
     },
     {
       "language": "en",
       "kind": "filters",
-      "mode": "cache"
+      "mode": "network"
     },
     {
       "language": "tw",
