@@ -375,6 +375,20 @@
         }
       },
       {
+        "type": "Enriched Bloodstone Amulet",
+        "zh_tw": {
+          "type": "濃郁血石護身符",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Enriched Crimson Amulet",
+        "zh_tw": {
+          "type": "濃郁赤紅護身符",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Fine Belt",
         "zh_tw": {
           "type": "精良腰帶",
@@ -10733,6 +10747,27 @@
         }
       },
       {
+        "type": "Runemastered Ascetic Garb",
+        "zh_tw": {
+          "type": "符煉苦行者裝束",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Ascetic Garb",
+        "text": "Sorrowshroud Runemastered Ascetic Garb",
+        "name": "Sorrowshroud",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉苦行者裝束",
+          "name": "哀傷幽影",
+          "text": "哀傷幽影 符煉苦行者裝束",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Runemastered Assassin Garb",
         "zh_tw": {
           "type": "符煉刺客裝束",
@@ -10835,6 +10870,27 @@
           "name": "神諭",
           "text": "神諭 符煉家徽紋章盾",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Runemastered Bold Sabatons",
+        "zh_tw": {
+          "type": "符煉醒目鎧靴",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Bold Sabatons",
+        "text": "Duskblight Runemastered Bold Sabatons",
+        "name": "Duskblight",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉醒目鎧靴",
+          "name": "日落破滅",
+          "text": "日落破滅 符煉醒目鎧靴",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -11048,6 +11104,27 @@
         }
       },
       {
+        "type": "Runemastered Chieftain Cuirass",
+        "zh_tw": {
+          "type": "符煉酋長胸甲",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Chieftain Cuirass",
+        "text": "The Leviathan Runemastered Chieftain Cuirass",
+        "name": "The Leviathan",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉酋長胸甲",
+          "name": "利維坦",
+          "text": "利維坦 符煉酋長胸甲",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Runemastered Cinched Boots",
         "zh_tw": {
           "type": "符煉繫帶長靴",
@@ -11108,6 +11185,27 @@
           "name": "草民之擁",
           "text": "草民之擁 符煉斗篷鎖甲",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Runemastered Closed Helm",
+        "zh_tw": {
+          "type": "符煉緊閉之盔",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Closed Helm",
+        "text": "The Honoured Dead Runemastered Closed Helm",
+        "name": "The Honoured Dead",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉緊閉之盔",
+          "name": "光榮死者",
+          "text": "光榮死者 符煉緊閉之盔",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -11342,6 +11440,48 @@
         }
       },
       {
+        "type": "Runemastered Deified Crest Shield",
+        "zh_tw": {
+          "type": "符煉神化紋章盾",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Deified Crest Shield",
+        "text": "Aegis Aurora Runemastered Deified Crest Shield",
+        "name": "Aegis Aurora",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉神化紋章盾",
+          "name": "幻芒聖盾",
+          "text": "幻芒聖盾 符煉神化紋章盾",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Destroyer Mitts",
+        "zh_tw": {
+          "type": "符煉殘毀手套",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Destroyer Mitts",
+        "text": "The Celestial Brace Runemastered Destroyer Mitts",
+        "name": "The Celestial Brace",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉殘毀手套",
+          "name": "眾星援護",
+          "text": "眾星援護 符煉殘毀手套",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Runemastered Doubled Gauntlets",
         "zh_tw": {
           "type": "符煉雙層護手",
@@ -11511,8 +11651,9 @@
       },
       {
         "type": "Runemastered Explorer Armour",
-        "text": "Pragmatism Runemastered Explorer Armour",
+        "text": "Pragmatism Runemastered Explorer Armour (Legacy)",
         "name": "Pragmatism",
+        "disc": "legacy",
         "flags": {
           "unique": true
         },
@@ -11629,6 +11770,27 @@
         }
       },
       {
+        "type": "Runemastered Featherweight Boots",
+        "zh_tw": {
+          "type": "符煉羽翼輕鞋",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Featherweight Boots",
+        "text": "Seven-League Step Runemastered Featherweight Boots",
+        "name": "Seven-League Step",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉羽翼輕鞋",
+          "name": "盟誓之跡",
+          "text": "盟誓之跡 符煉羽翼輕鞋",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Runemastered Felt Cap",
         "zh_tw": {
           "type": "符煉毛氈便帽",
@@ -11710,6 +11872,27 @@
           "name": "凜冬之握",
           "text": "凜冬之握 符煉穩固護腕",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Runemastered Frayed Shoes",
+        "zh_tw": {
+          "type": "符煉磨損輕鞋",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Frayed Shoes",
+        "text": "Nightwalker Runemastered Frayed Shoes",
+        "name": "Nightwalker",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉磨損輕鞋",
+          "name": "夜行者",
+          "text": "夜行者 符煉磨損輕鞋",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -11818,6 +12001,27 @@
         }
       },
       {
+        "type": "Runemastered Gladiator Armour",
+        "zh_tw": {
+          "type": "符煉衛士護甲",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Gladiator Armour",
+        "text": "Daresso's Defiance Runemastered Gladiator Armour",
+        "name": "Daresso's Defiance",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉衛士護甲",
+          "name": "德瑞索的衛衣",
+          "text": "德瑞索的衛衣 符煉衛士護甲",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Runemastered Gold Circlet",
         "zh_tw": {
           "type": "符煉黃金頭環",
@@ -11857,6 +12061,27 @@
           "name": "藍焰護腕",
           "text": "藍焰護腕 符煉金鑄腕帶",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Runemastered Goliath Greathelm",
+        "zh_tw": {
+          "type": "符煉巨靈巨盔",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Goliath Greathelm",
+        "text": "Abyssus Runemastered Goliath Greathelm",
+        "name": "Abyssus",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉巨靈巨盔",
+          "name": "深淵之喚",
+          "text": "深淵之喚 符煉巨靈巨盔",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -12560,6 +12785,27 @@
         }
       },
       {
+        "type": "Runemastered Lamellar Mail",
+        "zh_tw": {
+          "type": "符煉分層鎖甲",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Lamellar Mail",
+        "text": "The Fallen Formation Runemastered Lamellar Mail",
+        "name": "The Fallen Formation",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉分層鎖甲",
+          "name": "殞落之形",
+          "text": "殞落之形 符煉分層鎖甲",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Runemastered Lattice Sandals",
         "zh_tw": {
           "type": "符煉格子便鞋",
@@ -12578,6 +12824,27 @@
           "name": "烏勒爾之骨",
           "text": "烏勒爾之骨 符煉格子便鞋",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Runemastered Lavish Crown",
+        "zh_tw": {
+          "type": "符煉奢華之冠",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Lavish Crown",
+        "text": "The Hallowed Monarch Runemastered Lavish Crown",
+        "name": "The Hallowed Monarch",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉奢華之冠",
+          "name": "受祈聖君",
+          "text": "受祈聖君 符煉奢華之冠",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -12640,6 +12907,20 @@
           "type": "符煉皮革背心",
           "name": "鬃豬",
           "text": "鬃豬 符煉皮革背心",
+          "source": "poe2db"
+        }
+      },
+      {
+        "type": "Runemastered Leather Vest",
+        "text": "The Wanderer Runemastered Leather Vest",
+        "name": "The Wanderer",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉皮革背心",
+          "name": "漂泊旅者",
+          "text": "漂泊旅者 符煉皮革背心",
           "source": "poe2db"
         }
       },
@@ -12771,6 +13052,27 @@
         }
       },
       {
+        "type": "Runemastered Maji Platemail",
+        "zh_tw": {
+          "type": "符煉聖賢重鎧",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Maji Platemail",
+        "text": "Pragmatism Runemastered Maji Platemail",
+        "name": "Pragmatism",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉聖賢重鎧",
+          "name": "務實主義",
+          "text": "務實主義 符煉聖賢重鎧",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Runemastered Marabout Garb",
         "zh_tw": {
           "type": "符煉修士裝束",
@@ -12831,6 +13133,27 @@
           "name": "夜幕",
           "text": "夜幕 符煉殉難之冠",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Runemastered Monument Greaves",
+        "zh_tw": {
+          "type": "符煉豐碑脛甲",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Monument Greaves",
+        "text": "Kaom's Roots Runemastered Monument Greaves",
+        "name": "Kaom's Roots",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉豐碑脛甲",
+          "name": "岡姆的穩重之靴",
+          "text": "岡姆的穩重之靴 符煉豐碑脛甲",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -13160,6 +13483,48 @@
           "name": "狼蛛",
           "text": "狼蛛 符煉壁壘塔盾",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Runemastered Reckoner Jacket",
+        "zh_tw": {
+          "type": "符煉制裁者外衣",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Reckoner Jacket",
+        "text": "Zerphi's Serape Runemastered Reckoner Jacket",
+        "name": "Zerphi's Serape",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉制裁者外衣",
+          "name": "澤佛伊披肩",
+          "text": "澤佛伊披肩 符煉制裁者外衣",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Reefsteel Greaves",
+        "zh_tw": {
+          "type": "符煉礁鋼脛甲",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runemastered Reefsteel Greaves",
+        "text": "Torchoak Step Runemastered Reefsteel Greaves",
+        "name": "Torchoak Step",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉礁鋼脛甲",
+          "name": "火柳之步",
+          "text": "火柳之步 符煉礁鋼脛甲",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -13872,6 +14237,20 @@
       },
       {
         "type": "Runemastered Spiral Wraps",
+        "text": "Dreamer's Benediction Runemastered Spiral Wraps",
+        "name": "Dreamer's Benediction",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉盤繞裹手",
+          "name": "幻夢者之賜福",
+          "text": "幻夢者之賜福 符煉盤繞裹手",
+          "source": "poe2db"
+        }
+      },
+      {
+        "type": "Runemastered Spiral Wraps",
         "text": "Hand of Wisdom and Action Runemastered Spiral Wraps",
         "name": "Hand of Wisdom and Action",
         "flags": {
@@ -14285,6 +14664,20 @@
       },
       {
         "type": "Runemastered Titan Mitts",
+        "text": "Caged Mammoth Runemastered Titan Mitts",
+        "name": "Caged Mammoth",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符煉泰坦長手套",
+          "name": "囚籠猛獸",
+          "text": "囚籠猛獸 符煉泰坦長手套",
+          "source": "poe2db"
+        }
+      },
+      {
+        "type": "Runemastered Titan Mitts",
         "text": "Empire's Grasp Runemastered Titan Mitts",
         "name": "Empire's Grasp",
         "flags": {
@@ -14315,27 +14708,6 @@
           "type": "符煉音調法器",
           "name": "巨蛇教誨",
           "text": "巨蛇教誨 符煉音調法器",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Runemastered Torment Jacket",
-        "zh_tw": {
-          "type": "符煉苦難外衣",
-          "source": "poe2db"
-        }
-      },
-      {
-        "type": "Runemastered Torment Jacket",
-        "text": "Zerphi's Serape Runemastered Torment Jacket",
-        "name": "Zerphi's Serape",
-        "flags": {
-          "unique": true
-        },
-        "zh_tw": {
-          "type": "符煉苦難外衣",
-          "name": "澤佛伊披肩",
-          "text": "澤佛伊披肩 符煉苦難外衣",
           "source": "poe2db"
         }
       },
@@ -17700,6 +18072,13 @@
         }
       },
       {
+        "type": "Bat Idol",
+        "zh_tw": {
+          "type": "蝙蝠魔偶",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Bear Idol",
         "zh_tw": {
           "type": "巨熊魔偶",
@@ -17732,6 +18111,13 @@
         "zh_tw": {
           "type": "烈火熔劑",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Bloodbound Essence",
+        "zh_tw": {
+          "type": "血縛精髓",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -18243,6 +18629,13 @@
         "zh_tw": {
           "type": "心智精髓",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Essence of the Sanguar",
+        "zh_tw": {
+          "type": "桑古爾精髓",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -27732,6 +28125,13 @@
         }
       },
       {
+        "type": "Scattered Fragments",
+        "zh_tw": {
+          "type": "零星碎片",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Scavenged Plating",
         "zh_tw": {
           "type": "拾荒者護板",
@@ -28688,6 +29088,13 @@
         "zh_tw": {
           "type": "毒素植栽",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Toxic Residue",
+        "zh_tw": {
+          "type": "毒性殘留",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -30146,6 +30553,20 @@
       },
       {
         "type": "Irradiated Tablet",
+        "text": "Anoint in Blood Irradiated Tablet",
+        "name": "Anoint in Blood",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "輻照碑牌",
+          "name": "Anoint in Blood",
+          "text": "Anoint in Blood 輻照碑牌",
+          "source": "poe2db_partial"
+        }
+      },
+      {
+        "type": "Irradiated Tablet",
         "text": "Mastered Domain Irradiated Tablet",
         "name": "Mastered Domain",
         "flags": {
@@ -31404,6 +31825,20 @@
         }
       },
       {
+        "type": "Condemned Talisman",
+        "text": "Zalatl's Ire Condemned Talisman",
+        "name": "Zalatl's Ire",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "譴責魔符",
+          "name": "札爾特之怒",
+          "text": "札爾特之怒 譴責魔符",
+          "source": "poe2db"
+        }
+      },
+      {
         "type": "Conduit Trap",
         "zh_tw": {
           "type": "導能陷阱",
@@ -31443,6 +31878,20 @@
         "zh_tw": {
           "type": "建造錘",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Construct Hammer",
+        "text": "Goldshaper Construct Hammer",
+        "name": "Goldshaper",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "建造錘",
+          "name": "塑金者 建造錘",
+          "text": "塑金者 建造錘 建造錘",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -33767,6 +34216,20 @@
       },
       {
         "type": "Runeforged Arced Blade",
+        "text": "Edge of Confluence Runeforged Arced Blade",
+        "name": "Edge of Confluence",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符鍛弧形彎刀",
+          "name": "匯流之刃",
+          "text": "匯流之刃 符鍛弧形彎刀",
+          "source": "poe2db"
+        }
+      },
+      {
+        "type": "Runeforged Arced Blade",
         "text": "Hiltless Runeforged Arced Blade",
         "name": "Hiltless",
         "flags": {
@@ -33819,6 +34282,27 @@
           "name": "寒光劍",
           "text": "寒光劍 符鍛半手劍",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Runeforged Bloodletting Dagger",
+        "zh_tw": {
+          "type": "符鍛出血匕首",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runeforged Bloodletting Dagger",
+        "text": "Viper's Pledge Runeforged Bloodletting Dagger",
+        "name": "Viper's Pledge",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符鍛出血匕首",
+          "name": "毒蛇之誓",
+          "text": "毒蛇之誓 符鍛出血匕首",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -33882,6 +34366,27 @@
           "name": "摩蹉",
           "text": "摩蹉 符鍛新月細杖",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Runeforged Crone Knife",
+        "zh_tw": {
+          "type": "符鍛巫婆小刀",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runeforged Crone Knife",
+        "text": "Seske's Spoon Runeforged Crone Knife",
+        "name": "Seske's Spoon",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符鍛巫婆小刀",
+          "name": "瑟絲可的湯匙",
+          "text": "瑟絲可的湯匙 符鍛巫婆小刀",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -34071,6 +34576,27 @@
           "name": "縛舌",
           "text": "縛舌 符鍛叉狀長矛",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Runeforged Glass Shank",
+        "zh_tw": {
+          "type": "符鍛玻璃利片",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runeforged Glass Shank",
+        "text": "Winter's Bite Runeforged Glass Shank",
+        "name": "Winter's Bite",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符鍛玻璃利片",
+          "name": "寒冬嚙蝕",
+          "text": "寒冬嚙蝕 符鍛玻璃利片",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -34326,6 +34852,27 @@
         }
       },
       {
+        "type": "Runeforged Piercing Crossbow",
+        "zh_tw": {
+          "type": "符鍛穿刺十字弓",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runeforged Piercing Crossbow",
+        "text": "Ancestral Arbalest Runeforged Piercing Crossbow",
+        "name": "Ancestral Arbalest",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符鍛穿刺十字弓",
+          "name": "先祖鋼弩",
+          "text": "先祖鋼弩 符鍛穿刺十字弓",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Runeforged Pointed Maul",
         "zh_tw": {
           "type": "符鍛尖銳重錘",
@@ -34368,6 +34915,27 @@
         }
       },
       {
+        "type": "Runeforged Sanctuary Sword",
+        "zh_tw": {
+          "type": "符鍛聖域之劍",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runeforged Sanctuary Sword",
+        "text": "Greentusk Runeforged Sanctuary Sword",
+        "name": "Greentusk",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符鍛聖域之劍",
+          "name": "綠獠牙",
+          "text": "綠獠牙 符鍛聖域之劍",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
         "type": "Runeforged Shortbow",
         "zh_tw": {
           "type": "符鍛短弓",
@@ -34386,6 +34954,41 @@
           "name": "驟雨之弦",
           "text": "驟雨之弦 符鍛短弓",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Runeforged Shortsword",
+        "zh_tw": {
+          "type": "符鍛短劍",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runeforged Shortsword",
+        "text": "Bluetongue Runeforged Shortsword",
+        "name": "Bluetongue",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符鍛短劍",
+          "name": "藍舌",
+          "text": "藍舌 符鍛短劍",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runeforged Shortsword",
+        "text": "Redbeak Runeforged Shortsword",
+        "name": "Redbeak",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符鍛短劍",
+          "name": "赤紅短刃",
+          "text": "赤紅短刃 符鍛短劍",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -34470,6 +35073,27 @@
           "name": "腦亂者",
           "text": "腦亂者 符鍛鑲釘巨棍棒",
           "source": "poe2db"
+        }
+      },
+      {
+        "type": "Runeforged Sturdy Crossbow",
+        "zh_tw": {
+          "type": "符鍛堅固十字弓",
+          "source": "poe2db_crawler"
+        }
+      },
+      {
+        "type": "Runeforged Sturdy Crossbow",
+        "text": "Gatecrasher Runeforged Sturdy Crossbow",
+        "name": "Gatecrasher",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "符鍛堅固十字弓",
+          "name": "破門者",
+          "text": "破門者 符鍛堅固十字弓",
+          "source": "poe2db_crawler"
         }
       },
       {
@@ -35779,6 +36403,20 @@
         "type": "Sturdy Crossbow",
         "zh_tw": {
           "type": "堅固十字弓",
+          "source": "poe2db"
+        }
+      },
+      {
+        "type": "Sturdy Crossbow",
+        "text": "Gatecrasher Sturdy Crossbow",
+        "name": "Gatecrasher",
+        "flags": {
+          "unique": true
+        },
+        "zh_tw": {
+          "type": "堅固十字弓",
+          "name": "破門者",
+          "text": "破門者 堅固十字弓",
           "source": "poe2db"
         }
       },

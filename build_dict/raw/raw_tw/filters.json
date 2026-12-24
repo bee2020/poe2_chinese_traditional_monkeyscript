@@ -172,19 +172,19 @@
               },
               {
                 "id": "armour.shield",
-                "text": "Any Shield"
+                "text": "任何盾牌"
               },
               {
                 "id": "armour.towershield",
-                "text": "Tower Shield"
+                "text": "塔盾"
               },
               {
                 "id": "armour.targe",
-                "text": "Targe"
+                "text": "圓盾"
               },
               {
                 "id": "armour.crestshield",
-                "text": "Crest Shield"
+                "text": "紋章盾"
               },
               {
                 "id": "armour.focus",

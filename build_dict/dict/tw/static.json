@@ -239,6 +239,15 @@
           }
         },
         {
+          "id": "mark-of-silas",
+          "text": "Mark of Silas",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0Jsb29kbW9vbkN1cnJlbmN5SXRlbSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/18f951495b/BloodmoonCurrencyItem.png",
+          "zh_tw": {
+            "text": "賽拉斯之印",
+            "source": "official"
+          }
+        },
+        {
           "id": "sep",
           "text": "",
           "zh_tw": {
@@ -520,11 +529,38 @@
           }
         },
         {
+          "id": "ravens-reflection",
+          "text": "Raven's Reflection",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UYW5nYW1henVLZXkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/cbef895b25/TangamazuKey.png",
+          "zh_tw": {
+            "text": "渡鴉之映",
+            "source": "official"
+          }
+        },
+        {
           "id": "origin-core",
           "text": "Origin Core",
           "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yU2VlZEVnZ0NvbWJpbmVkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/789160e327/PrecursorSeedEggCombined.png",
           "zh_tw": {
             "text": "原初核心",
+            "source": "official"
+          }
+        },
+        {
+          "id": "shattered-triskelion",
+          "text": "Shattered Triskelion",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9EYW1hZ2VkS2FsZ3V1cmFuVHJpc2tlbGxpb24iLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1acf3960cf/DamagedKalguuranTriskellion.png",
+          "zh_tw": {
+            "text": "破碎三曲",
+            "source": "official"
+          }
+        },
+        {
+          "id": "the-triskelion-reforged",
+          "text": "The Triskelion Reforged",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9LYWxndXVyYW5Ucmlza2VsbGlvbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/8a2221960b/KalguuranTriskellion.png",
+          "zh_tw": {
+            "text": "再鑄三曲",
             "source": "official"
           }
         },
@@ -714,11 +750,11 @@
           }
         },
         {
-          "id": "crimson-copper",
+          "id": "sanguar-resin",
           "text": "Sanguar Resin",
           "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJSZXNpbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/28a9d4b76a/SanguarResin.png",
           "zh_tw": {
-            "text": "腥紅銅錠",
+            "text": "腥紅樹脂",
             "source": "official"
           }
         },
@@ -750,11 +786,11 @@
           }
         },
         {
-          "id": "crimson-leather",
+          "id": "sanguar-thread",
           "text": "Sanguar Thread",
           "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJUaHJlYWQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/0238cb87ab/SanguarThread.png",
           "zh_tw": {
-            "text": "腥紅皮革",
+            "text": "腥紅絲綢",
             "source": "official"
           }
         },
@@ -786,11 +822,11 @@
           }
         },
         {
-          "id": "crimson-silver",
+          "id": "sanguar-oil",
           "text": "Sanguar Oil",
           "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJPaWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/65eb5ac9e4/SanguarOil.png",
           "zh_tw": {
-            "text": "腥紅銀錠",
+            "text": "腥紅潤油",
             "source": "official"
           }
         },
@@ -4493,6 +4529,42 @@
           }
         },
         {
+          "id": "panther-idol",
+          "text": "Panther Idol",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVG9ybWVudGVkU3Bpcml0U29ja2V0YWJsZXMvQXptZXJpU29ja2V0YWJsZVBhbnRoZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/81e28aeb30/AzmeriSocketablePanther.png",
+          "zh_tw": {
+            "text": "花豹魔偶",
+            "source": "official"
+          }
+        },
+        {
+          "id": "hawk-idol",
+          "text": "Hawk Idol",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVG9ybWVudGVkU3Bpcml0U29ja2V0YWJsZXMvQXptZXJpU29ja2V0YWJsZUhhd2siLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/da82362302/AzmeriSocketableHawk.png",
+          "zh_tw": {
+            "text": "翔鷹魔偶",
+            "source": "official"
+          }
+        },
+        {
+          "id": "stoat-idol",
+          "text": "Stoat Idol",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVG9ybWVudGVkU3Bpcml0U29ja2V0YWJsZXMvQXptZXJpU29ja2V0YWJsZVN0b2F0Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/ce6512360f/AzmeriSocketableStoat.png",
+          "zh_tw": {
+            "text": "白鼬魔偶",
+            "source": "official"
+          }
+        },
+        {
+          "id": "bat-idol",
+          "text": "Bat Idol",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVG9ybWVudGVkU3Bpcml0U29ja2V0YWJsZXMvSWRvbG9mQmF0Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/52d5209933/IdolofBat.png",
+          "zh_tw": {
+            "text": "蝙蝠魔偶",
+            "source": "official"
+          }
+        },
+        {
           "id": "idol-of-sirrius",
           "text": "Idol of Sirrius",
           "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVG9ybWVudGVkU3Bpcml0U29ja2V0YWJsZXMvQXptZXJpU29ja2V0YWJsZVdvbGZTcGVjaWFsIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/53db9f9ba3/AzmeriSocketableWolfSpecial.png",
@@ -5552,6 +5624,24 @@
           "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9CcmVhY2hFc3NlbmNlIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/60e81fa5eb/BreachEssence.png",
           "zh_tw": {
             "text": "裂痕精髓",
+            "source": "official"
+          }
+        },
+        {
+          "id": "essence-of-the-sanguar",
+          "text": "Essence of the Sanguar",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9TYW5ndWFyRXNzZW5jZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/779e8bde71/SanguarEssence.png",
+          "zh_tw": {
+            "text": "桑古爾精髓 ",
+            "source": "official"
+          }
+        },
+        {
+          "id": "bloodbound-essence",
+          "text": "Bloodbound Essence",
+          "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9CbG9vZGJvdW5kRXNzZW5jZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/1d6fae9eaf/BloodboundEssence.png",
+          "zh_tw": {
+            "text": "血縛精髓",
             "source": "official"
           }
         }

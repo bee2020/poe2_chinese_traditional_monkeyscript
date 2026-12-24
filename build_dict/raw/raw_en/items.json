@@ -77,6 +77,12 @@
           "type": "Scarlet Pendant"
         },
         {
+          "type": "Enriched Crimson Amulet"
+        },
+        {
+          "type": "Enriched Bloodstone Amulet"
+        },
+        {
           "type": "Prospero's Coin"
         },
         {
@@ -1209,7 +1215,7 @@
           "type": "Runeforged Reckoner Jacket"
         },
         {
-          "type": "Runemastered Torment Jacket"
+          "type": "Runemastered Reckoner Jacket"
         },
         {
           "type": "Umbral Garb"
@@ -1336,6 +1342,9 @@
         },
         {
           "type": "Runeforged Ascetic Garb"
+        },
+        {
+          "type": "Runemastered Ascetic Garb"
         },
         {
           "type": "Clandestine Jacket"
@@ -1542,6 +1551,9 @@
           "type": "Runeforged Chieftain Cuirass"
         },
         {
+          "type": "Runemastered Chieftain Cuirass"
+        },
+        {
           "type": "Colosseum Plate"
         },
         {
@@ -1695,6 +1707,9 @@
           "type": "Runeforged Gladiator Armour"
         },
         {
+          "type": "Runemastered Gladiator Armour"
+        },
+        {
           "type": "Heroic Armour"
         },
         {
@@ -1842,6 +1857,9 @@
           "type": "Runeforged Lamellar Mail"
         },
         {
+          "type": "Runemastered Lamellar Mail"
+        },
+        {
           "type": "Grand Regalia"
         },
         {
@@ -1876,6 +1894,9 @@
         },
         {
           "type": "Maji Platemail"
+        },
+        {
+          "type": "Runemastered Maji Platemail"
         },
         {
           "type": "Pilgrim Vestments"
@@ -2163,6 +2184,9 @@
           "type": "Runeforged Frayed Shoes"
         },
         {
+          "type": "Runemastered Frayed Shoes"
+        },
+        {
           "type": "Threaded Shoes"
         },
         {
@@ -2230,6 +2254,9 @@
         },
         {
           "type": "Featherweight Boots"
+        },
+        {
+          "type": "Runemastered Featherweight Boots"
         },
         {
           "type": "Straw Sandals"
@@ -2430,10 +2457,16 @@
           "type": "Runeforged Reefsteel Greaves"
         },
         {
+          "type": "Runemastered Reefsteel Greaves"
+        },
+        {
           "type": "Monument Greaves"
         },
         {
           "type": "Runeforged Monument Greaves"
+        },
+        {
+          "type": "Runemastered Monument Greaves"
         },
         {
           "type": "Totemic Greaves"
@@ -2524,6 +2557,9 @@
         },
         {
           "type": "Runeforged Bold Sabatons"
+        },
+        {
+          "type": "Runemastered Bold Sabatons"
         },
         {
           "type": "Grand Cuisses"
@@ -3180,6 +3216,9 @@
           "type": "Runeforged Destroyer Mitts"
         },
         {
+          "type": "Runemastered Destroyer Mitts"
+        },
+        {
           "type": "Ringmail Gauntlets"
         },
         {
@@ -3765,6 +3804,9 @@
           "type": "Runeforged Goliath Greathelm"
         },
         {
+          "type": "Runemastered Goliath Greathelm"
+        },
+        {
           "type": "Guardian Greathelm"
         },
         {
@@ -3981,6 +4023,9 @@
           "type": "Runeforged Closed Helm"
         },
         {
+          "type": "Runemastered Closed Helm"
+        },
+        {
           "type": "Decorated Helm"
         },
         {
@@ -4111,6 +4156,9 @@
         },
         {
           "type": "Runeforged Lavish Crown"
+        },
+        {
+          "type": "Runemastered Lavish Crown"
         },
         {
           "type": "Archon Crown"
@@ -4572,6 +4620,9 @@
           "type": "Runeforged Deified Crest Shield"
         },
         {
+          "type": "Runemastered Deified Crest Shield"
+        },
+        {
           "type": "Painted Crest Shield"
         },
         {
@@ -4755,8 +4806,24 @@
           }
         },
         {
+          "type": "Runemastered Goliath Greathelm",
+          "text": "Abyssus Runemastered Goliath Greathelm",
+          "name": "Abyssus",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Deified Crest Shield",
           "text": "Aegis Aurora Deified Crest Shield",
+          "name": "Aegis Aurora",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Runemastered Deified Crest Shield",
+          "text": "Aegis Aurora Runemastered Deified Crest Shield",
           "name": "Aegis Aurora",
           "flags": {
             "unique": true
@@ -5301,6 +5368,14 @@
           }
         },
         {
+          "type": "Runemastered Titan Mitts",
+          "text": "Caged Mammoth Runemastered Titan Mitts",
+          "name": "Caged Mammoth",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Ornate Buckler",
           "text": "Calgyra's Arc Ornate Buckler",
           "name": "Calgyra's Arc",
@@ -5597,6 +5672,14 @@
           }
         },
         {
+          "type": "Runemastered Gladiator Armour",
+          "text": "Daresso's Defiance Runemastered Gladiator Armour",
+          "name": "Daresso's Defiance",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Braced Sabatons",
           "text": "Darkray Vectors Braced Sabatons",
           "name": "Darkray Vectors",
@@ -5829,6 +5912,14 @@
           }
         },
         {
+          "type": "Runemastered Spiral Wraps",
+          "text": "Dreamer's Benediction Runemastered Spiral Wraps",
+          "name": "Dreamer's Benediction",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Penetrating Quiver",
           "text": "Drillneck Penetrating Quiver",
           "name": "Drillneck",
@@ -5855,6 +5946,14 @@
         {
           "type": "Bold Sabatons",
           "text": "Duskblight Bold Sabatons",
+          "name": "Duskblight",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Runemastered Bold Sabatons",
+          "text": "Duskblight Runemastered Bold Sabatons",
           "name": "Duskblight",
           "flags": {
             "unique": true
@@ -6568,6 +6667,14 @@
           }
         },
         {
+          "type": "Runemastered Monument Greaves",
+          "text": "Kaom's Roots Runemastered Monument Greaves",
+          "name": "Kaom's Roots",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Spiritbone Crown",
           "text": "Keeper of the Arc Spiritbone Crown",
           "name": "Keeper of the Arc",
@@ -6954,6 +7061,14 @@
           }
         },
         {
+          "type": "Runemastered Frayed Shoes",
+          "text": "Nightwalker Runemastered Frayed Shoes",
+          "name": "Nightwalker",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Wooden Buckler",
           "text": "Nocturne Wooden Buckler",
           "name": "Nocturne",
@@ -7106,8 +7221,8 @@
           }
         },
         {
-          "type": "Runemastered Explorer Armour",
-          "text": "Pragmatism Runemastered Explorer Armour",
+          "type": "Runemastered Maji Platemail",
+          "text": "Pragmatism Runemastered Maji Platemail",
           "name": "Pragmatism",
           "flags": {
             "unique": true
@@ -7116,6 +7231,15 @@
         {
           "type": "Explorer Armour",
           "text": "Pragmatism Explorer Armour (Legacy)",
+          "name": "Pragmatism",
+          "disc": "legacy",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Runemastered Explorer Armour",
+          "text": "Pragmatism Runemastered Explorer Armour (Legacy)",
           "name": "Pragmatism",
           "disc": "legacy",
           "flags": {
@@ -7395,6 +7519,14 @@
           }
         },
         {
+          "type": "Runemastered Featherweight Boots",
+          "text": "Seven-League Step Runemastered Featherweight Boots",
+          "name": "Seven-League Step",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Aged Cuffs",
           "text": "Shackles of the Wretched Aged Cuffs",
           "name": "Shackles of the Wretched",
@@ -7541,6 +7673,14 @@
         {
           "type": "Ascetic Garb",
           "text": "Sorrowshroud Ascetic Garb",
+          "name": "Sorrowshroud",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Runemastered Ascetic Garb",
+          "text": "Sorrowshroud Runemastered Ascetic Garb",
           "name": "Sorrowshroud",
           "flags": {
             "unique": true
@@ -7779,6 +7919,14 @@
           }
         },
         {
+          "type": "Runemastered Destroyer Mitts",
+          "text": "The Celestial Brace Runemastered Destroyer Mitts",
+          "name": "The Celestial Brace",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Heroic Armour",
           "text": "The Coming Calamity Heroic Armour",
           "name": "The Coming Calamity",
@@ -7875,8 +8023,24 @@
           }
         },
         {
+          "type": "Runemastered Lamellar Mail",
+          "text": "The Fallen Formation Runemastered Lamellar Mail",
+          "name": "The Fallen Formation",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Lavish Crown",
           "text": "The Hallowed Monarch Lavish Crown",
+          "name": "The Hallowed Monarch",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Runemastered Lavish Crown",
+          "text": "The Hallowed Monarch Runemastered Lavish Crown",
           "name": "The Hallowed Monarch",
           "flags": {
             "unique": true
@@ -7901,6 +8065,14 @@
         {
           "type": "Closed Helm",
           "text": "The Honoured Dead Closed Helm",
+          "name": "The Honoured Dead",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Runemastered Closed Helm",
+          "text": "The Honoured Dead Runemastered Closed Helm",
           "name": "The Honoured Dead",
           "flags": {
             "unique": true
@@ -7957,6 +8129,14 @@
         {
           "type": "Chieftain Cuirass",
           "text": "The Leviathan Chieftain Cuirass",
+          "name": "The Leviathan",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Runemastered Chieftain Cuirass",
+          "text": "The Leviathan Runemastered Chieftain Cuirass",
           "name": "The Leviathan",
           "flags": {
             "unique": true
@@ -8164,6 +8344,14 @@
           }
         },
         {
+          "type": "Runemastered Leather Vest",
+          "text": "The Wanderer Runemastered Leather Vest",
+          "name": "The Wanderer",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Woven Focus",
           "text": "Threaded Light Woven Focus",
           "name": "Threaded Light",
@@ -8246,6 +8434,14 @@
         {
           "type": "Reefsteel Greaves",
           "text": "Torchoak Step Reefsteel Greaves",
+          "name": "Torchoak Step",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Runemastered Reefsteel Greaves",
+          "text": "Torchoak Step Runemastered Reefsteel Greaves",
           "name": "Torchoak Step",
           "flags": {
             "unique": true
@@ -8573,8 +8769,8 @@
           }
         },
         {
-          "type": "Runemastered Torment Jacket",
-          "text": "Zerphi's Serape Runemastered Torment Jacket",
+          "type": "Runemastered Reckoner Jacket",
+          "text": "Zerphi's Serape Runemastered Reckoner Jacket",
           "name": "Zerphi's Serape",
           "flags": {
             "unique": true
@@ -8744,6 +8940,12 @@
         },
         {
           "type": "Breach Splinter"
+        },
+        {
+          "type": "Bloodbound Essence"
+        },
+        {
+          "type": "Essence of the Sanguar"
         },
         {
           "type": "Vaal Orb"
@@ -9632,6 +9834,9 @@
         },
         {
           "type": "Emergent Vigour"
+        },
+        {
+          "type": "Bat Idol"
         },
         {
           "type": "Idol of the Sycophant"
@@ -12789,6 +12994,9 @@
           "type": "Sandstorm"
         },
         {
+          "type": "Scattered Fragments"
+        },
+        {
           "type": "Multishot I"
         },
         {
@@ -13815,6 +14023,9 @@
           "type": "Tireless"
         },
         {
+          "type": "Toxic Residue"
+        },
+        {
           "type": "Tremors"
         },
         {
@@ -14282,6 +14493,14 @@
           "type": "Victorious Fate"
         },
         {
+          "type": "Irradiated Tablet",
+          "text": "Anoint in Blood Irradiated Tablet",
+          "name": "Anoint in Blood",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Delirium Tablet",
           "text": "Clear Skies Delirium Tablet",
           "name": "Clear Skies",
@@ -14435,6 +14654,15 @@
         },
         {
           "type": "Winged Dagger"
+        },
+        {
+          "type": "Runeforged Glass Shank"
+        },
+        {
+          "type": "Runeforged Crone Knife"
+        },
+        {
+          "type": "Runeforged Bloodletting Dagger"
         },
         {
           "type": "Splintered Flail"
@@ -14803,6 +15031,12 @@
           "type": "Messer"
         },
         {
+          "type": "Runeforged Shortsword"
+        },
+        {
+          "type": "Runeforged Sanctuary Sword"
+        },
+        {
           "type": "Rattling Sceptre"
         },
         {
@@ -15067,10 +15301,16 @@
           "type": "Runeforged Makeshift Crossbow"
         },
         {
+          "type": "Runeforged Piercing Crossbow"
+        },
+        {
           "type": "Runeforged Tense Crossbow"
         },
         {
           "type": "Runemastered Tense Crossbow"
+        },
+        {
+          "type": "Runeforged Sturdy Crossbow"
         },
         {
           "type": "Runeforged Dyad Crossbow"
@@ -15702,6 +15942,14 @@
           }
         },
         {
+          "type": "Runeforged Piercing Crossbow",
+          "text": "Ancestral Arbalest Runeforged Piercing Crossbow",
+          "name": "Ancestral Arbalest",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Searing Wand",
           "text": "Ashcaller Searing Wand",
           "name": "Ashcaller",
@@ -15744,6 +15992,14 @@
         {
           "type": "Shortsword",
           "text": "Bluetongue Shortsword",
+          "name": "Bluetongue",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Runeforged Shortsword",
+          "text": "Bluetongue Runeforged Shortsword",
           "name": "Bluetongue",
           "flags": {
             "unique": true
@@ -15982,6 +16238,14 @@
           }
         },
         {
+          "type": "Runeforged Arced Blade",
+          "text": "Edge of Confluence Runeforged Arced Blade",
+          "name": "Edge of Confluence",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Sickle Sword",
           "text": "Elysium Sickle Sword",
           "name": "Elysium",
@@ -16046,6 +16310,30 @@
           }
         },
         {
+          "type": "Sturdy Crossbow",
+          "text": "Gatecrasher Sturdy Crossbow",
+          "name": "Gatecrasher",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Runeforged Sturdy Crossbow",
+          "text": "Gatecrasher Runeforged Sturdy Crossbow",
+          "name": "Gatecrasher",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Construct Hammer",
+          "text": "Goldshaper Construct Hammer",
+          "name": "Goldshaper",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Galvanic Wand",
           "text": "Grasp of Undeath Galvanic Wand",
           "name": "Grasp of Undeath",
@@ -16056,6 +16344,14 @@
         {
           "type": "Sanctuary Sword",
           "text": "Greentusk Sanctuary Sword",
+          "name": "Greentusk",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Runeforged Sanctuary Sword",
+          "text": "Greentusk Runeforged Sanctuary Sword",
           "name": "Greentusk",
           "flags": {
             "unique": true
@@ -16255,14 +16551,6 @@
           }
         },
         {
-          "type": "Simple Dagger",
-          "text": "INCOMPLETE Simple Dagger",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
           "type": "Bearded Axe",
           "text": "INCOMPLETE Bearded Axe",
           "name": "INCOMPLETE",
@@ -16271,16 +16559,16 @@
           }
         },
         {
-          "type": "Broadsword",
-          "text": "INCOMPLETE Broadsword",
+          "type": "Simple Dagger",
+          "text": "INCOMPLETE Simple Dagger",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Bastard Sword",
-          "text": "INCOMPLETE Bastard Sword",
+          "type": "Holy Flail",
+          "text": "INCOMPLETE Holy Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16295,8 +16583,24 @@
           }
         },
         {
-          "type": "Holy Flail",
-          "text": "INCOMPLETE Holy Flail",
+          "type": "Broadsword",
+          "text": "INCOMPLETE Broadsword",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Splitting Greataxe",
+          "text": "INCOMPLETE Splitting Greataxe",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Bastard Sword",
+          "text": "INCOMPLETE Bastard Sword",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16321,14 +16625,6 @@
         {
           "type": "Moon Dagger",
           "text": "INCOMPLETE Moon Dagger",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Splitting Greataxe",
-          "text": "INCOMPLETE Splitting Greataxe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16689,6 +16985,14 @@
           }
         },
         {
+          "type": "Runeforged Shortsword",
+          "text": "Redbeak Runeforged Shortsword",
+          "name": "Redbeak",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Trarthan Cannon",
           "text": "Redemption Trarthan Cannon",
           "name": "Redemption",
@@ -16705,16 +17009,16 @@
           }
         },
         {
-          "type": "Runic Fork",
-          "text": "Runeseeker's Call Runic Fork",
+          "type": "Runemastered Runic Fork",
+          "text": "Runeseeker's Call Runemastered Runic Fork",
           "name": "Runeseeker's Call",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Runic Fork",
-          "text": "Runeseeker's Call Runemastered Runic Fork",
+          "type": "Runic Fork",
+          "text": "Runeseeker's Call Runic Fork",
           "name": "Runeseeker's Call",
           "flags": {
             "unique": true
@@ -16836,6 +17140,14 @@
         {
           "type": "Crone Knife",
           "text": "Seske's Spoon Crone Knife",
+          "name": "Seske's Spoon",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Runeforged Crone Knife",
+          "text": "Seske's Spoon Runeforged Crone Knife",
           "name": "Seske's Spoon",
           "flags": {
             "unique": true
@@ -17306,6 +17618,14 @@
           }
         },
         {
+          "type": "Runeforged Bloodletting Dagger",
+          "text": "Viper's Pledge Runeforged Bloodletting Dagger",
+          "name": "Viper's Pledge",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Fanatic Bow",
           "text": "Voltaxic Rift Fanatic Bow",
           "name": "Voltaxic Rift",
@@ -17346,9 +17666,25 @@
           }
         },
         {
+          "type": "Runeforged Glass Shank",
+          "text": "Winter's Bite Runeforged Glass Shank",
+          "name": "Winter's Bite",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Smithing Hammer",
           "text": "Wylund's Stake Smithing Hammer",
           "name": "Wylund's Stake",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Condemned Talisman",
+          "text": "Zalatl's Ire Condemned Talisman",
+          "name": "Zalatl's Ire",
           "flags": {
             "unique": true
           }

@@ -322,7 +322,7 @@
                 "id": "armour.shield",
                 "text": "Any Shield",
                 "zh_tw": {
-                  "text": "Any Shield",
+                  "text": "任何盾牌",
                   "source": "official"
                 }
               },
@@ -330,7 +330,7 @@
                 "id": "armour.towershield",
                 "text": "Tower Shield",
                 "zh_tw": {
-                  "text": "Tower Shield",
+                  "text": "塔盾",
                   "source": "official"
                 }
               },
@@ -338,7 +338,7 @@
                 "id": "armour.targe",
                 "text": "Targe",
                 "zh_tw": {
-                  "text": "Targe",
+                  "text": "圓盾",
                   "source": "official"
                 }
               },
@@ -346,7 +346,7 @@
                 "id": "armour.crestshield",
                 "text": "Crest Shield",
                 "zh_tw": {
-                  "text": "Crest Shield",
+                  "text": "紋章盾",
                   "source": "official"
                 }
               },
