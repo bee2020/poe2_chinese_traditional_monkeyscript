@@ -3648,6 +3648,9 @@
           "type": "Runeforged Shaded Mask"
         },
         {
+          "type": "Runemastered Shaded Mask"
+        },
+        {
           "type": "Death Mask"
         },
         {
@@ -4318,6 +4321,9 @@
         },
         {
           "type": "Runeforged Laminate Buckler"
+        },
+        {
+          "type": "Runemastered Laminate Buckler"
         },
         {
           "type": "Splintered Tower Shield"
@@ -6160,6 +6166,14 @@
           }
         },
         {
+          "type": "Runemastered Shaded Mask",
+          "text": "Fidelio Runemastered Shaded Mask",
+          "name": "Fidelio",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Chain Tiara",
           "text": "Forbidden Gaze Chain Tiara",
           "name": "Forbidden Gaze",
@@ -7713,6 +7727,14 @@
         {
           "type": "Laminate Buckler",
           "text": "Stalwart Ode Laminate Buckler",
+          "name": "Stalwart Ode",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Runemastered Laminate Buckler",
+          "text": "Stalwart Ode Runemastered Laminate Buckler",
           "name": "Stalwart Ode",
           "flags": {
             "unique": true
@@ -16014,16 +16036,16 @@
           }
         },
         {
-          "type": "Runemastered Studded Greatclub",
-          "text": "Brain Rattler Runemastered Studded Greatclub",
+          "type": "Runeforged Studded Greatclub",
+          "text": "Brain Rattler Runeforged Studded Greatclub",
           "name": "Brain Rattler",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runeforged Studded Greatclub",
-          "text": "Brain Rattler Runeforged Studded Greatclub",
+          "type": "Runemastered Studded Greatclub",
+          "text": "Brain Rattler Runemastered Studded Greatclub",
           "name": "Brain Rattler",
           "flags": {
             "unique": true
@@ -16567,14 +16589,6 @@
           }
         },
         {
-          "type": "Holy Flail",
-          "text": "INCOMPLETE Holy Flail",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
           "type": "Chain Flail",
           "text": "INCOMPLETE Chain Flail",
           "name": "INCOMPLETE",
@@ -16583,8 +16597,8 @@
           }
         },
         {
-          "type": "Broadsword",
-          "text": "INCOMPLETE Broadsword",
+          "type": "Holy Flail",
+          "text": "INCOMPLETE Holy Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16593,6 +16607,14 @@
         {
           "type": "Splitting Greataxe",
           "text": "INCOMPLETE Splitting Greataxe",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Broadsword",
+          "text": "INCOMPLETE Broadsword",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16961,16 +16983,16 @@
           }
         },
         {
-          "type": "Runemastered Tense Crossbow",
-          "text": "Rampart Raptor Runemastered Tense Crossbow",
+          "type": "Runeforged Tense Crossbow",
+          "text": "Rampart Raptor Runeforged Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runeforged Tense Crossbow",
-          "text": "Rampart Raptor Runeforged Tense Crossbow",
+          "type": "Runemastered Tense Crossbow",
+          "text": "Rampart Raptor Runemastered Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true
@@ -17009,16 +17031,16 @@
           }
         },
         {
-          "type": "Runemastered Runic Fork",
-          "text": "Runeseeker's Call Runemastered Runic Fork",
+          "type": "Runic Fork",
+          "text": "Runeseeker's Call Runic Fork",
           "name": "Runeseeker's Call",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runic Fork",
-          "text": "Runeseeker's Call Runic Fork",
+          "type": "Runemastered Runic Fork",
+          "text": "Runeseeker's Call Runemastered Runic Fork",
           "name": "Runeseeker's Call",
           "flags": {
             "unique": true

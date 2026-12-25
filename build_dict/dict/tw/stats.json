@@ -7753,6 +7753,11 @@
           }
         },
         {
+          "id": "explicit.stat_2331158889",
+          "text": "Map contains The Sandstrider and many packs aquatic mutations",
+          "type": "explicit"
+        },
+        {
           "id": "explicit.stat_2333085568",
           "text": "# to all Attributes per Level",
           "type": "explicit",
@@ -18151,6 +18156,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|52880",
+          "text": "Allocates Vampiric Transfusion",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置吸血傳輸",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|52971",
           "text": "Allocates The Soul Meridian",
           "type": "explicit",
@@ -19710,7 +19724,11 @@
         {
           "id": "explicit.stat_2954116742|64037",
           "text": "Allocates Infinite Incantation",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置無盡咒語",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2954116742|64050",
@@ -19943,6 +19961,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置加劇",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|6681",
+          "text": "Allocates Ancestral Blockade",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置先祖壁壘",
             "source": "official"
           }
         },
@@ -27794,6 +27821,11 @@
           }
         },
         {
+          "id": "explicit.stat_4095432077",
+          "text": "Summoning Circles are bent to the will of Romira",
+          "type": "explicit"
+        },
+        {
           "id": "explicit.stat_4095671657",
           "text": "#% to Maximum Fire Resistance",
           "type": "explicit",
@@ -27891,6 +27923,11 @@
             "text": "玩家被衰弱詛咒",
             "source": "official"
           }
+        },
+        {
+          "id": "explicit.stat_4103496559",
+          "text": "All Extra Content in Map has a chance to be infuenced by the Sanguar",
+          "type": "explicit"
         },
         {
           "id": "explicit.stat_4104094246",
@@ -28852,7 +28889,7 @@
           "type": "explicit",
           "zh_tw": {
             "text": "擊中時有#%機率造成閃電曝曬",
-            "source": "poe2db_dynamic"
+            "source": "official"
           }
         },
         {
@@ -33359,7 +33396,11 @@
         {
           "id": "explicit.stat_7517087",
           "text": "Skills detonated by Detonators deal #% more Damage",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "由引爆器所引爆的技能會造成#%更多傷害",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_752930724",
@@ -41018,6 +41059,15 @@
           }
         },
         {
+          "id": "fractured.stat_2954116742|13693",
+          "text": "Allocates Rhythm of Ice",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "配置冰霜節奏",
+            "source": "official"
+          }
+        },
+        {
           "id": "fractured.stat_2954116742|13724",
           "text": "Allocates Silent Steps",
           "type": "fractured",
@@ -46153,6 +46203,15 @@
           "type": "fractured",
           "zh_tw": {
             "text": "配置可重複使用的彈藥",
+            "source": "official"
+          }
+        },
+        {
+          "id": "fractured.stat_2954116742|7128",
+          "text": "Allocates Dangerous Blossom",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "配置危險綻放",
             "source": "official"
           }
         },
@@ -56802,6 +56861,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|52880",
+          "text": "Allocates Vampiric Transfusion",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置吸血傳輸",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|52971",
           "text": "Allocates The Soul Meridian",
           "type": "crafted",
@@ -58334,7 +58402,11 @@
         {
           "id": "crafted.stat_2954116742|64037",
           "text": "Allocates Infinite Incantation",
-          "type": "crafted"
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置無盡咒語",
+            "source": "official"
+          }
         },
         {
           "id": "crafted.stat_2954116742|64050",
@@ -58567,6 +58639,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置加劇",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|6681",
+          "text": "Allocates Ancestral Blockade",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置先祖壁壘",
             "source": "official"
           }
         },
@@ -61542,7 +61623,11 @@
         {
           "id": "enchant.stat_2954116742|16395",
           "text": "Allocates Harmony of Elements",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置元素和諧",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|16466",
@@ -68495,7 +68580,11 @@
         {
           "id": "enchant.stat_2954116742|64037",
           "text": "Allocates Infinite Incantation",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置無盡咒語",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|64050",
@@ -69211,7 +69300,11 @@
         {
           "id": "enchant.stat_2954116742|9609",
           "text": "Allocates Prospero's Pact",
-          "type": "enchant"
+          "type": "enchant",
+          "zh_tw": {
+            "text": "配置普洛斯彼羅的協議",
+            "source": "official"
+          }
         },
         {
           "id": "enchant.stat_2954116742|9652",
@@ -70228,13 +70321,8 @@
           "text": "Bonded: # to Dexterity",
           "type": "augment",
           "zh_tw": {
-            "text": "#點敏捷",
-            "template": "{0}點敏捷",
-            "source": "poe2db_verified_html",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Rune",
-              "key": "[\"Legacy_of_Bushwhack\",\"bondedMod\",\"Boots\",[]]"
-            }
+            "text": "命定: #點敏捷",
+            "source": "official"
           }
         },
         {
@@ -72068,7 +72156,7 @@
             "template": "衝刺時增加{0}%符文保護回復率",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Rune",
+              "url": "https://poe2db.tw/us/Runic_Ward",
               "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
             }
           }
@@ -72664,13 +72752,8 @@
           "text": "Bonded: #% increased Energy Shield Recharge Rate",
           "type": "augment",
           "zh_tw": {
-            "text": "增加#%能量護盾充能率",
-            "template": "增加{0}%能量護盾充能率",
-            "source": "poe2db_verified_html",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Rune",
-              "key": "[\"Craiceanns_Rune_of_Recovery\",\"implicitMod\",\"Body_Armours\",[]]"
-            }
+            "text": "命定: 增加#%能量護盾充能率",
+            "source": "official"
           }
         },
         {
@@ -73487,13 +73570,8 @@
           "text": "Bonded: #% increased Ignite Duration on Enemies",
           "type": "augment",
           "zh_tw": {
-            "text": "增加#%敵人點燃持續時間",
-            "template": "增加{0}%敵人點燃持續時間",
-            "source": "poe2db_verified_html",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Rune",
-              "key": "[\"Legacy_of_Candlemaker\",\"bondedMod\",\"Gloves\",[]]"
-            }
+            "text": "命定: 增加#%敵人點燃持續時間",
+            "source": "official"
           }
         },
         {
@@ -73798,7 +73876,7 @@
             "template": "若你近期以格擋技能格擋了一次擊中，{0}%最大格擋機率",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Block",
+              "url": "https://poe2db.tw/us/Armour",
               "key": "[\"Carved_Mischief\",\"implicitMod\",\"Gloves\",[]]"
             }
           }
@@ -74609,7 +74687,11 @@
         {
           "id": "rune.stat_4253454700",
           "text": "#% Chance to Block",
-          "type": "augment"
+          "type": "augment",
+          "zh_tw": {
+            "text": "#%格擋率",
+            "source": "official"
+          }
         },
         {
           "id": "rune.stat_4254029169",
