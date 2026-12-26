@@ -2,199 +2,142 @@
   "baselineAvailable": true,
   "changes": {
     "items": {
-      "added": [
+      "added": [],
+      "removed": [],
+      "modified": [
         {
           "key": "[\"entry\",\"armour\",[\"Runemastered Laminate Buckler\",\"\"]]",
           "desc": "[armour] Runemastered Laminate Buckler",
-          "original": {
-            "type": "Runemastered Laminate Buckler"
+          "fields": [
+            "metadata"
+          ],
+          "before": {
+            "desc": "[armour] Runemastered Laminate Buckler",
+            "original": {
+              "type": "Runemastered Laminate Buckler"
+            },
+            "translation": {
+              "type": "符煉層壓輕盾"
+            },
+            "metadata": {
+              "source": "poe2db_crawler"
+            },
+            "occurrences": 1
           },
-          "translation": {
-            "type": "符煉層壓輕盾"
-          },
-          "metadata": {
-            "source": "poe2db_crawler"
-          },
-          "occurrences": 1
+          "after": {
+            "desc": "[armour] Runemastered Laminate Buckler",
+            "original": {
+              "type": "Runemastered Laminate Buckler"
+            },
+            "translation": {
+              "type": "符煉層壓輕盾"
+            },
+            "metadata": {
+              "source": "cache"
+            },
+            "occurrences": 1
+          }
         },
         {
           "key": "[\"entry\",\"armour\",[\"Runemastered Laminate Buckler\",\"Stalwart Ode\"]]",
           "desc": "[armour] Stalwart Ode Runemastered Laminate Buckler",
-          "original": {
-            "type": "Runemastered Laminate Buckler",
-            "text": "Stalwart Ode Runemastered Laminate Buckler",
-            "name": "Stalwart Ode",
-            "flags": {
-              "unique": true
-            }
+          "fields": [
+            "metadata"
+          ],
+          "before": {
+            "desc": "[armour] Stalwart Ode Runemastered Laminate Buckler",
+            "original": {
+              "type": "Runemastered Laminate Buckler",
+              "text": "Stalwart Ode Runemastered Laminate Buckler",
+              "name": "Stalwart Ode",
+              "flags": {
+                "unique": true
+              }
+            },
+            "translation": {
+              "type": "符煉層壓輕盾",
+              "name": "堅毅頌歌",
+              "text": "堅毅頌歌 符煉層壓輕盾"
+            },
+            "metadata": {
+              "source": "poe2db_crawler"
+            },
+            "occurrences": 1
           },
-          "translation": {
-            "type": "符煉層壓輕盾",
-            "name": "堅毅頌歌",
-            "text": "堅毅頌歌 符煉層壓輕盾"
-          },
-          "metadata": {
-            "source": "poe2db_crawler"
-          },
-          "occurrences": 1
+          "after": {
+            "desc": "[armour] Stalwart Ode Runemastered Laminate Buckler",
+            "original": {
+              "type": "Runemastered Laminate Buckler",
+              "text": "Stalwart Ode Runemastered Laminate Buckler",
+              "name": "Stalwart Ode",
+              "flags": {
+                "unique": true
+              }
+            },
+            "translation": {
+              "type": "符煉層壓輕盾",
+              "name": "堅毅頌歌",
+              "text": "堅毅頌歌 符煉層壓輕盾"
+            },
+            "metadata": {
+              "source": "cache"
+            },
+            "occurrences": 1
+          }
         },
         {
           "key": "[\"entry\",\"armour\",[\"Runemastered Shaded Mask\",\"\"]]",
           "desc": "[armour] Runemastered Shaded Mask",
-          "original": {
-            "type": "Runemastered Shaded Mask"
+          "fields": [
+            "metadata"
+          ],
+          "before": {
+            "desc": "[armour] Runemastered Shaded Mask",
+            "original": {
+              "type": "Runemastered Shaded Mask"
+            },
+            "translation": {
+              "type": "符煉陰影之面"
+            },
+            "metadata": {
+              "source": "poe2db_crawler"
+            },
+            "occurrences": 1
           },
-          "translation": {
-            "type": "符煉陰影之面"
-          },
-          "metadata": {
-            "source": "poe2db_crawler"
-          },
-          "occurrences": 1
+          "after": {
+            "desc": "[armour] Runemastered Shaded Mask",
+            "original": {
+              "type": "Runemastered Shaded Mask"
+            },
+            "translation": {
+              "type": "符煉陰影之面"
+            },
+            "metadata": {
+              "source": "cache"
+            },
+            "occurrences": 1
+          }
         },
         {
           "key": "[\"entry\",\"armour\",[\"Runemastered Shaded Mask\",\"Fidelio\"]]",
           "desc": "[armour] Fidelio Runemastered Shaded Mask",
-          "original": {
-            "type": "Runemastered Shaded Mask",
-            "text": "Fidelio Runemastered Shaded Mask",
-            "name": "Fidelio",
-            "flags": {
-              "unique": true
-            }
-          },
-          "translation": {
-            "type": "符煉陰影之面",
-            "name": "費德里歐",
-            "text": "費德里歐 符煉陰影之面"
-          },
-          "metadata": {
-            "source": "poe2db_crawler"
-          },
-          "occurrences": 1
-        }
-      ],
-      "removed": [],
-      "modified": [
-        {
-          "key": "[\"entry\",\"accessory\",[\"Enriched Bloodstone Amulet\",\"\"]]",
-          "desc": "[accessory] Enriched Bloodstone Amulet",
           "fields": [
             "metadata"
           ],
           "before": {
-            "desc": "[accessory] Enriched Bloodstone Amulet",
+            "desc": "[armour] Fidelio Runemastered Shaded Mask",
             "original": {
-              "type": "Enriched Bloodstone Amulet"
-            },
-            "translation": {
-              "type": "濃郁血石護身符"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[accessory] Enriched Bloodstone Amulet",
-            "original": {
-              "type": "Enriched Bloodstone Amulet"
-            },
-            "translation": {
-              "type": "濃郁血石護身符"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"accessory\",[\"Enriched Crimson Amulet\",\"\"]]",
-          "desc": "[accessory] Enriched Crimson Amulet",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[accessory] Enriched Crimson Amulet",
-            "original": {
-              "type": "Enriched Crimson Amulet"
-            },
-            "translation": {
-              "type": "濃郁赤紅護身符"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[accessory] Enriched Crimson Amulet",
-            "original": {
-              "type": "Enriched Crimson Amulet"
-            },
-            "translation": {
-              "type": "濃郁赤紅護身符"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Ascetic Garb\",\"\"]]",
-          "desc": "[armour] Runemastered Ascetic Garb",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runemastered Ascetic Garb",
-            "original": {
-              "type": "Runemastered Ascetic Garb"
-            },
-            "translation": {
-              "type": "符煉苦行者裝束"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runemastered Ascetic Garb",
-            "original": {
-              "type": "Runemastered Ascetic Garb"
-            },
-            "translation": {
-              "type": "符煉苦行者裝束"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Ascetic Garb\",\"Sorrowshroud\"]]",
-          "desc": "[armour] Sorrowshroud Runemastered Ascetic Garb",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Sorrowshroud Runemastered Ascetic Garb",
-            "original": {
-              "type": "Runemastered Ascetic Garb",
-              "text": "Sorrowshroud Runemastered Ascetic Garb",
-              "name": "Sorrowshroud",
+              "type": "Runemastered Shaded Mask",
+              "text": "Fidelio Runemastered Shaded Mask",
+              "name": "Fidelio",
               "flags": {
                 "unique": true
               }
             },
             "translation": {
-              "type": "符煉苦行者裝束",
-              "name": "哀傷幽影",
-              "text": "哀傷幽影 符煉苦行者裝束"
+              "type": "符煉陰影之面",
+              "name": "費德里歐",
+              "text": "費德里歐 符煉陰影之面"
             },
             "metadata": {
               "source": "poe2db_crawler"
@@ -202,2038 +145,19 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[armour] Sorrowshroud Runemastered Ascetic Garb",
+            "desc": "[armour] Fidelio Runemastered Shaded Mask",
             "original": {
-              "type": "Runemastered Ascetic Garb",
-              "text": "Sorrowshroud Runemastered Ascetic Garb",
-              "name": "Sorrowshroud",
+              "type": "Runemastered Shaded Mask",
+              "text": "Fidelio Runemastered Shaded Mask",
+              "name": "Fidelio",
               "flags": {
                 "unique": true
               }
             },
             "translation": {
-              "type": "符煉苦行者裝束",
-              "name": "哀傷幽影",
-              "text": "哀傷幽影 符煉苦行者裝束"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Bold Sabatons\",\"\"]]",
-          "desc": "[armour] Runemastered Bold Sabatons",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runemastered Bold Sabatons",
-            "original": {
-              "type": "Runemastered Bold Sabatons"
-            },
-            "translation": {
-              "type": "符煉醒目鎧靴"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runemastered Bold Sabatons",
-            "original": {
-              "type": "Runemastered Bold Sabatons"
-            },
-            "translation": {
-              "type": "符煉醒目鎧靴"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Bold Sabatons\",\"Duskblight\"]]",
-          "desc": "[armour] Duskblight Runemastered Bold Sabatons",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Duskblight Runemastered Bold Sabatons",
-            "original": {
-              "type": "Runemastered Bold Sabatons",
-              "text": "Duskblight Runemastered Bold Sabatons",
-              "name": "Duskblight",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉醒目鎧靴",
-              "name": "日落破滅",
-              "text": "日落破滅 符煉醒目鎧靴"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Duskblight Runemastered Bold Sabatons",
-            "original": {
-              "type": "Runemastered Bold Sabatons",
-              "text": "Duskblight Runemastered Bold Sabatons",
-              "name": "Duskblight",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉醒目鎧靴",
-              "name": "日落破滅",
-              "text": "日落破滅 符煉醒目鎧靴"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Chieftain Cuirass\",\"\"]]",
-          "desc": "[armour] Runemastered Chieftain Cuirass",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runemastered Chieftain Cuirass",
-            "original": {
-              "type": "Runemastered Chieftain Cuirass"
-            },
-            "translation": {
-              "type": "符煉酋長胸甲"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runemastered Chieftain Cuirass",
-            "original": {
-              "type": "Runemastered Chieftain Cuirass"
-            },
-            "translation": {
-              "type": "符煉酋長胸甲"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Chieftain Cuirass\",\"The Leviathan\"]]",
-          "desc": "[armour] The Leviathan Runemastered Chieftain Cuirass",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] The Leviathan Runemastered Chieftain Cuirass",
-            "original": {
-              "type": "Runemastered Chieftain Cuirass",
-              "text": "The Leviathan Runemastered Chieftain Cuirass",
-              "name": "The Leviathan",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉酋長胸甲",
-              "name": "利維坦",
-              "text": "利維坦 符煉酋長胸甲"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] The Leviathan Runemastered Chieftain Cuirass",
-            "original": {
-              "type": "Runemastered Chieftain Cuirass",
-              "text": "The Leviathan Runemastered Chieftain Cuirass",
-              "name": "The Leviathan",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉酋長胸甲",
-              "name": "利維坦",
-              "text": "利維坦 符煉酋長胸甲"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Closed Helm\",\"\"]]",
-          "desc": "[armour] Runemastered Closed Helm",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runemastered Closed Helm",
-            "original": {
-              "type": "Runemastered Closed Helm"
-            },
-            "translation": {
-              "type": "符煉緊閉之盔"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runemastered Closed Helm",
-            "original": {
-              "type": "Runemastered Closed Helm"
-            },
-            "translation": {
-              "type": "符煉緊閉之盔"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Closed Helm\",\"The Honoured Dead\"]]",
-          "desc": "[armour] The Honoured Dead Runemastered Closed Helm",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] The Honoured Dead Runemastered Closed Helm",
-            "original": {
-              "type": "Runemastered Closed Helm",
-              "text": "The Honoured Dead Runemastered Closed Helm",
-              "name": "The Honoured Dead",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉緊閉之盔",
-              "name": "光榮死者",
-              "text": "光榮死者 符煉緊閉之盔"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] The Honoured Dead Runemastered Closed Helm",
-            "original": {
-              "type": "Runemastered Closed Helm",
-              "text": "The Honoured Dead Runemastered Closed Helm",
-              "name": "The Honoured Dead",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉緊閉之盔",
-              "name": "光榮死者",
-              "text": "光榮死者 符煉緊閉之盔"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Deified Crest Shield\",\"\"]]",
-          "desc": "[armour] Runemastered Deified Crest Shield",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runemastered Deified Crest Shield",
-            "original": {
-              "type": "Runemastered Deified Crest Shield"
-            },
-            "translation": {
-              "type": "符煉神化紋章盾"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runemastered Deified Crest Shield",
-            "original": {
-              "type": "Runemastered Deified Crest Shield"
-            },
-            "translation": {
-              "type": "符煉神化紋章盾"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Deified Crest Shield\",\"Aegis Aurora\"]]",
-          "desc": "[armour] Aegis Aurora Runemastered Deified Crest Shield",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Aegis Aurora Runemastered Deified Crest Shield",
-            "original": {
-              "type": "Runemastered Deified Crest Shield",
-              "text": "Aegis Aurora Runemastered Deified Crest Shield",
-              "name": "Aegis Aurora",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉神化紋章盾",
-              "name": "幻芒聖盾",
-              "text": "幻芒聖盾 符煉神化紋章盾"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Aegis Aurora Runemastered Deified Crest Shield",
-            "original": {
-              "type": "Runemastered Deified Crest Shield",
-              "text": "Aegis Aurora Runemastered Deified Crest Shield",
-              "name": "Aegis Aurora",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉神化紋章盾",
-              "name": "幻芒聖盾",
-              "text": "幻芒聖盾 符煉神化紋章盾"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Destroyer Mitts\",\"\"]]",
-          "desc": "[armour] Runemastered Destroyer Mitts",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runemastered Destroyer Mitts",
-            "original": {
-              "type": "Runemastered Destroyer Mitts"
-            },
-            "translation": {
-              "type": "符煉殘毀手套"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runemastered Destroyer Mitts",
-            "original": {
-              "type": "Runemastered Destroyer Mitts"
-            },
-            "translation": {
-              "type": "符煉殘毀手套"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Destroyer Mitts\",\"The Celestial Brace\"]]",
-          "desc": "[armour] The Celestial Brace Runemastered Destroyer Mitts",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] The Celestial Brace Runemastered Destroyer Mitts",
-            "original": {
-              "type": "Runemastered Destroyer Mitts",
-              "text": "The Celestial Brace Runemastered Destroyer Mitts",
-              "name": "The Celestial Brace",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉殘毀手套",
-              "name": "眾星援護",
-              "text": "眾星援護 符煉殘毀手套"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] The Celestial Brace Runemastered Destroyer Mitts",
-            "original": {
-              "type": "Runemastered Destroyer Mitts",
-              "text": "The Celestial Brace Runemastered Destroyer Mitts",
-              "name": "The Celestial Brace",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉殘毀手套",
-              "name": "眾星援護",
-              "text": "眾星援護 符煉殘毀手套"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Featherweight Boots\",\"\"]]",
-          "desc": "[armour] Runemastered Featherweight Boots",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runemastered Featherweight Boots",
-            "original": {
-              "type": "Runemastered Featherweight Boots"
-            },
-            "translation": {
-              "type": "符煉羽翼輕鞋"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runemastered Featherweight Boots",
-            "original": {
-              "type": "Runemastered Featherweight Boots"
-            },
-            "translation": {
-              "type": "符煉羽翼輕鞋"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Featherweight Boots\",\"Seven-League Step\"]]",
-          "desc": "[armour] Seven-League Step Runemastered Featherweight Boots",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Seven-League Step Runemastered Featherweight Boots",
-            "original": {
-              "type": "Runemastered Featherweight Boots",
-              "text": "Seven-League Step Runemastered Featherweight Boots",
-              "name": "Seven-League Step",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉羽翼輕鞋",
-              "name": "盟誓之跡",
-              "text": "盟誓之跡 符煉羽翼輕鞋"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Seven-League Step Runemastered Featherweight Boots",
-            "original": {
-              "type": "Runemastered Featherweight Boots",
-              "text": "Seven-League Step Runemastered Featherweight Boots",
-              "name": "Seven-League Step",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉羽翼輕鞋",
-              "name": "盟誓之跡",
-              "text": "盟誓之跡 符煉羽翼輕鞋"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Frayed Shoes\",\"\"]]",
-          "desc": "[armour] Runemastered Frayed Shoes",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runemastered Frayed Shoes",
-            "original": {
-              "type": "Runemastered Frayed Shoes"
-            },
-            "translation": {
-              "type": "符煉磨損輕鞋"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runemastered Frayed Shoes",
-            "original": {
-              "type": "Runemastered Frayed Shoes"
-            },
-            "translation": {
-              "type": "符煉磨損輕鞋"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Frayed Shoes\",\"Nightwalker\"]]",
-          "desc": "[armour] Nightwalker Runemastered Frayed Shoes",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Nightwalker Runemastered Frayed Shoes",
-            "original": {
-              "type": "Runemastered Frayed Shoes",
-              "text": "Nightwalker Runemastered Frayed Shoes",
-              "name": "Nightwalker",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉磨損輕鞋",
-              "name": "夜行者",
-              "text": "夜行者 符煉磨損輕鞋"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Nightwalker Runemastered Frayed Shoes",
-            "original": {
-              "type": "Runemastered Frayed Shoes",
-              "text": "Nightwalker Runemastered Frayed Shoes",
-              "name": "Nightwalker",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉磨損輕鞋",
-              "name": "夜行者",
-              "text": "夜行者 符煉磨損輕鞋"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Gladiator Armour\",\"\"]]",
-          "desc": "[armour] Runemastered Gladiator Armour",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runemastered Gladiator Armour",
-            "original": {
-              "type": "Runemastered Gladiator Armour"
-            },
-            "translation": {
-              "type": "符煉衛士護甲"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runemastered Gladiator Armour",
-            "original": {
-              "type": "Runemastered Gladiator Armour"
-            },
-            "translation": {
-              "type": "符煉衛士護甲"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Gladiator Armour\",\"Daresso's Defiance\"]]",
-          "desc": "[armour] Daresso's Defiance Runemastered Gladiator Armour",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Daresso's Defiance Runemastered Gladiator Armour",
-            "original": {
-              "type": "Runemastered Gladiator Armour",
-              "text": "Daresso's Defiance Runemastered Gladiator Armour",
-              "name": "Daresso's Defiance",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉衛士護甲",
-              "name": "德瑞索的衛衣",
-              "text": "德瑞索的衛衣 符煉衛士護甲"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Daresso's Defiance Runemastered Gladiator Armour",
-            "original": {
-              "type": "Runemastered Gladiator Armour",
-              "text": "Daresso's Defiance Runemastered Gladiator Armour",
-              "name": "Daresso's Defiance",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉衛士護甲",
-              "name": "德瑞索的衛衣",
-              "text": "德瑞索的衛衣 符煉衛士護甲"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Goliath Greathelm\",\"\"]]",
-          "desc": "[armour] Runemastered Goliath Greathelm",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runemastered Goliath Greathelm",
-            "original": {
-              "type": "Runemastered Goliath Greathelm"
-            },
-            "translation": {
-              "type": "符煉巨靈巨盔"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runemastered Goliath Greathelm",
-            "original": {
-              "type": "Runemastered Goliath Greathelm"
-            },
-            "translation": {
-              "type": "符煉巨靈巨盔"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Goliath Greathelm\",\"Abyssus\"]]",
-          "desc": "[armour] Abyssus Runemastered Goliath Greathelm",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Abyssus Runemastered Goliath Greathelm",
-            "original": {
-              "type": "Runemastered Goliath Greathelm",
-              "text": "Abyssus Runemastered Goliath Greathelm",
-              "name": "Abyssus",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉巨靈巨盔",
-              "name": "深淵之喚",
-              "text": "深淵之喚 符煉巨靈巨盔"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Abyssus Runemastered Goliath Greathelm",
-            "original": {
-              "type": "Runemastered Goliath Greathelm",
-              "text": "Abyssus Runemastered Goliath Greathelm",
-              "name": "Abyssus",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉巨靈巨盔",
-              "name": "深淵之喚",
-              "text": "深淵之喚 符煉巨靈巨盔"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Lamellar Mail\",\"\"]]",
-          "desc": "[armour] Runemastered Lamellar Mail",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runemastered Lamellar Mail",
-            "original": {
-              "type": "Runemastered Lamellar Mail"
-            },
-            "translation": {
-              "type": "符煉分層鎖甲"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runemastered Lamellar Mail",
-            "original": {
-              "type": "Runemastered Lamellar Mail"
-            },
-            "translation": {
-              "type": "符煉分層鎖甲"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Lamellar Mail\",\"The Fallen Formation\"]]",
-          "desc": "[armour] The Fallen Formation Runemastered Lamellar Mail",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] The Fallen Formation Runemastered Lamellar Mail",
-            "original": {
-              "type": "Runemastered Lamellar Mail",
-              "text": "The Fallen Formation Runemastered Lamellar Mail",
-              "name": "The Fallen Formation",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉分層鎖甲",
-              "name": "殞落之形",
-              "text": "殞落之形 符煉分層鎖甲"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] The Fallen Formation Runemastered Lamellar Mail",
-            "original": {
-              "type": "Runemastered Lamellar Mail",
-              "text": "The Fallen Formation Runemastered Lamellar Mail",
-              "name": "The Fallen Formation",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉分層鎖甲",
-              "name": "殞落之形",
-              "text": "殞落之形 符煉分層鎖甲"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Lavish Crown\",\"\"]]",
-          "desc": "[armour] Runemastered Lavish Crown",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runemastered Lavish Crown",
-            "original": {
-              "type": "Runemastered Lavish Crown"
-            },
-            "translation": {
-              "type": "符煉奢華之冠"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runemastered Lavish Crown",
-            "original": {
-              "type": "Runemastered Lavish Crown"
-            },
-            "translation": {
-              "type": "符煉奢華之冠"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Lavish Crown\",\"The Hallowed Monarch\"]]",
-          "desc": "[armour] The Hallowed Monarch Runemastered Lavish Crown",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] The Hallowed Monarch Runemastered Lavish Crown",
-            "original": {
-              "type": "Runemastered Lavish Crown",
-              "text": "The Hallowed Monarch Runemastered Lavish Crown",
-              "name": "The Hallowed Monarch",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉奢華之冠",
-              "name": "受祈聖君",
-              "text": "受祈聖君 符煉奢華之冠"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] The Hallowed Monarch Runemastered Lavish Crown",
-            "original": {
-              "type": "Runemastered Lavish Crown",
-              "text": "The Hallowed Monarch Runemastered Lavish Crown",
-              "name": "The Hallowed Monarch",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉奢華之冠",
-              "name": "受祈聖君",
-              "text": "受祈聖君 符煉奢華之冠"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Maji Platemail\",\"\"]]",
-          "desc": "[armour] Runemastered Maji Platemail",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runemastered Maji Platemail",
-            "original": {
-              "type": "Runemastered Maji Platemail"
-            },
-            "translation": {
-              "type": "符煉聖賢重鎧"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runemastered Maji Platemail",
-            "original": {
-              "type": "Runemastered Maji Platemail"
-            },
-            "translation": {
-              "type": "符煉聖賢重鎧"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Maji Platemail\",\"Pragmatism\"]]",
-          "desc": "[armour] Pragmatism Runemastered Maji Platemail",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Pragmatism Runemastered Maji Platemail",
-            "original": {
-              "type": "Runemastered Maji Platemail",
-              "text": "Pragmatism Runemastered Maji Platemail",
-              "name": "Pragmatism",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉聖賢重鎧",
-              "name": "務實主義",
-              "text": "務實主義 符煉聖賢重鎧"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Pragmatism Runemastered Maji Platemail",
-            "original": {
-              "type": "Runemastered Maji Platemail",
-              "text": "Pragmatism Runemastered Maji Platemail",
-              "name": "Pragmatism",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉聖賢重鎧",
-              "name": "務實主義",
-              "text": "務實主義 符煉聖賢重鎧"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Monument Greaves\",\"\"]]",
-          "desc": "[armour] Runemastered Monument Greaves",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runemastered Monument Greaves",
-            "original": {
-              "type": "Runemastered Monument Greaves"
-            },
-            "translation": {
-              "type": "符煉豐碑脛甲"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runemastered Monument Greaves",
-            "original": {
-              "type": "Runemastered Monument Greaves"
-            },
-            "translation": {
-              "type": "符煉豐碑脛甲"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Monument Greaves\",\"Kaom's Roots\"]]",
-          "desc": "[armour] Kaom's Roots Runemastered Monument Greaves",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Kaom's Roots Runemastered Monument Greaves",
-            "original": {
-              "type": "Runemastered Monument Greaves",
-              "text": "Kaom's Roots Runemastered Monument Greaves",
-              "name": "Kaom's Roots",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉豐碑脛甲",
-              "name": "岡姆的穩重之靴",
-              "text": "岡姆的穩重之靴 符煉豐碑脛甲"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Kaom's Roots Runemastered Monument Greaves",
-            "original": {
-              "type": "Runemastered Monument Greaves",
-              "text": "Kaom's Roots Runemastered Monument Greaves",
-              "name": "Kaom's Roots",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉豐碑脛甲",
-              "name": "岡姆的穩重之靴",
-              "text": "岡姆的穩重之靴 符煉豐碑脛甲"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Reckoner Jacket\",\"\"]]",
-          "desc": "[armour] Runemastered Reckoner Jacket",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runemastered Reckoner Jacket",
-            "original": {
-              "type": "Runemastered Reckoner Jacket"
-            },
-            "translation": {
-              "type": "符煉制裁者外衣"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runemastered Reckoner Jacket",
-            "original": {
-              "type": "Runemastered Reckoner Jacket"
-            },
-            "translation": {
-              "type": "符煉制裁者外衣"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Reckoner Jacket\",\"Zerphi's Serape\"]]",
-          "desc": "[armour] Zerphi's Serape Runemastered Reckoner Jacket",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Zerphi's Serape Runemastered Reckoner Jacket",
-            "original": {
-              "type": "Runemastered Reckoner Jacket",
-              "text": "Zerphi's Serape Runemastered Reckoner Jacket",
-              "name": "Zerphi's Serape",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉制裁者外衣",
-              "name": "澤佛伊披肩",
-              "text": "澤佛伊披肩 符煉制裁者外衣"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Zerphi's Serape Runemastered Reckoner Jacket",
-            "original": {
-              "type": "Runemastered Reckoner Jacket",
-              "text": "Zerphi's Serape Runemastered Reckoner Jacket",
-              "name": "Zerphi's Serape",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉制裁者外衣",
-              "name": "澤佛伊披肩",
-              "text": "澤佛伊披肩 符煉制裁者外衣"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Reefsteel Greaves\",\"\"]]",
-          "desc": "[armour] Runemastered Reefsteel Greaves",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runemastered Reefsteel Greaves",
-            "original": {
-              "type": "Runemastered Reefsteel Greaves"
-            },
-            "translation": {
-              "type": "符煉礁鋼脛甲"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runemastered Reefsteel Greaves",
-            "original": {
-              "type": "Runemastered Reefsteel Greaves"
-            },
-            "translation": {
-              "type": "符煉礁鋼脛甲"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Reefsteel Greaves\",\"Torchoak Step\"]]",
-          "desc": "[armour] Torchoak Step Runemastered Reefsteel Greaves",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Torchoak Step Runemastered Reefsteel Greaves",
-            "original": {
-              "type": "Runemastered Reefsteel Greaves",
-              "text": "Torchoak Step Runemastered Reefsteel Greaves",
-              "name": "Torchoak Step",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉礁鋼脛甲",
-              "name": "火柳之步",
-              "text": "火柳之步 符煉礁鋼脛甲"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Torchoak Step Runemastered Reefsteel Greaves",
-            "original": {
-              "type": "Runemastered Reefsteel Greaves",
-              "text": "Torchoak Step Runemastered Reefsteel Greaves",
-              "name": "Torchoak Step",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉礁鋼脛甲",
-              "name": "火柳之步",
-              "text": "火柳之步 符煉礁鋼脛甲"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"currency\",[\"Bat Idol\",\"\"]]",
-          "desc": "[currency] Bat Idol",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[currency] Bat Idol",
-            "original": {
-              "type": "Bat Idol"
-            },
-            "translation": {
-              "type": "蝙蝠魔偶"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[currency] Bat Idol",
-            "original": {
-              "type": "Bat Idol"
-            },
-            "translation": {
-              "type": "蝙蝠魔偶"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"currency\",[\"Bloodbound Essence\",\"\"]]",
-          "desc": "[currency] Bloodbound Essence",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[currency] Bloodbound Essence",
-            "original": {
-              "type": "Bloodbound Essence"
-            },
-            "translation": {
-              "type": "血縛精髓"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[currency] Bloodbound Essence",
-            "original": {
-              "type": "Bloodbound Essence"
-            },
-            "translation": {
-              "type": "血縛精髓"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"currency\",[\"Essence of the Sanguar\",\"\"]]",
-          "desc": "[currency] Essence of the Sanguar",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[currency] Essence of the Sanguar",
-            "original": {
-              "type": "Essence of the Sanguar"
-            },
-            "translation": {
-              "type": "桑古爾精髓"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[currency] Essence of the Sanguar",
-            "original": {
-              "type": "Essence of the Sanguar"
-            },
-            "translation": {
-              "type": "桑古爾精髓"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"gem\",[\"Scattered Fragments\",\"\"]]",
-          "desc": "[gem] Scattered Fragments",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[gem] Scattered Fragments",
-            "original": {
-              "type": "Scattered Fragments"
-            },
-            "translation": {
-              "type": "零星碎片"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[gem] Scattered Fragments",
-            "original": {
-              "type": "Scattered Fragments"
-            },
-            "translation": {
-              "type": "零星碎片"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"gem\",[\"Toxic Residue\",\"\"]]",
-          "desc": "[gem] Toxic Residue",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[gem] Toxic Residue",
-            "original": {
-              "type": "Toxic Residue"
-            },
-            "translation": {
-              "type": "毒性殘留"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[gem] Toxic Residue",
-            "original": {
-              "type": "Toxic Residue"
-            },
-            "translation": {
-              "type": "毒性殘留"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"weapon\",[\"Construct Hammer\",\"Goldshaper\"]]",
-          "desc": "[weapon] Goldshaper Construct Hammer",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[weapon] Goldshaper Construct Hammer",
-            "original": {
-              "type": "Construct Hammer",
-              "text": "Goldshaper Construct Hammer",
-              "name": "Goldshaper",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "建造錘",
-              "name": "塑金者 建造錘",
-              "text": "塑金者 建造錘 建造錘"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[weapon] Goldshaper Construct Hammer",
-            "original": {
-              "type": "Construct Hammer",
-              "text": "Goldshaper Construct Hammer",
-              "name": "Goldshaper",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "建造錘",
-              "name": "塑金者 建造錘",
-              "text": "塑金者 建造錘 建造錘"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"weapon\",[\"Runeforged Bloodletting Dagger\",\"\"]]",
-          "desc": "[weapon] Runeforged Bloodletting Dagger",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[weapon] Runeforged Bloodletting Dagger",
-            "original": {
-              "type": "Runeforged Bloodletting Dagger"
-            },
-            "translation": {
-              "type": "符鍛出血匕首"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[weapon] Runeforged Bloodletting Dagger",
-            "original": {
-              "type": "Runeforged Bloodletting Dagger"
-            },
-            "translation": {
-              "type": "符鍛出血匕首"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"weapon\",[\"Runeforged Bloodletting Dagger\",\"Viper's Pledge\"]]",
-          "desc": "[weapon] Viper's Pledge Runeforged Bloodletting Dagger",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[weapon] Viper's Pledge Runeforged Bloodletting Dagger",
-            "original": {
-              "type": "Runeforged Bloodletting Dagger",
-              "text": "Viper's Pledge Runeforged Bloodletting Dagger",
-              "name": "Viper's Pledge",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符鍛出血匕首",
-              "name": "毒蛇之誓",
-              "text": "毒蛇之誓 符鍛出血匕首"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[weapon] Viper's Pledge Runeforged Bloodletting Dagger",
-            "original": {
-              "type": "Runeforged Bloodletting Dagger",
-              "text": "Viper's Pledge Runeforged Bloodletting Dagger",
-              "name": "Viper's Pledge",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符鍛出血匕首",
-              "name": "毒蛇之誓",
-              "text": "毒蛇之誓 符鍛出血匕首"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"weapon\",[\"Runeforged Crone Knife\",\"\"]]",
-          "desc": "[weapon] Runeforged Crone Knife",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[weapon] Runeforged Crone Knife",
-            "original": {
-              "type": "Runeforged Crone Knife"
-            },
-            "translation": {
-              "type": "符鍛巫婆小刀"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[weapon] Runeforged Crone Knife",
-            "original": {
-              "type": "Runeforged Crone Knife"
-            },
-            "translation": {
-              "type": "符鍛巫婆小刀"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"weapon\",[\"Runeforged Crone Knife\",\"Seske's Spoon\"]]",
-          "desc": "[weapon] Seske's Spoon Runeforged Crone Knife",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[weapon] Seske's Spoon Runeforged Crone Knife",
-            "original": {
-              "type": "Runeforged Crone Knife",
-              "text": "Seske's Spoon Runeforged Crone Knife",
-              "name": "Seske's Spoon",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符鍛巫婆小刀",
-              "name": "瑟絲可的湯匙",
-              "text": "瑟絲可的湯匙 符鍛巫婆小刀"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[weapon] Seske's Spoon Runeforged Crone Knife",
-            "original": {
-              "type": "Runeforged Crone Knife",
-              "text": "Seske's Spoon Runeforged Crone Knife",
-              "name": "Seske's Spoon",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符鍛巫婆小刀",
-              "name": "瑟絲可的湯匙",
-              "text": "瑟絲可的湯匙 符鍛巫婆小刀"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"weapon\",[\"Runeforged Glass Shank\",\"\"]]",
-          "desc": "[weapon] Runeforged Glass Shank",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[weapon] Runeforged Glass Shank",
-            "original": {
-              "type": "Runeforged Glass Shank"
-            },
-            "translation": {
-              "type": "符鍛玻璃利片"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[weapon] Runeforged Glass Shank",
-            "original": {
-              "type": "Runeforged Glass Shank"
-            },
-            "translation": {
-              "type": "符鍛玻璃利片"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"weapon\",[\"Runeforged Glass Shank\",\"Winter's Bite\"]]",
-          "desc": "[weapon] Winter's Bite Runeforged Glass Shank",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[weapon] Winter's Bite Runeforged Glass Shank",
-            "original": {
-              "type": "Runeforged Glass Shank",
-              "text": "Winter's Bite Runeforged Glass Shank",
-              "name": "Winter's Bite",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符鍛玻璃利片",
-              "name": "寒冬嚙蝕",
-              "text": "寒冬嚙蝕 符鍛玻璃利片"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[weapon] Winter's Bite Runeforged Glass Shank",
-            "original": {
-              "type": "Runeforged Glass Shank",
-              "text": "Winter's Bite Runeforged Glass Shank",
-              "name": "Winter's Bite",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符鍛玻璃利片",
-              "name": "寒冬嚙蝕",
-              "text": "寒冬嚙蝕 符鍛玻璃利片"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"weapon\",[\"Runeforged Piercing Crossbow\",\"\"]]",
-          "desc": "[weapon] Runeforged Piercing Crossbow",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[weapon] Runeforged Piercing Crossbow",
-            "original": {
-              "type": "Runeforged Piercing Crossbow"
-            },
-            "translation": {
-              "type": "符鍛穿刺十字弓"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[weapon] Runeforged Piercing Crossbow",
-            "original": {
-              "type": "Runeforged Piercing Crossbow"
-            },
-            "translation": {
-              "type": "符鍛穿刺十字弓"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"weapon\",[\"Runeforged Piercing Crossbow\",\"Ancestral Arbalest\"]]",
-          "desc": "[weapon] Ancestral Arbalest Runeforged Piercing Crossbow",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[weapon] Ancestral Arbalest Runeforged Piercing Crossbow",
-            "original": {
-              "type": "Runeforged Piercing Crossbow",
-              "text": "Ancestral Arbalest Runeforged Piercing Crossbow",
-              "name": "Ancestral Arbalest",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符鍛穿刺十字弓",
-              "name": "先祖鋼弩",
-              "text": "先祖鋼弩 符鍛穿刺十字弓"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[weapon] Ancestral Arbalest Runeforged Piercing Crossbow",
-            "original": {
-              "type": "Runeforged Piercing Crossbow",
-              "text": "Ancestral Arbalest Runeforged Piercing Crossbow",
-              "name": "Ancestral Arbalest",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符鍛穿刺十字弓",
-              "name": "先祖鋼弩",
-              "text": "先祖鋼弩 符鍛穿刺十字弓"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"weapon\",[\"Runeforged Sanctuary Sword\",\"\"]]",
-          "desc": "[weapon] Runeforged Sanctuary Sword",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[weapon] Runeforged Sanctuary Sword",
-            "original": {
-              "type": "Runeforged Sanctuary Sword"
-            },
-            "translation": {
-              "type": "符鍛聖域之劍"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[weapon] Runeforged Sanctuary Sword",
-            "original": {
-              "type": "Runeforged Sanctuary Sword"
-            },
-            "translation": {
-              "type": "符鍛聖域之劍"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"weapon\",[\"Runeforged Sanctuary Sword\",\"Greentusk\"]]",
-          "desc": "[weapon] Greentusk Runeforged Sanctuary Sword",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[weapon] Greentusk Runeforged Sanctuary Sword",
-            "original": {
-              "type": "Runeforged Sanctuary Sword",
-              "text": "Greentusk Runeforged Sanctuary Sword",
-              "name": "Greentusk",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符鍛聖域之劍",
-              "name": "綠獠牙",
-              "text": "綠獠牙 符鍛聖域之劍"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[weapon] Greentusk Runeforged Sanctuary Sword",
-            "original": {
-              "type": "Runeforged Sanctuary Sword",
-              "text": "Greentusk Runeforged Sanctuary Sword",
-              "name": "Greentusk",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符鍛聖域之劍",
-              "name": "綠獠牙",
-              "text": "綠獠牙 符鍛聖域之劍"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"weapon\",[\"Runeforged Shortsword\",\"\"]]",
-          "desc": "[weapon] Runeforged Shortsword",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[weapon] Runeforged Shortsword",
-            "original": {
-              "type": "Runeforged Shortsword"
-            },
-            "translation": {
-              "type": "符鍛短劍"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[weapon] Runeforged Shortsword",
-            "original": {
-              "type": "Runeforged Shortsword"
-            },
-            "translation": {
-              "type": "符鍛短劍"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"weapon\",[\"Runeforged Shortsword\",\"Bluetongue\"]]",
-          "desc": "[weapon] Bluetongue Runeforged Shortsword",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[weapon] Bluetongue Runeforged Shortsword",
-            "original": {
-              "type": "Runeforged Shortsword",
-              "text": "Bluetongue Runeforged Shortsword",
-              "name": "Bluetongue",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符鍛短劍",
-              "name": "藍舌",
-              "text": "藍舌 符鍛短劍"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[weapon] Bluetongue Runeforged Shortsword",
-            "original": {
-              "type": "Runeforged Shortsword",
-              "text": "Bluetongue Runeforged Shortsword",
-              "name": "Bluetongue",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符鍛短劍",
-              "name": "藍舌",
-              "text": "藍舌 符鍛短劍"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"weapon\",[\"Runeforged Shortsword\",\"Redbeak\"]]",
-          "desc": "[weapon] Redbeak Runeforged Shortsword",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[weapon] Redbeak Runeforged Shortsword",
-            "original": {
-              "type": "Runeforged Shortsword",
-              "text": "Redbeak Runeforged Shortsword",
-              "name": "Redbeak",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符鍛短劍",
-              "name": "赤紅短刃",
-              "text": "赤紅短刃 符鍛短劍"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[weapon] Redbeak Runeforged Shortsword",
-            "original": {
-              "type": "Runeforged Shortsword",
-              "text": "Redbeak Runeforged Shortsword",
-              "name": "Redbeak",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符鍛短劍",
-              "name": "赤紅短刃",
-              "text": "赤紅短刃 符鍛短劍"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"weapon\",[\"Runeforged Sturdy Crossbow\",\"\"]]",
-          "desc": "[weapon] Runeforged Sturdy Crossbow",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[weapon] Runeforged Sturdy Crossbow",
-            "original": {
-              "type": "Runeforged Sturdy Crossbow"
-            },
-            "translation": {
-              "type": "符鍛堅固十字弓"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[weapon] Runeforged Sturdy Crossbow",
-            "original": {
-              "type": "Runeforged Sturdy Crossbow"
-            },
-            "translation": {
-              "type": "符鍛堅固十字弓"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"weapon\",[\"Runeforged Sturdy Crossbow\",\"Gatecrasher\"]]",
-          "desc": "[weapon] Gatecrasher Runeforged Sturdy Crossbow",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[weapon] Gatecrasher Runeforged Sturdy Crossbow",
-            "original": {
-              "type": "Runeforged Sturdy Crossbow",
-              "text": "Gatecrasher Runeforged Sturdy Crossbow",
-              "name": "Gatecrasher",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符鍛堅固十字弓",
-              "name": "破門者",
-              "text": "破門者 符鍛堅固十字弓"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[weapon] Gatecrasher Runeforged Sturdy Crossbow",
-            "original": {
-              "type": "Runeforged Sturdy Crossbow",
-              "text": "Gatecrasher Runeforged Sturdy Crossbow",
-              "name": "Gatecrasher",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符鍛堅固十字弓",
-              "name": "破門者",
-              "text": "破門者 符鍛堅固十字弓"
+              "type": "符煉陰影之面",
+              "name": "費德里歐",
+              "text": "費德里歐 符煉陰影之面"
             },
             "metadata": {
               "source": "cache"
@@ -2246,15 +170,15 @@
     "stats": {
       "added": [
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|52880\"]",
-          "desc": "[crafted] Allocates Vampiric Transfusion",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|15435\"]",
+          "desc": "[crafted] Allocates Perpetual Motion",
           "original": {
-            "id": "crafted.stat_2954116742|52880",
-            "text": "Allocates Vampiric Transfusion",
+            "id": "crafted.stat_2954116742|15435",
+            "text": "Allocates Perpetual Motion",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置吸血傳輸"
+            "text": "配置永動機"
           },
           "metadata": {
             "source": "official"
@@ -2262,15 +186,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|6681\"]",
-          "desc": "[crafted] Allocates Ancestral Blockade",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|15740\"]",
+          "desc": "[crafted] Allocates Conjurer's Cocktail",
           "original": {
-            "id": "crafted.stat_2954116742|6681",
-            "text": "Allocates Ancestral Blockade",
+            "id": "crafted.stat_2954116742|15740",
+            "text": "Allocates Conjurer's Cocktail",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置先祖壁壘"
+            "text": "配置法師雞尾酒"
           },
           "metadata": {
             "source": "official"
@@ -2278,27 +202,127 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2331158889\"]",
-          "desc": "[explicit] Map contains The Sandstrider and many packs aquatic mutations",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|23537\"]",
+          "desc": "[crafted] Allocates Champion of Theopolis",
           "original": {
-            "id": "explicit.stat_2331158889",
-            "text": "Map contains The Sandstrider and many packs aquatic mutations",
-            "type": "explicit"
+            "id": "crafted.stat_2954116742|23537",
+            "text": "Allocates Champion of Theopolis",
+            "type": "crafted"
           },
-          "translation": {},
-          "metadata": {},
+          "translation": {
+            "text": "配置費歐普羅斯冠軍"
+          },
+          "metadata": {
+            "source": "official"
+          },
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|52880\"]",
-          "desc": "[explicit] Allocates Vampiric Transfusion",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|32979\"]",
+          "desc": "[crafted] Allocates Blademaster",
           "original": {
-            "id": "explicit.stat_2954116742|52880",
-            "text": "Allocates Vampiric Transfusion",
+            "id": "crafted.stat_2954116742|32979",
+            "text": "Allocates Blademaster",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置刀刃宗師"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|44424\"]",
+          "desc": "[crafted] Allocates For Battle",
+          "original": {
+            "id": "crafted.stat_2954116742|44424",
+            "text": "Allocates For Battle",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置為了戰鬥"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|47490\"]",
+          "desc": "[crafted] Allocates For Honour",
+          "original": {
+            "id": "crafted.stat_2954116742|47490",
+            "text": "Allocates For Honour",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置為了榮譽"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|52308\"]",
+          "desc": "[crafted] Allocates Ready to Strike",
+          "original": {
+            "id": "crafted.stat_2954116742|52308",
+            "text": "Allocates Ready to Strike",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置蓄勢待擊"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|52977\"]",
+          "desc": "[crafted] Allocates Excruciation",
+          "original": {
+            "id": "crafted.stat_2954116742|52977",
+            "text": "Allocates Excruciation",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置折磨"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|53835\"]",
+          "desc": "[crafted] Allocates Lunaris' Despair",
+          "original": {
+            "id": "crafted.stat_2954116742|53835",
+            "text": "Allocates Lunaris' Despair",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置月影之哀"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|15435\"]",
+          "desc": "[explicit] Allocates Perpetual Motion",
+          "original": {
+            "id": "explicit.stat_2954116742|15435",
+            "text": "Allocates Perpetual Motion",
             "type": "explicit"
           },
           "translation": {
-            "text": "配置吸血傳輸"
+            "text": "配置永動機"
           },
           "metadata": {
             "source": "official"
@@ -2306,15 +330,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|6681\"]",
-          "desc": "[explicit] Allocates Ancestral Blockade",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|15740\"]",
+          "desc": "[explicit] Allocates Conjurer's Cocktail",
           "original": {
-            "id": "explicit.stat_2954116742|6681",
-            "text": "Allocates Ancestral Blockade",
+            "id": "explicit.stat_2954116742|15740",
+            "text": "Allocates Conjurer's Cocktail",
             "type": "explicit"
           },
           "translation": {
-            "text": "配置先祖壁壘"
+            "text": "配置法師雞尾酒"
           },
           "metadata": {
             "source": "official"
@@ -2322,39 +346,127 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_4095432077\"]",
-          "desc": "[explicit] Summoning Circles are bent to the will of Romira",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|23537\"]",
+          "desc": "[explicit] Allocates Champion of Theopolis",
           "original": {
-            "id": "explicit.stat_4095432077",
-            "text": "Summoning Circles are bent to the will of Romira",
+            "id": "explicit.stat_2954116742|23537",
+            "text": "Allocates Champion of Theopolis",
             "type": "explicit"
           },
-          "translation": {},
-          "metadata": {},
+          "translation": {
+            "text": "配置費歐普羅斯冠軍"
+          },
+          "metadata": {
+            "source": "official"
+          },
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_4103496559\"]",
-          "desc": "[explicit] All Extra Content in Map has a chance to be infuenced by the Sanguar",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|32979\"]",
+          "desc": "[explicit] Allocates Blademaster",
           "original": {
-            "id": "explicit.stat_4103496559",
-            "text": "All Extra Content in Map has a chance to be infuenced by the Sanguar",
+            "id": "explicit.stat_2954116742|32979",
+            "text": "Allocates Blademaster",
             "type": "explicit"
           },
-          "translation": {},
-          "metadata": {},
+          "translation": {
+            "text": "配置刀刃宗師"
+          },
+          "metadata": {
+            "source": "official"
+          },
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_2954116742|13693\"]",
-          "desc": "[fractured] Allocates Rhythm of Ice",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|44424\"]",
+          "desc": "[explicit] Allocates For Battle",
           "original": {
-            "id": "fractured.stat_2954116742|13693",
-            "text": "Allocates Rhythm of Ice",
+            "id": "explicit.stat_2954116742|44424",
+            "text": "Allocates For Battle",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置為了戰鬥"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|47490\"]",
+          "desc": "[explicit] Allocates For Honour",
+          "original": {
+            "id": "explicit.stat_2954116742|47490",
+            "text": "Allocates For Honour",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置為了榮譽"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|52308\"]",
+          "desc": "[explicit] Allocates Ready to Strike",
+          "original": {
+            "id": "explicit.stat_2954116742|52308",
+            "text": "Allocates Ready to Strike",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置蓄勢待擊"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|52977\"]",
+          "desc": "[explicit] Allocates Excruciation",
+          "original": {
+            "id": "explicit.stat_2954116742|52977",
+            "text": "Allocates Excruciation",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置折磨"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|53835\"]",
+          "desc": "[explicit] Allocates Lunaris' Despair",
+          "original": {
+            "id": "explicit.stat_2954116742|53835",
+            "text": "Allocates Lunaris' Despair",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置月影之哀"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"fractured\",\"fractured.stat_2954116742|44424\"]",
+          "desc": "[fractured] Allocates For Battle",
+          "original": {
+            "id": "fractured.stat_2954116742|44424",
+            "text": "Allocates For Battle",
             "type": "fractured"
           },
           "translation": {
-            "text": "配置冰霜節奏"
+            "text": "配置為了戰鬥"
           },
           "metadata": {
             "source": "official"
@@ -2362,172 +474,44 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_2954116742|7128\"]",
-          "desc": "[fractured] Allocates Dangerous Blossom",
+          "key": "[\"entry\",\"rune\",\"rune.stat_3097991065\"]",
+          "desc": "[rune] Minions Leech #% of Physical Attack Damage as Life",
           "original": {
-            "id": "fractured.stat_2954116742|7128",
-            "text": "Allocates Dangerous Blossom",
-            "type": "fractured"
+            "id": "rune.stat_3097991065",
+            "text": "Minions Leech #% of Physical Attack Damage as Life",
+            "type": "augment"
           },
-          "translation": {
-            "text": "配置危險綻放"
+          "translation": {},
+          "metadata": {},
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"rune\",\"rune.stat_3555293444\"]",
+          "desc": "[rune] Bonded: Minions Leeching Life from their Hits also causes\nyou to Leech #% of that much Life",
+          "original": {
+            "id": "rune.stat_3555293444",
+            "text": "Bonded: Minions Leeching Life from their Hits also causes\nyou to Leech #% of that much Life",
+            "type": "augment"
           },
-          "metadata": {
-            "source": "official"
-          },
+          "translation": {},
+          "metadata": {},
           "occurrences": 1
         }
       ],
       "removed": [],
       "modified": [
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|64037\"]",
-          "desc": "[crafted] Allocates Infinite Incantation",
+          "key": "[\"entry\",\"explicit\",\"explicit.forgemarked|19\"]",
+          "desc": "[explicit] Upgrading Forgemark (Jewellery)",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[crafted] Allocates Infinite Incantation",
+            "desc": "[explicit] Upgrading Forgemark (Jewellery)",
             "original": {
-              "id": "crafted.stat_2954116742|64037",
-              "text": "Allocates Infinite Incantation",
-              "type": "crafted"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[crafted] Allocates Infinite Incantation",
-            "original": {
-              "id": "crafted.stat_2954116742|64037",
-              "text": "Allocates Infinite Incantation",
-              "type": "crafted"
-            },
-            "translation": {
-              "text": "配置無盡咒語"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|16395\"]",
-          "desc": "[enchant] Allocates Harmony of Elements",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[enchant] Allocates Harmony of Elements",
-            "original": {
-              "id": "enchant.stat_2954116742|16395",
-              "text": "Allocates Harmony of Elements",
-              "type": "enchant"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[enchant] Allocates Harmony of Elements",
-            "original": {
-              "id": "enchant.stat_2954116742|16395",
-              "text": "Allocates Harmony of Elements",
-              "type": "enchant"
-            },
-            "translation": {
-              "text": "配置元素和諧"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|64037\"]",
-          "desc": "[enchant] Allocates Infinite Incantation",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[enchant] Allocates Infinite Incantation",
-            "original": {
-              "id": "enchant.stat_2954116742|64037",
-              "text": "Allocates Infinite Incantation",
-              "type": "enchant"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[enchant] Allocates Infinite Incantation",
-            "original": {
-              "id": "enchant.stat_2954116742|64037",
-              "text": "Allocates Infinite Incantation",
-              "type": "enchant"
-            },
-            "translation": {
-              "text": "配置無盡咒語"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"enchant\",\"enchant.stat_2954116742|9609\"]",
-          "desc": "[enchant] Allocates Prospero's Pact",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[enchant] Allocates Prospero's Pact",
-            "original": {
-              "id": "enchant.stat_2954116742|9609",
-              "text": "Allocates Prospero's Pact",
-              "type": "enchant"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[enchant] Allocates Prospero's Pact",
-            "original": {
-              "id": "enchant.stat_2954116742|9609",
-              "text": "Allocates Prospero's Pact",
-              "type": "enchant"
-            },
-            "translation": {
-              "text": "配置普洛斯彼羅的協議"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|64037\"]",
-          "desc": "[explicit] Allocates Infinite Incantation",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Allocates Infinite Incantation",
-            "original": {
-              "id": "explicit.stat_2954116742|64037",
-              "text": "Allocates Infinite Incantation",
+              "id": "explicit.forgemarked|19",
+              "text": "Upgrading Forgemark (Jewellery)",
               "type": "explicit"
             },
             "translation": {},
@@ -2535,14 +519,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[explicit] Allocates Infinite Incantation",
+            "desc": "[explicit] Upgrading Forgemark (Jewellery)",
             "original": {
-              "id": "explicit.stat_2954116742|64037",
-              "text": "Allocates Infinite Incantation",
+              "id": "explicit.forgemarked|19",
+              "text": "Upgrading Forgemark (Jewellery)",
               "type": "explicit"
             },
             "translation": {
-              "text": "配置無盡咒語"
+              "text": "升階熔爐標記 (飾品)"
             },
             "metadata": {
               "source": "official"
@@ -2551,54 +535,17 @@
           }
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_4265906483\"]",
-          "desc": "[explicit] #% chance to inflict Exposure on Hit",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] #% chance to inflict Exposure on Hit",
-            "original": {
-              "id": "explicit.stat_4265906483",
-              "text": "#% chance to inflict Exposure on Hit",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "擊中時有#%機率造成閃電曝曬"
-            },
-            "metadata": {
-              "source": "poe2db_dynamic"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] #% chance to inflict Exposure on Hit",
-            "original": {
-              "id": "explicit.stat_4265906483",
-              "text": "#% chance to inflict Exposure on Hit",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "擊中時有#%機率造成閃電曝曬"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_7517087\"]",
-          "desc": "[explicit] Skills detonated by Detonators deal #% more Damage",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2862642443\"]",
+          "desc": "[explicit] Map contains The Crimson Wildwood",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[explicit] Skills detonated by Detonators deal #% more Damage",
+            "desc": "[explicit] Map contains The Crimson Wildwood",
             "original": {
-              "id": "explicit.stat_7517087",
-              "text": "Skills detonated by Detonators deal #% more Damage",
+              "id": "explicit.stat_2862642443",
+              "text": "Map contains The Crimson Wildwood",
               "type": "explicit"
             },
             "translation": {},
@@ -2606,14 +553,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[explicit] Skills detonated by Detonators deal #% more Damage",
+            "desc": "[explicit] Map contains The Crimson Wildwood",
             "original": {
-              "id": "explicit.stat_7517087",
-              "text": "Skills detonated by Detonators deal #% more Damage",
+              "id": "explicit.stat_2862642443",
+              "text": "Map contains The Crimson Wildwood",
               "type": "explicit"
             },
             "translation": {
-              "text": "由引爆器所引爆的技能會造成#%更多傷害"
+              "text": "Map contains The Crimson Wildwood"
             },
             "metadata": {
               "source": "official"
@@ -2622,25 +569,58 @@
           }
         },
         {
-          "key": "[\"entry\",\"rune\",\"rune.stat_1261474324\"]",
-          "desc": "[rune] Bonded: # to Dexterity",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_3674114622\"]",
+          "desc": "[explicit] Cannot be applied to Hunting Grounds",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[rune] Bonded: # to Dexterity",
+            "desc": "[explicit] Cannot be applied to Hunting Grounds",
             "original": {
-              "id": "rune.stat_1261474324",
-              "text": "Bonded: # to Dexterity",
+              "id": "explicit.stat_3674114622",
+              "text": "Cannot be applied to Hunting Grounds",
+              "type": "explicit"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[explicit] Cannot be applied to Hunting Grounds",
+            "original": {
+              "id": "explicit.stat_3674114622",
+              "text": "Cannot be applied to Hunting Grounds",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "Cannot be applied to Hunting Grounds"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"rune\",\"rune.stat_1340512754\"]",
+          "desc": "[rune] Bonded: #% increased Accuracy Rating",
+          "fields": [
+            "translation"
+          ],
+          "before": {
+            "desc": "[rune] Bonded: #% increased Accuracy Rating",
+            "original": {
+              "id": "rune.stat_1340512754",
+              "text": "Bonded: #% increased Accuracy Rating",
               "type": "augment"
             },
             "translation": {
-              "text": "#點敏捷",
-              "template": "{0}點敏捷",
+              "text": "增加#%命中值",
+              "template": "增加{0}%命中值",
               "evidence": {
-                "url": "https://poe2db.tw/us/Rune",
-                "key": "[\"Legacy_of_Bushwhack\",\"bondedMod\",\"Boots\",[]]"
+                "url": "https://poe2db.tw/us/Mark",
+                "key": "[\"Carved_Cunning\",\"bondedMod\",\"Helmets\",[]]"
               }
             },
             "metadata": {
@@ -2649,17 +629,22 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[rune] Bonded: # to Dexterity",
+            "desc": "[rune] Bonded: #% increased Accuracy Rating",
             "original": {
-              "id": "rune.stat_1261474324",
-              "text": "Bonded: # to Dexterity",
+              "id": "rune.stat_1340512754",
+              "text": "Bonded: #% increased Accuracy Rating",
               "type": "augment"
             },
             "translation": {
-              "text": "命定: #點敏捷"
+              "text": "增加#%命中值",
+              "template": "增加{0}%命中值",
+              "evidence": {
+                "url": "https://poe2db.tw/us/Critical_Hits",
+                "key": "[\"Cat_Idol\",\"implicitMod\",\"Gloves\",[]]"
+              }
             },
             "metadata": {
-              "source": "official"
+              "source": "poe2db_verified_html"
             },
             "occurrences": 1
           }
@@ -2681,7 +666,7 @@
               "text": "衝刺時增加#%符文保護回復率",
               "template": "衝刺時增加{0}%符文保護回復率",
               "evidence": {
-                "url": "https://poe2db.tw/us/Rune",
+                "url": "https://poe2db.tw/us/Runic_Ward",
                 "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
               }
             },
@@ -2701,98 +686,12 @@
               "text": "衝刺時增加#%符文保護回復率",
               "template": "衝刺時增加{0}%符文保護回復率",
               "evidence": {
-                "url": "https://poe2db.tw/us/Runic_Ward",
+                "url": "https://poe2db.tw/us/Rune",
                 "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
               }
             },
             "metadata": {
               "source": "poe2db_verified_html"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_2863421619\"]",
-          "desc": "[rune] Bonded: #% increased Energy Shield Recharge Rate",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[rune] Bonded: #% increased Energy Shield Recharge Rate",
-            "original": {
-              "id": "rune.stat_2863421619",
-              "text": "Bonded: #% increased Energy Shield Recharge Rate",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "增加#%能量護盾充能率",
-              "template": "增加{0}%能量護盾充能率",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Rune",
-                "key": "[\"Craiceanns_Rune_of_Recovery\",\"implicitMod\",\"Body_Armours\",[]]"
-              }
-            },
-            "metadata": {
-              "source": "poe2db_verified_html"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[rune] Bonded: #% increased Energy Shield Recharge Rate",
-            "original": {
-              "id": "rune.stat_2863421619",
-              "text": "Bonded: #% increased Energy Shield Recharge Rate",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "命定: 增加#%能量護盾充能率"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_3374444303\"]",
-          "desc": "[rune] Bonded: #% increased Ignite Duration on Enemies",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[rune] Bonded: #% increased Ignite Duration on Enemies",
-            "original": {
-              "id": "rune.stat_3374444303",
-              "text": "Bonded: #% increased Ignite Duration on Enemies",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "增加#%敵人點燃持續時間",
-              "template": "增加{0}%敵人點燃持續時間",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Rune",
-                "key": "[\"Legacy_of_Candlemaker\",\"bondedMod\",\"Gloves\",[]]"
-              }
-            },
-            "metadata": {
-              "source": "poe2db_verified_html"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[rune] Bonded: #% increased Ignite Duration on Enemies",
-            "original": {
-              "id": "rune.stat_3374444303",
-              "text": "Bonded: #% increased Ignite Duration on Enemies",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "命定: 增加#%敵人點燃持續時間"
-            },
-            "metadata": {
-              "source": "official"
             },
             "occurrences": 1
           }
@@ -2814,7 +713,7 @@
               "text": "若你近期以格擋技能格擋了一次擊中，#%最大格擋機率",
               "template": "若你近期以格擋技能格擋了一次擊中，{0}%最大格擋機率",
               "evidence": {
-                "url": "https://poe2db.tw/us/Block",
+                "url": "https://poe2db.tw/us/Armour",
                 "key": "[\"Carved_Mischief\",\"implicitMod\",\"Gloves\",[]]"
               }
             },
@@ -2834,7 +733,7 @@
               "text": "若你近期以格擋技能格擋了一次擊中，#%最大格擋機率",
               "template": "若你近期以格擋技能格擋了一次擊中，{0}%最大格擋機率",
               "evidence": {
-                "url": "https://poe2db.tw/us/Armour",
+                "url": "https://poe2db.tw/us/Block",
                 "key": "[\"Carved_Mischief\",\"implicitMod\",\"Gloves\",[]]"
               }
             },
@@ -2845,35 +744,48 @@
           }
         },
         {
-          "key": "[\"entry\",\"rune\",\"rune.stat_4253454700\"]",
-          "desc": "[rune] #% Chance to Block",
+          "key": "[\"entry\",\"rune\",\"rune.stat_4111745607\"]",
+          "desc": "[rune] Enemies which are on Full Life cannot Evade your Hits",
           "fields": [
-            "translation",
-            "metadata"
+            "translation"
           ],
           "before": {
-            "desc": "[rune] #% Chance to Block",
+            "desc": "[rune] Enemies which are on Full Life cannot Evade your Hits",
             "original": {
-              "id": "rune.stat_4253454700",
-              "text": "#% Chance to Block",
-              "type": "augment"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[rune] #% Chance to Block",
-            "original": {
-              "id": "rune.stat_4253454700",
-              "text": "#% Chance to Block",
+              "id": "rune.stat_4111745607",
+              "text": "Enemies which are on Full Life cannot Evade your Hits",
               "type": "augment"
             },
             "translation": {
-              "text": "#%格擋率"
+              "text": "滿血的敵人無法閃避你的擊中",
+              "template": "滿血的敵人無法閃避你的擊中",
+              "evidence": {
+                "url": "https://poe2db.tw/us/Mark",
+                "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
+              }
             },
             "metadata": {
-              "source": "official"
+              "source": "poe2db_verified_html"
+            },
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[rune] Enemies which are on Full Life cannot Evade your Hits",
+            "original": {
+              "id": "rune.stat_4111745607",
+              "text": "Enemies which are on Full Life cannot Evade your Hits",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "滿血的敵人無法閃避你的擊中",
+              "template": "滿血的敵人無法閃避你的擊中",
+              "evidence": {
+                "url": "https://poe2db.tw/us/Accuracy",
+                "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
+              }
+            },
+            "metadata": {
+              "source": "poe2db_verified_html"
             },
             "occurrences": 1
           }
@@ -2945,19 +857,13 @@
       "finalRate": "99.91%"
     },
     "stats": {
-      "total": 9619,
-      "eligible": 9619,
-      "complete": 9574,
+      "total": 9640,
+      "eligible": 9640,
+      "complete": 9594,
       "partial": 0,
-      "missing": 45,
+      "missing": 46,
       "excluded": 0,
       "untranslated": [
-        {
-          "category": "explicit",
-          "id": "explicit.forgemarked|19",
-          "en": "Upgrading Forgemark (Jewellery)",
-          "state": "missing"
-        },
         {
           "category": "explicit",
           "id": "explicit.stat_1027907703",
@@ -3206,6 +1112,12 @@
         },
         {
           "category": "rune",
+          "id": "rune.stat_3097991065",
+          "en": "Minions Leech #% of Physical Attack Damage as Life",
+          "state": "missing"
+        },
+        {
+          "category": "rune",
           "id": "rune.stat_3257561708",
           "en": "When you generate an Endurance Charge, Allies in your Presence generate that Charge instead",
           "state": "missing"
@@ -3218,17 +1130,23 @@
         },
         {
           "category": "rune",
+          "id": "rune.stat_3555293444",
+          "en": "Bonded: Minions Leeching Life from their Hits also causes\nyou to Leech #% of that much Life",
+          "state": "missing"
+        },
+        {
+          "category": "rune",
           "id": "rune.stat_839196018",
           "en": "Bonded: Regenerate #% of maximum Life per second while Sprinting",
           "state": "missing"
         }
       ],
-      "finalTranslated": 9574,
-      "finalRate": "99.53%",
+      "finalTranslated": 9594,
+      "finalRate": "99.52%",
       "templateAudit": {
-        "total": 9619,
-        "missing": 43,
-        "usable": 9476,
+        "total": 9640,
+        "missing": 42,
+        "usable": 9498,
         "unsafe": 100,
         "issues": [
           {

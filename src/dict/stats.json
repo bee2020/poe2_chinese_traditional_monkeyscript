@@ -418,7 +418,11 @@
         {
           "id": "explicit.forgemarked|19",
           "text": "Upgrading Forgemark (Jewellery)",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "升階熔爐標記 (飾品)",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.forgemarked|2",
@@ -11474,7 +11478,11 @@
         {
           "id": "explicit.stat_2862642443",
           "text": "Map contains The Crimson Wildwood",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "Map contains The Crimson Wildwood",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_286272493",
@@ -12855,6 +12863,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|15435",
+          "text": "Allocates Perpetual Motion",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置永動機",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|15443",
           "text": "Allocates Endured Suffering",
           "type": "explicit",
@@ -12896,6 +12913,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置換皮",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|15740",
+          "text": "Allocates Conjurer's Cocktail",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置法師雞尾酒",
             "source": "official"
           }
         },
@@ -13877,6 +13903,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置維度弱點",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|23537",
+          "text": "Allocates Champion of Theopolis",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置費歐普羅斯冠軍",
             "source": "official"
           }
         },
@@ -15209,6 +15244,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置寶石愛好者",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|32979",
+          "text": "Allocates Blademaster",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置刀刃宗師",
             "source": "official"
           }
         },
@@ -16878,6 +16922,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|44424",
+          "text": "Allocates For Battle",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置為了戰鬥",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|4447",
           "text": "Allocates Pin their Motivation",
           "type": "explicit",
@@ -17360,6 +17413,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置聖痕",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|47490",
+          "text": "Allocates For Honour",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置為了榮譽",
             "source": "official"
           }
         },
@@ -18066,6 +18128,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|52308",
+          "text": "Allocates Ready to Strike",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置蓄勢待擊",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|52348",
           "text": "Allocates Tukohama's Fury",
           "type": "explicit",
@@ -18170,6 +18241,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置靈魂經脈",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|52977",
+          "text": "Allocates Excruciation",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置折磨",
             "source": "official"
           }
         },
@@ -18323,6 +18403,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置高聳之盾",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|53835",
+          "text": "Allocates Lunaris' Despair",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置月影之哀",
             "source": "official"
           }
         },
@@ -24752,7 +24841,11 @@
         {
           "id": "explicit.stat_3674114622",
           "text": "Cannot be applied to Hunting Grounds",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "Cannot be applied to Hunting Grounds",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3675300253",
@@ -44128,6 +44221,15 @@
           }
         },
         {
+          "id": "fractured.stat_2954116742|44424",
+          "text": "Allocates For Battle",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "配置為了戰鬥",
+            "source": "official"
+          }
+        },
+        {
           "id": "fractured.stat_2954116742|44566",
           "text": "Allocates Lightning Rod",
           "type": "fractured",
@@ -51569,6 +51671,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|15435",
+          "text": "Allocates Perpetual Motion",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置永動機",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|15443",
           "text": "Allocates Endured Suffering",
           "type": "crafted",
@@ -51610,6 +51721,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置換皮",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|15740",
+          "text": "Allocates Conjurer's Cocktail",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置法師雞尾酒",
             "source": "official"
           }
         },
@@ -52591,6 +52711,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置維度弱點",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|23537",
+          "text": "Allocates Champion of Theopolis",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置費歐普羅斯冠軍",
             "source": "official"
           }
         },
@@ -53923,6 +54052,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置寶石愛好者",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|32979",
+          "text": "Allocates Blademaster",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置刀刃宗師",
             "source": "official"
           }
         },
@@ -55583,6 +55721,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|44424",
+          "text": "Allocates For Battle",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置為了戰鬥",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|4447",
           "text": "Allocates Pin their Motivation",
           "type": "crafted",
@@ -56065,6 +56212,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置聖痕",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|47490",
+          "text": "Allocates For Honour",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置為了榮譽",
             "source": "official"
           }
         },
@@ -56771,6 +56927,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|52308",
+          "text": "Allocates Ready to Strike",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置蓄勢待擊",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|52348",
           "text": "Allocates Tukohama's Fury",
           "type": "crafted",
@@ -56875,6 +57040,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置靈魂經脈",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|52977",
+          "text": "Allocates Excruciation",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置折磨",
             "source": "official"
           }
         },
@@ -57028,6 +57202,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置高聳之盾",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|53835",
+          "text": "Allocates Lunaris' Despair",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置月影之哀",
             "source": "official"
           }
         },
@@ -70420,8 +70603,8 @@
             "template": "增加{0}%命中值",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Mark",
-              "key": "[\"Carved_Cunning\",\"bondedMod\",\"Helmets\",[]]"
+              "url": "https://poe2db.tw/us/Critical_Hits",
+              "key": "[\"Cat_Idol\",\"implicitMod\",\"Gloves\",[]]"
             }
           }
         },
@@ -72156,7 +72339,7 @@
             "template": "衝刺時增加{0}%符文保護回復率",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Runic_Ward",
+              "url": "https://poe2db.tw/us/Rune",
               "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
             }
           }
@@ -73132,6 +73315,11 @@
           }
         },
         {
+          "id": "rune.stat_3097991065",
+          "text": "Minions Leech #% of Physical Attack Damage as Life",
+          "type": "augment"
+        },
+        {
           "id": "rune.stat_3102607795",
           "text": "Add #% of maximum Energy Shield to your Stun Threshold",
           "type": "augment",
@@ -73841,6 +74029,11 @@
           }
         },
         {
+          "id": "rune.stat_3555293444",
+          "text": "Bonded: Minions Leeching Life from their Hits also causes\nyou to Leech #% of that much Life",
+          "type": "augment"
+        },
+        {
           "id": "rune.stat_3557924960",
           "text": "Gain #% of Damage as Extra Damage of a random Element per\nRune Socketed in Equipped Items",
           "type": "augment",
@@ -73876,7 +74069,7 @@
             "template": "若你近期以格擋技能格擋了一次擊中，{0}%最大格擋機率",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Armour",
+              "url": "https://poe2db.tw/us/Block",
               "key": "[\"Carved_Mischief\",\"implicitMod\",\"Gloves\",[]]"
             }
           }
@@ -74539,7 +74732,7 @@
             "template": "滿血的敵人無法閃避你的擊中",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Mark",
+              "url": "https://poe2db.tw/us/Accuracy",
               "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
             }
           }

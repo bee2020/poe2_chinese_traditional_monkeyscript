@@ -12809,7 +12809,7 @@
         "type": "Runemastered Laminate Buckler",
         "zh_tw": {
           "type": "符煉層壓輕盾",
-          "source": "poe2db_crawler"
+          "source": "cache"
         }
       },
       {
@@ -12823,7 +12823,7 @@
           "type": "符煉層壓輕盾",
           "name": "堅毅頌歌",
           "text": "堅毅頌歌 符煉層壓輕盾",
-          "source": "poe2db_crawler"
+          "source": "cache"
         }
       },
       {
@@ -13987,7 +13987,7 @@
         "type": "Runemastered Shaded Mask",
         "zh_tw": {
           "type": "符煉陰影之面",
-          "source": "poe2db_crawler"
+          "source": "cache"
         }
       },
       {
@@ -14001,7 +14001,7 @@
           "type": "符煉陰影之面",
           "name": "費德里歐",
           "text": "費德里歐 符煉陰影之面",
-          "source": "poe2db_crawler"
+          "source": "cache"
         }
       },
       {
