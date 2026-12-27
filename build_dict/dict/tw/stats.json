@@ -7759,7 +7759,11 @@
         {
           "id": "explicit.stat_2331158889",
           "text": "Map contains The Sandstrider and many packs aquatic mutations",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "Map contains The Sandstrider and many packs aquatic mutations",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2333085568",
@@ -10969,7 +10973,11 @@
         {
           "id": "explicit.stat_2771409108",
           "text": "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2772033465",
@@ -12647,6 +12655,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|1403",
+          "text": "Allocates Mechanical Genius",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置機械天才",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|1420",
           "text": "Allocates Dizzying Sweep",
           "type": "explicit",
@@ -12679,6 +12696,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置獻祭鮮血",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|143",
+          "text": "Allocates Blackfire Brew",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置黑炎密釀",
             "source": "official"
           }
         },
@@ -14735,6 +14761,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|29274",
+          "text": "Allocates Strong Brew",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置強勁燉湯",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|29288",
           "text": "Allocates Deadly Invocations",
           "type": "explicit",
@@ -14812,6 +14847,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置感電上限",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|29875",
+          "text": "Allocates Fortified Flask",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置護體藥劑",
             "source": "official"
           }
         },
@@ -23918,7 +23962,11 @@
         {
           "id": "explicit.stat_3509044263",
           "text": "Unaffected by Bleeding",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "不受流血影響",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3509362078",
@@ -27916,7 +27964,11 @@
         {
           "id": "explicit.stat_4095432077",
           "text": "Summoning Circles are bent to the will of Romira",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "Summoning Circles are bent to the will of Romira",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_4095671657",
@@ -34318,7 +34370,11 @@
         {
           "id": "explicit.stat_900830418",
           "text": "Contains an additional Shrine to Romira",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "Contains an additional Shrine to Romira",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_900933517",
@@ -42714,6 +42770,15 @@
           "type": "fractured",
           "zh_tw": {
             "text": "配置感電上限",
+            "source": "official"
+          }
+        },
+        {
+          "id": "fractured.stat_2954116742|29875",
+          "text": "Allocates Fortified Flask",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "配置護體藥劑",
             "source": "official"
           }
         },
@@ -51455,6 +51520,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|1403",
+          "text": "Allocates Mechanical Genius",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置機械天才",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|1420",
           "text": "Allocates Dizzying Sweep",
           "type": "crafted",
@@ -51487,6 +51561,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置獻祭鮮血",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|143",
+          "text": "Allocates Blackfire Brew",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置黑炎密釀",
             "source": "official"
           }
         },
@@ -53543,6 +53626,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|29274",
+          "text": "Allocates Strong Brew",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置強勁燉湯",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|29288",
           "text": "Allocates Deadly Invocations",
           "type": "crafted",
@@ -53620,6 +53712,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置感電上限",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|29875",
+          "text": "Allocates Fortified Flask",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置護體藥劑",
             "source": "official"
           }
         },
@@ -57571,6 +57672,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置割喉者",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|56366",
+          "text": "Allocates Perandus Heirloom",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置普蘭德斯傳家寶",
             "source": "official"
           }
         },
@@ -70283,13 +70393,8 @@
           "text": "Bonded: # to Maximum Rage",
           "type": "augment",
           "zh_tw": {
-            "text": "#層最大盛怒",
-            "template": "{0}層最大盛怒",
-            "source": "poe2db_verified_html",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Soul_Core",
-              "key": "[\"Tzamotos_Soul_Core_of_Ferocity\",\"implicitMod\",\"Helmets\",[]]"
-            }
+            "text": "命定: #層最大盛怒",
+            "source": "official"
           }
         },
         {
@@ -71561,7 +71666,11 @@
         {
           "id": "rune.stat_1931730620",
           "text": "Drop Blood Ground while moving, dealing 25% of your\nmaximum Life per second as Physical Damage",
-          "type": "augment"
+          "type": "augment",
+          "zh_tw": {
+            "text": "移動時掉落鮮血地面，每秒造成等同於\n你25%最大生命的物理傷害",
+            "source": "official"
+          }
         },
         {
           "id": "rune.stat_1933674044",
@@ -72786,13 +72895,8 @@
           "text": "Bonded: Skills which Empower an Attack have #% chance to not count that Attack",
           "type": "augment",
           "zh_tw": {
-            "text": "賦能攻擊的技能有#%機率不計該次攻擊",
-            "template": "賦能攻擊的技能有{0}%機率不計該次攻擊",
-            "source": "poe2db_verified_html",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Rune",
-              "key": "[\"Legacy_of_Serles_Grit\",\"bondedMod\",\"One_Hand_Maces\",[]]"
-            }
+            "text": "命定: 賦能攻擊的技能有#%機率不計該次攻擊",
+            "source": "official"
           }
         },
         {
@@ -74066,12 +74170,7 @@
           "type": "augment",
           "zh_tw": {
             "text": "若你近期以格擋技能格擋了一次擊中，#%最大格擋機率",
-            "template": "若你近期以格擋技能格擋了一次擊中，{0}%最大格擋機率",
-            "source": "poe2db_verified_html",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Block",
-              "key": "[\"Carved_Mischief\",\"implicitMod\",\"Gloves\",[]]"
-            }
+            "source": "official"
           }
         },
         {
@@ -75660,7 +75759,11 @@
         {
           "id": "rune.stat_839196018",
           "text": "Bonded: Regenerate #% of maximum Life per second while Sprinting",
-          "type": "augment"
+          "type": "augment",
+          "zh_tw": {
+            "text": "命定: 衝刺時每秒回復#%最大生命",
+            "source": "official"
+          }
         },
         {
           "id": "rune.stat_839375491",

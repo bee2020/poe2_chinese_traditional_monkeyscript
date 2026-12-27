@@ -4,181 +4,20 @@
     "items": {
       "added": [],
       "removed": [],
-      "modified": [
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Laminate Buckler\",\"\"]]",
-          "desc": "[armour] Runemastered Laminate Buckler",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runemastered Laminate Buckler",
-            "original": {
-              "type": "Runemastered Laminate Buckler"
-            },
-            "translation": {
-              "type": "符煉層壓輕盾"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runemastered Laminate Buckler",
-            "original": {
-              "type": "Runemastered Laminate Buckler"
-            },
-            "translation": {
-              "type": "符煉層壓輕盾"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Laminate Buckler\",\"Stalwart Ode\"]]",
-          "desc": "[armour] Stalwart Ode Runemastered Laminate Buckler",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Stalwart Ode Runemastered Laminate Buckler",
-            "original": {
-              "type": "Runemastered Laminate Buckler",
-              "text": "Stalwart Ode Runemastered Laminate Buckler",
-              "name": "Stalwart Ode",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉層壓輕盾",
-              "name": "堅毅頌歌",
-              "text": "堅毅頌歌 符煉層壓輕盾"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Stalwart Ode Runemastered Laminate Buckler",
-            "original": {
-              "type": "Runemastered Laminate Buckler",
-              "text": "Stalwart Ode Runemastered Laminate Buckler",
-              "name": "Stalwart Ode",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉層壓輕盾",
-              "name": "堅毅頌歌",
-              "text": "堅毅頌歌 符煉層壓輕盾"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Shaded Mask\",\"\"]]",
-          "desc": "[armour] Runemastered Shaded Mask",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Runemastered Shaded Mask",
-            "original": {
-              "type": "Runemastered Shaded Mask"
-            },
-            "translation": {
-              "type": "符煉陰影之面"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Runemastered Shaded Mask",
-            "original": {
-              "type": "Runemastered Shaded Mask"
-            },
-            "translation": {
-              "type": "符煉陰影之面"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"armour\",[\"Runemastered Shaded Mask\",\"Fidelio\"]]",
-          "desc": "[armour] Fidelio Runemastered Shaded Mask",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[armour] Fidelio Runemastered Shaded Mask",
-            "original": {
-              "type": "Runemastered Shaded Mask",
-              "text": "Fidelio Runemastered Shaded Mask",
-              "name": "Fidelio",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉陰影之面",
-              "name": "費德里歐",
-              "text": "費德里歐 符煉陰影之面"
-            },
-            "metadata": {
-              "source": "poe2db_crawler"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[armour] Fidelio Runemastered Shaded Mask",
-            "original": {
-              "type": "Runemastered Shaded Mask",
-              "text": "Fidelio Runemastered Shaded Mask",
-              "name": "Fidelio",
-              "flags": {
-                "unique": true
-              }
-            },
-            "translation": {
-              "type": "符煉陰影之面",
-              "name": "費德里歐",
-              "text": "費德里歐 符煉陰影之面"
-            },
-            "metadata": {
-              "source": "cache"
-            },
-            "occurrences": 1
-          }
-        }
-      ]
+      "modified": []
     },
     "stats": {
       "added": [
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|15435\"]",
-          "desc": "[crafted] Allocates Perpetual Motion",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|1403\"]",
+          "desc": "[crafted] Allocates Mechanical Genius",
           "original": {
-            "id": "crafted.stat_2954116742|15435",
-            "text": "Allocates Perpetual Motion",
+            "id": "crafted.stat_2954116742|1403",
+            "text": "Allocates Mechanical Genius",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置永動機"
+            "text": "配置機械天才"
           },
           "metadata": {
             "source": "official"
@@ -186,15 +25,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|15740\"]",
-          "desc": "[crafted] Allocates Conjurer's Cocktail",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|143\"]",
+          "desc": "[crafted] Allocates Blackfire Brew",
           "original": {
-            "id": "crafted.stat_2954116742|15740",
-            "text": "Allocates Conjurer's Cocktail",
+            "id": "crafted.stat_2954116742|143",
+            "text": "Allocates Blackfire Brew",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置法師雞尾酒"
+            "text": "配置黑炎密釀"
           },
           "metadata": {
             "source": "official"
@@ -202,15 +41,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|23537\"]",
-          "desc": "[crafted] Allocates Champion of Theopolis",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|29274\"]",
+          "desc": "[crafted] Allocates Strong Brew",
           "original": {
-            "id": "crafted.stat_2954116742|23537",
-            "text": "Allocates Champion of Theopolis",
+            "id": "crafted.stat_2954116742|29274",
+            "text": "Allocates Strong Brew",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置費歐普羅斯冠軍"
+            "text": "配置強勁燉湯"
           },
           "metadata": {
             "source": "official"
@@ -218,15 +57,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|32979\"]",
-          "desc": "[crafted] Allocates Blademaster",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|29875\"]",
+          "desc": "[crafted] Allocates Fortified Flask",
           "original": {
-            "id": "crafted.stat_2954116742|32979",
-            "text": "Allocates Blademaster",
+            "id": "crafted.stat_2954116742|29875",
+            "text": "Allocates Fortified Flask",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置刀刃宗師"
+            "text": "配置護體藥劑"
           },
           "metadata": {
             "source": "official"
@@ -234,15 +73,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|44424\"]",
-          "desc": "[crafted] Allocates For Battle",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|56366\"]",
+          "desc": "[crafted] Allocates Perandus Heirloom",
           "original": {
-            "id": "crafted.stat_2954116742|44424",
-            "text": "Allocates For Battle",
+            "id": "crafted.stat_2954116742|56366",
+            "text": "Allocates Perandus Heirloom",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置為了戰鬥"
+            "text": "配置普蘭德斯傳家寶"
           },
           "metadata": {
             "source": "official"
@@ -250,79 +89,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|47490\"]",
-          "desc": "[crafted] Allocates For Honour",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|1403\"]",
+          "desc": "[explicit] Allocates Mechanical Genius",
           "original": {
-            "id": "crafted.stat_2954116742|47490",
-            "text": "Allocates For Honour",
-            "type": "crafted"
-          },
-          "translation": {
-            "text": "配置為了榮譽"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|52308\"]",
-          "desc": "[crafted] Allocates Ready to Strike",
-          "original": {
-            "id": "crafted.stat_2954116742|52308",
-            "text": "Allocates Ready to Strike",
-            "type": "crafted"
-          },
-          "translation": {
-            "text": "配置蓄勢待擊"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|52977\"]",
-          "desc": "[crafted] Allocates Excruciation",
-          "original": {
-            "id": "crafted.stat_2954116742|52977",
-            "text": "Allocates Excruciation",
-            "type": "crafted"
-          },
-          "translation": {
-            "text": "配置折磨"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|53835\"]",
-          "desc": "[crafted] Allocates Lunaris' Despair",
-          "original": {
-            "id": "crafted.stat_2954116742|53835",
-            "text": "Allocates Lunaris' Despair",
-            "type": "crafted"
-          },
-          "translation": {
-            "text": "配置月影之哀"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|15435\"]",
-          "desc": "[explicit] Allocates Perpetual Motion",
-          "original": {
-            "id": "explicit.stat_2954116742|15435",
-            "text": "Allocates Perpetual Motion",
+            "id": "explicit.stat_2954116742|1403",
+            "text": "Allocates Mechanical Genius",
             "type": "explicit"
           },
           "translation": {
-            "text": "配置永動機"
+            "text": "配置機械天才"
           },
           "metadata": {
             "source": "official"
@@ -330,15 +105,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|15740\"]",
-          "desc": "[explicit] Allocates Conjurer's Cocktail",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|143\"]",
+          "desc": "[explicit] Allocates Blackfire Brew",
           "original": {
-            "id": "explicit.stat_2954116742|15740",
-            "text": "Allocates Conjurer's Cocktail",
+            "id": "explicit.stat_2954116742|143",
+            "text": "Allocates Blackfire Brew",
             "type": "explicit"
           },
           "translation": {
-            "text": "配置法師雞尾酒"
+            "text": "配置黑炎密釀"
           },
           "metadata": {
             "source": "official"
@@ -346,15 +121,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|23537\"]",
-          "desc": "[explicit] Allocates Champion of Theopolis",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|29274\"]",
+          "desc": "[explicit] Allocates Strong Brew",
           "original": {
-            "id": "explicit.stat_2954116742|23537",
-            "text": "Allocates Champion of Theopolis",
+            "id": "explicit.stat_2954116742|29274",
+            "text": "Allocates Strong Brew",
             "type": "explicit"
           },
           "translation": {
-            "text": "配置費歐普羅斯冠軍"
+            "text": "配置強勁燉湯"
           },
           "metadata": {
             "source": "official"
@@ -362,15 +137,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|32979\"]",
-          "desc": "[explicit] Allocates Blademaster",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|29875\"]",
+          "desc": "[explicit] Allocates Fortified Flask",
           "original": {
-            "id": "explicit.stat_2954116742|32979",
-            "text": "Allocates Blademaster",
+            "id": "explicit.stat_2954116742|29875",
+            "text": "Allocates Fortified Flask",
             "type": "explicit"
           },
           "translation": {
-            "text": "配置刀刃宗師"
+            "text": "配置護體藥劑"
           },
           "metadata": {
             "source": "official"
@@ -378,140 +153,36 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|44424\"]",
-          "desc": "[explicit] Allocates For Battle",
+          "key": "[\"entry\",\"fractured\",\"fractured.stat_2954116742|29875\"]",
+          "desc": "[fractured] Allocates Fortified Flask",
           "original": {
-            "id": "explicit.stat_2954116742|44424",
-            "text": "Allocates For Battle",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置為了戰鬥"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|47490\"]",
-          "desc": "[explicit] Allocates For Honour",
-          "original": {
-            "id": "explicit.stat_2954116742|47490",
-            "text": "Allocates For Honour",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置為了榮譽"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|52308\"]",
-          "desc": "[explicit] Allocates Ready to Strike",
-          "original": {
-            "id": "explicit.stat_2954116742|52308",
-            "text": "Allocates Ready to Strike",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置蓄勢待擊"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|52977\"]",
-          "desc": "[explicit] Allocates Excruciation",
-          "original": {
-            "id": "explicit.stat_2954116742|52977",
-            "text": "Allocates Excruciation",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置折磨"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|53835\"]",
-          "desc": "[explicit] Allocates Lunaris' Despair",
-          "original": {
-            "id": "explicit.stat_2954116742|53835",
-            "text": "Allocates Lunaris' Despair",
-            "type": "explicit"
-          },
-          "translation": {
-            "text": "配置月影之哀"
-          },
-          "metadata": {
-            "source": "official"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_2954116742|44424\"]",
-          "desc": "[fractured] Allocates For Battle",
-          "original": {
-            "id": "fractured.stat_2954116742|44424",
-            "text": "Allocates For Battle",
+            "id": "fractured.stat_2954116742|29875",
+            "text": "Allocates Fortified Flask",
             "type": "fractured"
           },
           "translation": {
-            "text": "配置為了戰鬥"
+            "text": "配置護體藥劑"
           },
           "metadata": {
             "source": "official"
           },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_3097991065\"]",
-          "desc": "[rune] Minions Leech #% of Physical Attack Damage as Life",
-          "original": {
-            "id": "rune.stat_3097991065",
-            "text": "Minions Leech #% of Physical Attack Damage as Life",
-            "type": "augment"
-          },
-          "translation": {},
-          "metadata": {},
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_3555293444\"]",
-          "desc": "[rune] Bonded: Minions Leeching Life from their Hits also causes\nyou to Leech #% of that much Life",
-          "original": {
-            "id": "rune.stat_3555293444",
-            "text": "Bonded: Minions Leeching Life from their Hits also causes\nyou to Leech #% of that much Life",
-            "type": "augment"
-          },
-          "translation": {},
-          "metadata": {},
           "occurrences": 1
         }
       ],
       "removed": [],
       "modified": [
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.forgemarked|19\"]",
-          "desc": "[explicit] Upgrading Forgemark (Jewellery)",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2331158889\"]",
+          "desc": "[explicit] Map contains The Sandstrider and many packs aquatic mutations",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[explicit] Upgrading Forgemark (Jewellery)",
+            "desc": "[explicit] Map contains The Sandstrider and many packs aquatic mutations",
             "original": {
-              "id": "explicit.forgemarked|19",
-              "text": "Upgrading Forgemark (Jewellery)",
+              "id": "explicit.stat_2331158889",
+              "text": "Map contains The Sandstrider and many packs aquatic mutations",
               "type": "explicit"
             },
             "translation": {},
@@ -519,14 +190,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[explicit] Upgrading Forgemark (Jewellery)",
+            "desc": "[explicit] Map contains The Sandstrider and many packs aquatic mutations",
             "original": {
-              "id": "explicit.forgemarked|19",
-              "text": "Upgrading Forgemark (Jewellery)",
+              "id": "explicit.stat_2331158889",
+              "text": "Map contains The Sandstrider and many packs aquatic mutations",
               "type": "explicit"
             },
             "translation": {
-              "text": "升階熔爐標記 (飾品)"
+              "text": "Map contains The Sandstrider and many packs aquatic mutations"
             },
             "metadata": {
               "source": "official"
@@ -535,17 +206,17 @@
           }
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2862642443\"]",
-          "desc": "[explicit] Map contains The Crimson Wildwood",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2771409108\"]",
+          "desc": "[explicit] Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[explicit] Map contains The Crimson Wildwood",
+            "desc": "[explicit] Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
             "original": {
-              "id": "explicit.stat_2862642443",
-              "text": "Map contains The Crimson Wildwood",
+              "id": "explicit.stat_2771409108",
+              "text": "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
               "type": "explicit"
             },
             "translation": {},
@@ -553,14 +224,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[explicit] Map contains The Crimson Wildwood",
+            "desc": "[explicit] Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
             "original": {
-              "id": "explicit.stat_2862642443",
-              "text": "Map contains The Crimson Wildwood",
+              "id": "explicit.stat_2771409108",
+              "text": "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
               "type": "explicit"
             },
             "translation": {
-              "text": "Map contains The Crimson Wildwood"
+              "text": "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements"
             },
             "metadata": {
               "source": "official"
@@ -569,17 +240,17 @@
           }
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_3674114622\"]",
-          "desc": "[explicit] Cannot be applied to Hunting Grounds",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_3509044263\"]",
+          "desc": "[explicit] Unaffected by Bleeding",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[explicit] Cannot be applied to Hunting Grounds",
+            "desc": "[explicit] Unaffected by Bleeding",
             "original": {
-              "id": "explicit.stat_3674114622",
-              "text": "Cannot be applied to Hunting Grounds",
+              "id": "explicit.stat_3509044263",
+              "text": "Unaffected by Bleeding",
               "type": "explicit"
             },
             "translation": {},
@@ -587,14 +258,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[explicit] Cannot be applied to Hunting Grounds",
+            "desc": "[explicit] Unaffected by Bleeding",
             "original": {
-              "id": "explicit.stat_3674114622",
-              "text": "Cannot be applied to Hunting Grounds",
+              "id": "explicit.stat_3509044263",
+              "text": "Unaffected by Bleeding",
               "type": "explicit"
             },
             "translation": {
-              "text": "Cannot be applied to Hunting Grounds"
+              "text": "不受流血影響"
             },
             "metadata": {
               "source": "official"
@@ -603,71 +274,93 @@
           }
         },
         {
-          "key": "[\"entry\",\"rune\",\"rune.stat_1340512754\"]",
-          "desc": "[rune] Bonded: #% increased Accuracy Rating",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_4095432077\"]",
+          "desc": "[explicit] Summoning Circles are bent to the will of Romira",
           "fields": [
-            "translation"
+            "translation",
+            "metadata"
           ],
           "before": {
-            "desc": "[rune] Bonded: #% increased Accuracy Rating",
+            "desc": "[explicit] Summoning Circles are bent to the will of Romira",
             "original": {
-              "id": "rune.stat_1340512754",
-              "text": "Bonded: #% increased Accuracy Rating",
-              "type": "augment"
+              "id": "explicit.stat_4095432077",
+              "text": "Summoning Circles are bent to the will of Romira",
+              "type": "explicit"
             },
-            "translation": {
-              "text": "增加#%命中值",
-              "template": "增加{0}%命中值",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Mark",
-                "key": "[\"Carved_Cunning\",\"bondedMod\",\"Helmets\",[]]"
-              }
-            },
-            "metadata": {
-              "source": "poe2db_verified_html"
-            },
+            "translation": {},
+            "metadata": {},
             "occurrences": 1
           },
           "after": {
-            "desc": "[rune] Bonded: #% increased Accuracy Rating",
+            "desc": "[explicit] Summoning Circles are bent to the will of Romira",
             "original": {
-              "id": "rune.stat_1340512754",
-              "text": "Bonded: #% increased Accuracy Rating",
-              "type": "augment"
+              "id": "explicit.stat_4095432077",
+              "text": "Summoning Circles are bent to the will of Romira",
+              "type": "explicit"
             },
             "translation": {
-              "text": "增加#%命中值",
-              "template": "增加{0}%命中值",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Critical_Hits",
-                "key": "[\"Cat_Idol\",\"implicitMod\",\"Gloves\",[]]"
-              }
+              "text": "Summoning Circles are bent to the will of Romira"
             },
             "metadata": {
-              "source": "poe2db_verified_html"
+              "source": "official"
             },
             "occurrences": 1
           }
         },
         {
-          "key": "[\"entry\",\"rune\",\"rune.stat_2441825294\"]",
-          "desc": "[rune] #% increased Runic Ward Regeneration Rate while Sprinting",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_900830418\"]",
+          "desc": "[explicit] Contains an additional Shrine to Romira",
           "fields": [
-            "translation"
+            "translation",
+            "metadata"
           ],
           "before": {
-            "desc": "[rune] #% increased Runic Ward Regeneration Rate while Sprinting",
+            "desc": "[explicit] Contains an additional Shrine to Romira",
             "original": {
-              "id": "rune.stat_2441825294",
-              "text": "#% increased Runic Ward Regeneration Rate while Sprinting",
+              "id": "explicit.stat_900830418",
+              "text": "Contains an additional Shrine to Romira",
+              "type": "explicit"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[explicit] Contains an additional Shrine to Romira",
+            "original": {
+              "id": "explicit.stat_900830418",
+              "text": "Contains an additional Shrine to Romira",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "Contains an additional Shrine to Romira"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"rune\",\"rune.stat_10502714\"]",
+          "desc": "[rune] Bonded: # to Maximum Rage",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[rune] Bonded: # to Maximum Rage",
+            "original": {
+              "id": "rune.stat_10502714",
+              "text": "Bonded: # to Maximum Rage",
               "type": "augment"
             },
             "translation": {
-              "text": "衝刺時增加#%符文保護回復率",
-              "template": "衝刺時增加{0}%符文保護回復率",
+              "text": "#層最大盛怒",
+              "template": "{0}層最大盛怒",
               "evidence": {
-                "url": "https://poe2db.tw/us/Runic_Ward",
-                "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
+                "url": "https://poe2db.tw/us/Soul_Core",
+                "key": "[\"Tzamotos_Soul_Core_of_Ferocity\",\"implicitMod\",\"Helmets\",[]]"
               }
             },
             "metadata": {
@@ -676,22 +369,94 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[rune] #% increased Runic Ward Regeneration Rate while Sprinting",
+            "desc": "[rune] Bonded: # to Maximum Rage",
             "original": {
-              "id": "rune.stat_2441825294",
-              "text": "#% increased Runic Ward Regeneration Rate while Sprinting",
+              "id": "rune.stat_10502714",
+              "text": "Bonded: # to Maximum Rage",
               "type": "augment"
             },
             "translation": {
-              "text": "衝刺時增加#%符文保護回復率",
-              "template": "衝刺時增加{0}%符文保護回復率",
+              "text": "命定: #層最大盛怒"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"rune\",\"rune.stat_1931730620\"]",
+          "desc": "[rune] Drop Blood Ground while moving, dealing 25% of your\nmaximum Life per second as Physical Damage",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[rune] Drop Blood Ground while moving, dealing 25% of your\nmaximum Life per second as Physical Damage",
+            "original": {
+              "id": "rune.stat_1931730620",
+              "text": "Drop Blood Ground while moving, dealing 25% of your\nmaximum Life per second as Physical Damage",
+              "type": "augment"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[rune] Drop Blood Ground while moving, dealing 25% of your\nmaximum Life per second as Physical Damage",
+            "original": {
+              "id": "rune.stat_1931730620",
+              "text": "Drop Blood Ground while moving, dealing 25% of your\nmaximum Life per second as Physical Damage",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "移動時掉落鮮血地面，每秒造成等同於\n你25%最大生命的物理傷害"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"rune\",\"rune.stat_2721126863\"]",
+          "desc": "[rune] Bonded: Skills which Empower an Attack have #% chance to not count that Attack",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[rune] Bonded: Skills which Empower an Attack have #% chance to not count that Attack",
+            "original": {
+              "id": "rune.stat_2721126863",
+              "text": "Bonded: Skills which Empower an Attack have #% chance to not count that Attack",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "賦能攻擊的技能有#%機率不計該次攻擊",
+              "template": "賦能攻擊的技能有{0}%機率不計該次攻擊",
               "evidence": {
                 "url": "https://poe2db.tw/us/Rune",
-                "key": "[\"Emergent_Possibility\",\"implicitMod\",\"Boots\",[]]"
+                "key": "[\"Legacy_of_Serles_Grit\",\"bondedMod\",\"One_Hand_Maces\",[]]"
               }
             },
             "metadata": {
               "source": "poe2db_verified_html"
+            },
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[rune] Bonded: Skills which Empower an Attack have #% chance to not count that Attack",
+            "original": {
+              "id": "rune.stat_2721126863",
+              "text": "Bonded: Skills which Empower an Attack have #% chance to not count that Attack",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "命定: 賦能攻擊的技能有#%機率不計該次攻擊"
+            },
+            "metadata": {
+              "source": "official"
             },
             "occurrences": 1
           }
@@ -700,29 +465,10 @@
           "key": "[\"entry\",\"rune\",\"rune.stat_3617372509\"]",
           "desc": "[rune] #% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
           "fields": [
-            "translation"
+            "translation",
+            "metadata"
           ],
           "before": {
-            "desc": "[rune] #% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
-            "original": {
-              "id": "rune.stat_3617372509",
-              "text": "#% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "若你近期以格擋技能格擋了一次擊中，#%最大格擋機率",
-              "template": "若你近期以格擋技能格擋了一次擊中，{0}%最大格擋機率",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Armour",
-                "key": "[\"Carved_Mischief\",\"implicitMod\",\"Gloves\",[]]"
-              }
-            },
-            "metadata": {
-              "source": "poe2db_verified_html"
-            },
-            "occurrences": 1
-          },
-          "after": {
             "desc": "[rune] #% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
             "original": {
               "id": "rune.stat_3617372509",
@@ -741,51 +487,53 @@
               "source": "poe2db_verified_html"
             },
             "occurrences": 1
+          },
+          "after": {
+            "desc": "[rune] #% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
+            "original": {
+              "id": "rune.stat_3617372509",
+              "text": "#% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "若你近期以格擋技能格擋了一次擊中，#%最大格擋機率"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
           }
         },
         {
-          "key": "[\"entry\",\"rune\",\"rune.stat_4111745607\"]",
-          "desc": "[rune] Enemies which are on Full Life cannot Evade your Hits",
+          "key": "[\"entry\",\"rune\",\"rune.stat_839196018\"]",
+          "desc": "[rune] Bonded: Regenerate #% of maximum Life per second while Sprinting",
           "fields": [
-            "translation"
+            "translation",
+            "metadata"
           ],
           "before": {
-            "desc": "[rune] Enemies which are on Full Life cannot Evade your Hits",
+            "desc": "[rune] Bonded: Regenerate #% of maximum Life per second while Sprinting",
             "original": {
-              "id": "rune.stat_4111745607",
-              "text": "Enemies which are on Full Life cannot Evade your Hits",
+              "id": "rune.stat_839196018",
+              "text": "Bonded: Regenerate #% of maximum Life per second while Sprinting",
               "type": "augment"
             },
-            "translation": {
-              "text": "滿血的敵人無法閃避你的擊中",
-              "template": "滿血的敵人無法閃避你的擊中",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Mark",
-                "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
-              }
-            },
-            "metadata": {
-              "source": "poe2db_verified_html"
-            },
+            "translation": {},
+            "metadata": {},
             "occurrences": 1
           },
           "after": {
-            "desc": "[rune] Enemies which are on Full Life cannot Evade your Hits",
+            "desc": "[rune] Bonded: Regenerate #% of maximum Life per second while Sprinting",
             "original": {
-              "id": "rune.stat_4111745607",
-              "text": "Enemies which are on Full Life cannot Evade your Hits",
+              "id": "rune.stat_839196018",
+              "text": "Bonded: Regenerate #% of maximum Life per second while Sprinting",
               "type": "augment"
             },
             "translation": {
-              "text": "滿血的敵人無法閃避你的擊中",
-              "template": "滿血的敵人無法閃避你的擊中",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Accuracy",
-                "key": "[\"Carved_Cunning\",\"implicitMod\",\"Helmets\",[]]"
-              }
+              "text": "命定: 衝刺時每秒回復#%最大生命"
             },
             "metadata": {
-              "source": "poe2db_verified_html"
+              "source": "official"
             },
             "occurrences": 1
           }
@@ -857,11 +605,11 @@
       "finalRate": "99.91%"
     },
     "stats": {
-      "total": 9640,
-      "eligible": 9640,
-      "complete": 9594,
+      "total": 9650,
+      "eligible": 9650,
+      "complete": 9607,
       "partial": 0,
-      "missing": 46,
+      "missing": 43,
       "excluded": 0,
       "untranslated": [
         {
@@ -976,12 +724,6 @@
           "category": "explicit",
           "id": "explicit.stat_3444701933",
           "en": "Hulking Form",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
-          "id": "explicit.stat_3509044263",
-          "en": "Unaffected by Bleeding",
           "state": "missing"
         },
         {
@@ -1106,12 +848,6 @@
         },
         {
           "category": "rune",
-          "id": "rune.stat_1931730620",
-          "en": "Drop Blood Ground while moving, dealing 25% of your\nmaximum Life per second as Physical Damage",
-          "state": "missing"
-        },
-        {
-          "category": "rune",
           "id": "rune.stat_3097991065",
           "en": "Minions Leech #% of Physical Attack Damage as Life",
           "state": "missing"
@@ -1133,20 +869,14 @@
           "id": "rune.stat_3555293444",
           "en": "Bonded: Minions Leeching Life from their Hits also causes\nyou to Leech #% of that much Life",
           "state": "missing"
-        },
-        {
-          "category": "rune",
-          "id": "rune.stat_839196018",
-          "en": "Bonded: Regenerate #% of maximum Life per second while Sprinting",
-          "state": "missing"
         }
       ],
-      "finalTranslated": 9594,
-      "finalRate": "99.52%",
+      "finalTranslated": 9607,
+      "finalRate": "99.55%",
       "templateAudit": {
-        "total": 9640,
-        "missing": 42,
-        "usable": 9498,
+        "total": 9650,
+        "missing": 35,
+        "usable": 9515,
         "unsafe": 100,
         "issues": [
           {
