@@ -1,6 +1,6 @@
 # POE2 官方交易字典最新编译报告 (CHANGELOG)
 
-> 🕒 报告时间（北京时间）：2026/12/27 12:53:17
+> 🕒 报告时间（北京时间）：2026/12/28 13:21:10
 
 ---
 
@@ -10,8 +10,8 @@
 | :--- | ---: | ---: | ---: | :--- | ---: |
 | **🪙 通货材料** (static.json) | **672** | 672 | 🟢 0 项 | 🟢 无需补全 | **100.00%** |
 | **🔎 市集筛选** (filters.json) | **205** | 205 | 🟢 0 项 | 🟢 无需补全 | **100.00%** |
-| **📦 装备与暗金** (items.json) | **4443** | 0 | 🟡 4 项 | 完整 4439 / 部分 2 | **99.91%** |
-| **⚡ 核心词缀** (stats.json) | **9650** | 9555 | 🟡 43 项 | 完整 52 / 部分 0 | **99.55%** |
+| **📦 装备与暗金** (items.json) | **4443** | 0 | 🟡 3 项 | 完整 4440 / 部分 1 | **99.93%** |
+| **⚡ 核心词缀** (stats.json) | **9663** | 9570 | 🟡 41 项 | 完整 52 / 部分 0 | **99.58%** |
 
 > 已排除占位项及无可见文本项；物品按名称和基底共同统计。完整率反映字段齐备程度，不代表全部译文已验证。
 
@@ -22,23 +22,22 @@
 - **基础字典输出路径**：`dict/tw/`
   - `dict/tw/static.json`（通货材料：100.00% 字段完整率）
   - `dict/tw/filters.json`（市集筛选：100.00% 字段完整率）
-  - `dict/tw/items.json`（装备与暗金：99.91% 字段完整率）
-  - `dict/tw/stats.json`（核心词缀：99.55% 字段完整率）
+  - `dict/tw/items.json`（装备与暗金：99.93% 字段完整率）
+  - `dict/tw/stats.json`（核心词缀：99.58% 字段完整率）
 
 ---
 
-## 🔍 待补全的装备明细清单 (4 项)
+## 🔍 待补全的装备明细清单 (3 项)
 
 | 序号 | 分类 | 英文物品 | 待补全字段 | 状态 |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | <code>currency</code> | <code>Aldur's Legacy</code> | 基底 | 缺失或保留原文 |
 | 2 | <code>gem</code> | <code>Cloak of Darkness</code> | 基底 | 缺失或保留原文 |
-| 3 | <code>map</code> | <code>Anoint in Blood Irradiated Tablet</code> | 名称 | 部分翻译 |
-| 4 | <code>weapon</code> | <code>Guiding Palm Shrine Sceptre (Legacy)</code> | 名称 | 部分翻译 |
+| 3 | <code>weapon</code> | <code>Guiding Palm Shrine Sceptre (Legacy)</code> | 名称 | 部分翻译 |
 
 ---
 
-## 🔍 待核对的核心词缀明细清单 (43 条)
+## 🔍 待核对的核心词缀明细清单 (41 条)
 
 | 序号 | 词缀分类 | 机器 ID | 英文词缀原文 | 状态 |
 | :---: | :--- | :--- | :--- | :--- |
@@ -81,10 +80,8 @@
 | 37 | <code>crafted</code> | <code>crafted.stat_457920946</code> | <code>Gain #% of Damage as Extra Lightning Damage while you are missing Runic Ward</code> | 缺失或保留原文 |
 | 38 | <code>crafted</code> | <code>crafted.stat_895564377</code> | <code>Increases and Reductions to  Cold and Fire Damage in Radius are transformed to apply to Lightning Damage</code> | 缺失或保留原文 |
 | 39 | <code>rune</code> | <code>rune.stat_1914815166</code> | <code>Recover #% of maximum Life over 2 Seconds when you use a Command Skill</code> | 缺失或保留原文 |
-| 40 | <code>rune</code> | <code>rune.stat_3097991065</code> | <code>Minions Leech #% of Physical Attack Damage as Life</code> | 缺失或保留原文 |
-| 41 | <code>rune</code> | <code>rune.stat_3257561708</code> | <code>When you generate an Endurance Charge, Allies in your Presence generate that Charge instead</code> | 缺失或保留原文 |
-| 42 | <code>rune</code> | <code>rune.stat_3353733343</code> | <code>When you generate a Frenzy Charge, Allies in your Presence generate that Charge instead</code> | 缺失或保留原文 |
-| 43 | <code>rune</code> | <code>rune.stat_3555293444</code> | <code>Bonded: Minions Leeching Life from their Hits also causes you to Leech #% of that much Life</code> | 缺失或保留原文 |
+| 40 | <code>rune</code> | <code>rune.stat_3257561708</code> | <code>When you generate an Endurance Charge, Allies in your Presence generate that Charge instead</code> | 缺失或保留原文 |
+| 41 | <code>rune</code> | <code>rune.stat_3353733343</code> | <code>When you generate a Frenzy Charge, Allies in your Presence generate that Charge instead</code> | 缺失或保留原文 |
 
 ---
 
@@ -92,34 +89,35 @@
 
 ### 📦 装备与暗金变动 (items.json)
 
-> 🟢 无内容变动
+**🟡 翻译与原文变更 (1 项)**
+
+- <code>[map] Anoint in Blood Irradiated Tablet</code> · 名称：<code>Anoint in Blood</code> ➜ **<code>鮮血祝聖 輻照碑牌</code>**
 
 ### ⚡ 核心词缀变动 (stats.json)
 
-**🟡 翻译与原文变更 (9 项)**
+**🟡 翻译与原文变更 (5 项)**
 
-- <code>[explicit] Map contains The Sandstrider and many packs aquatic mutations</code>：<code>（空）</code> ➜ **<code>Map contains The Sandstrider and many packs aquatic mutations</code>**
-- <code>[explicit] Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements</code>：<code>（空）</code> ➜ **<code>Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements</code>**
-- <code>[explicit] Unaffected by Bleeding</code>：<code>（空）</code> ➜ **<code>不受流血影響</code>**
-- <code>[explicit] Summoning Circles are bent to the will of Romira</code>：<code>（空）</code> ➜ **<code>Summoning Circles are bent to the will of Romira</code>**
-- <code>[explicit] Contains an additional Shrine to Romira</code>：<code>（空）</code> ➜ **<code>Contains an additional Shrine to Romira</code>**
-- <code>[rune] Bonded: # to Maximum Rage</code>：<code>#層最大盛怒</code> ➜ **<code>命定: #層最大盛怒</code>**
-- <code>[rune] Drop Blood Ground while moving, dealing 25% of your maximum Life per second as Physical Damage</code>：<code>（空）</code> ➜ **<code>移動時掉落鮮血地面，每秒造成等同於 你25%最大生命的物理傷害</code>**
-- <code>[rune] Bonded: Skills which Empower an Attack have #% chance to not count that Attack</code>：<code>賦能攻擊的技能有#%機率不計該次攻擊</code> ➜ **<code>命定: 賦能攻擊的技能有#%機率不計該次攻擊</code>**
-- <code>[rune] Bonded: Regenerate #% of maximum Life per second while Sprinting</code>：<code>（空）</code> ➜ **<code>命定: 衝刺時每秒回復#%最大生命</code>**
+- <code>[explicit] Strongboxes in Map summon Bloodbound Rare monsters</code>：<code>（空）</code> ➜ **<code>Strongboxes in Map summon Bloodbound Rare monsters</code>**
+- <code>[rune] Bonded: #% increased Damage per 15 Strength</code>：<code>每15點力量增加#%傷害</code> ➜ **<code>命定: 每15點力量增加#%傷害</code>**
+- <code>[rune] Minions Leech #% of Physical Attack Damage as Life</code>：<code>（空）</code> ➜ **<code>召喚物偷取等同於#%物理攻擊傷害的生命</code>**
+- <code>[rune] Bonded: #% to Thorns Critical Hit Chance</code>：<code>#%荊棘的暴擊率</code> ➜ **<code>命定: #%荊棘的暴擊率</code>**
+- <code>[rune] Bonded: Minions Leeching Life from their Hits also causes you to Leech #% of that much Life</code>：<code>（空）</code> ➜ **<code>召喚物擊中所偷取的生命量同時 會使你偷取等同於#%該數值的生命</code>**
 
-**🟢 新增 (10 项)**
+**🟢 新增 (13 项)**
 
-- <code>[crafted] Allocates Mechanical Genius</code> ➜ <code>配置機械天才</code>
-- <code>[crafted] Allocates Blackfire Brew</code> ➜ <code>配置黑炎密釀</code>
-- <code>[crafted] Allocates Strong Brew</code> ➜ <code>配置強勁燉湯</code>
-- <code>[crafted] Allocates Fortified Flask</code> ➜ <code>配置護體藥劑</code>
-- <code>[crafted] Allocates Perandus Heirloom</code> ➜ <code>配置普蘭德斯傳家寶</code>
-- <code>[explicit] Allocates Mechanical Genius</code> ➜ <code>配置機械天才</code>
-- <code>[explicit] Allocates Blackfire Brew</code> ➜ <code>配置黑炎密釀</code>
-- <code>[explicit] Allocates Strong Brew</code> ➜ <code>配置強勁燉湯</code>
-- <code>[explicit] Allocates Fortified Flask</code> ➜ <code>配置護體藥劑</code>
-- <code>[fractured] Allocates Fortified Flask</code> ➜ <code>配置護體藥劑</code>
+- <code>[crafted] Allocates Devastation</code> ➜ <code>配置毀滅</code>
+- <code>[crafted] Allocates Ancestral Boon</code> ➜ <code>配置先祖恩賜</code>
+- <code>[crafted] Allocates Congelation</code> ➜ <code>配置冰凝</code>
+- <code>[crafted] Allocates Ruination</code> ➜ <code>配置崩壞</code>
+- <code>[crafted] Allocates Festering Wounds</code> ➜ <code>配置潰爛傷口</code>
+- <code>[crafted] Allocates Prospero's Pact</code> ➜ <code>配置普洛斯彼羅的協議</code>
+- <code>[explicit] Allocates Devastation</code> ➜ <code>配置毀滅</code>
+- <code>[explicit] Allocates Ancestral Boon</code> ➜ <code>配置先祖恩賜</code>
+- <code>[explicit] Allocates Congelation</code> ➜ <code>配置冰凝</code>
+- <code>[explicit] Allocates Ruination</code> ➜ <code>配置崩壞</code>
+- <code>[explicit] Allocates Festering Wounds</code> ➜ <code>配置潰爛傷口</code>
+- <code>[explicit] Allocates Prospero's Pact</code> ➜ <code>配置普洛斯彼羅的協議</code>
+- <code>[fractured] Allocates Stripped Defences</code> ➜ <code>配置剝離防禦</code>
 
 ### 🪙 通货材料变动 (static.json)
 

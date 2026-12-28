@@ -8097,7 +8097,11 @@
         {
           "id": "explicit.stat_2392272770",
           "text": "Strongboxes in Map summon Bloodbound Rare monsters",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "Strongboxes in Map summon Bloodbound Rare monsters",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2392824305",
@@ -12367,6 +12371,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|1155",
+          "text": "Allocates Devastation",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置毀滅",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|11578",
           "text": "Allocates Spreading Shocks",
           "type": "explicit",
@@ -14464,6 +14477,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|27049",
+          "text": "Allocates Ancestral Boon",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置先祖恩賜",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|27108",
           "text": "Allocates Mass Hysteria",
           "type": "explicit",
@@ -15139,6 +15161,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|32094",
+          "text": "Allocates Congelation",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置冰凝",
+            "source": "official"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|32128",
           "text": "Allocates Flow of Time",
           "type": "explicit",
@@ -15603,6 +15634,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置神幻雪崩",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|35220",
+          "text": "Allocates Ruination",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置崩壞",
             "source": "official"
           }
         },
@@ -16503,6 +16543,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置癱瘓打擊",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|41601",
+          "text": "Allocates Festering Wounds",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置潰爛傷口",
             "source": "official"
           }
         },
@@ -20562,6 +20611,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置海盜兇殘",
+            "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|9609",
+          "text": "Allocates Prospero's Pact",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置普洛斯彼羅的協議",
             "source": "official"
           }
         },
@@ -43170,6 +43228,15 @@
           }
         },
         {
+          "id": "fractured.stat_2954116742|33922",
+          "text": "Allocates Stripped Defences",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "配置剝離防禦",
+            "source": "official"
+          }
+        },
+        {
           "id": "fractured.stat_2954116742|33978",
           "text": "Allocates Unstoppable Barrier",
           "type": "fractured",
@@ -51232,6 +51299,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|1155",
+          "text": "Allocates Devastation",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置毀滅",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|11578",
           "text": "Allocates Spreading Shocks",
           "type": "crafted",
@@ -53329,6 +53405,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|27049",
+          "text": "Allocates Ancestral Boon",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置先祖恩賜",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|27108",
           "text": "Allocates Mass Hysteria",
           "type": "crafted",
@@ -54004,6 +54089,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|32094",
+          "text": "Allocates Congelation",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置冰凝",
+            "source": "official"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|32128",
           "text": "Allocates Flow of Time",
           "type": "crafted",
@@ -54468,6 +54562,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置神幻雪崩",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|35220",
+          "text": "Allocates Ruination",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置崩壞",
             "source": "official"
           }
         },
@@ -55359,6 +55462,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置癱瘓打擊",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|41601",
+          "text": "Allocates Festering Wounds",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置潰爛傷口",
             "source": "official"
           }
         },
@@ -59400,6 +59512,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置海盜兇殘",
+            "source": "official"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|9609",
+          "text": "Allocates Prospero's Pact",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置普洛斯彼羅的協議",
             "source": "official"
           }
         },
@@ -71025,13 +71146,8 @@
           "text": "Bonded: #% increased Damage per 15 Strength",
           "type": "augment",
           "zh_tw": {
-            "text": "每15點力量增加#%傷害",
-            "template": "每15點力量增加{0}%傷害",
-            "source": "poe2db_verified_html",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Rune",
-              "key": "[\"Legacy_of_Facebreaker\",\"bondedMod\",\"Gloves\",[]]"
-            }
+            "text": "命定: 每15點力量增加#%傷害",
+            "source": "official"
           }
         },
         {
@@ -71580,7 +71696,7 @@
             "template": "如果你會獲得一顆耐力球，改為由你存在中的友方獲得該能量球",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Armour",
+              "url": "https://poe2db.tw/us/Presence",
               "key": "[\"Idol_of_Oak\",\"implicitMod\",\"Sceptres\",[]]"
             }
           }
@@ -73368,7 +73484,7 @@
             "template": "若你近期有消耗一顆耐力球，增加{0}%護甲值",
             "source": "poe2db_verified_html",
             "evidence": {
-              "url": "https://poe2db.tw/us/Armour",
+              "url": "https://poe2db.tw/us/Presence",
               "key": "[\"Idol_of_Oak\",\"bondedMod\",\"Sceptres\",[]]"
             }
           }
@@ -73421,7 +73537,16 @@
         {
           "id": "rune.stat_3097991065",
           "text": "Minions Leech #% of Physical Attack Damage as Life",
-          "type": "augment"
+          "type": "augment",
+          "zh_tw": {
+            "text": "召喚物偷取等同於#%物理攻擊傷害的生命",
+            "template": "召喚物偷取等同於{0}%物理攻擊傷害的生命",
+            "source": "poe2db_verified_html",
+            "evidence": {
+              "url": "https://poe2db.tw/us/Attacks",
+              "key": "[\"Bat_Idol\",\"implicitMod\",\"Sceptres\",[]]"
+            }
+          }
         },
         {
           "id": "rune.stat_3102607795",
@@ -73627,13 +73752,8 @@
           "text": "Bonded: #% to Thorns Critical Hit Chance",
           "type": "augment",
           "zh_tw": {
-            "text": "#%荊棘的暴擊率",
-            "template": "{0}%荊棘的暴擊率",
-            "source": "poe2db_verified_html",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Rune",
-              "key": "[\"Legacy_of_Briarpatch\",\"implicitMod\",\"Boots\",[]]"
-            }
+            "text": "命定: #%荊棘的暴擊率",
+            "source": "official"
           }
         },
         {
@@ -74135,7 +74255,16 @@
         {
           "id": "rune.stat_3555293444",
           "text": "Bonded: Minions Leeching Life from their Hits also causes\nyou to Leech #% of that much Life",
-          "type": "augment"
+          "type": "augment",
+          "zh_tw": {
+            "text": "召喚物擊中所偷取的生命量同時 會使你偷取等同於#%該數值的生命",
+            "template": "召喚物擊中所偷取的生命量同時 會使你偷取等同於{0}%該數值的生命",
+            "source": "poe2db_verified_html",
+            "evidence": {
+              "url": "https://poe2db.tw/us/Attacks",
+              "key": "[\"Bat_Idol\",\"bondedMod\",\"Sceptres\",[]]"
+            }
+          }
         },
         {
           "id": "rune.stat_3557924960",

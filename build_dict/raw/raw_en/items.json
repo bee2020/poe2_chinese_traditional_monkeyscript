@@ -16517,6 +16517,14 @@
           }
         },
         {
+          "type": "Hook Axe",
+          "text": "INCOMPLETE Hook Axe",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Charred Shortsword",
           "text": "INCOMPLETE Charred Shortsword",
           "name": "INCOMPLETE",
@@ -16527,14 +16535,6 @@
         {
           "type": "Skinning Knife",
           "text": "INCOMPLETE Skinning Knife",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Hook Axe",
-          "text": "INCOMPLETE Hook Axe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16565,8 +16565,8 @@
           }
         },
         {
-          "type": "Ritual Sword",
-          "text": "INCOMPLETE Ritual Sword",
+          "type": "Chain Flail",
+          "text": "INCOMPLETE Chain Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16589,16 +16589,16 @@
           }
         },
         {
-          "type": "Simple Dagger",
-          "text": "INCOMPLETE Simple Dagger",
+          "type": "Ritual Sword",
+          "text": "INCOMPLETE Ritual Sword",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Chain Flail",
-          "text": "INCOMPLETE Chain Flail",
+          "type": "Simple Dagger",
+          "text": "INCOMPLETE Simple Dagger",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true

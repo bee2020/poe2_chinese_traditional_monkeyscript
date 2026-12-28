@@ -4,20 +4,69 @@
     "items": {
       "added": [],
       "removed": [],
-      "modified": []
+      "modified": [
+        {
+          "key": "[\"entry\",\"map\",[\"Irradiated Tablet\",\"Anoint in Blood\"]]",
+          "desc": "[map] Anoint in Blood Irradiated Tablet",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[map] Anoint in Blood Irradiated Tablet",
+            "original": {
+              "type": "Irradiated Tablet",
+              "text": "Anoint in Blood Irradiated Tablet",
+              "name": "Anoint in Blood",
+              "flags": {
+                "unique": true
+              }
+            },
+            "translation": {
+              "type": "輻照碑牌",
+              "name": "Anoint in Blood",
+              "text": "Anoint in Blood 輻照碑牌"
+            },
+            "metadata": {
+              "source": "poe2db_partial"
+            },
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[map] Anoint in Blood Irradiated Tablet",
+            "original": {
+              "type": "Irradiated Tablet",
+              "text": "Anoint in Blood Irradiated Tablet",
+              "name": "Anoint in Blood",
+              "flags": {
+                "unique": true
+              }
+            },
+            "translation": {
+              "type": "輻照碑牌",
+              "name": "鮮血祝聖 輻照碑牌",
+              "text": "鮮血祝聖 輻照碑牌 輻照碑牌"
+            },
+            "metadata": {
+              "source": "poe2db_crawler"
+            },
+            "occurrences": 1
+          }
+        }
+      ]
     },
     "stats": {
       "added": [
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|1403\"]",
-          "desc": "[crafted] Allocates Mechanical Genius",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|1155\"]",
+          "desc": "[crafted] Allocates Devastation",
           "original": {
-            "id": "crafted.stat_2954116742|1403",
-            "text": "Allocates Mechanical Genius",
+            "id": "crafted.stat_2954116742|1155",
+            "text": "Allocates Devastation",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置機械天才"
+            "text": "配置毀滅"
           },
           "metadata": {
             "source": "official"
@@ -25,15 +74,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|143\"]",
-          "desc": "[crafted] Allocates Blackfire Brew",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|27049\"]",
+          "desc": "[crafted] Allocates Ancestral Boon",
           "original": {
-            "id": "crafted.stat_2954116742|143",
-            "text": "Allocates Blackfire Brew",
+            "id": "crafted.stat_2954116742|27049",
+            "text": "Allocates Ancestral Boon",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置黑炎密釀"
+            "text": "配置先祖恩賜"
           },
           "metadata": {
             "source": "official"
@@ -41,15 +90,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|29274\"]",
-          "desc": "[crafted] Allocates Strong Brew",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|32094\"]",
+          "desc": "[crafted] Allocates Congelation",
           "original": {
-            "id": "crafted.stat_2954116742|29274",
-            "text": "Allocates Strong Brew",
+            "id": "crafted.stat_2954116742|32094",
+            "text": "Allocates Congelation",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置強勁燉湯"
+            "text": "配置冰凝"
           },
           "metadata": {
             "source": "official"
@@ -57,15 +106,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|29875\"]",
-          "desc": "[crafted] Allocates Fortified Flask",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|35220\"]",
+          "desc": "[crafted] Allocates Ruination",
           "original": {
-            "id": "crafted.stat_2954116742|29875",
-            "text": "Allocates Fortified Flask",
+            "id": "crafted.stat_2954116742|35220",
+            "text": "Allocates Ruination",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置護體藥劑"
+            "text": "配置崩壞"
           },
           "metadata": {
             "source": "official"
@@ -73,15 +122,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|56366\"]",
-          "desc": "[crafted] Allocates Perandus Heirloom",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|41601\"]",
+          "desc": "[crafted] Allocates Festering Wounds",
           "original": {
-            "id": "crafted.stat_2954116742|56366",
-            "text": "Allocates Perandus Heirloom",
+            "id": "crafted.stat_2954116742|41601",
+            "text": "Allocates Festering Wounds",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置普蘭德斯傳家寶"
+            "text": "配置潰爛傷口"
           },
           "metadata": {
             "source": "official"
@@ -89,15 +138,31 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|1403\"]",
-          "desc": "[explicit] Allocates Mechanical Genius",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|9609\"]",
+          "desc": "[crafted] Allocates Prospero's Pact",
           "original": {
-            "id": "explicit.stat_2954116742|1403",
-            "text": "Allocates Mechanical Genius",
+            "id": "crafted.stat_2954116742|9609",
+            "text": "Allocates Prospero's Pact",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置普洛斯彼羅的協議"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|1155\"]",
+          "desc": "[explicit] Allocates Devastation",
+          "original": {
+            "id": "explicit.stat_2954116742|1155",
+            "text": "Allocates Devastation",
             "type": "explicit"
           },
           "translation": {
-            "text": "配置機械天才"
+            "text": "配置毀滅"
           },
           "metadata": {
             "source": "official"
@@ -105,15 +170,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|143\"]",
-          "desc": "[explicit] Allocates Blackfire Brew",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|27049\"]",
+          "desc": "[explicit] Allocates Ancestral Boon",
           "original": {
-            "id": "explicit.stat_2954116742|143",
-            "text": "Allocates Blackfire Brew",
+            "id": "explicit.stat_2954116742|27049",
+            "text": "Allocates Ancestral Boon",
             "type": "explicit"
           },
           "translation": {
-            "text": "配置黑炎密釀"
+            "text": "配置先祖恩賜"
           },
           "metadata": {
             "source": "official"
@@ -121,15 +186,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|29274\"]",
-          "desc": "[explicit] Allocates Strong Brew",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|32094\"]",
+          "desc": "[explicit] Allocates Congelation",
           "original": {
-            "id": "explicit.stat_2954116742|29274",
-            "text": "Allocates Strong Brew",
+            "id": "explicit.stat_2954116742|32094",
+            "text": "Allocates Congelation",
             "type": "explicit"
           },
           "translation": {
-            "text": "配置強勁燉湯"
+            "text": "配置冰凝"
           },
           "metadata": {
             "source": "official"
@@ -137,15 +202,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|29875\"]",
-          "desc": "[explicit] Allocates Fortified Flask",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|35220\"]",
+          "desc": "[explicit] Allocates Ruination",
           "original": {
-            "id": "explicit.stat_2954116742|29875",
-            "text": "Allocates Fortified Flask",
+            "id": "explicit.stat_2954116742|35220",
+            "text": "Allocates Ruination",
             "type": "explicit"
           },
           "translation": {
-            "text": "配置護體藥劑"
+            "text": "配置崩壞"
           },
           "metadata": {
             "source": "official"
@@ -153,15 +218,47 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_2954116742|29875\"]",
-          "desc": "[fractured] Allocates Fortified Flask",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|41601\"]",
+          "desc": "[explicit] Allocates Festering Wounds",
           "original": {
-            "id": "fractured.stat_2954116742|29875",
-            "text": "Allocates Fortified Flask",
+            "id": "explicit.stat_2954116742|41601",
+            "text": "Allocates Festering Wounds",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置潰爛傷口"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|9609\"]",
+          "desc": "[explicit] Allocates Prospero's Pact",
+          "original": {
+            "id": "explicit.stat_2954116742|9609",
+            "text": "Allocates Prospero's Pact",
+            "type": "explicit"
+          },
+          "translation": {
+            "text": "配置普洛斯彼羅的協議"
+          },
+          "metadata": {
+            "source": "official"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"fractured\",\"fractured.stat_2954116742|33922\"]",
+          "desc": "[fractured] Allocates Stripped Defences",
+          "original": {
+            "id": "fractured.stat_2954116742|33922",
+            "text": "Allocates Stripped Defences",
             "type": "fractured"
           },
           "translation": {
-            "text": "配置護體藥劑"
+            "text": "配置剝離防禦"
           },
           "metadata": {
             "source": "official"
@@ -172,17 +269,17 @@
       "removed": [],
       "modified": [
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2331158889\"]",
-          "desc": "[explicit] Map contains The Sandstrider and many packs aquatic mutations",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2392272770\"]",
+          "desc": "[explicit] Strongboxes in Map summon Bloodbound Rare monsters",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[explicit] Map contains The Sandstrider and many packs aquatic mutations",
+            "desc": "[explicit] Strongboxes in Map summon Bloodbound Rare monsters",
             "original": {
-              "id": "explicit.stat_2331158889",
-              "text": "Map contains The Sandstrider and many packs aquatic mutations",
+              "id": "explicit.stat_2392272770",
+              "text": "Strongboxes in Map summon Bloodbound Rare monsters",
               "type": "explicit"
             },
             "translation": {},
@@ -190,14 +287,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[explicit] Map contains The Sandstrider and many packs aquatic mutations",
+            "desc": "[explicit] Strongboxes in Map summon Bloodbound Rare monsters",
             "original": {
-              "id": "explicit.stat_2331158889",
-              "text": "Map contains The Sandstrider and many packs aquatic mutations",
+              "id": "explicit.stat_2392272770",
+              "text": "Strongboxes in Map summon Bloodbound Rare monsters",
               "type": "explicit"
             },
             "translation": {
-              "text": "Map contains The Sandstrider and many packs aquatic mutations"
+              "text": "Strongboxes in Map summon Bloodbound Rare monsters"
             },
             "metadata": {
               "source": "official"
@@ -206,238 +303,25 @@
           }
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2771409108\"]",
-          "desc": "[explicit] Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
+          "key": "[\"entry\",\"rune\",\"rune.stat_1524834794\"]",
+          "desc": "[rune] Bonded: #% increased Damage per 15 Strength",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[explicit] Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
+            "desc": "[rune] Bonded: #% increased Damage per 15 Strength",
             "original": {
-              "id": "explicit.stat_2771409108",
-              "text": "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
-            "original": {
-              "id": "explicit.stat_2771409108",
-              "text": "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_3509044263\"]",
-          "desc": "[explicit] Unaffected by Bleeding",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Unaffected by Bleeding",
-            "original": {
-              "id": "explicit.stat_3509044263",
-              "text": "Unaffected by Bleeding",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Unaffected by Bleeding",
-            "original": {
-              "id": "explicit.stat_3509044263",
-              "text": "Unaffected by Bleeding",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "不受流血影響"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_4095432077\"]",
-          "desc": "[explicit] Summoning Circles are bent to the will of Romira",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Summoning Circles are bent to the will of Romira",
-            "original": {
-              "id": "explicit.stat_4095432077",
-              "text": "Summoning Circles are bent to the will of Romira",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Summoning Circles are bent to the will of Romira",
-            "original": {
-              "id": "explicit.stat_4095432077",
-              "text": "Summoning Circles are bent to the will of Romira",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "Summoning Circles are bent to the will of Romira"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_900830418\"]",
-          "desc": "[explicit] Contains an additional Shrine to Romira",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Contains an additional Shrine to Romira",
-            "original": {
-              "id": "explicit.stat_900830418",
-              "text": "Contains an additional Shrine to Romira",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Contains an additional Shrine to Romira",
-            "original": {
-              "id": "explicit.stat_900830418",
-              "text": "Contains an additional Shrine to Romira",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "Contains an additional Shrine to Romira"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_10502714\"]",
-          "desc": "[rune] Bonded: # to Maximum Rage",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[rune] Bonded: # to Maximum Rage",
-            "original": {
-              "id": "rune.stat_10502714",
-              "text": "Bonded: # to Maximum Rage",
+              "id": "rune.stat_1524834794",
+              "text": "Bonded: #% increased Damage per 15 Strength",
               "type": "augment"
             },
             "translation": {
-              "text": "#層最大盛怒",
-              "template": "{0}層最大盛怒",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Soul_Core",
-                "key": "[\"Tzamotos_Soul_Core_of_Ferocity\",\"implicitMod\",\"Helmets\",[]]"
-              }
-            },
-            "metadata": {
-              "source": "poe2db_verified_html"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[rune] Bonded: # to Maximum Rage",
-            "original": {
-              "id": "rune.stat_10502714",
-              "text": "Bonded: # to Maximum Rage",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "命定: #層最大盛怒"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_1931730620\"]",
-          "desc": "[rune] Drop Blood Ground while moving, dealing 25% of your\nmaximum Life per second as Physical Damage",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[rune] Drop Blood Ground while moving, dealing 25% of your\nmaximum Life per second as Physical Damage",
-            "original": {
-              "id": "rune.stat_1931730620",
-              "text": "Drop Blood Ground while moving, dealing 25% of your\nmaximum Life per second as Physical Damage",
-              "type": "augment"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[rune] Drop Blood Ground while moving, dealing 25% of your\nmaximum Life per second as Physical Damage",
-            "original": {
-              "id": "rune.stat_1931730620",
-              "text": "Drop Blood Ground while moving, dealing 25% of your\nmaximum Life per second as Physical Damage",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "移動時掉落鮮血地面，每秒造成等同於\n你25%最大生命的物理傷害"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_2721126863\"]",
-          "desc": "[rune] Bonded: Skills which Empower an Attack have #% chance to not count that Attack",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[rune] Bonded: Skills which Empower an Attack have #% chance to not count that Attack",
-            "original": {
-              "id": "rune.stat_2721126863",
-              "text": "Bonded: Skills which Empower an Attack have #% chance to not count that Attack",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "賦能攻擊的技能有#%機率不計該次攻擊",
-              "template": "賦能攻擊的技能有{0}%機率不計該次攻擊",
+              "text": "每15點力量增加#%傷害",
+              "template": "每15點力量增加{0}%傷害",
               "evidence": {
                 "url": "https://poe2db.tw/us/Rune",
-                "key": "[\"Legacy_of_Serles_Grit\",\"bondedMod\",\"One_Hand_Maces\",[]]"
+                "key": "[\"Legacy_of_Facebreaker\",\"bondedMod\",\"Gloves\",[]]"
               }
             },
             "metadata": {
@@ -446,14 +330,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[rune] Bonded: Skills which Empower an Attack have #% chance to not count that Attack",
+            "desc": "[rune] Bonded: #% increased Damage per 15 Strength",
             "original": {
-              "id": "rune.stat_2721126863",
-              "text": "Bonded: Skills which Empower an Attack have #% chance to not count that Attack",
+              "id": "rune.stat_1524834794",
+              "text": "Bonded: #% increased Damage per 15 Strength",
               "type": "augment"
             },
             "translation": {
-              "text": "命定: 賦能攻擊的技能有#%機率不計該次攻擊"
+              "text": "命定: 每15點力量增加#%傷害"
             },
             "metadata": {
               "source": "official"
@@ -462,25 +346,24 @@
           }
         },
         {
-          "key": "[\"entry\",\"rune\",\"rune.stat_3617372509\"]",
-          "desc": "[rune] #% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
+          "key": "[\"entry\",\"rune\",\"rune.stat_1881314095\"]",
+          "desc": "[rune] If you would gain an Endurance Charge, Allies in your Presence gain that Charge instead",
           "fields": [
-            "translation",
-            "metadata"
+            "translation"
           ],
           "before": {
-            "desc": "[rune] #% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
+            "desc": "[rune] If you would gain an Endurance Charge, Allies in your Presence gain that Charge instead",
             "original": {
-              "id": "rune.stat_3617372509",
-              "text": "#% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
+              "id": "rune.stat_1881314095",
+              "text": "If you would gain an Endurance Charge, Allies in your Presence gain that Charge instead",
               "type": "augment"
             },
             "translation": {
-              "text": "若你近期以格擋技能格擋了一次擊中，#%最大格擋機率",
-              "template": "若你近期以格擋技能格擋了一次擊中，{0}%最大格擋機率",
+              "text": "如果你會獲得一顆耐力球，改為由你存在中的友方獲得該能量球",
+              "template": "如果你會獲得一顆耐力球，改為由你存在中的友方獲得該能量球",
               "evidence": {
-                "url": "https://poe2db.tw/us/Block",
-                "key": "[\"Carved_Mischief\",\"implicitMod\",\"Gloves\",[]]"
+                "url": "https://poe2db.tw/us/Armour",
+                "key": "[\"Idol_of_Oak\",\"implicitMod\",\"Sceptres\",[]]"
               }
             },
             "metadata": {
@@ -489,33 +372,85 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[rune] #% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
+            "desc": "[rune] If you would gain an Endurance Charge, Allies in your Presence gain that Charge instead",
             "original": {
-              "id": "rune.stat_3617372509",
-              "text": "#% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
+              "id": "rune.stat_1881314095",
+              "text": "If you would gain an Endurance Charge, Allies in your Presence gain that Charge instead",
               "type": "augment"
             },
             "translation": {
-              "text": "若你近期以格擋技能格擋了一次擊中，#%最大格擋機率"
+              "text": "如果你會獲得一顆耐力球，改為由你存在中的友方獲得該能量球",
+              "template": "如果你會獲得一顆耐力球，改為由你存在中的友方獲得該能量球",
+              "evidence": {
+                "url": "https://poe2db.tw/us/Presence",
+                "key": "[\"Idol_of_Oak\",\"implicitMod\",\"Sceptres\",[]]"
+              }
             },
             "metadata": {
-              "source": "official"
+              "source": "poe2db_verified_html"
             },
             "occurrences": 1
           }
         },
         {
-          "key": "[\"entry\",\"rune\",\"rune.stat_839196018\"]",
-          "desc": "[rune] Bonded: Regenerate #% of maximum Life per second while Sprinting",
+          "key": "[\"entry\",\"rune\",\"rune.stat_3037356641\"]",
+          "desc": "[rune] Bonded: #% increased Armour if you've consumed an Endurance Charge Recently",
+          "fields": [
+            "translation"
+          ],
+          "before": {
+            "desc": "[rune] Bonded: #% increased Armour if you've consumed an Endurance Charge Recently",
+            "original": {
+              "id": "rune.stat_3037356641",
+              "text": "Bonded: #% increased Armour if you've consumed an Endurance Charge Recently",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "若你近期有消耗一顆耐力球，增加#%護甲值",
+              "template": "若你近期有消耗一顆耐力球，增加{0}%護甲值",
+              "evidence": {
+                "url": "https://poe2db.tw/us/Armour",
+                "key": "[\"Idol_of_Oak\",\"bondedMod\",\"Sceptres\",[]]"
+              }
+            },
+            "metadata": {
+              "source": "poe2db_verified_html"
+            },
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[rune] Bonded: #% increased Armour if you've consumed an Endurance Charge Recently",
+            "original": {
+              "id": "rune.stat_3037356641",
+              "text": "Bonded: #% increased Armour if you've consumed an Endurance Charge Recently",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "若你近期有消耗一顆耐力球，增加#%護甲值",
+              "template": "若你近期有消耗一顆耐力球，增加{0}%護甲值",
+              "evidence": {
+                "url": "https://poe2db.tw/us/Presence",
+                "key": "[\"Idol_of_Oak\",\"bondedMod\",\"Sceptres\",[]]"
+              }
+            },
+            "metadata": {
+              "source": "poe2db_verified_html"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"rune\",\"rune.stat_3097991065\"]",
+          "desc": "[rune] Minions Leech #% of Physical Attack Damage as Life",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[rune] Bonded: Regenerate #% of maximum Life per second while Sprinting",
+            "desc": "[rune] Minions Leech #% of Physical Attack Damage as Life",
             "original": {
-              "id": "rune.stat_839196018",
-              "text": "Bonded: Regenerate #% of maximum Life per second while Sprinting",
+              "id": "rune.stat_3097991065",
+              "text": "Minions Leech #% of Physical Attack Damage as Life",
               "type": "augment"
             },
             "translation": {},
@@ -523,17 +458,104 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[rune] Bonded: Regenerate #% of maximum Life per second while Sprinting",
+            "desc": "[rune] Minions Leech #% of Physical Attack Damage as Life",
             "original": {
-              "id": "rune.stat_839196018",
-              "text": "Bonded: Regenerate #% of maximum Life per second while Sprinting",
+              "id": "rune.stat_3097991065",
+              "text": "Minions Leech #% of Physical Attack Damage as Life",
               "type": "augment"
             },
             "translation": {
-              "text": "命定: 衝刺時每秒回復#%最大生命"
+              "text": "召喚物偷取等同於#%物理攻擊傷害的生命",
+              "template": "召喚物偷取等同於{0}%物理攻擊傷害的生命",
+              "evidence": {
+                "url": "https://poe2db.tw/us/Attacks",
+                "key": "[\"Bat_Idol\",\"implicitMod\",\"Sceptres\",[]]"
+              }
+            },
+            "metadata": {
+              "source": "poe2db_verified_html"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"rune\",\"rune.stat_3257673347\"]",
+          "desc": "[rune] Bonded: #% to Thorns Critical Hit Chance",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[rune] Bonded: #% to Thorns Critical Hit Chance",
+            "original": {
+              "id": "rune.stat_3257673347",
+              "text": "Bonded: #% to Thorns Critical Hit Chance",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "#%荊棘的暴擊率",
+              "template": "{0}%荊棘的暴擊率",
+              "evidence": {
+                "url": "https://poe2db.tw/us/Rune",
+                "key": "[\"Legacy_of_Briarpatch\",\"implicitMod\",\"Boots\",[]]"
+              }
+            },
+            "metadata": {
+              "source": "poe2db_verified_html"
+            },
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[rune] Bonded: #% to Thorns Critical Hit Chance",
+            "original": {
+              "id": "rune.stat_3257673347",
+              "text": "Bonded: #% to Thorns Critical Hit Chance",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "命定: #%荊棘的暴擊率"
             },
             "metadata": {
               "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"rune\",\"rune.stat_3555293444\"]",
+          "desc": "[rune] Bonded: Minions Leeching Life from their Hits also causes\nyou to Leech #% of that much Life",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[rune] Bonded: Minions Leeching Life from their Hits also causes\nyou to Leech #% of that much Life",
+            "original": {
+              "id": "rune.stat_3555293444",
+              "text": "Bonded: Minions Leeching Life from their Hits also causes\nyou to Leech #% of that much Life",
+              "type": "augment"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[rune] Bonded: Minions Leeching Life from their Hits also causes\nyou to Leech #% of that much Life",
+            "original": {
+              "id": "rune.stat_3555293444",
+              "text": "Bonded: Minions Leeching Life from their Hits also causes\nyou to Leech #% of that much Life",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "召喚物擊中所偷取的生命量同時 會使你偷取等同於#%該數值的生命",
+              "template": "召喚物擊中所偷取的生命量同時 會使你偷取等同於{0}%該數值的生命",
+              "evidence": {
+                "url": "https://poe2db.tw/us/Attacks",
+                "key": "[\"Bat_Idol\",\"bondedMod\",\"Sceptres\",[]]"
+              }
+            },
+            "metadata": {
+              "source": "poe2db_verified_html"
             },
             "occurrences": 1
           }
@@ -555,8 +577,8 @@
     "items": {
       "total": 4445,
       "eligible": 4443,
-      "complete": 4439,
-      "partial": 2,
+      "complete": 4440,
+      "partial": 1,
       "missing": 2,
       "excluded": 2,
       "untranslated": [
@@ -581,16 +603,6 @@
           "state": "missing"
         },
         {
-          "category": "map",
-          "type": "Irradiated Tablet",
-          "name": "Anoint in Blood",
-          "text": "Anoint in Blood Irradiated Tablet",
-          "missingFields": [
-            "name"
-          ],
-          "state": "partial"
-        },
-        {
           "category": "weapon",
           "type": "Shrine Sceptre",
           "name": "Guiding Palm",
@@ -601,15 +613,15 @@
           "state": "partial"
         }
       ],
-      "finalTranslated": 4439,
-      "finalRate": "99.91%"
+      "finalTranslated": 4440,
+      "finalRate": "99.93%"
     },
     "stats": {
-      "total": 9650,
-      "eligible": 9650,
-      "complete": 9607,
+      "total": 9663,
+      "eligible": 9663,
+      "complete": 9622,
       "partial": 0,
-      "missing": 43,
+      "missing": 41,
       "excluded": 0,
       "untranslated": [
         {
@@ -848,12 +860,6 @@
         },
         {
           "category": "rune",
-          "id": "rune.stat_3097991065",
-          "en": "Minions Leech #% of Physical Attack Damage as Life",
-          "state": "missing"
-        },
-        {
-          "category": "rune",
           "id": "rune.stat_3257561708",
           "en": "When you generate an Endurance Charge, Allies in your Presence generate that Charge instead",
           "state": "missing"
@@ -863,20 +869,14 @@
           "id": "rune.stat_3353733343",
           "en": "When you generate a Frenzy Charge, Allies in your Presence generate that Charge instead",
           "state": "missing"
-        },
-        {
-          "category": "rune",
-          "id": "rune.stat_3555293444",
-          "en": "Bonded: Minions Leeching Life from their Hits also causes\nyou to Leech #% of that much Life",
-          "state": "missing"
         }
       ],
-      "finalTranslated": 9607,
-      "finalRate": "99.55%",
+      "finalTranslated": 9622,
+      "finalRate": "99.58%",
       "templateAudit": {
-        "total": 9650,
-        "missing": 35,
-        "usable": 9515,
+        "total": 9663,
+        "missing": 32,
+        "usable": 9531,
         "unsafe": 100,
         "issues": [
           {
