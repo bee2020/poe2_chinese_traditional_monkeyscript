@@ -25,10 +25,7 @@ function cleanAndToSign(text, isStat = false) {
         .replace(/&amp;/g, '&')
         .replace(/\\"/g, '"')
         .replace(/\\\//g, '/')
-        // 4. 装备与槽位标签通用剥离
-        .replace(/\s*\(Local\)/gi, '')
-        .replace(/^(?:Martial Weapon|Wand or Staff|Armour|Focus|Shield|Bow|Crossbow|Two Handed|One Handed)\s*:\s*/i, '')
-        .replace(/^(?:軍用武器|法杖或長杖|護甲|法器|盾牌|弓|弩|雙手武器|單手武器)\s*:\s*/i, '')
+        // 词缀的槽位、前缀和 Local 都属于匹配条件，不能在此处抹掉。
         .replace(/\s+/g, ' ')
         .trim();
 

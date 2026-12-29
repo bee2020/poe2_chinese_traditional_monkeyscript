@@ -1,6 +1,8 @@
 const esbuild = require('esbuild');
 const fs = require('fs');
 const path = require('path');
+const { buildDescriptions } = require('./scripts/build-description.cjs');
+const { prepareUserscript } = require('./scripts/userscript-version.cjs');
 const { auditStatTemplates } = require('./scripts/stat-template-tools.cjs');
 
 // 1. 读取 UserScript 元数据 Header
@@ -12,13 +14,9 @@ if (!fs.existsSync(indexTsPath)) {
 
 const indexContent = fs.readFileSync(indexTsPath, 'utf8');
 const headerMatch = indexContent.match(/(\/\/ ==UserScript==[\s\S]*?\/\/ ==\/UserScript==)/);
-let userScriptHeader = headerMatch ? headerMatch[1] : '';
-
-// 🌟 自动以 package.json 的版本号为唯一真实源 (SSOT) 动态注入油猴 Header
+if (!headerMatch) throw new Error('src/index.ts 缺少油猴脚本头');
+const userScriptHeader = headerMatch[1];
 const pkg = require('./package.json');
-if (pkg.version) {
-    userScriptHeader = userScriptHeader.replace(/(\/\/\s*@version\s+)[^\r\n]+/, `$1${pkg.version}`);
-}
 
 console.log('🚀 [esbuild] 正在启动 TypeScript 模块化工程构建...');
 
@@ -154,6 +152,7 @@ const minifyDictPlugin = {
 async function buildProject() {
     try {
         const audit = auditStatTemplates(JSON.parse(fs.readFileSync(path.join(__dirname, 'src/dict/stats.json'), 'utf8')));
+        buildDescriptions({ audit });
         const auditDir = path.join(__dirname, 'temp');
         fs.mkdirSync(auditDir, { recursive: true });
         fs.writeFileSync(path.join(auditDir, 'stat-template-audit.json'), JSON.stringify(audit, null, 2), 'utf8');
@@ -165,7 +164,8 @@ async function buildProject() {
 
         const outfile = path.join(outDir, 'poe_trade.user.js');
 
-        await esbuild.build({
+        const result = await esbuild.build({
+            write: false,
             entryPoints: [indexTsPath],
             bundle: true,
             minify: false, // 业务逻辑代码保持清晰多行排版
@@ -180,8 +180,16 @@ async function buildProject() {
             legalComments: 'inline'
         });
 
+        const previous = fs.existsSync(outfile) ? fs.readFileSync(outfile, 'utf8') : null;
+        const { version, script, meta } = prepareUserscript(previous, result.outputFiles[0].text, pkg.version);
+        const metaFile = path.join(outDir, 'poe_trade.meta.js');
+        if (previous !== script) fs.writeFileSync(outfile, script, 'utf8');
+        if (!fs.existsSync(metaFile) || fs.readFileSync(metaFile, 'utf8') !== meta) {
+            fs.writeFileSync(metaFile, meta, 'utf8');
+        }
+        console.log('   - 油猴版本: ' + version);
         const outputStat = fs.statSync(outfile);
-        const distLines = fs.readFileSync(outfile, 'utf8').split('\n').length;
+        const distLines = script.split('\n').length;
         console.log(`\n🎉 [BUILD SUCCESS] 编译成功！产物已输出至: dist/poe_trade.user.js`);
         console.log(`   - 产物体积: ${(outputStat.size / 1024 / 1024).toFixed(2)} MB (${outputStat.size} 字节)`);
         console.log(`   - 产物行数: ${distLines} 行 (业务代码保持清晰，4 大官方字典紧凑内嵌)\n`);

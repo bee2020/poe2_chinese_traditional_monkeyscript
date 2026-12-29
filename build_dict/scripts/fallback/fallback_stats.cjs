@@ -4,6 +4,7 @@
  * 铁律：0 行硬编码伪造，0 处重复代码，严格调用 clean_util.cjs，100% 网络真实直出。
  */
 const { httpGet, parseModChunks, mapConcurrent } = require('./poe2db_client.cjs');
+const { statKey, compileStatTemplate } = require('../../../scripts/stat-template-tools.cjs');
 const { cleanAndToSign } = require('../utils/clean_util.cjs');
 const { extractEvidence, resolveEvidence } = require('./stat_evidence.cjs');
 
@@ -14,12 +15,7 @@ const ALL_EQUIPMENT_PAGES = [
     'Quivers', 'Body_Armours', 'Helmets', 'Boots', 'Gloves', 'Belts', 'Amulets', 'Rings'
 ];
 
-/**
- * 辅助将双语对标准化并存入词缀池 (支持部位/槽位前缀剥离与逗号拆分)
- * @param {string} uRaw 英文词缀原文或 HTML
- * @param {string} tRaw 繁中词缀原文或 HTML
- * @param {Map} pool 目标双语池
- */
+// 同一原文存在多个译文时整组隔离。
 const poolConflicts = new WeakMap();
 function savePoolEntry(key, value, pool) {
     let conflicts = poolConflicts.get(pool);
@@ -41,24 +37,6 @@ function saveBilingualPair(uRaw, tRaw, pool) {
     if (/^(?:prefix|suffix|前綴|後綴|\d+|#|droplevel|alwaysallocate)$/i.test(u)) return;
 
     savePoolEntry(u, t, pool);
-
-    // 剥离部位/宝石槽位前缀 (如: Bow: #% increased Damage, Sapphire Suffix: #% increased...)
-    const uNoSlot = u.replace(/^[a-z\s]+:\s*/i, '').trim();
-    const tNoSlot = t.replace(/^[^:]+:\s*/i, '').trim();
-    if (uNoSlot && tNoSlot && uNoSlot !== u) {
-        savePoolEntry(uNoSlot, tNoSlot, pool);
-
-        // 逗号复合词缀拆分 (例如: A, B -> A' 和 B')
-        if (uNoSlot.includes(',') && tNoSlot.includes(',')) {
-            const uParts = uNoSlot.split(',').map(s => s.trim()).filter(Boolean);
-            const tParts = tNoSlot.split(',').map(s => s.trim()).filter(Boolean);
-            if (uParts.length === tParts.length) {
-                for (let p = 0; p < uParts.length; p++) {
-                    savePoolEntry(uParts[p], tParts[p], pool);
-                }
-            }
-        }
-    }
 }
 
 /**
@@ -113,7 +91,7 @@ function extractBilingualMods(usHtml, twHtml, pool) {
                 if (!groups.has(match[1])) groups.set(match[1], []);
                 groups.get(match[1]).push(cleanAndToSign(match[2], true));
             }
-            for (const [kind, texts] of groups) if (texts.length === 1) rows.push([`${href[1]}:${kind}`, texts[0]]);
+            for (const [kind, texts] of groups) if (kind !== 'bondedMod' && texts.length === 1) rows.push([`${href[1]}:${kind}`, texts[0]]);
         }
         return rows;
     };
@@ -123,7 +101,8 @@ function extractBilingualMods(usHtml, twHtml, pool) {
 // =============================================================================
 // 主导出函数：Keywords 跨品类机制动态全量嗅探与双语对齐引擎
 // =============================================================================
-async function searchPoe2dbStats(untranslatedStats, officialPairs = []) {
+async function searchPoe2dbStats(untranslatedStats) {
+    if (!untranslatedStats.length) return matchEvidence([], []);
     console.log(`\n🌐 启动核心词缀【全机制动态收网引擎】(总待匹配: ${untranslatedStats.length} 条)...`);
 
     // 1. 纯动态复刻 PoEDB 官方 filterClick / arrayIndexOf 机制卡片多词索引检索
@@ -190,6 +169,7 @@ async function searchPoe2dbStats(untranslatedStats, officialPairs = []) {
         'Cyclonic_Alloy', 'Prismatic_Alloy', 'Mystic_Alloy', 'Sovereign_Alloy',
         'Celestial_Alloy', 'Transcendent_Alloy', 'The_Runebinders_Alloy',
         'The_Runefathers_Alloy', 'Runic_Alloy',
+        'Overseer_Tablet', 'Ritual_Tablet', 'Breach_Tablet', 'Expedition_Tablet', 'Abyss_Tablet',
         'Modifiers', 'Jewels', 'Unique_item', 'Vaal_Cultivation_Orb', 'Magnitude',
         ...ALL_EQUIPMENT_PAGES,
         ...dynamicMechPages
@@ -210,66 +190,32 @@ async function searchPoe2dbStats(untranslatedStats, officialPairs = []) {
         if (usRes.statusCode === 200 && twRes.statusCode === 200) {
             extractBilingualMods(usRes.body, twRes.body, globalBilingualPool);
             evidencePairs.push(...extractEvidence(usRes.body, twRes.body, `https://poe2db.tw/us/${page}`));
-
-            // og:description 不含逐行稳定标识，不再按描述行下标配对。
         }
     });
 
-    // 4. 融入官方双语语料
-    for (const p of officialPairs) {
-        saveBilingualPair(p.en, p.tw, globalBilingualPool);
-    }
-
-    // 5. 核心词缀 100% 真实对齐查表
-    const statZhMap = new Map();
-    for (const item of untranslatedStats) {
-        const verified = resolveEvidence(item.text, evidencePairs);
-        if (verified) {
-            statZhMap.set(item.id, verified);
-            continue;
-        }
-        let enSign = cleanAndToSign(item.text, true).toLowerCase();
-        let tw = globalBilingualPool.get(enSign);
-
-        if (!tw) {
-            const noSlot = enSign.replace(/^[a-z\s]+:\s*/i, '').trim();
-            tw = globalBilingualPool.get(noSlot);
-        }
-
-        if (tw) {
-            statZhMap.set(item.id, { text: tw, source: 'poe2db_dynamic' });
-        }
-    }
-
-    // 6. 官方同族标准签名二次对齐
-    const officialSignMap = new Map();
-    for (const p of officialPairs) {
-        const u = cleanAndToSign(p.en, true).toLowerCase();
-        if (!officialSignMap.has(u)) {
-            officialSignMap.set(u, cleanAndToSign(p.tw, true));
-        }
-    }
-
-    for (const item of untranslatedStats) {
-        if (statZhMap.has(item.id)) continue;
-
-        const clean = cleanAndToSign(item.text, true).toLowerCase();
-        if (officialSignMap.has(clean)) {
-            statZhMap.set(item.id, { text: officialSignMap.get(clean), source: 'official_sign_match' });
-            continue;
-        }
-
-        const noSlot = clean.replace(/^[a-z\s]+:\s*/i, '').trim();
-        if (officialSignMap.has(noSlot)) {
-            statZhMap.set(item.id, { text: officialSignMap.get(noSlot), source: 'official_sign_match' });
-        }
-    }
-
-    const foundCount = statZhMap.size;
-    const notFoundCount = untranslatedStats.length - foundCount;
-
-    console.log(`\n  🎯 全网动态收网总成果: 成功对齐 ${foundCount} 条, 未对齐 ${notFoundCount} 条 (100% 真实直出，0% 伪造)`);
-    return { foundCount, notFoundCount, statZhMap };
+    return matchEvidence(untranslatedStats, evidencePairs, globalBilingualPool);
 }
 
-module.exports = { searchPoe2dbStats, extractBilingualMods };
+function matchEvidence(untranslatedStats, pairs, pool = new Map()) {
+    const statZhMap = new Map();
+    // 普通与命定使用不同证据集合；禁止剥离前缀后在其他类型中猜测。
+    const normal = pairs.filter(p => !p.bonded), bonded = pairs.filter(p => p.bonded);
+    for (const item of untranslatedStats) {
+        const key = statKey(item.id, item.text);
+        const isBonded = /^Bonded:/i.test(item.text.trim());
+        const verified = resolveEvidence(item.text, isBonded ? bonded : normal);
+        if (verified) {
+            statZhMap.set(key, verified);
+            continue;
+        }
+        if (item.ambiguous || isBonded || item.text.includes(':')) continue;
+        const tw = pool.get(cleanAndToSign(item.text, true).toLowerCase());
+        if (tw && compileStatTemplate(item.text, tw).template) {
+            statZhMap.set(key, { text: tw, source: 'poe2db_dynamic' });
+        }
+    }
+    const foundCount = untranslatedStats.filter(row => statZhMap.has(statKey(row.id, row.text))).length;
+    return { foundCount, notFoundCount: untranslatedStats.length - foundCount, statZhMap };
+}
+
+module.exports = { searchPoe2dbStats, extractBilingualMods, matchEvidence };

@@ -1,16 +1,19 @@
 // ==UserScript==
 // @name         POE2-Trade-Traditional-Chinese
-// @name:zh-TW   POE2 trade 繁體優化增強版
+// @name:zh-CN   POE2 流放之路2 官方交易市集汉化增强版
+// @name:zh-TW   POE2 流亡黯道2 官方交易市集繁體中文增強版
 // @namespace    http://tampermonkey.net/
-// @version      1.2.4
-// @description  POE2 官方交易市集繁体：基于官网数据每日自动更新、自动匹配汉化，更新日志依据 CHANGELOG.md 供参考，内置 Cloudflare 静默守护
-// @description:zh-TW POE2 官方交易市集繁體：基於官網數據 每日腳本自動更新 自動匹配漢化, 更新日誌依據CHANGELOG.md供參考. Cloudflare 靜默守護
+// @version      1.3.2
+// @updateURL    https://raw.githubusercontent.com/bee2020/poe2_chinese_traditional_monkeyscript/main/dist/poe_trade.meta.js
+// @downloadURL  https://raw.githubusercontent.com/bee2020/poe2_chinese_traditional_monkeyscript/main/dist/poe_trade.user.js
+// @description  Adds Traditional Chinese translations to the Path of Exile 2 trade site for items, modifiers, passives and search filters. Toggle translations from the floating menu.
+// @description:zh-CN 为 POE2 官方交易市集提供繁体中文翻译，涵盖装备、词缀、天赋和筛选条件，可通过悬浮菜单切换中英文。
+// @description:zh-TW 為 POE2 官方交易市集提供繁體中文翻譯，涵蓋裝備、詞綴、天賦與篩選條件，可透過浮動選單切換中英文。
 // @homepageURL  https://github.com/bee2020/poe2_chinese_traditional_monkeyscript
-// @supportURL   https://github.com/bee2020/poe2_chinese_traditional_monkeyscript
+// @supportURL   https://github.com/bee2020/poe2_chinese_traditional_monkeyscript/issues
 // @author       bee2020
 // @match        https://www.pathofexile.com/trade2*
 // @match        https://pathofexile.com/trade2*
-// @grant        GM_xmlhttpRequest
 // @grant        GM_setValue
 // @grant        GM_getValue
 // @grant        unsafeWindow
@@ -19,11 +22,12 @@
 // ==/UserScript==
 // Auto-synced with Greasy Fork Webhook
 
+import { applyState, toggleTranslation } from './core/translationState';
 import { ajaxHooker } from './core/ajaxHooker';
 import { dispatchResponseHook } from './parser';
 import { mountFloatingControls } from './ui/floatingControls';
 import { openSaveModal } from './ui/presetManager';
-import { domTranslations, UI_TEXT } from './ui/uiMapping';
+import { domTranslations } from './ui/uiMapping';
 import { initWeightSelector } from './ui/weightSelector';
 
 /**
@@ -76,20 +80,17 @@ function runWhenMarketReady(startApp: () => void) {
 (async () => {
     'use strict';
     try {
-        const applyState: number = (GM_getValue('applyState') !== undefined ? GM_getValue('applyState') : 1) as number;
-        const dataMap = GM_getValue('dataMap') ? GM_getValue('dataMap') : {};
-        const whisperMap: Record<string, string> = {};
+        const dataMap = GM_getValue('dataMap') || {};
 
         console.log('%c[POE2繁中增强]%c 脚本已挂载 | 状态: ' + (applyState === 1 ? '繁体化已开启' : '繁体化已关闭'), 'background:#2196F3;color:#fff;font-weight:bold;padding:2px 6px;border-radius:3px;', '');
 
-        // 🌟 最早时刻挂载网络拦截器 (严格白名单限制，对 CF 验证及非交易请求完全无感放行)
+        // 只处理交易字典与搜索结果，私聊和设置请求交给交易站。
+        ajaxHooker.filter([{ url: /\/api\/trade2\/(?:data|fetch)(?:[/?#]|$)/ }]);
         ajaxHooker.hook((request: any) => {
-            if (!request.url.includes('/api/trade2/')) return;
             console.log('[POE2繁中增强] 📡 拦截到交易接口请求:', request.url);
             request.response = (res: any) => {
                 try {
-                    const currentApplyState = (GM_getValue('applyState') !== undefined ? GM_getValue('applyState') : 1) as number;
-                    dispatchResponseHook(request, res, currentApplyState, dataMap, whisperMap);
+                    dispatchResponseHook(request, res, applyState, dataMap);
                 } catch (hookErr) {
                     console.error('[POE2繁中增强] 响应拦截处理异常:', hookErr);
                 }
@@ -106,27 +107,6 @@ function runWhenMarketReady(startApp: () => void) {
         });
 
         function initMarketApp() {
-            const checkInterval = 5000;
-
-            function checkLocalStorage() {
-                try {
-                    const hasAllCaches = localStorage.getItem('lscache-trade2data') &&
-                                         localStorage.getItem('lscache-trade2items') &&
-                                         localStorage.getItem('lscache-trade2stats') &&
-                                         localStorage.getItem('lscache-trade2filters');
-                    const span = document.querySelector('#poe2-tw-floating-controls .applyTw span');
-                    if (hasAllCaches && span) {
-                        const currentApplyState = (GM_getValue('applyState') !== undefined ? GM_getValue('applyState') : 1) as number;
-                        span.textContent = currentApplyState === 1 ? UI_TEXT.btnCancelTw : UI_TEXT.btnEnableTw;
-                    }
-                } catch (e) {
-                    console.error('[POE2繁中增强] checkLocalStorage Error:', e);
-                }
-            }
-
-            setInterval(checkLocalStorage, checkInterval);
-            checkLocalStorage();
-
             const initUI = () => {
                 try {
                     setupUIEventListeners();
@@ -143,8 +123,7 @@ function runWhenMarketReady(startApp: () => void) {
                 window.addEventListener('load', initUI);
             }
 
-            const currentApplyState = (GM_getValue('applyState') !== undefined ? GM_getValue('applyState') : 1) as number;
-            if (currentApplyState === 1) {
+            if (applyState === 1) {
                 console.log('[POE2繁中增强] 🎨 DOM 实时繁中化监听已启动');
                 initLiveDOMTranslator();
             }
@@ -152,20 +131,10 @@ function runWhenMarketReady(startApp: () => void) {
 
     function setupUIEventListeners() {
         document.addEventListener('click', function(event: any) {
-            if (event.target.closest('.applyTw')) {
+            if (event.target.closest('#poe2-tw-floating-controls .applyTw')) {
                 event.preventDefault();
-                const currentApplyState = GM_getValue('applyState') || 1;
-                GM_setValue('applyState', currentApplyState === 1 ? 2 : 1);
-                localStorage.clear();
-                location.reload();
-            }
-            if (event.target.closest('.applyAutoLg')) {
-                event.preventDefault();
-                putPromise('/api/trade2/settings', { "language": "" }).then(() => {
-                    alert(UI_TEXT.autoLgSuccess);
-                }).catch(() => {
-                    alert(UI_TEXT.autoLgFailed);
-                });
+                toggleTranslation();
+                return;
             }
             if (event.target.closest('.saveStat')) {
                 const saveStatElements = document.querySelectorAll('.saveStat');
@@ -177,37 +146,9 @@ function runWhenMarketReady(startApp: () => void) {
         });
     }
 
-    function ajax(url: string, method: string, data: any, successCallback?: (res: any) => void, errorCallback?: (err: any) => void) {
-        const xhr = new XMLHttpRequest();
-        xhr.open(method, url, true);
-        xhr.setRequestHeader('Content-Type', 'application/json');
-        xhr.setRequestHeader('x-requested-with', 'XMLHttpRequest');
-
-        xhr.onreadystatechange = function () {
-            if (xhr.readyState === 4) {
-                if (xhr.status === 200) {
-                    if (successCallback) successCallback(xhr.responseText);
-                } else {
-                    if (errorCallback) errorCallback(xhr.statusText);
-                }
-            }
-        };
-
-        if (method === 'POST' || method === 'PUT') {
-            xhr.send(JSON.stringify(data));
-        } else {
-            xhr.send();
-        }
-    }
-
-    function putPromise(url: string, data: any) {
-        return new Promise((resolve, reject) => {
-            ajax(url, 'PUT', data, (response) => resolve(response), (error) => reject(error));
-        });
-    }
-
     // 替换文本节点中的静态 UI 内容 (使用安全 split/join 彻底避免 + 号等字符正则语法崩溃)
     function replaceText(node: any) {
+        if (node.nodeType !== 3) return;
         let text = node.textContent;
         if (!text || !text.trim()) return;
         let modified = false;
@@ -217,7 +158,7 @@ function runWhenMarketReady(startApp: () => void) {
                 modified = true;
             }
         }
-        if (modified) {
+        if (modified && !node.parentElement?.closest("script,style,template,noscript")) {
             node.textContent = text;
         }
     }
@@ -225,15 +166,12 @@ function runWhenMarketReady(startApp: () => void) {
     // 递归替换元素节点中的文本内容 (严格跳过 SCRIPT, STYLE, TEMPLATE 等代码容器)
     function replaceTextInNode(node: any) {
         if (!node) return;
+        if (node.nodeType === 3) return replaceText(node);
         const tag = node.tagName ? node.tagName.toUpperCase() : '';
         if (tag === 'SCRIPT' || tag === 'STYLE' || tag === 'TEMPLATE' || tag === 'NOSCRIPT') return;
 
         node.childNodes.forEach((child: any) => {
-            if (child.nodeType === 3) {
-                replaceText(child);
-            } else if (child.nodeType === 1) {
-                replaceTextInNode(child);
-            }
+            if (child.nodeType === 3 || child.nodeType === 1) replaceTextInNode(child);
         });
     }
 
@@ -255,13 +193,10 @@ function runWhenMarketReady(startApp: () => void) {
             }
         });
 
-        const target = document.documentElement || document.body;
-        if (target) {
-            filterObserver.observe(target, {
-                childList: true,
-                subtree: true,
-                characterData: true
-            });
+        // document-start 时根元素可能还未创建。
+        filterObserver.observe(document, { childList: true, subtree: true, characterData: true });
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', () => replaceTextInNode(document.body), { once: true });
         }
 
         setInterval(() => {

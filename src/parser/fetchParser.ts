@@ -12,15 +12,11 @@ const fieldsToTranslate = ['baseType', 'name', 'typeLine'];
  * 1. 装备暗金/基底翻译由 items.json 动态驱动 (已彻底废除 3000 行手写 typeTransMap.json)
  * 2. 涂油天赋由 stats.json 附魔节点纯动态提取 875 条 (已彻底废除 603 行手写 allocates.json)
  */
-export function parseFetchResults(response: any, dataMap: any, whisperMap: Record<string, string>): any {
+export function parseFetchResults(response: any): any {
     try {
         if (!response.result || !Array.isArray(response.result)) return response;
 
         response.result.forEach((item: any) => {
-            if (item.listing) {
-                whisperMap[item.listing.whisper_token] = item.listing.whisper;
-            }
-
             if (!item.item) return;
 
             // 1. 只翻译完整命中的名称/基底，始终保留当前字段的原始英文。
@@ -84,7 +80,7 @@ export function parseFetchResults(response: any, dataMap: any, whisperMap: Recor
                     if (notable.name) {
                         const rawName = notable.name.trim();
                         const rawNoQuote = rawName.replace(/'s/g, 's');
-                        const twName = dynamicAllocatesMap.get(rawName) || dynamicAllocatesMap.get(rawNoQuote);
+                        const twName = dynamicAllocatesMap.has(rawName) ? dynamicAllocatesMap.get(rawName) : dynamicAllocatesMap.get(rawNoQuote);
                         if (twName && twName !== rawName) {
                             notable.name = `${twName} (${rawName})`;
                         }

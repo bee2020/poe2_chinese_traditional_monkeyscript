@@ -12,11 +12,13 @@ function parseTreeIndex(html, language) {
     const map = new Map(), conflicts = new Set();
     for (const match of html.matchAll(/<circle\b[^>]*>/gi)) {
         const tag = match[0];
-        if (!/class=["'][^"']*\bnotable\b/i.test(tag)) continue;
+        if (!/class=["'][^"']*\b(?:notable|basic)\b/i.test(tag)) continue;
         const id = tag.match(/\bid=["']n(\d+)["']/)?.[1];
-        const url = tag.match(/\bdata-hover=["']([^"']+)["']/)?.[1];
-        if (!id || !url || conflicts.has(id)) continue;
-        if (!new RegExp(`^https://cdn\\.poe2db\\.tw/cache2/${language}/Poe_Data_PassiveSkills_hover/[a-f0-9]+$`).test(url)) continue;
+        const hover = tag.match(/\bdata-hover=["']([^"']+)["']/)?.[1];
+        if (!id || !hover || conflicts.has(id)) continue;
+        const relative = /^\?s=[a-zA-Z0-9%+/_=-]+$/.test(hover);
+        const url = relative ? 'https://poe2db.tw/' + language + '/hover' + hover : hover;
+        if (!relative && !new RegExp(`^https://cdn\\.poe2db\\.tw/cache2/${language}/Poe_Data_PassiveSkills_hover/[a-f0-9]+$`).test(url)) continue;
         if (map.has(id) && map.get(id) !== url) { map.delete(id); conflicts.add(id); }
         else map.set(id, url);
     }
@@ -33,16 +35,32 @@ function parseHover(html) {
 async function buildPassives(dictDir, services = { httpGet, mapConcurrent }) {
     const target = path.join(dictDir, 'passives.json');
     const old = fs.existsSync(target) ? JSON.parse(fs.readFileSync(target, 'utf8')) : { entries: [] };
-    const previous = new Map(old.entries.map(entry => [entry.id, entry]));
+    const identity = (id, name) => JSON.stringify([String(id), name]);
+    const previous = new Map();
+    for (const entry of old.entries) {
+        const key = identity(entry.id, entry.enName);
+        previous.set(key, previous.has(key) ? null : entry);
+    }
     const stats = JSON.parse(fs.readFileSync(path.join(dictDir, 'stats.json'), 'utf8'));
     const requested = new Map();
     for (const cat of stats.result) for (const entry of cat.entries || []) {
         const id = entry.id?.match(/^enchant\.stat_2954116742\|(\d+)$/)?.[1];
         if (!id || !entry.text?.startsWith('Allocates ')) continue;
         const name = entry.text.slice('Allocates '.length).replace(/\[[^|\]]*\||[\][]/g, '').trim();
-        if (!requested.has(id)) requested.set(id, name);
+        const key = identity(id, name);
+        const twName = entry.zh_tw?.text?.replace(/^配置\s*/, '').trim();
+        requested.set(key, { id, name, twName });
     }
-    const seeds = [...requested.values()].slice(0, 3);
+    function cachedPassive({ id, name, twName }) {
+        const entry = previous.get(identity(id, name));
+        return entry && (!twName || entry.twName === twName) ? entry : null;
+    }
+    const names = new Set(), repeated = new Set();
+    for (const { name } of requested.values()) {
+        if (names.has(name)) repeated.add(name);
+        names.add(name);
+    }
+    const seeds = [...requested.values()].slice(0, 3).map(row => row.name);
     let usIndex, twIndex;
     for (const name of seeds) {
         const slug = encodeURIComponent(name.replace(/\s+/g, '_'));
@@ -52,24 +70,30 @@ async function buildPassives(dictDir, services = { httpGet, mapConcurrent }) {
         if (u.size && t.size) { usIndex = u; twIndex = t; break; }
     }
     if (!usIndex || !twIndex) {
-        console.warn(`[天赋说明] 双语索引不可用，保留已有 ${old.entries.length} 条，未覆盖的说明保持英文。`);
-        if (!fs.existsSync(target)) fs.writeFileSync(target, JSON.stringify(old, null, 2), 'utf8');
-        return { available: old.entries.length, cached: old.entries.length, failed: requested.size };
+        const entries = [...requested.values()].map(cachedPassive).filter(Boolean).sort((a, b) => Number(a.id) - Number(b.id));
+        console.warn('[天赋说明] 双语索引不可用，仅保留当前节点编号和名称一致的缓存', entries.length);
+        fs.writeFileSync(target, JSON.stringify({ version: 1, entries }, null, 2), 'utf8');
+        return { available: entries.length, cached: entries.length, failed: requested.size };
     }
     let downloaded = 0, cached = 0, failed = 0, finished = 0;
     const entries = [];
-    await services.mapConcurrent([...requested], 3, async ([id, name]) => {
+    await services.mapConcurrent([...requested.values()], 3, async row => {
+        const { id, name, twName } = row;
         const urls = [usIndex.get(id), twIndex.get(id)];
-        const existing = previous.get(id);
+        const existing = cachedPassive(row);
         try {
             if (!urls.every(Boolean)) { failed++; if (existing) { entries.push(existing); cached++; } return; }
-            if (existing && existing.urls?.join('|') === urls.join('|')) { entries.push(existing); cached++; return; }
+            // 相对 hover 只定位当前节点，不能作为内容版本；同名天赋需重新验证效果。
+            const relative = urls.some(url => url.includes('/hover?s='));
+            if (existing && (relative ? !repeated.has(name) : existing.urls?.join('|') === urls.join('|'))) {
+                entries.push(existing); cached++; return;
+            }
             const responses = await Promise.all(urls.map(url => services.httpGet(url, { timeout: 12000 })));
             const [us, tw] = responses.map(res => res.statusCode === 200 && typeof res.body === 'string' ? parseHover(res.body) : null);
-            if (!us || !tw || us.name !== name || !/[\u3400-\u9fff]/.test(tw.name) || us.lines.join('\n') === tw.lines.join('\n')) {
+            if (!us || !tw || us.name !== name || (twName && tw.name !== twName) || !/[\u3400-\u9fff]/.test(tw.name) || us.lines.join('\n') === tw.lines.join('\n')) {
                 failed++; if (existing) { entries.push(existing); cached++; } return;
             }
-            entries.push({ id, enName: us.name, twName: tw.name, en: us.lines, tw: tw.lines, urls });
+            entries.push({ id, enName: us.name, twName: tw.name, en: us.lines, tw: tw.lines, ...(relative ? {} : { urls }) });
             downloaded++;
         } finally {
             finished++;

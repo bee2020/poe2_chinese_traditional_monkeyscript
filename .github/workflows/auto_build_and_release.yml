@@ -9,39 +9,43 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: poe2-dictionary-release
+  cancel-in-progress: false
+
 jobs:
   build-and-release:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 60
 
     steps:
       - name: 1. 检出仓库代码
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          ref: main
 
-      - name: 2. 设置 Node.js 环境 (动态匹配最新稳定版)
+      - name: 2. 使用 Node.js 22 并缓存 npm 下载
         uses: actions/setup-node@v4
         with:
-          node-version: 'lts/*'
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: package-lock.json
 
-      - name: 3. 依赖缓存检查与恢复
-        uses: actions/cache@v4
-        id: npm-cache
-        with:
-          path: node_modules
-          key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
+      - name: 3. 按锁文件安装依赖
+        run: npm ci --no-audit --no-fund
 
-      - name: 4. 安装依赖 (命中缓存则秒级跳过)
-        if: steps.npm-cache.outputs.cache-hit != 'true'
-        run: npm ci || npm install
-
-      - name: 5. 全自动拉取官方最新数据、同步并编译油猴脚本
+      - name: 4. 全自动拉取官方最新数据、同步并编译油猴脚本
+        env:
+          POE2_REQUIRE_FRESH: '1'
         run: npm run build:all
 
-      - name: 6. 运行完整性与有效性回归测试
-        run: npm test
+      - name: 5. 运行完整性与有效性回归测试
+        run: |
+          npm test
+          npm exec -- tsc --noEmit
 
-      - name: 7. 产物体积安全熔断与有效性检查
+      - name: 6. 产物体积安全熔断与有效性检查
         run: |
           FILE="dist/poe_trade.user.js"
           if [ ! -f "$FILE" ]; then
@@ -56,31 +60,48 @@ jobs:
           fi
           echo "✅ 产物大小校验通过。"
 
-      - name: 7. 检测官方数据是否有实质更新
-        id: git_check
+      - name: 7. 检测油猴脚本是否有实质更新
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          # 仅检测油猴脚本产物与核心字典是否有真实变化，排除 CHANGELOG 时间戳的干扰
-          git add dist/ src/dict/
-          if git diff --staged --quiet; then
-            echo "has_changes=false" >> $GITHUB_OUTPUT
-            echo "ℹ️ 油猴脚本产物与字典均无实质变动，无需提交，跳过 Release 更新。"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          # 以用户实际下载的文件为准，忽略日志时间戳和未打包的字典来源信息。
+          git add dist/poe_trade.user.js dist/poe_trade.meta.js
+          if git diff --staged --quiet -- dist/poe_trade.user.js dist/poe_trade.meta.js; then
+            echo "油猴脚本无变化，跳过提交。"
           else
-            # 只有在油猴脚本真有改变时，才将 build_dict 一并提交
-            git add build_dict/
-            echo "has_changes=true" >> $GITHUB_OUTPUT
-            echo "🚀 检测到官方数据更新，正在提交新版本..."
-            git commit -m "chore(auto-sync): update POE2 dictionaries and rebuild userscript [skip ci]"
-            git pull --rebase origin main
+            git add src/dict/ build_dict/raw/ build_dict/dict/ build_dict/changelogs/ docs/
+            version=$(awk '$2 == "@version" {print $3; exit}' dist/poe_trade.meta.js)
+            git commit -m "chore(auto-sync): update POE2 userscript $version [skip ci]"
+            # 如果构建期间 main 已更新，禁止把旧版本覆盖到新提交上。
             git push origin main
           fi
 
-      - name: 8. 仅在有实质变动时发布/更新 GitHub Release
+      - name: 8. 核对 latest 附件，补发遗漏或上传失败的版本
+        id: release_check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          actual=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases" --jq '.[] | select(.tag_name == "latest") | .assets[] | select(.name == "poe_trade.user.js") | .digest')
+          expected="sha256:$(sha256sum dist/poe_trade.user.js | cut -d' ' -f1)"
+          if [[ "$actual" == "$expected" ]]; then
+            echo "latest 附件与已验证的脚本一致，跳过发布。"
+          else
+            remote=$(git ls-remote --exit-code origin refs/heads/main | cut -f1)
+            if [[ "$remote" != "$(git rev-parse HEAD)" ]]; then
+              echo "::error::main 已更新，停止发布旧脚本，请重新运行工作流。"
+              exit 1
+            fi
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 9. 发布或修复 GitHub Release
         uses: softprops/action-gh-release@v2
-        if: steps.git_check.outputs.has_changes == 'true'
+        if: steps.release_check.outputs.publish == 'true'
         with:
           tag_name: latest
+          fail_on_unmatched_files: true
           name: POE2 官方交易市集繁体中文增强版 (最新自动构建)
           files: dist/poe_trade.user.js
           body: |

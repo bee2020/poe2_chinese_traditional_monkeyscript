@@ -23,15 +23,10 @@ export function mountFloatingControls(translationEnabled: boolean) {
         attrs: { type: 'button' },
         children: [createEl('span', { text: translationEnabled ? UI_TEXT.btnCancelTw : UI_TEXT.btnEnableTw })]
     });
-    const stash = createEl('button', {
-        className: 'applyAutoLg',
-        attrs: { type: 'button' },
-        text: UI_TEXT.btnAutoLg
-    });
     const panel = createEl('div', {
         id: panelId,
         attrs: { hidden: '' },
-        children: [createEl('div', { className: 'actions', children: [translation, stash] })]
+        children: [createEl('div', { className: 'actions', children: [translation] })]
     });
     host.append(createEl('style', { text: styles }), trigger, panel);
 
@@ -90,7 +85,7 @@ const styles = `
         width: 44px;
         height: 44px;
         border: 1px solid #576c70;
-        border-radius: 13px;
+        border-radius: 50%;
         background: #304246;
         box-shadow: 0 3px 12px #0009;
         font-size: 21px;
@@ -105,8 +100,8 @@ const styles = `
     #${panelId}[hidden] { display: none; }
     #${panelId} .actions {
         display: grid;
-        gap: 3px;
-        width: min(11rem, calc(100vw - 80px));
+        width: max-content;
+        max-width: calc(100vw - 80px);
         padding: 4px;
         background: #202a2c;
         border: 1px solid #576c70;

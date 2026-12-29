@@ -6,7 +6,7 @@
 const fs = require('fs');
 const path = require('path');
 const { fetchLatestAutocompleteJson, httpGet } = require('../fallback/poe2db_client.cjs');
-const { cleanAndToSign } = require('../utils/clean_util.cjs');
+const { fetchVerifiedItem } = require('../fallback/fallback_items.cjs');
 const { summarizeItems, translated, itemState } = require('../utils/report_util.cjs');
 
 async function buildItems(rawEnDir, rawTwDir, dictTwDir, services = { fetchLatestAutocompleteJson, httpGet }) {
@@ -119,7 +119,7 @@ async function buildItems(rawEnDir, rawTwDir, dictTwDir, services = { fetchLates
             const oldData = JSON.parse(fs.readFileSync(existingFile, 'utf8'));
             for (const cat of (oldData || [])) {
                 for (const e of (cat.entries || [])) {
-                    if (e.zh_tw && (e.zh_tw.text || e.zh_tw.type || e.zh_tw.name)) {
+                    if (e.zh_tw && e.zh_tw.source !== 'poe2db_crawler' && (e.zh_tw.text || e.zh_tw.type || e.zh_tw.name)) {
                         const k = `${e.type || ''}__${e.name || ''}`;
                         existingItemsMap.set(k, e.zh_tw);
                     }
@@ -139,25 +139,10 @@ async function buildItems(rawEnDir, rawTwDir, dictTwDir, services = { fetchLates
                 zh.source = 'cache';
                 continue;
             }
-            const query = item[field];
-            const variants = new Set([
-                encodeURIComponent(query.replace(/\s+/g, '_')),
-                encodeURIComponent(query.replace(/['’]/g, '').replace(/\s+/g, '_'))
-            ]);
-            for (const slug of variants) {
-                try {
-                    const url = `https://poe2db.tw/tw/${slug}`;
-                    const res = await services.httpGet(url, { timeout: 8000 });
-                    if (res.statusCode !== 200 || typeof res.body !== 'string') continue;
-                    if (res.url && decodeURIComponent(new URL(res.url).pathname) !== decodeURIComponent(new URL(url).pathname)) continue;
-                    const match = res.body.match(/<title>(.*?)<\/title>/i);
-                    if (!match) continue;
-                    const title = cleanAndToSign(match[1].replace(/\s*-\s*(?:流亡|PoE).*$/i, '').trim());
-                    if (!/[\u3400-\u9fff]/.test(title) || /404|Home|家園/i.test(title)) continue;
-                    zh[field] = title;
-                    zh.source = 'poe2db_crawler';
-                    break;
-                } catch (_) { /* 请求失败时保留已经获得的字段。 */ }
+            const verified = await fetchVerifiedItem(item, field, services.httpGet);
+            if (verified) {
+                zh[field] = verified;
+                zh.source = 'poe2db_verified_crawler';
             }
         }
         if (['type', 'name'].some(field => translated(item[field], zh[field]))) {

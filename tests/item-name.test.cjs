@@ -62,7 +62,7 @@ const response = { result: [
     { item: { name: 'The Dark Defiler', baseType: 'Rattling Sceptre', typeLine: 'Rattling Sceptre',
         grantedSkills: [{ name: 'Grants Skill: Level 18 Skeletal Warrior Minion' }] } }
 ] };
-parseFetchResults(response, {}, {});
+parseFetchResults(response);
 assert.equal(response.result[0].item.typeLine, '卓越塔薩里奧法器 (Exceptional Tasalian Focus)');
 assert.equal(response.result[0].item.name, '');
 assert.equal(response.result[1].item.baseType, '卓越塔薩里奧法器 (Exceptional Tasalian Focus)');
@@ -72,7 +72,7 @@ assert.equal(response.result[3].item.typeLine, '雜響權杖 (Rattling Sceptre)'
 assert.equal(response.result[4].item.name, '黑暗玷汙者 (The Dark Defiler)');
 assert.equal(response.result[4].item.grantedSkills[0].name, 'Grants Skill: Level 18 Skeletal Warrior Minion', '本次不猜测技能字段');
 const once = JSON.stringify(response);
-parseFetchResults(response, {}, {});
+parseFetchResults(response);
 assert.equal(JSON.stringify(response), once, '重复处理不能重复追加翻译或修改括号内英文');
 
 const options = { result: [{ id: 'weapons', entries: [

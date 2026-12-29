@@ -24,11 +24,6 @@ export const UI_TEXT = {
     floatingControls: '繁體化工具',
     btnCancelTw: '取消繁體化',
     btnEnableTw: '開啟繁體化',
-    btnAutoLg: '應用倉庫物品定位',
-
-    // 倉庫定位反饋
-    autoLgSuccess: '應用私聊語言為客戶端語言成功，收到物品交易私聊組隊後會在倉庫自動定位物品位置',
-    autoLgFailed: '設置失敗，請確認已登入交易網站。',
 
     // 預設管理與綜合權重
     btnSavePreset: '保存預設',

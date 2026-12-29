@@ -240,10 +240,6 @@
       ],
       "tw": [
         "30%滿溢機率創造一個額外裂縫"
-      ],
-      "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/353cb53b1cdeb0f59d216f6e80595be35da47ed71ef5c52db1e5e55e7fa120ea",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/1519faa7403bc1ade078349c647081ce407451c09e589c8487c581aa418d5f43"
       ]
     },
     {
@@ -2570,6 +2566,17 @@
       ]
     },
     {
+      "id": "9609",
+      "enName": "Prospero's Pact",
+      "twName": "普洛斯彼羅的協議",
+      "en": [
+        "Traps Triggered by breaking Stealth grant bonuses to the skills they Trigger based on order Triggered:\n•First Trap: 11% chance for Damage with Hits to be Lucky\n•Second Trap: 33% chance for Damage with Hits to be Lucky\n•Third Trap: 66% chance for Damage with Hits to be Lucky"
+      ],
+      "tw": [
+        "由脫離潛行所觸發的的陷阱會根據其觸發的順序使其觸發的技能獲得加成：\n•第一個陷阱：11%機率使擊中傷害很幸運\n•第二個陷阱：33%機率使擊中傷害很幸運\n•第三個陷阱：66%機率使擊中傷害很幸運"
+      ]
+    },
+    {
       "id": "9652",
       "enName": "Mending Deflection",
       "twName": "癒合偏斜",
@@ -3005,6 +3012,17 @@
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/3961e76002c6188acd8f239b2fe1fefa4d0488fe9fb631ac1f056d4819d20d8b",
         "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/f0c4c4a416e435d641b1cc49a633a6af66e4dea8557da81da358fa2f67003c18"
+      ]
+    },
+    {
+      "id": "11184",
+      "enName": "Zarokh's Gift",
+      "twName": "澤洛克之贈",
+      "en": [
+        "Sinister Jewel Socket"
+      ],
+      "tw": [
+        "不祥珠寶插槽"
       ]
     },
     {
@@ -4094,6 +4112,19 @@
       ]
     },
     {
+      "id": "16395",
+      "enName": "Harmony of Elements",
+      "twName": "元素和諧",
+      "en": [
+        "+1% to all Maximum Elemental Resistances",
+        "25% increased Exposure Effect"
+      ],
+      "tw": [
+        "+1%最大全元素抗性",
+        "增加25%曝曬效果"
+      ]
+    },
+    {
       "id": "16466",
       "enName": "Mental Alacrity",
       "twName": "心靈迅捷",
@@ -4755,10 +4786,6 @@
       "tw": [
         "攻擊增加10%範圍效果",
         "若你近期消耗了流血，即增加25%你施加的流血幅度"
-      ],
-      "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/213cad4ec3be4082b795f5f8fa8ec28616909377813f6537f42ca35d120b108b",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/65ace8ef73c5ea1cd2f19f584c423d47c344d15d144738382b20d5a67004ee7c"
       ]
     },
     {
@@ -6641,17 +6668,15 @@
     },
     {
       "id": "27417",
-      "enName": "Prospero's Pact",
-      "twName": "普洛斯彼羅的協議",
+      "enName": "Explosives Expert",
+      "twName": "爆破專家",
       "en": [
-        "Traps Triggered by breaking Stealth grant bonuses to the skills they Trigger based on order Triggered:\n•First Trap: 11% chance for Damage with Hits to be Lucky\n•Second Trap: 33% chance for Damage with Hits to be Lucky\n•Third Trap: 66% chance for Damage with Hits to be Lucky"
+        "40% increased Critical Damage Bonus with Traps",
+        "15% reduced Trap Detonation Time"
       ],
       "tw": [
-        "由脫離潛行所觸發的的陷阱會根據其觸發的順序使其觸發的技能獲得加成：\n•第一個陷阱：11%機率使擊中傷害很幸運\n•第二個陷阱：33%機率使擊中傷害很幸運\n•第三個陷阱：66%機率使擊中傷害很幸運"
-      ],
-      "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/6d3bfc1b409d1c358ec483047e20312ef78783ebcd4187b088cb242f8d3ad32d",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/026ff6b7ace02417c098927e812617b74bcfce760db107c2e3461d09cc029c6d"
+        "增加40%陷阱的暴擊傷害加成",
+        "減少15%陷阱的引爆時間"
       ]
     },
     {
@@ -10985,10 +11010,6 @@
       "tw": [
         "增加20%命中值",
         "+10敏捷"
-      ],
-      "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/4c5d2a89278cf524eca1563e093f2cf5a7bb5808a7cc706c87cc6051a08e7d8c",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/6ebc9d421762b48707a9f019fbd23a90a500d075623f15f95dfc3da4158c59b2"
       ]
     },
     {
@@ -11662,10 +11683,6 @@
       "tw": [
         "增加15%攻擊範圍傷害",
         "攻擊增加12%範圍效果"
-      ],
-      "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/c32eac2ed898abd53c9191b8a50826e8d03a8cb17f90b954e7acb87af0ac604d",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/56166e143c1d1b2b9bce9098e3086ea9bad982483a06da92a8f6205e1c336519"
       ]
     },
     {
@@ -14224,17 +14241,13 @@
     },
     {
       "id": "57617",
-      "enName": "Shifted Strikes",
-      "twName": "變形打擊",
+      "enName": "Shapeshifted Damage",
+      "twName": "變形狀態傷害",
       "en": [
-        "30% increased Attack Damage if you have Shapeshifted to an Animal form Recently"
+        "12% increased Damage while Shapeshifted"
       ],
       "tw": [
-        "如果你近期變形成動物型態，增加30%攻擊傷害"
-      ],
-      "urls": [
-        "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/228ecdf530631b7cfa2b90461de37e01573bcfbf7149edcf274110f0e68af23a",
-        "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/a4d9918703e02d8cd42b3193f2ee24692ad9f96547c8e2250fc167d807a0b78d"
+        "變形期間增加12%傷害"
       ]
     },
     {
@@ -15572,6 +15585,17 @@
       "urls": [
         "https://cdn.poe2db.tw/cache2/us/Poe_Data_PassiveSkills_hover/acd773a881c5326e90883c6c5589268a2ac8da42752ed11d1c5c10090ea59908",
         "https://cdn.poe2db.tw/cache2/tw/Poe_Data_PassiveSkills_hover/958d9e777180feffcaa880e0972a65330a2d256d9530a4fb6ebcb17da7c1ffb8"
+      ]
+    },
+    {
+      "id": "64037",
+      "enName": "Infinite Incantation",
+      "twName": "無盡咒語",
+      "en": [
+        "6% increased Cast Speed per Spell Echoed Recently, up to 30%"
+      ],
+      "tw": [
+        "近期每迴響一個法術，即增加6%施法速度，最多30%"
       ]
     },
     {

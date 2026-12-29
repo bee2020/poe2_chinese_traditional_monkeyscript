@@ -129,4 +129,16 @@ async function mapConcurrent(items, limit = 3, asyncFn) {
     return Promise.all(results);
 }
 
-module.exports = { httpGet, cleanAndToSign, parseModChunks, fetchLatestAutocompleteJson, mapConcurrent };
+function parseDetailFields(html) {
+    const fields = new Map();
+    const pattern = /<div\b[^>]*class=["']name["'][^>]*>([\s\S]*?)<\/div>\s*<div\b[^>]*class=["']value["'][^>]*>([\s\S]*?)<\/div>|<tr\b[^>]*>\s*<t[dh][^>]*>([\s\S]*?)<\/t[dh]>\s*<td[^>]*>([\s\S]*?)<\/td>/gi;
+    for (const m of html.matchAll(pattern)) {
+        const key = cleanAndToSign(m[1] ?? m[3]);
+        const value = cleanAndToSign(m[2] ?? m[4]);
+        if (!fields.has(key)) fields.set(key, new Set());
+        if (value) fields.get(key).add(value);
+    }
+    return fields;
+}
+
+module.exports = { parseDetailFields, httpGet, cleanAndToSign, parseModChunks, fetchLatestAutocompleteJson, mapConcurrent };

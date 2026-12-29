@@ -46,6 +46,7 @@ assert.equal(cleanAndToSign('Gain 10% of Damage per 2% Chance to Block', true),
 assert.notEqual(cleanAndToSign('Gain #% of Damage per 2% Chance to Block', true),
     cleanAndToSign('Gain #% of Damage per 3% Chance to Block', true));
 assert.equal(cleanAndToSign('Adds 10–20 Physical Damage', true), 'Adds 10–20 Physical Damage');
+assert.equal(cleanAndToSign('Bow: # Damage (Local)', true), 'Bow: # Damage (Local)');
 assert.equal(cleanAndToSign('-15% Resistance', true), '-15% Resistance');
 
 // 同一签名出现冲突时，无论数据到达顺序如何都不能选择最后一个翻译。
@@ -86,7 +87,7 @@ const fixtureStats = { result: [...new Set(fixtureRows.map(row => row[0]))].map(
 // 执行真正的 TS 解析器；仅词典通过 require 在内存中注入。
 const result = buildSync({
     stdin: {
-        contents: "export { parseFetchResults } from './src/parser/fetchParser'; export { parseStatsData } from './src/parser/statsParser'; export { translateStatText } from './src/core/statTranslator';",
+        contents: "export { parseFetchResults } from './src/parser/fetchParser'; export { parseStatsData, dynamicAllocatesMap } from './src/parser/statsParser'; export { translateStatText } from './src/core/statTranslator';",
         resolveDir: path.resolve(__dirname, '..'), loader: 'ts'
     }, bundle: true, platform: 'node', format: 'cjs', write: false, external: ['*/dict/stats.json']
 });
@@ -98,16 +99,38 @@ function loadParser(stats) {
     vm.runInNewContext(result.outputFiles[0].text, sandbox);
     return sandbox.module.exports;
 }
+const xpId = 'explicit.stat_57434274';
+const variants = [
+    { id: xpId, text: '#% increased Experience gain', zh_tw: { text: '增加#%經驗獲得' } },
+    { id: xpId, text: '#% increased Experience gain in Map', zh_tw: { text: '增加#%地圖內所獲取的經驗量' } },
+    { id: 'explicit.test', text: 'Bonded: # Magic', zh_tw: { text: '命定: #魔法' } }
+];
+const nodes = ['45177', '19183'].map((key, index) => ({ id: 'enchant.stat_2954116742|' + key,
+    text: 'Allocates Strike True', zh_tw: { text: index ? '配置打的好' : '配置真實打擊' } }));
+const mixed = loadParser({ result: [{ id: 'explicit', entries: variants }, { id: 'enchant', entries: nodes }] });
+const server = { result: [{ id: 'explicit', entries: [
+    { id: xpId, text: variants[1].text }, { id: xpId, text: variants[0].text },
+    { id: xpId, text: '#% increased Experience gain elsewhere' }
+] }] };
+mixed.parseStatsData(server, {});
+assert.deepEqual(server.result[0].entries.map(x => x.twText), ['增加#%地圖內所獲取的經驗量', '增加#%經驗獲得', undefined]);
+assert.equal(mixed.translateStatText('15% increased Experience gain', 'explicit', [xpId]), '增加15%經驗獲得');
+assert.equal(mixed.translateStatText('15% increased Experience gain in Map', 'explicit', [xpId]), '增加15%地圖內所獲取的經驗量');
+assert.equal(mixed.translateStatText('15 Magic', 'explicit', ['explicit.test']), null);
+assert.strictEqual(mixed.dynamicAllocatesMap.get('Strike True'), null);
+const unnamed = { result: [{ item: { notableProperties: [{ name: 'Strike True', values: [] }] } }] };
+mixed.parseFetchResults(unnamed);
+assert.equal(unnamed.result[0].item.notableProperties[0].name, 'Strike True');
 const fixtureParser = loadParser(fixtureStats);
 const { parseFetchResults, translateStatText } = fixtureParser;
 function parseMod(category, id, text, options = {}) {
     const mod = options.object ? { description: text, hash: id, extra: 123 } : text;
     const item = { [category + 'Mods']: [mod] };
     if (!options.noHashes) item.extended = { hashes: { [category]: id ? [[id, [0]]] : [] } };
-    const response = { result: [{ item, listing: { whisper_token: 'token', whisper: 'original whisper' } }] };
-    const whispers = {};
-    parseFetchResults(response, { stats: [{ id: category, entries: [{ id, twText: '旧缓存错误数值' }] }] }, whispers);
-    assert.equal(whispers.token, 'original whisper');
+    const listing = { whisper_token: 'token', whisper: 'original whisper' };
+    const response = { result: [{ item, listing }] };
+    parseFetchResults(response);
+    assert.deepEqual(response.result[0].listing, { whisper_token: 'token', whisper: 'original whisper' });
     return response.result[0].item[category + 'Mods'][0];
 }
 assert.equal(parseMod('explicit', 'explicit.stat_1345486764', '+1 to Maximum Spirit per 100 Maximum Life'),
@@ -145,7 +168,7 @@ for (const [template, expected] of [['全部召喚物技能等級#', '全部召�
     assert.equal(parser.translateStatText('+3 to Level of all Minion Skills'), expected);
     assert.notEqual(parser.translateStatText('+4 to Level of all Minion Skills'), expected);
     const response = { result: [{ item: { explicitMods: ['+3 to Level of all Minion Skills'] } }] };
-    parser.parseFetchResults(response, {}, {});
+    parser.parseFetchResults(response);
     assert.equal(response.result[0].item.explicitMods[0], `${expected} (+3 to Level of all Minion Skills)`);
 }
 assert.equal(parseMod('rune', 'rune.stat_1524834794', 'Bonded: 20% increased Damage per 15 Strength'),
@@ -179,7 +202,7 @@ for (const category of stats.result) {
         let index = 0;
         const input = entry.text.replace(/#|\{(\d+)\}/g, (_, slot) => String(17 + (slot === undefined ? index++ : Number(slot)) * 12));
         const response = { result: [{ item: { [category.id + 'Mods']: [input], extended: { hashes: { [category.id]: [[entry.id, [0]]] } } } }] };
-        realParser.parseFetchResults(response, {}, {});
+        realParser.parseFetchResults(response);
         const actual = response.result[0].item[category.id + 'Mods'][0];
         if (!template) {
             assert.equal(actual, input, `不安全模板必须保留英文: ${entry.id}`);
@@ -199,12 +222,12 @@ assert(realTranslationsChecked > 0, '真实词缀词典不能全部匹配失败'
 const metadata = JSON.parse(JSON.stringify(require('../build_dict/raw/raw_en/stats.json')));
 realParser.parseStatsData(metadata, {});
 for (const issue of audit.issues) {
-    const entry = metadata.result.flatMap(c => c.entries).find(e => e.id === issue.id);
+    const entry = metadata.result.flatMap(c => c.entries).find(e => e.id === issue.id && (e.text === issue.en || e.text.endsWith(`(${issue.en})`)));
     if (entry) assert.equal(entry.twText, undefined, `筛选器不能继续暴露不安全模板: ${issue.id}`);
 }
 const notableText = '8% increased Attack Speed per 20 Dexterity';
 const notable = { result: [{ item: { notableProperties: [{ values: [[notableText, 0]] }] } }] };
-parseFetchResults(notable, {}, {});
+parseFetchResults(notable);
 assert.equal(notable.result[0].item.notableProperties[0].values[0][0],
     `${translateStatText(notableText)} (${notableText})`);
 console.log(`✅ 模板回归验证通过：常量、范围、编号重排、负数、小数、hash、缓存、珠宝说明及 ${audit.unsafe} 条不安全模板回退`);

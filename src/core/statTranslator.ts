@@ -32,8 +32,9 @@ for (const category of (rawStats as any).result || []) {
 export function translateStatText(text: string, category?: string, hashes: string[] = []): string | null {
     if (typeof text !== 'string' || !text.trim()) return null;
     const normalized = normalizeStatText(text);
+    const bonded = /^Bonded:\s*/i.test(text.trim());
     const resolve = (candidates: Candidate[]) => {
-        const matched = candidates.filter(candidate => candidate.matcher.test(normalized));
+        const matched = candidates.filter(candidate => candidate.bonded === bonded && candidate.matcher.test(normalized));
         if (!matched.length) return { matched: false, value: null };
         // 命中了不安全模板或多个冲突译文时，不再换一组候选来绕过校验。
         if (matched.some(candidate => !candidate.template)) return { matched: true, value: null };
@@ -50,6 +51,5 @@ export function translateStatText(text: string, category?: string, hashes: strin
         if (scoped.matched) return scoped.value;
     }
     // 技能词条等可能位于独立分类。命定词条不能污染普通词条的全局匹配。
-    const bonded = /^Bonded:\s*/i.test(text.trim());
-    return resolve(all.filter(candidate => candidate.bonded === bonded)).value;
+    return resolve(all).value;
 }

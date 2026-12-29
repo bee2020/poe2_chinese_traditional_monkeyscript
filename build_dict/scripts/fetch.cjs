@@ -6,6 +6,7 @@
 const https = require('https');
 const fs = require('fs');
 const path = require('path');
+const { setTimeout: delay } = require('node:timers/promises');
 
 const RAW_EN_DIR = path.resolve(__dirname, '../raw/raw_en');
 const RAW_TW_DIR = path.resolve(__dirname, '../raw/raw_tw');
@@ -27,8 +28,10 @@ function fetchEndpoint(host, endpoint) {
             },
             timeout: 20000
         }, (res) => {
+            res.on('error', reject);
             if (res.statusCode !== 200) {
-                return reject(new Error(`HTTP ${res.statusCode} from ${url}`));
+                res.resume();
+                return reject(Object.assign(new Error(`HTTP ${res.statusCode} from ${url}`), { status: res.statusCode }));
             }
             const chunks = [];
             res.on('data', chunk => chunks.push(chunk));
@@ -46,67 +49,60 @@ function fetchEndpoint(host, endpoint) {
     });
 }
 
-async function fetchAllRaw() {
-    console.log('================================================================');
-    console.log('🚀【第 1 步：从 GGG 官方双端 API 实时拉取最新 4 大英文与繁中原版】');
-    console.log('================================================================');
+function validatePayload(json, kind) {
+    const key = kind === 'filters' ? 'filters' : 'entries';
+    if (!Array.isArray(json?.result) || !json.result.every(group => Array.isArray(group?.[key])) ||
+        !json.result.some(group => group[key].length)) {
+        throw new Error(`${kind} 返回空数据或格式异常`);
+    }
+    return json;
+}
 
-    [RAW_EN_DIR, RAW_TW_DIR].forEach(d => {
-        if (!fs.existsSync(d)) fs.mkdirSync(d, { recursive: true });
-    });
+async function download(host, api, request, wait) {
+    for (let attempt = 1; ; attempt++) {
+        try {
+            return validatePayload(await request(host, api.endpoint), api.name);
+        } catch (error) {
+            if (attempt >= 3 || (error.status && error.status < 500 && error.status !== 408)) throw error;
+            console.warn(`${host}${api.endpoint} 第 ${attempt} 次拉取失败，稍后重试：${error.message}`);
+            await wait(attempt * 3000);
+        }
+    }
+}
 
+async function fetchAllRaw({
+    request = fetchEndpoint, wait = delay,
+    requireFresh = process.env.POE2_REQUIRE_FRESH === '1',
+    directories = { en: RAW_EN_DIR, tw: RAW_TW_DIR }
+} = {}) {
     const results = { en: {}, tw: {}, provenance: [] };
-
-    // 1. 抓取国际服官方英文
-    console.log('\n🌐 正在抓取国际服官方英文数据 (pathofexile.com)...');
-    for (const api of APIS) {
-        const targetPath = path.join(RAW_EN_DIR, `${api.name}.json`);
-        try {
-            const json = await fetchEndpoint('www.pathofexile.com', api.endpoint);
-            fs.writeFileSync(targetPath, JSON.stringify(json, null, 2), 'utf8');
-            results.en[api.name] = json.result || json;
-            results.provenance.push({ language: 'en', kind: api.name, mode: 'network' });
-            console.log(`  ✅ [EN] ${api.name}.json 抓取成功`);
-        } catch (err) {
-            console.warn(`  ⚠️ [EN] ${api.name} 在线抓取受限: ${err.message}，尝试使用现有本地文件...`);
-            if (fs.existsSync(targetPath)) {
-                results.en[api.name] = JSON.parse(fs.readFileSync(targetPath, 'utf8'));
-                results.provenance.push({ language: 'en', kind: api.name, mode: 'cache' });
-                console.log(`  📦 [EN] ${api.name}.json 已载入本地缓存`);
-            } else {
-                throw err;
+    const pending = [];
+    for (const [language, host] of [['en', 'www.pathofexile.com'], ['tw', 'pathofexile.tw']]) {
+        const directory = directories[language];
+        fs.mkdirSync(directory, { recursive: true });
+        for (const api of APIS) {
+            const target = path.join(directory, api.name + '.json');
+            let json, mode = 'network';
+            try {
+                json = await download(host, api, request, wait);
+                pending.push({ target, json });
+            } catch (error) {
+                if (requireFresh || !fs.existsSync(target)) {
+                    throw new Error(`[${language}] ${api.name} 抓取失败，停止更新：${error.message}`);
+                }
+                mode = 'cache';
+                console.warn(`[${language}] ${api.name} 使用本地缓存：${error.message}`);
+                json = validatePayload(JSON.parse(fs.readFileSync(target, 'utf8')), api.name);
             }
+            results[language][api.name] = json.result;
+            results.provenance.push({ language, kind: api.name, mode });
+            console.log(`[${language}] ${api.name}.json ${mode}`);
         }
     }
-
-    // 2. 抓取台服官方繁中
-    console.log('\n🇹🇼 正在抓取台服官方繁中数据 (pathofexile.tw)...');
-    for (const api of APIS) {
-        const targetPath = path.join(RAW_TW_DIR, `${api.name}.json`);
-        try {
-            const json = await fetchEndpoint('pathofexile.tw', api.endpoint);
-            fs.writeFileSync(targetPath, JSON.stringify(json, null, 2), 'utf8');
-            results.tw[api.name] = json.result || json;
-            results.provenance.push({ language: 'tw', kind: api.name, mode: 'network' });
-            console.log(`  ✅ [TW] ${api.name}.json 抓取成功`);
-        } catch (err) {
-            console.warn(`  ⚠️ [TW] ${api.name} 在线抓取受限: ${err.message}，尝试使用现有本地文件...`);
-            if (fs.existsSync(targetPath)) {
-                results.tw[api.name] = JSON.parse(fs.readFileSync(targetPath, 'utf8'));
-                results.provenance.push({ language: 'tw', kind: api.name, mode: 'cache' });
-                console.log(`  📦 [TW] ${api.name}.json 已载入本地缓存`);
-            } else {
-                throw err;
-            }
-        }
+    // 所有端点校验通过后再写入，避免网络中断留下半批原始数据。
+    for (const { target, json } of pending) {
+        fs.writeFileSync(target, JSON.stringify(json, null, 2), 'utf8');
     }
-
-    console.log('\n================================================================');
-    console.log('🎉 官方 4 大原始 JSON 全部就绪！');
-    console.log(`  - 英文原件: raw/raw_en/ [items.json, stats.json, static.json, filters.json]`);
-    console.log(`  - 繁中原件: raw/raw_tw/ [items.json, stats.json, static.json, filters.json]`);
-    console.log('================================================================\n');
-
     return results;
 }
 

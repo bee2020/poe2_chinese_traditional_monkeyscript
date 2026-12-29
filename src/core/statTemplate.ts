@@ -20,6 +20,12 @@ export function normalizeStatText(text: string): string {
         .replace(/\s+/g, ' ').trim();
 }
 
+// 模板匹配可去掉命定前缀，字典身份必须保留它，避免与普通词缀碰撞。
+export function statKey(id: string, text: string): string {
+    const raw = text.trim();
+    return JSON.stringify([id, /^Bonded:/i.test(raw), normalizeStatText(raw)]);
+}
+
 const variablePattern = /\{(\d+)\}/g;
 const numericPattern = '[+-]?(?:\\d+(?:\\.\\d+)?|\\.\\d+)';
 const escapeRegex = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');

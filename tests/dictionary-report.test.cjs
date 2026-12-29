@@ -1,11 +1,35 @@
 const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
+const { fetchAllRaw } = require('../build_dict/scripts/fetch.cjs');
 const { summarizeItems, summarizeFilters } = require('../build_dict/scripts/utils/report_util.cjs');
 const { buildFilters } = require('../build_dict/scripts/builders/build_filters.cjs');
+const { verifiedItem } = require('../build_dict/scripts/fallback/fallback_items.cjs');
 const { buildItems } = require('../build_dict/scripts/builders/build_items.cjs');
 const { extractBilingualMods } = require('../build_dict/scripts/fallback/fallback_stats.cjs');
 const { takeDictSnapshot, compareSnapshots, generateDiffAndChangelog, extractMap, diffMaps, restoreBaseline } = require('../build_dict/scripts/diff.cjs');
+
+async function checkDownloads(directories) {
+    const options = { directories, requireFresh: true, wait: async () => {} };
+    const valid = endpoint => ({ result: [{ [endpoint.endsWith('/filters') ? 'filters' : 'entries']: [{ id: 'test' }] }] });
+    let attempts = 0;
+    const fresh = await fetchAllRaw({ ...options, request: async (_, endpoint) => {
+        if (++attempts === 1) throw Object.assign(new Error('临时故障'), { status: 503 });
+        return valid(endpoint);
+    } });
+    assert.equal(attempts, 9);
+    assert.equal(fresh.provenance.filter(row => row.mode === 'network').length, 8);
+
+    const invalidLast = async (host, endpoint) => {
+        if (host === 'pathofexile.tw' && endpoint.endsWith('/filters')) return { result: [] };
+        return { ...valid(endpoint), changed: true };
+    };
+    await assert.rejects(fetchAllRaw({ ...options, request: invalidLast }), /tw.*filters.*空数据/);
+    const first = JSON.parse(fs.readFileSync(path.join(directories.en, 'items.json'), 'utf8'));
+    assert(!first.changed, '末尾请求失败时不能覆盖之前的原始数据');
+    const local = await fetchAllRaw({ ...options, request: invalidLast, requireFresh: false });
+    assert.deepEqual(local.provenance.filter(row => row.mode === 'cache'), [{ language: 'tw', kind: 'filters', mode: 'cache' }]);
+}
 
 async function run() {
     const root = path.resolve(__dirname, '../temp');
@@ -16,6 +40,7 @@ async function run() {
     const write = (dir, kind, data) => fs.writeFileSync(path.join(dir, `${kind}.json`), JSON.stringify(data), 'utf8');
     const read = kind => JSON.parse(fs.readFileSync(path.join(dirs.dict, `${kind}.json`), 'utf8'));
     try {
+        await checkDownloads(dirs);
         const counts = summarizeItems([{ id: 'x', entries: [
             { type: '[DNT] hidden' }, { type: 'Ring', name: 'Name', zh_tw: { type: '戒指', name: 'Name' } },
             { type: 'Sword', zh_tw: { type: '劍' } }, { type: 'Unknown' }
@@ -57,17 +82,33 @@ async function run() {
             { type: '[DNT] hidden' }, { type: '' }, { type: 'Ring', name: 'Famous' },
             { type: 'Sword', name: 'Unlisted' }, { type: 'Unknown' }
         ] }] });
+        const detail = (base, name, lang) => {
+            const tw = lang === 'tw';
+            const fields = [['Type', 'Metadata/Items/' + base], ['Icon', 'Art/' + base], ['DropLevel', '15'],
+                ['BaseType', base], ...(tw ? [['BaseType', base === 'Ring' ? '戒指' : '劍']] : [])];
+            const title = name || (tw ? '戒指' : base);
+            return '<title>' + title + ' - PoE2DB</title>' + fields.map(([key, value]) =>
+                '<div class="name">' + key + '<span></span></div><div class="value">' + value + '</div>').join('');
+        };
+        const usRing = detail('Ring', '', 'us'), twRing = detail('Ring', '', 'tw');
+        assert.equal(verifiedItem(usRing, twRing, { type: 'Ring' }, 'type'), '戒指');
+        for (const token of ['Metadata/Items/Ring', 'Art/Ring', '>15<', '>Ring<']) {
+            assert.equal(verifiedItem(usRing, twRing.replace(token, '>other<'), { type: 'Ring' }, 'type'), null);
+        }
+        assert.equal(verifiedItem(usRing, '<title>戒指</title>', { type: 'Ring' }, 'type'), null);
         const calls = [];
         const services = {
             fetchLatestAutocompleteJson: async () => [{ value: 'Famous', label: '名器' }, { value: 'Sword', label: '劍' }],
             httpGet: async url => {
                 calls.push(url);
-                if (url.endsWith('/Ring')) return { statusCode: 200, body: '<title>戒指 - PoE2DB</title>' };
-                if (url.endsWith('/Unlisted')) return { statusCode: 200, body: '<title>無名 - 流亡黯道</title>' };
+                const lang = url.includes('/us/') ? 'us' : 'tw';
+                if (url.endsWith('/Ring')) return { statusCode: 200, body: detail('Ring', '', lang) };
+                if (url.endsWith('/Unlisted')) return { statusCode: 200, body: detail('Sword', lang === 'us' ? 'Unlisted' : '無名', lang) };
                 return { statusCode: 404 };
             }
         };
         const items = await buildItems(dirs.en, dirs.tw, dirs.dict, services);
+        for (const lang of ['us', 'tw']) assert(calls.some(url => url.endsWith('/' + lang + '/Ring')));
         assert.equal(items.complete, 2); assert.equal(items.partial, 0);
         assert.equal(items.excluded, 2); assert.equal(items.missing, 1);
         assert(calls.some(url => url.endsWith('/Ring')), '只翻译名称的物品必须继续补全基底');

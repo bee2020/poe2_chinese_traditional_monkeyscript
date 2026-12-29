@@ -1,5 +1,6 @@
+const { parseDetailFields } = require('./poe2db_client.cjs');
 const { cleanAndToSign } = require('../utils/clean_util.cjs');
-const { normalizeStatText, compileStatTemplate } = require('../../../scripts/stat-template-tools.cjs');
+const { normalizeStatText, compileStatTemplate, statKey } = require('../../../scripts/stat-template-tools.cjs');
 const plain = value => cleanAndToSign(value).replace(/&nbsp;/g, ' ').replace(/&#0*39;|&apos;/g, "'");
 const escape = value => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
@@ -10,7 +11,7 @@ function markedValues(html) {
     for (const match of html.matchAll(/<\/?span\b[^>]*>/gi)) {
         const closing = /^<\//.test(match[0]);
         if (start === -1) {
-            if (!closing && /class=["']mod-value["']/i.test(match[0])) {
+            if (!closing && /class=["'][^"']*\bmod-value\b[^"']*["']/i.test(match[0])) {
                 start = match.index; content = match.index + match[0].length; depth = 1;
             }
         } else {
@@ -53,9 +54,51 @@ function cards(html) {
     return result;
 }
 
+// 构建器读到的是 ModsView 的 JSON，浏览器中则可能是已渲染的 tr。
+// 即时编号只参与当前页面内的配对，不能进入持久化 evidence。
+function tableRows(html) {
+    const rows = new Map();
+    function add(anchor, body, family = '', bonded = false) {
+        if (!anchor || typeof body !== 'string' || anchor.includes('{{')) return;
+        if (rows.has(anchor)) { rows.set(anchor, null); return; }
+        const value = markedValues(body.replace(/<span\b[^>]*class=["'][^"']*\bbadge\b[^"']*["'][^>]*>[\s\S]*?<\/span>/gi, ''));
+        if (value?.text) rows.set(anchor, { value, family, bonded: bonded || /^\s*Bonded:/i.test(plain(body)) });
+    }
+    for (const row of html.matchAll(/<tr\b([^>]*)>([\s\S]*?)<\/tr>/gi)) {
+        const codes = [...row[0].matchAll(/\bdata-code=["']([^"']+)["']/gi)];
+        if (codes.length !== 1) continue;
+        const cells = [...row[2].matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map(m => m[1]);
+        const marked = cells.filter(cell => /\bmod-value\b/.test(cell));
+        if (marked.length === 1) add(codes[0][1], marked[0]);
+    }
+    if (rows.size) return rows;
+    for (const block of html.matchAll(/new\s+ModsView\s*\(\s*(\{[\s\S]*?\})\s*\)\s*;/g)) {
+        let groups;
+        try { groups = JSON.parse(block[1]); } catch { continue; }
+        for (const [kind, records] of Object.entries(groups)) {
+            if (!Array.isArray(records)) continue;
+            for (const row of records) {
+                if (!row?.str || typeof row.str !== 'string') continue;
+                const family = JSON.stringify([kind, row.ModFamilyList, row.ModGenerationTypeID, row.Level]);
+                add(row.Code || row.hover, row.str, family, kind === 'bonded');
+            }
+        }
+    }
+    return rows;
+}
+
 function extractEvidence(usHtml, twHtml, source) {
     const us = cards(usHtml), tw = cards(twHtml), pairs = [];
-    for (const [key, en] of us) if (tw.has(key)) pairs.push({ key, en, tw: tw.get(key), source });
+    for (const [key, en] of us) if (tw.has(key)) {
+        pairs.push({ key, en, tw: tw.get(key), source, bonded: JSON.parse(key)[1] === 'bondedMod' });
+    }
+    const target = tableRows(twHtml);
+    for (const [anchor, row] of tableRows(usHtml)) {
+        const other = target.get(anchor);
+        if (!row || !other || row.family !== other.family) continue;
+        const key = JSON.stringify(['table', row.family, row.value.text]);
+        pairs.push({ key, source, en: row.value, tw: other.value, bonded: row.bonded });
+    }
     return pairs;
 }
 
@@ -100,7 +143,9 @@ function projectTemplate(english, pair) {
 function resolveEvidence(english, pairs) {
     const found = pairs.map(pair => projectTemplate(english, pair)).filter(Boolean);
     const translations = new Set(found.map(value => value.template));
-    return translations.size === 1 ? found[0] : null;
+    if (translations.size !== 1) return null;
+    // 网络任务完成顺序不决定持久化的来源页面。
+    return found.sort((a, b) => JSON.stringify(a.evidence).localeCompare(JSON.stringify(b.evidence)))[0];
 }
 
 async function resolveNames(entries, httpGet) {
@@ -110,11 +155,15 @@ async function resolveNames(entries, httpGet) {
         const urls = [`https://poe2db.tw/us/${slug}`, `https://poe2db.tw/tw/${slug}`];
         const pages = await Promise.all(urls.map(url => httpGet(url)));
         if (pages.some(page => page.statusCode !== 200 || typeof page.body !== 'string')) continue;
+        if (pages.some(page => (page.body.match(/>PassiveSkillsHash</gi) || []).length !== 1)) continue;
         const names = pages.map(page => plain(page.body.match(/<meta\b[^>]*property=["']og:title["'][^>]*content=["']([^"']*)["']/i)?.[1] || ''));
-        const ids = pages.map(page => plain(page.body.match(/<tr><td>ID<\/td><td>([\s\S]*?)<\/td><\/tr>/i)?.[1] || ''));
-        const hashes = pages.map(page => page.body.match(/<tr><td>PassiveSkillsHash<\/td><td>(\d+)<\/td><\/tr>/i)?.[1]);
+        const fields = pages.map(page => parseDetailFields(page.body));
+        const unique = (data, field) => data.get(field)?.size === 1 ? [...data.get(field)][0] : null;
+        const ids = fields.map(data => unique(data, 'ID'));
+        const hashes = fields.map(data => unique(data, 'PassiveSkillsHash'));
+        if (!/^\d+$/.test(hashes[0])) continue;
         if (names[0] !== entry.text || !/[\u3400-\u9fff]/.test(names[1]) || !ids[0] || ids[0] !== ids[1] || !hashes[0] || hashes[0] !== hashes[1]) continue;
-        result.set(entry.id, { text: names[1], source: 'poe2db_verified_name', evidence: { urls, passiveId: ids[0], hash: hashes[0] } });
+        result.set(statKey(entry.id, entry.text), { text: names[1], source: 'poe2db_verified_name', evidence: { urls, passiveId: ids[0], hash: hashes[0] } });
     }
     return result;
 }

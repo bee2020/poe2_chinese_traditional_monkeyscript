@@ -16,9 +16,25 @@ assert(distContent.length <= 2097152, `编译产物体积超出 Greasy Fork 2,09
 assert(distContent.includes('// ==UserScript=='), '缺少 UserScript Header 开头');
 assert(distContent.includes('// ==/UserScript=='), '缺少 UserScript Header 结尾');
 assert(distContent.includes('@name         POE2-Trade-Traditional-Chinese'), '主脚本名称未正确写入');
-assert(distContent.includes('@name:zh-TW   POE2 trade 繁體優化增強版'), '繁体本地化名称未正确写入');
 assert(distContent.includes('@match        https://www.pathofexile.com/trade2*'), '缺少 match 规则');
 
+const meta = fs.readFileSync(path.join(__dirname, 'dist/poe_trade.meta.js'), 'utf8').replace(/\r\n/g, '\n');
+assert.strictEqual(meta, distContent.replace(/\r\n/g, '\n').split('// ==/UserScript==')[0] + '// ==/UserScript==\n');
+assert.match(meta, /^\/\/ @namespace\s+http:\/\/tampermonkey\.net\/$/m);
+assert.match(meta, /^\/\/ @description\s+[A-Za-z]/m);
+for (const locale of ['zh-CN', 'zh-TW']) {
+    for (const key of ['name', 'description']) {
+        assert.match(meta, new RegExp('^// @' + key + ':' + locale + '[ \\t]+\\S', 'm'));
+    }
+}
+assert.strictEqual(meta.match(/@supportURL\s+(\S+)/)?.[1], 'https://github.com/bee2020/poe2_chinese_traditional_monkeyscript/issues');
+assert(!/127\.0\.0\.1:29899|\/api\/trade2\/(?:settings|whisper)|whisperMap|whisper_token|applyAutoLg|應用倉庫物品定位|GM_xmlhttpRequest/.test(distContent), '发布文件包含已移除的仓库定位相关代码');
+require('./scripts/build-description.cjs').buildDescriptions({ check: true });
+const updateRoot = 'https://raw.githubusercontent.com/bee2020/poe2_chinese_traditional_monkeyscript/main/dist/';
+assert.strictEqual(meta.match(/@updateURL\s+(\S+)/)?.[1], updateRoot + 'poe_trade.meta.js');
+assert.strictEqual(meta.match(/@downloadURL\s+(\S+)/)?.[1], updateRoot + 'poe_trade.user.js');
+assert.strictEqual(meta.match(/@version\s+(\d+\.\d+\.\d+)(?:\.\d{8}(?:\.\d+)?)?$/m)?.[1], require('./package.json').version);
+require('./tests/userscript-version.test.cjs');
 console.log('✅ [2/5] UserScript Header 规范性验证通过');
 
 // 3. 验证严禁手写死字典策略 (绝对消灭 typeTransMap.json 和 allocates.json)
@@ -51,8 +67,11 @@ assert(totalEquipNames > 100, 'items.json 动态暗金名称提取数量过低�
 const getAllocates = data => data.result.flatMap(group => group.entries || [])
     .filter(entry => entry.id?.startsWith('enchant.stat_2954116742|'));
 const officialEn = getAllocates(require('./build_dict/raw/raw_en/stats.json'));
-const officialTw = new Map(getAllocates(require('./build_dict/raw/raw_tw/stats.json'))
-    .map(entry => [entry.id, entry.text]));
+const officialTw = new Map();
+for (const entry of getAllocates(require('./build_dict/raw/raw_tw/stats.json'))) {
+    if (!officialTw.has(entry.id)) officialTw.set(entry.id, new Set());
+    officialTw.get(entry.id).add(entry.text);
+}
 const builtAllocates = getAllocates(statsJson);
 assert(officialEn.length > 0 && officialTw.size > 0, '官方涂油数据为空');
 assert.deepStrictEqual(
@@ -66,7 +85,8 @@ let officialPairs = 0;
 for (const entry of builtAllocates) {
     const enRaw = entry.text || '';
     const twRaw = entry.zh_tw?.text || '';
-    const officialText = officialTw.get(entry.id);
+    const candidates = officialTw.get(entry.id);
+    const officialText = candidates?.size === 1 ? [...candidates][0] : null;
     if (officialText && officialText !== enRaw) {
         assert.strictEqual(twRaw, officialText, `官方涂油翻译不一致: ${entry.id}`);
         officialPairs++;
@@ -74,11 +94,12 @@ for (const entry of builtAllocates) {
     const enName = enRaw.replace(/^Allocates\s+/i, '').replace(/\[[^|\]]*\||[\][]/g, '').trim();
     const twName = twRaw.replace(/^配置\s*/i, '').replace(/\[[^|\]]*\||[\][]/g, '').trim();
     if (enName && twName) {
-        dynamicAllocates.set(enName, twName);
+        const old = dynamicAllocates.get(enName);
+        dynamicAllocates.set(enName, old !== undefined && old !== twName ? null : twName);
     }
 }
 assert(officialPairs > 0, '缺少官方双语涂油词条');
-console.log(`  - 动态从 stats.json 提取官方附魔词条: ${builtAllocates.length} 条, 唯一天赋映射: ${dynamicAllocates.size} 条`);
+console.log(`  - 动态从 stats.json 提取官方附魔词条: ${builtAllocates.length} 条, 无冲突天赋名称: ${[...dynamicAllocates.values()].filter(Boolean).length} 条`);
 assert.strictEqual(dynamicAllocates.get('Beef'), '壯漢', 'Beef 涂油翻译验证失败！');
 assert.strictEqual(dynamicAllocates.get('Breath of Ice'), '寒冰之息', 'Breath of Ice 涂油翻译验证失败！');
 assert.strictEqual(dynamicAllocates.get('Icebreaker'), '破冰者', 'Icebreaker 涂油翻译验证失败！');
@@ -96,6 +117,10 @@ console.log('✅ [5/5] 繁体基础属性与需求字典验证 100% 通过');
 
 require('./tests/stat-template.test.cjs');
 require('./tests/item-name.test.cjs');
-require('./tests/dictionary-report.test.cjs')().then(() => require('./tests/passive-description.test.cjs')()).then(() => require('./tests/stat-evidence.test.cjs')()).then(() => {
-    console.log('\n✅ 自动检查通过；浏览器页面交互仍需安装油猴脚本验证。\n');
-}).catch(error => { console.error(error); process.exitCode = 1; });
+require('./tests/dictionary-report.test.cjs')()
+    .then(require('./tests/passive-description.test.cjs'))
+    .then(require('./tests/stat-evidence.test.cjs'))
+    .then(require('./tests/translation-toggle.test.cjs'))
+    .then(() => {
+        console.log('\n✅ 自动检查通过；浏览器页面交互仍需安装油猴脚本验证。\n');
+    }).catch(error => { console.error(error); process.exitCode = 1; });

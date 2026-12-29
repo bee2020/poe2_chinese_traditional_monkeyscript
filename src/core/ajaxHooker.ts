@@ -7,7 +7,7 @@ export const ajaxHooker: any = function() {
         hookFns: [],
         filters: []
     };
-    const win = window.unsafeWindow || document.defaultView || window;
+    const win = typeof unsafeWindow !== 'undefined' ? unsafeWindow : (window.unsafeWindow || document.defaultView || window);
     let winAh = win.__ajaxHooker;
     const resProto = win.Response.prototype;
     const xhrResponses = ['response', 'responseText', 'responseXML'];
@@ -209,6 +209,7 @@ export const ajaxHooker: any = function() {
                 if (ah.proxyXhr.readyState === 4 && ah.request && typeof ah.request.response === 'function') {
                     const response: any = {
                         finalUrl: ah.proxyXhr.responseURL,
+                        responseType: ah.originalXhr.responseType,
                         status: ah.proxyXhr.status,
                         responseHeaders: parseHeaders(ah.proxyXhr.getAllResponseHeaders())
                     };

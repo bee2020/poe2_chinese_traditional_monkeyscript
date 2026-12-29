@@ -17768,7 +17768,11 @@
         }
       },
       {
-        "type": "Aldur's Legacy"
+        "type": "Aldur's Legacy",
+        "zh_tw": {
+          "type": "阿德爾的傳承",
+          "source": "cache"
+        }
       },
       {
         "type": "Aldur's Saga",
@@ -30602,9 +30606,9 @@
         },
         "zh_tw": {
           "type": "輻照碑牌",
-          "name": "鮮血祝聖 輻照碑牌",
-          "text": "鮮血祝聖 輻照碑牌 輻照碑牌",
-          "source": "poe2db_crawler"
+          "name": "Anoint in Blood",
+          "text": "Anoint in Blood 輻照碑牌",
+          "source": "poe2db_partial"
         }
       },
       {
