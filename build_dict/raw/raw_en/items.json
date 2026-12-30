@@ -10470,6 +10470,9 @@
           "type": "Greater Charging Rune"
         },
         {
+          "type": "Lesser Charging Rune"
+        },
+        {
           "type": "Charging Rune"
         },
         {
@@ -16541,6 +16544,14 @@
           }
         },
         {
+          "type": "Chain Flail",
+          "text": "INCOMPLETE Chain Flail",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Light Halberd",
           "text": "INCOMPLETE Light Halberd",
           "name": "INCOMPLETE",
@@ -16557,16 +16568,8 @@
           }
         },
         {
-          "type": "Corroded Longsword",
-          "text": "INCOMPLETE Corroded Longsword",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Chain Flail",
-          "text": "INCOMPLETE Chain Flail",
+          "type": "Splintered Flail",
+          "text": "INCOMPLETE Splintered Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16575,6 +16578,14 @@
         {
           "type": "Bearded Axe",
           "text": "INCOMPLETE Bearded Axe",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Corroded Longsword",
+          "text": "INCOMPLETE Corroded Longsword",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16597,8 +16608,8 @@
           }
         },
         {
-          "type": "Splintered Flail",
-          "text": "INCOMPLETE Splintered Flail",
+          "type": "Arched Greataxe",
+          "text": "INCOMPLETE Arched Greataxe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16631,14 +16642,6 @@
         {
           "type": "Bastard Sword",
           "text": "INCOMPLETE Bastard Sword",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Arched Greataxe",
-          "text": "INCOMPLETE Arched Greataxe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -17031,16 +17034,16 @@
           }
         },
         {
-          "type": "Runemastered Runic Fork",
-          "text": "Runeseeker's Call Runemastered Runic Fork",
+          "type": "Runic Fork",
+          "text": "Runeseeker's Call Runic Fork",
           "name": "Runeseeker's Call",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runic Fork",
-          "text": "Runeseeker's Call Runic Fork",
+          "type": "Runemastered Runic Fork",
+          "text": "Runeseeker's Call Runemastered Runic Fork",
           "name": "Runeseeker's Call",
           "flags": {
             "unique": true

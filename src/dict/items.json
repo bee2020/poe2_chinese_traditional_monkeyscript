@@ -19994,6 +19994,13 @@
         }
       },
       {
+        "type": "Lesser Charging Rune",
+        "zh_tw": {
+          "type": "低階充能符文",
+          "source": "poe2db"
+        }
+      },
+      {
         "type": "Lesser Desert Rune",
         "zh_tw": {
           "type": "低階沙漠符文",

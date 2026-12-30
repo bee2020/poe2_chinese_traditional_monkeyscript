@@ -750,7 +750,11 @@
         {
           "id": "explicit.stat_1027907703",
           "text": "Empowered Spells are Corrupting",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "Empowered Spells are Corrupting",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1028592286",
@@ -14275,6 +14279,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|25823",
+          "text": "Allocates Rongokurai's Grace",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置隆格庫萊的優雅",
+            "source": "official_core"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|25971",
           "text": "Allocates Tenfold Attacks",
           "type": "explicit",
@@ -20085,7 +20098,7 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置灼熱打擊",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
@@ -25654,7 +25667,7 @@
           "type": "explicit",
           "zh_tw": {
             "text": "導雷",
-            "source": "poe2db_verified_name",
+            "source": "poe2db_verified_cache",
             "evidence": {
               "urls": [
                 "https://poe2db.tw/us/Conduit",
@@ -25707,7 +25720,7 @@
           "type": "explicit",
           "zh_tw": {
             "text": "心靈永止",
-            "source": "poe2db_verified_name",
+            "source": "poe2db_verified_cache",
             "evidence": {
               "urls": [
                 "https://poe2db.tw/us/Heartstopper",
@@ -25724,7 +25737,7 @@
           "type": "explicit",
           "zh_tw": {
             "text": "幻景綠洲",
-            "source": "poe2db_verified_name",
+            "source": "poe2db_verified_cache",
             "evidence": {
               "urls": [
                 "https://poe2db.tw/us/Oasis",
@@ -25786,7 +25799,7 @@
           "type": "explicit",
           "zh_tw": {
             "text": "守護",
-            "source": "poe2db_verified_name",
+            "source": "poe2db_verified_cache",
             "evidence": {
               "urls": [
                 "https://poe2db.tw/us/Bulwark",
@@ -38257,7 +38270,7 @@
           "type": "fractured",
           "zh_tw": {
             "text": "範圍內小型天賦也會賦予 增加#%劍的傷害",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
@@ -43544,6 +43557,15 @@
           }
         },
         {
+          "id": "fractured.stat_2954116742|37619",
+          "text": "Allocates Rhythm of Fire",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "配置火焰節奏",
+            "source": "official_core"
+          }
+        },
+        {
           "id": "fractured.stat_2954116742|37742",
           "text": "Allocates Shuriken ",
           "type": "fractured",
@@ -48198,7 +48220,7 @@
           "type": "fractured",
           "zh_tw": {
             "text": "範圍內小型天賦也會賦予 召喚物增加#%最大生命",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
@@ -50085,7 +50107,11 @@
         {
           "id": "crafted.stat_1027907703",
           "text": "Empowered Spells are Corrupting",
-          "type": "crafted"
+          "type": "crafted",
+          "zh_tw": {
+            "text": "Empowered Spells are Corrupting",
+            "source": "official"
+          }
         },
         {
           "id": "crafted.stat_1028592286",
@@ -53189,6 +53215,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|25823",
+          "text": "Allocates Rongokurai's Grace",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置隆格庫萊的優雅",
+            "source": "official_core"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|25971",
           "text": "Allocates Tenfold Attacks",
           "type": "crafted",
@@ -54022,7 +54057,7 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置守護神器",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
@@ -58972,7 +59007,7 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置灼熱打擊",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
@@ -60170,7 +60205,7 @@
           "type": "crafted",
           "zh_tw": {
             "text": "增加#%法術所造成之穿刺的幅度",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
@@ -71650,12 +71685,7 @@
           "type": "augment",
           "zh_tw": {
             "text": "如果你會獲得一顆耐力球，改為由你存在中的友方獲得該能量球",
-            "template": "如果你會獲得一顆耐力球，改為由你存在中的友方獲得該能量球",
-            "source": "poe2db_verified_html",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Allies",
-              "key": "[\"Idol_of_Oak\",\"implicitMod\",\"Sceptres\",[]]"
-            }
+            "source": "official"
           }
         },
         {
@@ -73425,13 +73455,8 @@
           "text": "Bonded: #% increased Armour if you've consumed an Endurance Charge Recently",
           "type": "augment",
           "zh_tw": {
-            "text": "若你近期有消耗一顆耐力球，增加#%護甲值",
-            "template": "若你近期有消耗一顆耐力球，增加{0}%護甲值",
-            "source": "poe2db_verified_html",
-            "evidence": {
-              "url": "https://poe2db.tw/us/Allies",
-              "key": "[\"Idol_of_Oak\",\"bondedMod\",\"Sceptres\",[]]"
-            }
+            "text": "命定: 若你近期有消耗一顆耐力球，增加#%護甲值",
+            "source": "official"
           }
         },
         {
