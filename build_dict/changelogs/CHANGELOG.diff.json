@@ -2,37 +2,22 @@
   "baselineAvailable": true,
   "changes": {
     "items": {
-      "added": [
-        {
-          "key": "[\"entry\",\"currency\",[\"Lesser Charging Rune\",\"\"]]",
-          "desc": "[currency] Lesser Charging Rune",
-          "original": {
-            "type": "Lesser Charging Rune"
-          },
-          "translation": {
-            "type": "低階充能符文"
-          },
-          "metadata": {
-            "source": "poe2db"
-          },
-          "occurrences": 1
-        }
-      ],
+      "added": [],
       "removed": [],
       "modified": []
     },
     "stats": {
       "added": [
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|25823\"]",
-          "desc": "[crafted] Allocates Rongokurai's Grace",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|56959\"]",
+          "desc": "[crafted] Allocates Groundbreaking",
           "original": {
-            "id": "crafted.stat_2954116742|25823",
-            "text": "Allocates Rongokurai's Grace",
+            "id": "crafted.stat_2954116742|56959",
+            "text": "Allocates Groundbreaking",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置隆格庫萊的優雅"
+            "text": "配置撼地"
           },
           "metadata": {
             "source": "official_core"
@@ -40,15 +25,31 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|25823\"]",
-          "desc": "[explicit] Allocates Rongokurai's Grace",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|6475\"]",
+          "desc": "[crafted] Allocates Vial of Blood",
           "original": {
-            "id": "explicit.stat_2954116742|25823",
-            "text": "Allocates Rongokurai's Grace",
+            "id": "crafted.stat_2954116742|6475",
+            "text": "Allocates Vial of Blood",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置鮮血之瓶"
+          },
+          "metadata": {
+            "source": "official_core"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|56959\"]",
+          "desc": "[explicit] Allocates Groundbreaking",
+          "original": {
+            "id": "explicit.stat_2954116742|56959",
+            "text": "Allocates Groundbreaking",
             "type": "explicit"
           },
           "translation": {
-            "text": "配置隆格庫萊的優雅"
+            "text": "配置撼地"
           },
           "metadata": {
             "source": "official_core"
@@ -56,15 +57,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_2954116742|37619\"]",
-          "desc": "[fractured] Allocates Rhythm of Fire",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|6475\"]",
+          "desc": "[explicit] Allocates Vial of Blood",
           "original": {
-            "id": "fractured.stat_2954116742|37619",
-            "text": "Allocates Rhythm of Fire",
-            "type": "fractured"
+            "id": "explicit.stat_2954116742|6475",
+            "text": "Allocates Vial of Blood",
+            "type": "explicit"
           },
           "translation": {
-            "text": "配置火焰節奏"
+            "text": "配置鮮血之瓶"
           },
           "metadata": {
             "source": "official_core"
@@ -75,162 +76,17 @@
       "removed": [],
       "modified": [
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_1027907703\"]",
-          "desc": "[crafted] Empowered Spells are Corrupting",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_1629698196\"]",
+          "desc": "[explicit] Gain #% of Damage as Extra Lightning Damage against Frozen targets",
           "fields": [
             "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[crafted] Empowered Spells are Corrupting",
+            "desc": "[explicit] Gain #% of Damage as Extra Lightning Damage against Frozen targets",
             "original": {
-              "id": "crafted.stat_1027907703",
-              "text": "Empowered Spells are Corrupting",
-              "type": "crafted"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[crafted] Empowered Spells are Corrupting",
-            "original": {
-              "id": "crafted.stat_1027907703",
-              "text": "Empowered Spells are Corrupting",
-              "type": "crafted"
-            },
-            "translation": {
-              "text": "Empowered Spells are Corrupting"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|31925\"]",
-          "desc": "[crafted] Allocates Warding Fetish",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[crafted] Allocates Warding Fetish",
-            "original": {
-              "id": "crafted.stat_2954116742|31925",
-              "text": "Allocates Warding Fetish",
-              "type": "crafted"
-            },
-            "translation": {
-              "text": "配置守護神器"
-            },
-            "metadata": {
-              "source": "official_core"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[crafted] Allocates Warding Fetish",
-            "original": {
-              "id": "crafted.stat_2954116742|31925",
-              "text": "Allocates Warding Fetish",
-              "type": "crafted"
-            },
-            "translation": {
-              "text": "配置守護神器"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|6544\"]",
-          "desc": "[crafted] Allocates Burning Strikes",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[crafted] Allocates Burning Strikes",
-            "original": {
-              "id": "crafted.stat_2954116742|6544",
-              "text": "Allocates Burning Strikes",
-              "type": "crafted"
-            },
-            "translation": {
-              "text": "配置灼熱打擊"
-            },
-            "metadata": {
-              "source": "official_core"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[crafted] Allocates Burning Strikes",
-            "original": {
-              "id": "crafted.stat_2954116742|6544",
-              "text": "Allocates Burning Strikes",
-              "type": "crafted"
-            },
-            "translation": {
-              "text": "配置灼熱打擊"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_4259875040\"]",
-          "desc": "[crafted] #% increased Magnitude of Impales inflicted with Spells",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[crafted] #% increased Magnitude of Impales inflicted with Spells",
-            "original": {
-              "id": "crafted.stat_4259875040",
-              "text": "#% increased Magnitude of Impales inflicted with Spells",
-              "type": "crafted"
-            },
-            "translation": {
-              "text": "增加#%法術所造成之穿刺的幅度"
-            },
-            "metadata": {
-              "source": "official_core"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[crafted] #% increased Magnitude of Impales inflicted with Spells",
-            "original": {
-              "id": "crafted.stat_4259875040",
-              "text": "#% increased Magnitude of Impales inflicted with Spells",
-              "type": "crafted"
-            },
-            "translation": {
-              "text": "增加#%法術所造成之穿刺的幅度"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_1027907703\"]",
-          "desc": "[explicit] Empowered Spells are Corrupting",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Empowered Spells are Corrupting",
-            "original": {
-              "id": "explicit.stat_1027907703",
-              "text": "Empowered Spells are Corrupting",
+              "id": "explicit.stat_1629698196",
+              "text": "Gain #% of Damage as Extra Lightning Damage against Frozen targets",
               "type": "explicit"
             },
             "translation": {},
@@ -238,14 +94,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[explicit] Empowered Spells are Corrupting",
+            "desc": "[explicit] Gain #% of Damage as Extra Lightning Damage against Frozen targets",
             "original": {
-              "id": "explicit.stat_1027907703",
-              "text": "Empowered Spells are Corrupting",
+              "id": "explicit.stat_1629698196",
+              "text": "Gain #% of Damage as Extra Lightning Damage against Frozen targets",
               "type": "explicit"
             },
             "translation": {
-              "text": "Empowered Spells are Corrupting"
+              "text": "對冰凍目標獲得等同於#%傷害的額外閃電傷害"
             },
             "metadata": {
               "source": "official"
@@ -254,35 +110,66 @@
           }
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|6544\"]",
-          "desc": "[explicit] Allocates Burning Strikes",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_286272493\"]",
+          "desc": "[explicit] Map contains Gorian, the Moving Earth and many packs of their brood of vermin",
           "fields": [
+            "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[explicit] Allocates Burning Strikes",
+            "desc": "[explicit] Map contains Gorian, the Moving Earth and many packs of their brood of vermin",
             "original": {
-              "id": "explicit.stat_2954116742|6544",
-              "text": "Allocates Burning Strikes",
+              "id": "explicit.stat_286272493",
+              "text": "Map contains Gorian, the Moving Earth and many packs of their brood of vermin",
               "type": "explicit"
             },
-            "translation": {
-              "text": "配置灼熱打擊"
-            },
-            "metadata": {
-              "source": "official_core"
-            },
+            "translation": {},
+            "metadata": {},
             "occurrences": 1
           },
           "after": {
-            "desc": "[explicit] Allocates Burning Strikes",
+            "desc": "[explicit] Map contains Gorian, the Moving Earth and many packs of their brood of vermin",
             "original": {
-              "id": "explicit.stat_2954116742|6544",
-              "text": "Allocates Burning Strikes",
+              "id": "explicit.stat_286272493",
+              "text": "Map contains Gorian, the Moving Earth and many packs of their brood of vermin",
               "type": "explicit"
             },
             "translation": {
-              "text": "配置灼熱打擊"
+              "text": "Map contains Gorian, the Moving Earth and many packs of their brood of vermin"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_3289741000\"]",
+          "desc": "[explicit] Map contains an additional Bloodbound Rogue Exile",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[explicit] Map contains an additional Bloodbound Rogue Exile",
+            "original": {
+              "id": "explicit.stat_3289741000",
+              "text": "Map contains an additional Bloodbound Rogue Exile",
+              "type": "explicit"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[explicit] Map contains an additional Bloodbound Rogue Exile",
+            "original": {
+              "id": "explicit.stat_3289741000",
+              "text": "Map contains an additional Bloodbound Rogue Exile",
+              "type": "explicit"
+            },
+            "translation": {
+              "text": "Map contains an additional Bloodbound Rogue Exile"
             },
             "metadata": {
               "source": "official"
@@ -315,7 +202,7 @@
               }
             },
             "metadata": {
-              "source": "poe2db_verified_name"
+              "source": "poe2db_verified_cache"
             },
             "occurrences": 1
           },
@@ -338,7 +225,7 @@
               }
             },
             "metadata": {
-              "source": "poe2db_verified_cache"
+              "source": "poe2db_verified_name"
             },
             "occurrences": 1
           }
@@ -368,7 +255,7 @@
               }
             },
             "metadata": {
-              "source": "poe2db_verified_name"
+              "source": "poe2db_verified_cache"
             },
             "occurrences": 1
           },
@@ -391,7 +278,7 @@
               }
             },
             "metadata": {
-              "source": "poe2db_verified_cache"
+              "source": "poe2db_verified_name"
             },
             "occurrences": 1
           }
@@ -421,7 +308,7 @@
               }
             },
             "metadata": {
-              "source": "poe2db_verified_name"
+              "source": "poe2db_verified_cache"
             },
             "occurrences": 1
           },
@@ -444,7 +331,7 @@
               }
             },
             "metadata": {
-              "source": "poe2db_verified_cache"
+              "source": "poe2db_verified_name"
             },
             "occurrences": 1
           }
@@ -474,7 +361,7 @@
               }
             },
             "metadata": {
-              "source": "poe2db_verified_name"
+              "source": "poe2db_verified_cache"
             },
             "occurrences": 1
           },
@@ -497,26 +384,26 @@
               }
             },
             "metadata": {
-              "source": "poe2db_verified_cache"
+              "source": "poe2db_verified_name"
             },
             "occurrences": 1
           }
         },
         {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_1417549986\"]",
-          "desc": "[fractured] Small Passive Skills in Radius also grant #% increased Damage with Swords",
+          "key": "[\"entry\",\"fractured\",\"fractured.stat_1335369947\"]",
+          "desc": "[fractured] #% increased Explicit Physical Modifier magnitudes",
           "fields": [
             "metadata"
           ],
           "before": {
-            "desc": "[fractured] Small Passive Skills in Radius also grant #% increased Damage with Swords",
+            "desc": "[fractured] #% increased Explicit Physical Modifier magnitudes",
             "original": {
-              "id": "fractured.stat_1417549986",
-              "text": "Small Passive Skills in Radius also grant #% increased Damage with Swords",
+              "id": "fractured.stat_1335369947",
+              "text": "#% increased Explicit Physical Modifier magnitudes",
               "type": "fractured"
             },
             "translation": {
-              "text": "範圍內小型天賦也會賦予 增加#%劍的傷害"
+              "text": "增加#%變動物理詞綴的大小"
             },
             "metadata": {
               "source": "official_core"
@@ -524,14 +411,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[fractured] Small Passive Skills in Radius also grant #% increased Damage with Swords",
+            "desc": "[fractured] #% increased Explicit Physical Modifier magnitudes",
             "original": {
-              "id": "fractured.stat_1417549986",
-              "text": "Small Passive Skills in Radius also grant #% increased Damage with Swords",
+              "id": "fractured.stat_1335369947",
+              "text": "#% increased Explicit Physical Modifier magnitudes",
               "type": "fractured"
             },
             "translation": {
-              "text": "範圍內小型天賦也會賦予 增加#%劍的傷害"
+              "text": "增加#%變動物理詞綴的大小"
             },
             "metadata": {
               "source": "official"
@@ -540,20 +427,54 @@
           }
         },
         {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_378796798\"]",
-          "desc": "[fractured] Small Passive Skills in Radius also grant Minions have #% increased maximum Life",
+          "key": "[\"entry\",\"rune\",\"rune.stat_1554054340\"]",
+          "desc": "[rune] Bonded: # Life Regeneration per second",
+          "fields": [
+            "translation",
+            "metadata"
+          ],
+          "before": {
+            "desc": "[rune] Bonded: # Life Regeneration per second",
+            "original": {
+              "id": "rune.stat_1554054340",
+              "text": "Bonded: # Life Regeneration per second",
+              "type": "augment"
+            },
+            "translation": {},
+            "metadata": {},
+            "occurrences": 1
+          },
+          "after": {
+            "desc": "[rune] Bonded: # Life Regeneration per second",
+            "original": {
+              "id": "rune.stat_1554054340",
+              "text": "Bonded: # Life Regeneration per second",
+              "type": "augment"
+            },
+            "translation": {
+              "text": "命定: #每秒生命回復"
+            },
+            "metadata": {
+              "source": "official"
+            },
+            "occurrences": 1
+          }
+        },
+        {
+          "key": "[\"entry\",\"rune\",\"rune.stat_1992191903\"]",
+          "desc": "[rune] # to Level of all Mark Skills",
           "fields": [
             "metadata"
           ],
           "before": {
-            "desc": "[fractured] Small Passive Skills in Radius also grant Minions have #% increased maximum Life",
+            "desc": "[rune] # to Level of all Mark Skills",
             "original": {
-              "id": "fractured.stat_378796798",
-              "text": "Small Passive Skills in Radius also grant Minions have #% increased maximum Life",
-              "type": "fractured"
+              "id": "rune.stat_1992191903",
+              "text": "# to Level of all Mark Skills",
+              "type": "augment"
             },
             "translation": {
-              "text": "範圍內小型天賦也會賦予 召喚物增加#%最大生命"
+              "text": "#全部印記技能等級"
             },
             "metadata": {
               "source": "official_core"
@@ -561,14 +482,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[fractured] Small Passive Skills in Radius also grant Minions have #% increased maximum Life",
+            "desc": "[rune] # to Level of all Mark Skills",
             "original": {
-              "id": "fractured.stat_378796798",
-              "text": "Small Passive Skills in Radius also grant Minions have #% increased maximum Life",
-              "type": "fractured"
+              "id": "rune.stat_1992191903",
+              "text": "# to Level of all Mark Skills",
+              "type": "augment"
             },
             "translation": {
-              "text": "範圍內小型天賦也會賦予 召喚物增加#%最大生命"
+              "text": "#全部印記技能等級"
             },
             "metadata": {
               "source": "official"
@@ -577,84 +498,35 @@
           }
         },
         {
-          "key": "[\"entry\",\"rune\",\"rune.stat_1881314095\"]",
-          "desc": "[rune] If you would gain an Endurance Charge, Allies in your Presence gain that Charge instead",
+          "key": "[\"entry\",\"rune\",\"rune.stat_44972811\"]",
+          "desc": "[rune] #% increased Life Regeneration rate",
           "fields": [
-            "translation",
             "metadata"
           ],
           "before": {
-            "desc": "[rune] If you would gain an Endurance Charge, Allies in your Presence gain that Charge instead",
+            "desc": "[rune] #% increased Life Regeneration rate",
             "original": {
-              "id": "rune.stat_1881314095",
-              "text": "If you would gain an Endurance Charge, Allies in your Presence gain that Charge instead",
+              "id": "rune.stat_44972811",
+              "text": "#% increased Life Regeneration rate",
               "type": "augment"
             },
             "translation": {
-              "text": "如果你會獲得一顆耐力球，改為由你存在中的友方獲得該能量球",
-              "template": "如果你會獲得一顆耐力球，改為由你存在中的友方獲得該能量球",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Allies",
-                "key": "[\"Idol_of_Oak\",\"implicitMod\",\"Sceptres\",[]]"
-              }
+              "text": "增加#%生命回復率"
             },
             "metadata": {
-              "source": "poe2db_verified_html"
+              "source": "official_core"
             },
             "occurrences": 1
           },
           "after": {
-            "desc": "[rune] If you would gain an Endurance Charge, Allies in your Presence gain that Charge instead",
+            "desc": "[rune] #% increased Life Regeneration rate",
             "original": {
-              "id": "rune.stat_1881314095",
-              "text": "If you would gain an Endurance Charge, Allies in your Presence gain that Charge instead",
+              "id": "rune.stat_44972811",
+              "text": "#% increased Life Regeneration rate",
               "type": "augment"
             },
             "translation": {
-              "text": "如果你會獲得一顆耐力球，改為由你存在中的友方獲得該能量球"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_3037356641\"]",
-          "desc": "[rune] Bonded: #% increased Armour if you've consumed an Endurance Charge Recently",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[rune] Bonded: #% increased Armour if you've consumed an Endurance Charge Recently",
-            "original": {
-              "id": "rune.stat_3037356641",
-              "text": "Bonded: #% increased Armour if you've consumed an Endurance Charge Recently",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "若你近期有消耗一顆耐力球，增加#%護甲值",
-              "template": "若你近期有消耗一顆耐力球，增加{0}%護甲值",
-              "evidence": {
-                "url": "https://poe2db.tw/us/Allies",
-                "key": "[\"Idol_of_Oak\",\"bondedMod\",\"Sceptres\",[]]"
-              }
-            },
-            "metadata": {
-              "source": "poe2db_verified_html"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[rune] Bonded: #% increased Armour if you've consumed an Endurance Charge Recently",
-            "original": {
-              "id": "rune.stat_3037356641",
-              "text": "Bonded: #% increased Armour if you've consumed an Endurance Charge Recently",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "命定: 若你近期有消耗一顆耐力球，增加#%護甲值"
+              "text": "增加#%生命回復率"
             },
             "metadata": {
               "source": "official"
@@ -670,19 +542,7 @@
       "modified": []
     },
     "filters": {
-      "added": [
-        {
-          "key": "[\"option\",\"trade_filters\",\"price\",\"exalted_chaos_divine\"]",
-          "desc": "[trade_filters] Buyout Price / exalted_chaos_divine",
-          "original": {
-            "id": "exalted_chaos_divine",
-            "text": "Exalted, Chaos, or Divine Orbs"
-          },
-          "translation": {},
-          "metadata": {},
-          "occurrences": 1
-        }
-      ],
+      "added": [],
       "removed": [],
       "modified": []
     }
@@ -731,11 +591,11 @@
       "finalRate": "99.93%"
     },
     "stats": {
-      "total": 9672,
-      "eligible": 9672,
-      "complete": 9592,
+      "total": 9676,
+      "eligible": 9676,
+      "complete": 9598,
       "partial": 0,
-      "missing": 80,
+      "missing": 78,
       "excluded": 0,
       "untranslated": [
         {
@@ -784,12 +644,6 @@
           "category": "explicit",
           "id": "explicit.stat_159726667",
           "en": "Monsters Sacrificed at Ritual Altars in Map grant #% increased Tribute",
-          "state": "missing"
-        },
-        {
-          "category": "explicit",
-          "id": "explicit.stat_1629698196",
-          "en": "Gain #% of Damage as Extra Lightning Damage against Frozen targets",
           "state": "missing"
         },
         {
@@ -1142,12 +996,6 @@
         },
         {
           "category": "rune",
-          "id": "rune.stat_1554054340",
-          "en": "Bonded: # Life Regeneration per second",
-          "state": "missing"
-        },
-        {
-          "category": "rune",
           "id": "rune.stat_1914815166",
           "en": "Recover #% of maximum Life over 2 Seconds when you use a Command Skill",
           "state": "missing"
@@ -1219,12 +1067,12 @@
           "state": "missing"
         }
       ],
-      "finalTranslated": 9592,
-      "finalRate": "99.17%",
+      "finalTranslated": 9598,
+      "finalRate": "99.19%",
       "templateAudit": {
-        "total": 9672,
-        "missing": 69,
-        "usable": 9512,
+        "total": 9676,
+        "missing": 65,
+        "usable": 9520,
         "unsafe": 91,
         "issues": [
           {

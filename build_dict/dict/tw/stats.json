@@ -4142,7 +4142,11 @@
         {
           "id": "explicit.stat_1629698196",
           "text": "Gain #% of Damage as Extra Lightning Damage against Frozen targets",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "對冰凍目標獲得等同於#%傷害的額外閃電傷害",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1631928082",
@@ -11462,7 +11466,11 @@
         {
           "id": "explicit.stat_286272493",
           "text": "Map contains Gorian, the Moving Earth and many packs of their brood of vermin",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "Map contains Gorian, the Moving Earth and many packs of their brood of vermin",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2866361420",
@@ -18995,6 +19003,15 @@
           }
         },
         {
+          "id": "explicit.stat_2954116742|56959",
+          "text": "Allocates Groundbreaking",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置撼地",
+            "source": "official_core"
+          }
+        },
+        {
           "id": "explicit.stat_2954116742|56988",
           "text": "Allocates Electric Blood",
           "type": "explicit",
@@ -19991,6 +20008,15 @@
           "zh_tw": {
             "text": "配置持續恩惠",
             "source": "official"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|6475",
+          "text": "Allocates Vial of Blood",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置鮮血之瓶",
+            "source": "official_core"
           }
         },
         {
@@ -22583,7 +22609,11 @@
         {
           "id": "explicit.stat_3289741000",
           "text": "Map contains an additional Bloodbound Rogue Exile",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "Map contains an additional Bloodbound Rogue Exile",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3289828378",
@@ -25667,7 +25697,7 @@
           "type": "explicit",
           "zh_tw": {
             "text": "導雷",
-            "source": "poe2db_verified_cache",
+            "source": "poe2db_verified_name",
             "evidence": {
               "urls": [
                 "https://poe2db.tw/us/Conduit",
@@ -25720,7 +25750,7 @@
           "type": "explicit",
           "zh_tw": {
             "text": "心靈永止",
-            "source": "poe2db_verified_cache",
+            "source": "poe2db_verified_name",
             "evidence": {
               "urls": [
                 "https://poe2db.tw/us/Heartstopper",
@@ -25737,7 +25767,7 @@
           "type": "explicit",
           "zh_tw": {
             "text": "幻景綠洲",
-            "source": "poe2db_verified_cache",
+            "source": "poe2db_verified_name",
             "evidence": {
               "urls": [
                 "https://poe2db.tw/us/Oasis",
@@ -25799,7 +25829,7 @@
           "type": "explicit",
           "zh_tw": {
             "text": "守護",
-            "source": "poe2db_verified_cache",
+            "source": "poe2db_verified_name",
             "evidence": {
               "urls": [
                 "https://poe2db.tw/us/Bulwark",
@@ -38135,7 +38165,7 @@
           "type": "fractured",
           "zh_tw": {
             "text": "增加#%變動物理詞綴的大小",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
@@ -57922,6 +57952,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|56959",
+          "text": "Allocates Groundbreaking",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置撼地",
+            "source": "official_core"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|56988",
           "text": "Allocates Electric Blood",
           "type": "crafted",
@@ -58899,6 +58938,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置持續恩惠",
+            "source": "official_core"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|6475",
+          "text": "Allocates Vial of Blood",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置鮮血之瓶",
             "source": "official_core"
           }
         },
@@ -71203,7 +71251,11 @@
         {
           "id": "rune.stat_1554054340",
           "text": "Bonded: # Life Regeneration per second",
-          "type": "augment"
+          "type": "augment",
+          "zh_tw": {
+            "text": "命定: #每秒生命回復",
+            "source": "official"
+          }
         },
         {
           "id": "rune.stat_1555237944",
@@ -71885,7 +71937,7 @@
           "type": "augment",
           "zh_tw": {
             "text": "#全部印記技能等級",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
@@ -75149,7 +75201,7 @@
           "type": "augment",
           "zh_tw": {
             "text": "增加#%生命回復率",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
