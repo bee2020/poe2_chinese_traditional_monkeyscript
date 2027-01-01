@@ -6034,7 +6034,11 @@
         {
           "id": "explicit.stat_1987995822",
           "text": "Essence Monsters in Map are Bloodbound",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "Essence Monsters in Map are Bloodbound",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_1990472846",
@@ -8053,7 +8057,11 @@
         {
           "id": "explicit.stat_2389318376",
           "text": "Map contains Chetza, the Feathered Plague and many packs of mutated wildlife",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "Map contains Chetza, the Feathered Plague and many packs of mutated wildlife",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_2390685262",
@@ -13725,7 +13733,7 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置先發制人",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
@@ -14094,7 +14102,7 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置部下迅捷",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
@@ -14841,6 +14849,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置永恆苦痛",
+            "source": "official_core"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|29726",
+          "text": "Allocates Catalytic Trigger",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置催化觸發",
             "source": "official_core"
           }
         },
@@ -25131,7 +25148,11 @@
         {
           "id": "explicit.stat_3731939127",
           "text": "Critical Hits with this weapon are Corrupting",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "以此武器造成的暴擊為腐化",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_3732878551",
@@ -28103,7 +28124,11 @@
         {
           "id": "explicit.stat_4103496559",
           "text": "All Extra Content in Map has a chance to be infuenced by the Sanguar",
-          "type": "explicit"
+          "type": "explicit",
+          "zh_tw": {
+            "text": "All Extra Content in Map has a chance to be infuenced by the Sanguar",
+            "source": "official"
+          }
         },
         {
           "id": "explicit.stat_4104094246",
@@ -39146,7 +39171,7 @@
           "type": "fractured",
           "zh_tw": {
             "text": "招架期間增加#%暈眩門檻",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
@@ -44856,6 +44881,15 @@
           }
         },
         {
+          "id": "fractured.stat_2954116742|49214",
+          "text": "Allocates Blood of the Wolf",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "配置惡狼之血",
+            "source": "official_core"
+          }
+        },
+        {
           "id": "fractured.stat_2954116742|4931",
           "text": "Allocates Dependable Ward",
           "type": "fractured",
@@ -45999,6 +46033,15 @@
           }
         },
         {
+          "id": "fractured.stat_2954116742|61197",
+          "text": "Allocates Sanguine Rite",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "配置腥紅儀式",
+            "source": "official_core"
+          }
+        },
+        {
           "id": "fractured.stat_2954116742|6133",
           "text": "Allocates Core of the Guardian",
           "type": "fractured",
@@ -46760,6 +46803,15 @@
           "type": "fractured",
           "zh_tw": {
             "text": "配置海盜兇殘",
+            "source": "official_core"
+          }
+        },
+        {
+          "id": "fractured.stat_2954116742|9609",
+          "text": "Allocates Prospero's Pact",
+          "type": "fractured",
+          "zh_tw": {
+            "text": "配置普洛斯彼羅的協議",
             "source": "official_core"
           }
         },
@@ -48152,7 +48204,11 @@
         {
           "id": "fractured.stat_3731939127",
           "text": "Critical Hits with this weapon are Corrupting",
-          "type": "fractured"
+          "type": "fractured",
+          "zh_tw": {
+            "text": "以此武器造成的暴擊為腐化",
+            "source": "official_core"
+          }
         },
         {
           "id": "fractured.stat_3741323227",
@@ -52683,7 +52739,7 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置先發制人",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
@@ -53052,7 +53108,7 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置部下迅捷",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
@@ -53799,6 +53855,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置永恆苦痛",
+            "source": "official_core"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|29726",
+          "text": "Allocates Catalytic Trigger",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置催化觸發",
             "source": "official_core"
           }
         },
@@ -58582,6 +58647,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|62001",
+          "text": "Allocates Sharpened Storm",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置鋒銳風暴",
+            "source": "official_core"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|62034",
           "text": "Allocates Prism Guard",
           "type": "crafted",
@@ -60042,7 +60116,11 @@
         {
           "id": "crafted.stat_3731939127",
           "text": "Critical Hits with this weapon are Corrupting",
-          "type": "crafted"
+          "type": "crafted",
+          "zh_tw": {
+            "text": "以此武器造成的暴擊為腐化",
+            "source": "official"
+          }
         },
         {
           "id": "crafted.stat_3855016469",
@@ -60181,7 +60259,7 @@
           "type": "crafted",
           "zh_tw": {
             "text": "#%最大火焰抗性",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
@@ -73454,7 +73532,7 @@
           "type": "augment",
           "zh_tw": {
             "text": "每層盛怒增加#%護甲",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
