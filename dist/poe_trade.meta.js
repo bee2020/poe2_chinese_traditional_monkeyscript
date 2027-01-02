@@ -3,7 +3,7 @@
 // @name:zh-CN   POE2 流放之路2 官方交易市集汉化增强版
 // @name:zh-TW   POE2 流亡黯道2 官方交易市集繁體中文增強版
 // @namespace    http://tampermonkey.net/
-// @version      1.3.2.20270101
+// @version      1.3.2.20270102
 // @updateURL    https://raw.githubusercontent.com/bee2020/poe2_chinese_traditional_monkeyscript/main/dist/poe_trade.meta.js
 // @downloadURL  https://raw.githubusercontent.com/bee2020/poe2_chinese_traditional_monkeyscript/main/dist/poe_trade.user.js
 // @description  Adds Traditional Chinese translations to the Path of Exile 2 trade site for items, modifiers, passives and search filters. Toggle translations from the floating menu.

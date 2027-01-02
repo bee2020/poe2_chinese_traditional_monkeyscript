@@ -1,6 +1,6 @@
 # POE2 官方交易字典最新编译报告 (CHANGELOG)
 
-> 🕒 报告时间（北京时间）：2027/1/1 13:54:11
+> 🕒 报告时间（北京时间）：2027/1/2 13:22:41
 
 ---
 
@@ -11,7 +11,7 @@
 | **🪙 通货材料** (static.json) | **672** | 672 | 🟢 0 项 | 🟢 无需补全 | **100.00%** |
 | **🔎 市集筛选** (filters.json) | **206** | 205 | 🟡 1 项 | 🟢 无需补全 | **99.51%** |
 | **📦 装备与暗金** (items.json) | **4444** | 0 | 🟡 3 项 | 完整 4441 / 部分 2 | **99.93%** |
-| **⚡ 核心词缀** (stats.json) | **9682** | 9562 | 🟡 75 项 | 完整 45 / 部分 0 | **99.23%** |
+| **⚡ 核心词缀** (stats.json) | **9687** | 9567 | 🟡 75 项 | 完整 45 / 部分 0 | **99.23%** |
 
 > 已排除占位项及无可见文本项；物品按名称和基底共同统计。完整率反映字段齐备程度，不代表全部译文已验证。
 
@@ -127,23 +127,13 @@
 
 ### ⚡ 核心词缀变动 (stats.json)
 
-**🟡 翻译与原文变更 (6 项)**
+**🟢 新增 (5 项)**
 
-- <code>[crafted] Critical Hits with this weapon are Corrupting</code>：<code>（空）</code> ➜ **<code>以此武器造成的暴擊為腐化</code>**
-- <code>[explicit] Essence Monsters in Map are Bloodbound</code>：<code>（空）</code> ➜ **<code>Essence Monsters in Map are Bloodbound</code>**
-- <code>[explicit] Map contains Chetza, the Feathered Plague and many packs of mutated wildlife</code>：<code>（空）</code> ➜ **<code>Map contains Chetza, the Feathered Plague and many packs of mutated wildlife</code>**
-- <code>[explicit] Critical Hits with this weapon are Corrupting</code>：<code>（空）</code> ➜ **<code>以此武器造成的暴擊為腐化</code>**
-- <code>[explicit] All Extra Content in Map has a chance to be infuenced by the Sanguar</code>：<code>（空）</code> ➜ **<code>All Extra Content in Map has a chance to be infuenced by the Sanguar</code>**
-- <code>[fractured] Critical Hits with this weapon are Corrupting</code>：<code>（空）</code> ➜ **<code>以此武器造成的暴擊為腐化</code>**
-
-**🟢 新增 (6 项)**
-
-- <code>[crafted] Allocates Catalytic Trigger</code> ➜ <code>配置催化觸發</code>
-- <code>[crafted] Allocates Sharpened Storm</code> ➜ <code>配置鋒銳風暴</code>
-- <code>[explicit] Allocates Catalytic Trigger</code> ➜ <code>配置催化觸發</code>
-- <code>[fractured] Allocates Blood of the Wolf</code> ➜ <code>配置惡狼之血</code>
-- <code>[fractured] Allocates Sanguine Rite</code> ➜ <code>配置腥紅儀式</code>
-- <code>[fractured] Allocates Prospero's Pact</code> ➜ <code>配置普洛斯彼羅的協議</code>
+- <code>[crafted] Allocates Devastating Devices</code> ➜ <code>配置破壞裝置</code>
+- <code>[crafted] Allocates Bladekeeper</code> ➜ <code>配置護刃者</code>
+- <code>[crafted] Allocates Hinekora's Protection</code> ➜ <code>配置悉妮蔻拉的庇護</code>
+- <code>[explicit] Allocates Bladekeeper</code> ➜ <code>配置護刃者</code>
+- <code>[explicit] Allocates Hinekora's Protection</code> ➜ <code>配置悉妮蔻拉的庇護</code>
 
 ### 🪙 通货材料变动 (static.json)
 

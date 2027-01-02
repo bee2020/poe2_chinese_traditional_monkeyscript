@@ -9,15 +9,15 @@
     "stats": {
       "added": [
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|29726\"]",
-          "desc": "[crafted] Allocates Catalytic Trigger",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|37688\"]",
+          "desc": "[crafted] Allocates Devastating Devices",
           "original": {
-            "id": "crafted.stat_2954116742|29726",
-            "text": "Allocates Catalytic Trigger",
+            "id": "crafted.stat_2954116742|37688",
+            "text": "Allocates Devastating Devices",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置催化觸發"
+            "text": "配置破壞裝置"
           },
           "metadata": {
             "source": "official_core"
@@ -25,15 +25,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|62001\"]",
-          "desc": "[crafted] Allocates Sharpened Storm",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|53237\"]",
+          "desc": "[crafted] Allocates Bladekeeper",
           "original": {
-            "id": "crafted.stat_2954116742|62001",
-            "text": "Allocates Sharpened Storm",
+            "id": "crafted.stat_2954116742|53237",
+            "text": "Allocates Bladekeeper",
             "type": "crafted"
           },
           "translation": {
-            "text": "配置鋒銳風暴"
+            "text": "配置護刃者"
           },
           "metadata": {
             "source": "official_core"
@@ -41,15 +41,31 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|29726\"]",
-          "desc": "[explicit] Allocates Catalytic Trigger",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|5660\"]",
+          "desc": "[crafted] Allocates Hinekora's Protection",
           "original": {
-            "id": "explicit.stat_2954116742|29726",
-            "text": "Allocates Catalytic Trigger",
+            "id": "crafted.stat_2954116742|5660",
+            "text": "Allocates Hinekora's Protection",
+            "type": "crafted"
+          },
+          "translation": {
+            "text": "配置悉妮蔻拉的庇護"
+          },
+          "metadata": {
+            "source": "official_core"
+          },
+          "occurrences": 1
+        },
+        {
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|53237\"]",
+          "desc": "[explicit] Allocates Bladekeeper",
+          "original": {
+            "id": "explicit.stat_2954116742|53237",
+            "text": "Allocates Bladekeeper",
             "type": "explicit"
           },
           "translation": {
-            "text": "配置催化觸發"
+            "text": "配置護刃者"
           },
           "metadata": {
             "source": "official_core"
@@ -57,47 +73,15 @@
           "occurrences": 1
         },
         {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_2954116742|49214\"]",
-          "desc": "[fractured] Allocates Blood of the Wolf",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|5660\"]",
+          "desc": "[explicit] Allocates Hinekora's Protection",
           "original": {
-            "id": "fractured.stat_2954116742|49214",
-            "text": "Allocates Blood of the Wolf",
-            "type": "fractured"
+            "id": "explicit.stat_2954116742|5660",
+            "text": "Allocates Hinekora's Protection",
+            "type": "explicit"
           },
           "translation": {
-            "text": "配置惡狼之血"
-          },
-          "metadata": {
-            "source": "official_core"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_2954116742|61197\"]",
-          "desc": "[fractured] Allocates Sanguine Rite",
-          "original": {
-            "id": "fractured.stat_2954116742|61197",
-            "text": "Allocates Sanguine Rite",
-            "type": "fractured"
-          },
-          "translation": {
-            "text": "配置腥紅儀式"
-          },
-          "metadata": {
-            "source": "official_core"
-          },
-          "occurrences": 1
-        },
-        {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_2954116742|9609\"]",
-          "desc": "[fractured] Allocates Prospero's Pact",
-          "original": {
-            "id": "fractured.stat_2954116742|9609",
-            "text": "Allocates Prospero's Pact",
-            "type": "fractured"
-          },
-          "translation": {
-            "text": "配置普洛斯彼羅的協議"
+            "text": "配置悉妮蔻拉的庇護"
           },
           "metadata": {
             "source": "official_core"
@@ -108,20 +92,20 @@
       "removed": [],
       "modified": [
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|21380\"]",
-          "desc": "[crafted] Allocates Preemptive Strike",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|50562\"]",
+          "desc": "[crafted] Allocates Barbaric Strength",
           "fields": [
             "metadata"
           ],
           "before": {
-            "desc": "[crafted] Allocates Preemptive Strike",
+            "desc": "[crafted] Allocates Barbaric Strength",
             "original": {
-              "id": "crafted.stat_2954116742|21380",
-              "text": "Allocates Preemptive Strike",
+              "id": "crafted.stat_2954116742|50562",
+              "text": "Allocates Barbaric Strength",
               "type": "crafted"
             },
             "translation": {
-              "text": "配置先發制人"
+              "text": "配置野蠻力量"
             },
             "metadata": {
               "source": "official_core"
@@ -129,14 +113,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[crafted] Allocates Preemptive Strike",
+            "desc": "[crafted] Allocates Barbaric Strength",
             "original": {
-              "id": "crafted.stat_2954116742|21380",
-              "text": "Allocates Preemptive Strike",
+              "id": "crafted.stat_2954116742|50562",
+              "text": "Allocates Barbaric Strength",
               "type": "crafted"
             },
             "translation": {
-              "text": "配置先發制人"
+              "text": "配置野蠻力量"
             },
             "metadata": {
               "source": "official"
@@ -145,20 +129,20 @@
           }
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_2954116742|24387\"]",
-          "desc": "[crafted] Allocates Dekhara Swiftness",
+          "key": "[\"entry\",\"crafted\",\"crafted.stat_3384867265\"]",
+          "desc": "[crafted] Sealed Skills have #% increased Seal gain frequency",
           "fields": [
             "metadata"
           ],
           "before": {
-            "desc": "[crafted] Allocates Dekhara Swiftness",
+            "desc": "[crafted] Sealed Skills have #% increased Seal gain frequency",
             "original": {
-              "id": "crafted.stat_2954116742|24387",
-              "text": "Allocates Dekhara Swiftness",
+              "id": "crafted.stat_3384867265",
+              "text": "Sealed Skills have #% increased Seal gain frequency",
               "type": "crafted"
             },
             "translation": {
-              "text": "配置部下迅捷"
+              "text": "增加#%被封印的技能獲取封印的頻率"
             },
             "metadata": {
               "source": "official_core"
@@ -166,14 +150,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[crafted] Allocates Dekhara Swiftness",
+            "desc": "[crafted] Sealed Skills have #% increased Seal gain frequency",
             "original": {
-              "id": "crafted.stat_2954116742|24387",
-              "text": "Allocates Dekhara Swiftness",
+              "id": "crafted.stat_3384867265",
+              "text": "Sealed Skills have #% increased Seal gain frequency",
               "type": "crafted"
             },
             "translation": {
-              "text": "配置部下迅捷"
+              "text": "增加#%被封印的技能獲取封印的頻率"
             },
             "metadata": {
               "source": "official"
@@ -182,54 +166,20 @@
           }
         },
         {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_3731939127\"]",
-          "desc": "[crafted] Critical Hits with this weapon are Corrupting",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[crafted] Critical Hits with this weapon are Corrupting",
-            "original": {
-              "id": "crafted.stat_3731939127",
-              "text": "Critical Hits with this weapon are Corrupting",
-              "type": "crafted"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[crafted] Critical Hits with this weapon are Corrupting",
-            "original": {
-              "id": "crafted.stat_3731939127",
-              "text": "Critical Hits with this weapon are Corrupting",
-              "type": "crafted"
-            },
-            "translation": {
-              "text": "以此武器造成的暴擊為腐化"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"crafted\",\"crafted.stat_4095671657\"]",
-          "desc": "[crafted] #% to Maximum Fire Resistance",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|50562\"]",
+          "desc": "[explicit] Allocates Barbaric Strength",
           "fields": [
             "metadata"
           ],
           "before": {
-            "desc": "[crafted] #% to Maximum Fire Resistance",
+            "desc": "[explicit] Allocates Barbaric Strength",
             "original": {
-              "id": "crafted.stat_4095671657",
-              "text": "#% to Maximum Fire Resistance",
-              "type": "crafted"
+              "id": "explicit.stat_2954116742|50562",
+              "text": "Allocates Barbaric Strength",
+              "type": "explicit"
             },
             "translation": {
-              "text": "#%最大火焰抗性"
+              "text": "配置野蠻力量"
             },
             "metadata": {
               "source": "official_core"
@@ -237,14 +187,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[crafted] #% to Maximum Fire Resistance",
+            "desc": "[explicit] Allocates Barbaric Strength",
             "original": {
-              "id": "crafted.stat_4095671657",
-              "text": "#% to Maximum Fire Resistance",
-              "type": "crafted"
+              "id": "explicit.stat_2954116742|50562",
+              "text": "Allocates Barbaric Strength",
+              "type": "explicit"
             },
             "translation": {
-              "text": "#%最大火焰抗性"
+              "text": "配置野蠻力量"
             },
             "metadata": {
               "source": "official"
@@ -253,230 +203,67 @@
           }
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_1987995822\"]",
-          "desc": "[explicit] Essence Monsters in Map are Bloodbound",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Essence Monsters in Map are Bloodbound",
-            "original": {
-              "id": "explicit.stat_1987995822",
-              "text": "Essence Monsters in Map are Bloodbound",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Essence Monsters in Map are Bloodbound",
-            "original": {
-              "id": "explicit.stat_1987995822",
-              "text": "Essence Monsters in Map are Bloodbound",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "Essence Monsters in Map are Bloodbound"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2389318376\"]",
-          "desc": "[explicit] Map contains Chetza, the Feathered Plague and many packs of mutated wildlife",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Map contains Chetza, the Feathered Plague and many packs of mutated wildlife",
-            "original": {
-              "id": "explicit.stat_2389318376",
-              "text": "Map contains Chetza, the Feathered Plague and many packs of mutated wildlife",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Map contains Chetza, the Feathered Plague and many packs of mutated wildlife",
-            "original": {
-              "id": "explicit.stat_2389318376",
-              "text": "Map contains Chetza, the Feathered Plague and many packs of mutated wildlife",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "Map contains Chetza, the Feathered Plague and many packs of mutated wildlife"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|21380\"]",
-          "desc": "[explicit] Allocates Preemptive Strike",
+          "key": "[\"entry\",\"explicit\",\"explicit.stat_3119172063\"]",
+          "desc": "[explicit] #% increased Quantity of Items dropped by Map Bosses",
           "fields": [
             "metadata"
           ],
           "before": {
-            "desc": "[explicit] Allocates Preemptive Strike",
+            "desc": "[explicit] #% increased Quantity of Items dropped by Map Bosses",
             "original": {
-              "id": "explicit.stat_2954116742|21380",
-              "text": "Allocates Preemptive Strike",
+              "id": "explicit.stat_3119172063",
+              "text": "#% increased Quantity of Items dropped by Map Bosses",
               "type": "explicit"
             },
             "translation": {
-              "text": "配置先發制人"
+              "text": "增加#%地圖頭目的掉落物品數量",
+              "template": "增加{0}%地圖頭目的掉落物品數量",
+              "evidence": {
+                "url": "https://poe2db.tw/us/Overseer_Tablet",
+                "key": "[\"table\",\"[\\\"normal\\\",[\\\"MapBossQuantity\\\"],\\\"2\\\",\\\"1\\\"]\",\"@@VALUE0@@% increased Quantity of Items dropped by Map Bosses\"]"
+              }
             },
             "metadata": {
-              "source": "official_core"
+              "source": "poe2db_verified_html"
             },
             "occurrences": 1
           },
           "after": {
-            "desc": "[explicit] Allocates Preemptive Strike",
+            "desc": "[explicit] #% increased Quantity of Items dropped by Map Bosses",
             "original": {
-              "id": "explicit.stat_2954116742|21380",
-              "text": "Allocates Preemptive Strike",
+              "id": "explicit.stat_3119172063",
+              "text": "#% increased Quantity of Items dropped by Map Bosses",
               "type": "explicit"
             },
             "translation": {
-              "text": "配置先發制人"
+              "text": "增加#%地圖頭目的掉落物品數量",
+              "template": "增加{0}%地圖頭目的掉落物品數量",
+              "evidence": {
+                "url": "https://poe2db.tw/us/Overseer_Tablet",
+                "key": "[\"table\",\"[\\\"normal\\\",[\\\"MapBossQuantity\\\"],\\\"2\\\",\\\"1\\\"]\",\"@@VALUE0@@% increased Quantity of Items dropped by Map Bosses\"]"
+              }
             },
             "metadata": {
-              "source": "official"
+              "source": "poe2db_verified_cache"
             },
             "occurrences": 1
           }
         },
         {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_2954116742|24387\"]",
-          "desc": "[explicit] Allocates Dekhara Swiftness",
+          "key": "[\"entry\",\"fractured\",\"fractured.stat_264262054|13\"]",
+          "desc": "[fractured] Legacy of Sulphur",
           "fields": [
             "metadata"
           ],
           "before": {
-            "desc": "[explicit] Allocates Dekhara Swiftness",
+            "desc": "[fractured] Legacy of Sulphur",
             "original": {
-              "id": "explicit.stat_2954116742|24387",
-              "text": "Allocates Dekhara Swiftness",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "配置部下迅捷"
-            },
-            "metadata": {
-              "source": "official_core"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Allocates Dekhara Swiftness",
-            "original": {
-              "id": "explicit.stat_2954116742|24387",
-              "text": "Allocates Dekhara Swiftness",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "配置部下迅捷"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_3731939127\"]",
-          "desc": "[explicit] Critical Hits with this weapon are Corrupting",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] Critical Hits with this weapon are Corrupting",
-            "original": {
-              "id": "explicit.stat_3731939127",
-              "text": "Critical Hits with this weapon are Corrupting",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] Critical Hits with this weapon are Corrupting",
-            "original": {
-              "id": "explicit.stat_3731939127",
-              "text": "Critical Hits with this weapon are Corrupting",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "以此武器造成的暴擊為腐化"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"explicit\",\"explicit.stat_4103496559\"]",
-          "desc": "[explicit] All Extra Content in Map has a chance to be infuenced by the Sanguar",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[explicit] All Extra Content in Map has a chance to be infuenced by the Sanguar",
-            "original": {
-              "id": "explicit.stat_4103496559",
-              "text": "All Extra Content in Map has a chance to be infuenced by the Sanguar",
-              "type": "explicit"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[explicit] All Extra Content in Map has a chance to be infuenced by the Sanguar",
-            "original": {
-              "id": "explicit.stat_4103496559",
-              "text": "All Extra Content in Map has a chance to be infuenced by the Sanguar",
-              "type": "explicit"
-            },
-            "translation": {
-              "text": "All Extra Content in Map has a chance to be infuenced by the Sanguar"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_1911237468\"]",
-          "desc": "[fractured] #% increased Stun Threshold while Parrying",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[fractured] #% increased Stun Threshold while Parrying",
-            "original": {
-              "id": "fractured.stat_1911237468",
-              "text": "#% increased Stun Threshold while Parrying",
+              "id": "fractured.stat_264262054|13",
+              "text": "Legacy of Sulphur",
               "type": "fractured"
             },
             "translation": {
-              "text": "招架期間增加#%暈眩門檻"
+              "text": "硫磺之遺"
             },
             "metadata": {
               "source": "official_core"
@@ -484,85 +271,14 @@
             "occurrences": 1
           },
           "after": {
-            "desc": "[fractured] #% increased Stun Threshold while Parrying",
+            "desc": "[fractured] Legacy of Sulphur",
             "original": {
-              "id": "fractured.stat_1911237468",
-              "text": "#% increased Stun Threshold while Parrying",
+              "id": "fractured.stat_264262054|13",
+              "text": "Legacy of Sulphur",
               "type": "fractured"
             },
             "translation": {
-              "text": "招架期間增加#%暈眩門檻"
-            },
-            "metadata": {
-              "source": "official"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"fractured\",\"fractured.stat_3731939127\"]",
-          "desc": "[fractured] Critical Hits with this weapon are Corrupting",
-          "fields": [
-            "translation",
-            "metadata"
-          ],
-          "before": {
-            "desc": "[fractured] Critical Hits with this weapon are Corrupting",
-            "original": {
-              "id": "fractured.stat_3731939127",
-              "text": "Critical Hits with this weapon are Corrupting",
-              "type": "fractured"
-            },
-            "translation": {},
-            "metadata": {},
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[fractured] Critical Hits with this weapon are Corrupting",
-            "original": {
-              "id": "fractured.stat_3731939127",
-              "text": "Critical Hits with this weapon are Corrupting",
-              "type": "fractured"
-            },
-            "translation": {
-              "text": "以此武器造成的暴擊為腐化"
-            },
-            "metadata": {
-              "source": "official_core"
-            },
-            "occurrences": 1
-          }
-        },
-        {
-          "key": "[\"entry\",\"rune\",\"rune.stat_2995914769\"]",
-          "desc": "[rune] Every Rage also grants #% increased Armour",
-          "fields": [
-            "metadata"
-          ],
-          "before": {
-            "desc": "[rune] Every Rage also grants #% increased Armour",
-            "original": {
-              "id": "rune.stat_2995914769",
-              "text": "Every Rage also grants #% increased Armour",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "每層盛怒增加#%護甲"
-            },
-            "metadata": {
-              "source": "official_core"
-            },
-            "occurrences": 1
-          },
-          "after": {
-            "desc": "[rune] Every Rage also grants #% increased Armour",
-            "original": {
-              "id": "rune.stat_2995914769",
-              "text": "Every Rage also grants #% increased Armour",
-              "type": "augment"
-            },
-            "translation": {
-              "text": "每層盛怒增加#%護甲"
+              "text": "硫磺之遺"
             },
             "metadata": {
               "source": "official"
@@ -627,9 +343,9 @@
       "finalRate": "99.93%"
     },
     "stats": {
-      "total": 9682,
-      "eligible": 9682,
-      "complete": 9607,
+      "total": 9687,
+      "eligible": 9687,
+      "complete": 9612,
       "partial": 0,
       "missing": 75,
       "excluded": 0,
@@ -1085,12 +801,12 @@
           "state": "missing"
         }
       ],
-      "finalTranslated": 9607,
+      "finalTranslated": 9612,
       "finalRate": "99.23%",
       "templateAudit": {
-        "total": 9682,
+        "total": 9687,
         "missing": 59,
-        "usable": 9532,
+        "usable": 9537,
         "unsafe": 91,
         "issues": [
           {

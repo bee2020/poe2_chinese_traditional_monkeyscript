@@ -17945,7 +17945,7 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置野蠻力量",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
@@ -18395,6 +18395,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置總督軍暴徒",
+            "source": "official_core"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|53237",
+          "text": "Allocates Bladekeeper",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置護刃者",
             "source": "official_core"
           }
         },
@@ -18926,6 +18935,15 @@
           "type": "explicit",
           "zh_tw": {
             "text": "配置敏捷演替",
+            "source": "official_core"
+          }
+        },
+        {
+          "id": "explicit.stat_2954116742|5660",
+          "text": "Allocates Hinekora's Protection",
+          "type": "explicit",
+          "zh_tw": {
+            "text": "配置悉妮蔻拉的庇護",
             "source": "official_core"
           }
         },
@@ -21679,7 +21697,7 @@
           "zh_tw": {
             "text": "增加#%地圖頭目的掉落物品數量",
             "template": "增加{0}%地圖頭目的掉落物品數量",
-            "source": "poe2db_verified_html",
+            "source": "poe2db_verified_cache",
             "evidence": {
               "url": "https://poe2db.tw/us/Overseer_Tablet",
               "key": "[\"table\",\"[\\\"normal\\\",[\\\"MapBossQuantity\\\"],\\\"2\\\",\\\"1\\\"]\",\"@@VALUE0@@% increased Quantity of Items dropped by Map Bosses\"]"
@@ -40332,7 +40350,7 @@
           "type": "fractured",
           "zh_tw": {
             "text": "硫磺之遺",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
@@ -55056,6 +55074,15 @@
           }
         },
         {
+          "id": "crafted.stat_2954116742|37688",
+          "text": "Allocates Devastating Devices",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置破壞裝置",
+            "source": "official_core"
+          }
+        },
+        {
           "id": "crafted.stat_2954116742|37742",
           "text": "Allocates Shuriken ",
           "type": "crafted",
@@ -56942,7 +56969,7 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置野蠻力量",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
@@ -57392,6 +57419,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置總督軍暴徒",
+            "source": "official_core"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|53237",
+          "text": "Allocates Bladekeeper",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置護刃者",
             "source": "official_core"
           }
         },
@@ -57923,6 +57959,15 @@
           "type": "crafted",
           "zh_tw": {
             "text": "配置敏捷演替",
+            "source": "official_core"
+          }
+        },
+        {
+          "id": "crafted.stat_2954116742|5660",
+          "text": "Allocates Hinekora's Protection",
+          "type": "crafted",
+          "zh_tw": {
+            "text": "配置悉妮蔻拉的庇護",
             "source": "official_core"
           }
         },
@@ -59975,7 +60020,7 @@
           "type": "crafted",
           "zh_tw": {
             "text": "增加#%被封印的技能獲取封印的頻率",
-            "source": "official_core"
+            "source": "official"
           }
         },
         {
